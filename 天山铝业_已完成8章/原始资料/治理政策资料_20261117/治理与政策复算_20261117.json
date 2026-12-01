@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-17",
+  "units": "金额人民币元；比例为小数；数值字符串保留十进制精度",
+  "share_basis": {
+    "registered": "4628737415",
+    "treasury": "65223730",
+    "outside": "4563513685",
+    "group_shares": "1697506276",
+    "group_registered_ratio": "0.3667320316116916733761187013",
+    "group_outside_ratio": "0.3719735259213975601346312167",
+    "group_pledged": "593230000",
+    "group_pledge_ratio": "0.3494714619835667694462179414",
+    "pledge_ratio_to_registered": "0.1281623792435415133610468590",
+    "pledged_at_Q3": "482230000",
+    "new_pledge_november": "111000000",
+    "unpledged_group_shares": "1104276276",
+    "within_one_year_maturing_shares": "335550000",
+    "within_one_year_financing": "1350000000"
+  },
+  "holders": [
+    {
+      "name": "锦隆能源",
+      "shares": "702206959",
+      "pledged": "196000000",
+      "holding_ratio_registered": "0.1517059396638942846577526152",
+      "pledge_ratio_of_holding": "0.2791199908914602482599435475"
+    },
+    {
+      "name": "曾超懿",
+      "shares": "370829064",
+      "pledged": "144350000",
+      "holding_ratio_registered": "0.08011451736239827292082413364",
+      "pledge_ratio_of_holding": "0.3892629084758038275015034960"
+    },
+    {
+      "name": "锦汇能源",
+      "shares": "345357966",
+      "pledged": "172680000",
+      "holding_ratio_registered": "0.07461169970040307417179334637",
+      "pledge_ratio_of_holding": "0.5000029447706441495546681555"
+    },
+    {
+      "name": "曾超林",
+      "shares": "279112287",
+      "pledged": "80200000",
+      "holding_ratio_registered": "0.06029987488499604162574860601",
+      "pledge_ratio_of_holding": "0.2873395537760757913176355436"
+    }
+  ],
+  "power_sensitivity": {
+    "assumption": "2025电解铝产量冻结118.58万吨，耗电13000kWh/吨为模型假设；不是合规监察实测电耗。受影响比例f=100%，税率25%，权益100%，不计对冲和成本转嫁。",
+    "quantity_tonnes": "1185800",
+    "assumed_kwh_per_tonne": "13000",
+    "delta_yuan_per_kwh": "0.01",
+    "affected_fraction": "1",
+    "pretax_cost": "154154000.00",
+    "aftertax_profit_change": "-115615500.0000"
+  },
+  "carbon_sensitivity": [
+    {
+      "assumption": "净配额缺口为人为假设；碳价为100元/吨假设；税25%，不计已有配额、结转、抵销和交易费用。",
+      "net_gap_tonnes": "100000",
+      "assumed_carbon_price": "100",
+      "pretax_cash": "10000000",
+      "aftertax_profit_change": "-7500000.00"
+    },
+    {
+      "assumption": "净配额缺口为人为假设；碳价为100元/吨假设；税25%，不计已有配额、结转、抵销和交易费用。",
+      "net_gap_tonnes": "300000",
+      "assumed_carbon_price": "100",
+      "pretax_cash": "30000000",
+      "aftertax_profit_change": "-22500000.00"
+    },
+    {
+      "assumption": "净配额缺口为人为假设；碳价为100元/吨假设；税25%，不计已有配额、结转、抵销和交易费用。",
+      "net_gap_tonnes": "500000",
+      "assumed_carbon_price": "100",
+      "pretax_cash": "50000000",
+      "aftertax_profit_change": "-37500000.00"
+    }
+  ],
+  "historical_ESG_2025": {
+    "boundary": "八个主要生产基地；ESG排放量不等同国内ETS配额边界或CBAM嵌入排放",
+    "scope1_tonnes": "16640282.39",
+    "scope2_tonnes": "1940596.81",
+    "total_tonnes": "18580879.20",
+    "electrolysis_reported_tonnes": "10115383",
+    "electrolysis_reported_intensity": "8.37",
+    "carbon_rights_trading_volume_tonnes": "16900"
+  },
+  "not_estimated": [
+    "股东质押市值对应的融资安全线和平仓线",
+    "Elite关联采购公允价及预付款利息",
+    "真实ROIC与管理层考核权重",
+    "企业2026国内ETS净配额及履约成本",
+    "欧盟CBAM实际纳税/合同转嫁额",
+    "美国关税/客户准入/扣货损失",
+    "印尼现行税费、RKAB及股息汇回摩擦"
+  ]
+}

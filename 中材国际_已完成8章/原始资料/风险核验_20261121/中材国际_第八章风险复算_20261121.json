@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "as_of": "2026-11-21",
+    "rmb_unit": "元",
+    "method": "Decimal；金额保留至分；所有压力假设仅供独立敏感性检验，不合并加总。"
+  },
+  "cash_coverage": {
+    "source": "S5 p134、149；S3/S6；第5章7.4节和第6章2.3节；天山应收S5 p212；FY25实际分红F7/V5",
+    "inputs_rmb": {
+      "ttm_after_cash_capex": "2092644597.27",
+      "itori_h1_factored_face": "780700248.79",
+      "mining_rights_noncash_additions": "467862900.00",
+      "ttm_minority_dividend": "114313378.86",
+      "last_distributed_dividend": "1258470203.52",
+      "tianshan_gross_trade_receivables": "4115932558.58"
+    },
+    "assumptions": {
+      "itori_timing_deduction_fraction": "1/2",
+      "mining_cash_fraction": "1/3",
+      "incremental_delay_fraction_of_trade_receivables": "1/10",
+      "delay_eligibility": "只算原计划在观察期内实收且因假设落到观察期外的新增延迟，无现金对冲。保理现金流分类待确认。"
+    },
+    "formula": "FCFE中性 = 购建后现金 - Itori面值×1/2 - 矿权新增×1/3 - 少数股利；覆盖余量 = FCFE中性 - 实施分红；延迟后FCFE = FCFE中性 - 天山应收账款×10%。",
+    "outputs": {
+      "fcfe_center_rmb": "1432026794.02",
+      "headroom_rmb": "173556590.50",
+      "break_even_share_of_tianshan_ar_pct": "4.22",
+      "cash_delayed_rmb": "411593255.86",
+      "fcfe_after_delay_rmb": "1020433538.16",
+      "dividend_coverage_after_delay_pct": "81.09"
+    }
+  },
+  "jinxiang_recovery": {
+    "sources": [
+      "F9 p1–2",
+      "F10 p1",
+      "F11 p1–2"
+    ],
+    "principal_rmb": "776410398.30",
+    "allowance_rmb": "51664700.00",
+    "formula": "新增本金缺口=max(0, 判决本金×(1−净回收率)−已计提准备)。维持扣准备后的本金=1−已计提/判决本金；忽略利息、费用、税与折现。",
+    "break_even_recovery_pct": "93.35",
+    "scenarios": [
+      {
+        "recovery_pct": "85.00",
+        "additional_shortfall_rmb": "64796859.75"
+      },
+      {
+        "recovery_pct": "70.00",
+        "additional_shortfall_rmb": "181258419.49"
+      },
+      {
+        "recovery_pct": "50.00",
+        "additional_shortfall_rmb": "336540499.15"
+      }
+    ]
+  },
+  "long_term_receivables": {
+    "source": "S5 p132–134",
+    "gross_above_one_year_rmb": "2900525389.68",
+    "allowance_above_one_year_rmb": "205827.15",
+    "gross_within_one_year_rmb": "1969590051.59",
+    "allowance_within_one_year_rmb": "251641059.82",
+    "assumed_migration_pct": "25.00",
+    "reference_allowance_pct": "12.78",
+    "formula": "新增准备=(一年以上原值×一年内累计计提率−一年以上已有准备)×25%",
+    "incremental_allowance_rmb": "92593619.60"
+  },
+  "owner_cross_check": {
+    "source": "Dangote 9M26同期财报 p18、21、25，2026-09-30对比2025-12-31。余额为集团口径，单位百万奈拉。",
+    "contractor_payables": {
+      "prior": 386307,
+      "current": 551940,
+      "growth_pct": "42.88"
+    },
+    "ppe_capital_commitments": {
+      "prior": 1118230,
+      "current": 2314332,
+      "growth_pct": "106.96"
+    }
+  },
+  "regulatory_and_other_sensitivities": {
+    "finco_source": "F4 p7–9：贷款余额／(存款余额＋实收资本)",
+    "finco_balance_pct": "77.11",
+    "finco_monitoring_pct": "78.00",
+    "finco_limit_pct": "80.00",
+    "finco_regulatory_headroom_pp": "2.89",
+    "tax_pbt_9m26_rmb": "1694736039.33",
+    "tax_source": "S6 p9–10",
+    "tax_additional_rate_pp": "2.00",
+    "tax_additional_cost_rmb": "33894720.79",
+    "fx_cash_rmb_rounded_input": "395000000.00",
+    "fx_source": "S5 p179–182，第5章5.1节。已缺乏可兑换性现金静态折算；无需从EV④再扣。",
+    "fx_value_change_pct": "20.00",
+    "fx_markdown_rmb": "79000000.00",
+    "guarantee_stock_rmb_rounded_input": "9799000000.00",
+    "guarantee_source": "S5 p42，扣除重叠和现金保证金前的毛额示例。",
+    "assumed_effective_call_pct": "1.00",
+    "guarantee_gross_cash_rmb": "97990000.00"
+  },
+  "reused_scenarios": {
+    "engineering": "第2章7.2节。2027维持2025工程收入尺度时，q=1或0.9需要其他批次贡献76.72或98.25亿元；毛利率每百分点的2.92亿元沿用第2章6.2节。",
+    "finco_ev": "第7章9.1节。存款50%或100%无法动用时EV④为248.39–249.91或259.88–261.40亿元。"
+  }
+}

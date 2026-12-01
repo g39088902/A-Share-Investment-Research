@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>中国化学（601117）投研总结与价值判断</title>
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --ink: #1a1a1a;
+    --ink2: #444440;
+    --ink3: #767570;
+    --line: #e5e2da;
+    --soft: #f0ede5;
+    --red: #a8342a;
+    --red-bg: #fdf1ef;
+    --red-bd: #ecd0cb;
+    --teal: #1d6a62;
+    --teal-bg: #ecf5f3;
+    --teal-bd: #c6e0dc;
+    --amber: #966315;
+    --amber-bg: #fcf5e6;
+    --amber-bd: #ebd9b5;
+    --navy: #243b53;
+    --navy-bg: #eef3f8;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: break-word;
+  }
+  .phone-wrap {
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 20px 16px 36px;
+    background: var(--bg);
+  }
+
+  /* Header */
+  .hero {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+  }
+  .kicker {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    color: var(--ink3);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .kicker .pill {
+    background: var(--ink);
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+  }
+  h1 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .sub {
+    font-size: 13px;
+    color: var(--ink2);
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  /* Snapshot metrics */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 14px 0 6px;
+  }
+  .metric {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 6px;
+    text-align: center;
+  }
+  .metric .lab {
+    font-size: 11px;
+    color: var(--ink3);
+    margin-bottom: 3px;
+  }
+  .metric .val {
+    font-size: 16px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+  .metric .unit {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink3);
+  }
+
+  /* Hero Conclusion */
+  .verdict {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--ink);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+  .verdict-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--ink3);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .verdict-main {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    color: var(--ink);
+    margin: 0 0 12px;
+  }
+  .verdict-main strong {
+    color: var(--red);
+  }
+  .compare-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    background: var(--soft);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+  }
+  .compare-bar > div {
+    line-height: 1.45;
+  }
+  .compare-bar .c-lab {
+    font-size: 11px;
+    color: var(--ink3);
+    display: block;
+  }
+  .compare-bar .c-val {
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .c-div {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--ink2);
+    line-height: 1.6;
+  }
+
+  /* Section Headings */
+  h2 {
+    font-size: 18px;
+    font-weight: 800;
+    margin: 28px 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--ink);
+    line-height: 1.3;
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 18px 0 8px;
+    color: var(--navy);
+  }
+  p { margin: 8px 0; }
+
+  /* Tags & Badges */
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .t-red { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-bd); }
+  .t-teal { background: var(--teal-bg); color: var(--teal); border: 1px solid var(--teal-bd); }
+  .t-amber { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-bd); }
+  .t-gray { background: var(--soft); color: var(--ink2); border: 1px solid var(--line); }
+
+  /* Chapter Cards */
+  .chap-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .chap-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 11px 13px;
+  }
+  .chap-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .chap-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .chap-body {
+    font-size: 13px;
+    color: var(--ink2);
+    line-height: 1.6;
+  }
+  .chap-body b { color: var(--ink); }
+
+  /* Three sentences */
+  .three-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+  .three-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink3);
+    margin-bottom: 10px;
+  }
+  .kitem {
+    position: relative;
+    padding: 8px 0 8px 32px;
+    border-bottom: 1px dashed var(--line);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .kitem:last-child { border-bottom: none; padding-bottom: 2px; }
+  .knum {
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 22px;
+  }
+
+  /* Generic Card & Bullet */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 10px 0;
+  }
+  .ul-clean {
+    margin: 6px 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+    color: var(--ink2);
+  }
+  .ul-clean li { margin: 6px 0; line-height: 1.6; }
+  .ul-clean b { color: var(--ink); }
+
+  /* Scenario Cards */
+  .scen-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+  }
+  .scen {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--ink3);
+    border-radius: 8px;
+    padding: 11px 13px;
+  }
+  .scen.base { border-left-color: var(--ink); background: #fcfbf8; }
+  .scen.up { border-left-color: var(--teal); }
+  .scen.down { border-left-color: var(--amber); }
+  .scen.ext { border-left-color: var(--red); }
+  .scen-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .scen-name { font-size: 14px; font-weight: 700; }
+  .scen-num { font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .scen-desc { font-size: 12.8px; color: var(--ink2); line-height: 1.55; }
+
+  /* Formula box */
+  .formula {
+    background: var(--navy-bg);
+    border: 1px solid #d5e1ee;
+    border-radius: 8px;
+    padding: 11px 13px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--navy);
+    margin: 10px 0;
+    text-align: center;
+  }
+  .callout {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-bd);
+    border-radius: 8px;
+    padding: 11px 13px;
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.6;
+    margin: 10px 0;
+  }
+
+  /* Compact Matrix Table (fits 390px cleanly) */
+  .mat-wrap {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+  }
+  .mat-cap {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink3);
+    padding: 10px 12px 6px;
+    background: #faf9f6;
+    border-bottom: 1px solid var(--line);
+  }
+  table.mat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  table.mat th {
+    background: #f5f3ed;
+    padding: 8px 6px;
+    text-align: right;
+    font-weight: 700;
+    color: var(--ink2);
+    border-bottom: 1px solid var(--line);
+  }
+  table.mat th:first-child { text-align: left; padding-left: 12px; }
+  table.mat th:last-child { padding-right: 12px; }
+  table.mat td {
+    padding: 8px 6px;
+    text-align: right;
+    border-bottom: 1px solid var(--line);
+  }
+  table.mat td:first-child {
+    text-align: left;
+    padding-left: 12px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  table.mat td:last-child { padding-right: 12px; }
+  table.mat tr:last-child td { border-bottom: none; }
+  table.mat tr.hl { background: #fbf8ef; font-weight: 700; }
+  table.mat tr.hl td { color: var(--ink); }
+  .hl-cell { color: var(--red); font-weight: 800; }
+
+  /* Range Visual */
+  .range-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 12px 0;
+  }
+  .range-bar-wrap {
+    position: relative;
+    height: 38px;
+    margin: 14px 0 8px;
+  }
+  .range-track {
+    position: absolute;
+    top: 14px;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: linear-gradient(90deg, var(--red-bg) 0%, #f5f3ed 45%, var(--teal-bg) 100%);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+  }
+  .range-base {
+    position: absolute;
+    top: 14px;
+    left: 34.5%;
+    width: 14.5%;
+    height: 10px;
+    background: var(--ink);
+    border-radius: 999px;
+  }
+  .range-pin {
+    position: absolute;
+    top: 2px;
+    left: 43%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+  .range-pin span {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--ink3);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Timeline */
+  .tl {
+    border-left: 2px solid var(--line);
+    margin: 12px 0 4px 8px;
+    padding-left: 16px;
+  }
+  .tl-item {
+    position: relative;
+    padding-bottom: 14px;
+  }
+  .tl-item:last-child { padding-bottom: 2px; }
+  .tl-item::before {
+    content: "";
+    position: absolute;
+    left: -22px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2.5px solid var(--ink3);
+  }
+  .tl-item.key::before {
+    border-color: var(--red);
+    background: var(--red);
+  }
+  .tl-date {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink3);
+  }
+  .tl-title {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 2px 0 4px;
+  }
+  .tl-desc {
+    font-size: 13px;
+    color: var(--ink2);
+    line-height: 1.55;
+  }
+
+  /* Price Levels */
+  .lvl-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .lvl-row:last-child { border-bottom: none; padding-bottom: 2px; }
+  .lvl-price {
+    flex: 0 0 96px;
+    font-weight: 800;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .lvl-pb {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink3);
+  }
+  .lvl-desc {
+    flex: 1;
+    font-size: 13px;
+    color: var(--ink2);
+    line-height: 1.55;
+  }
+
+  /* Signal Lists */
+  .sig-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 13px 14px;
+    margin: 10px 0;
+  }
+  .sig-box.up { border-top: 3px solid var(--teal); }
+  .sig-box.down { border-top: 3px solid var(--red); }
+  .sig-head {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .sig-box.up .sig-head { color: var(--teal); }
+  .sig-box.down .sig-head { color: var(--red); }
+  .sig-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    color: var(--ink2);
+  }
+  .sig-list li { margin: 5px 0; line-height: 1.55; }
+
+  /* Footer */
+  footer {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 11.5px;
+    color: var(--ink3);
+    line-height: 1.65;
+  }
+  .disc {
+    background: var(--soft);
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-top: 10px;
+    color: var(--ink2);
+  }
+</style>
+</head>
+<body>
+<div class="phone-wrap">
+
+  <header class="hero">
+    <div class="kicker">
+      <span>601117.SH · 八章汇总</span>
+      <span class="pill">2026-11-13 收盘</span>
+    </div>
+    <h1>中国化学投研总结与价值判断</h1>
+    <p class="sub">汇总第 1–8 章核心事实，给出内在价值与未来 12 个月价格区间判断。估值、概率与区间均为【推算 / 推断】，金额单位：亿元（每股为元）。</p>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="lab">现价</div>
+        <div class="val">7.07<span class="unit">元</span></div>
+      </div>
+      <div class="metric">
+        <div class="lab">每股净资产</div>
+        <div class="val">11.63<span class="unit">元</span></div>
+      </div>
+      <div class="metric">
+        <div class="lab">市净率 PB</div>
+        <div class="val">0.61<span class="unit">x</span></div>
+      </div>
+      <div class="metric">
+        <div class="lab">PE (TTM)</div>
+        <div class="val">6.6<span class="unit">x</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="verdict">
+    <div class="verdict-title">一句话结论</div>
+    <p class="verdict-main">
+      中国化学是一家主业健康、但正在进入“利润平台期”的化工工程商。<strong>现价 7.07 元大致等于基准情形下的价值（约 6.8–7.5 元）</strong>，没有明显安全边际，也不算贵。往上靠“分红率提高 + 对集团贷款收回”，往下风险是“2027 年境外断档 + 资产减值集中出现”。未来 12 个月预计在 <strong>5–10 元</strong> 之间，概率加权中枢约 <strong>7.0–7.5 元</strong>。
+    </p>
+    <div class="compare-bar">
+      <div>
+        <span class="c-lab">卖方一致目标价</span>
+        <span class="c-val">11.39 元</span>（~10x PE / ~1x PB）
+      </div>
+      <div>
+        <span class="c-lab">本文基准估值中枢</span>
+        <span class="c-val" style="color:var(--red);">6.8–7.5 元</span>（~0.6x PB）
+      </div>
+    </div>
+    <p class="c-div"><b>核心分歧：</b>卖方假设 2026–2027 年利润继续增长、ROE 保持在 10% 左右；本文认为 2027 年利润大概率下降、ROE 掉到 8% 左右。</p>
+  </section>
+
+  <h2>一、八章说了什么（一页版）</h2>
+  <div class="chap-list">
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 1 章 · 业务结构</span>
+        <span class="tag t-amber">主业好，增长质量差</span>
+      </div>
+      <div class="chap-body">化学工程占收入 82%、毛利 87%；<b>境内收入连降 3 年，增长全靠境外</b>；境外约一半来自俄罗斯波罗的海单一项目；实业利润约 0。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 2 章 · 订单</span>
+        <span class="tag t-red">↓ 2027 年利润</span>
+      </div>
+      <div class="chap-body">2026 年 1–9 月新签 +0.3%（境内 -18.7%，境外 +82%）；新签→收入转化率 0.55 → 0.47；在手订单对账差约 1400 亿；<b>2027 年境外收入大概率有缺口</b>。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 3 章 · 下游景气</span>
+        <span class="tag t-amber">↓ 为主，煤化工是期权</span>
+      </div>
+      <div class="chap-body">化工固定资产投资连续两年下降（2026 年 1–9 月 -7.5%）；<b>现代煤化工是境内唯一明显的上行变量</b>，取决于油价和国家核准。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 4 章 · 实业新材料</span>
+        <span class="tag t-red">↓ 折价项，非溢价项</span>
+      </div>
+      <div class="chap-body">分部约 250 亿资产，利润约 0；己二腈是主要亏损源；泉州 HPPO + 东华天业 PBAT 约 35 亿在建工程没有减值。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 5 章 · 财务质量</span>
+        <span class="tag t-amber">利润真实，资产有隐患</span>
+      </div>
+      <div class="chap-body">利润表干净（毛利率约 10.7%、扣非约 95%）；2025 年 OCF 暴跌是因为<b>借给控股股东 91 亿</b>；剔除后主业 OCF 70.8 亿；约 600 亿合同资产只计提 1.2%。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 6 章 · 股东回报与估值</span>
+        <span class="tag t-gray">便宜有理由</span>
+      </div>
+      <div class="chap-body">分红率三年锁在 20%；PB 0.61，2023-05 起持续破净；股息率 3.0% 低于中建、中铁；扣除受限资金和对集团贷款后，可自由支配净现金约 21 亿。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 7 章 · 治理与政策</span>
+        <span class="tag t-red">治理折价</span>
+      </div>
+      <div class="chap-body">金融服务协议贷款上限升到 170 亿；<b>2026-06 非关联股东 25.93% 反对</b>；激励贴线达标后结束；总经理兼任集团总经理。</div>
+    </div>
+
+    <div class="chap-card">
+      <div class="chap-top">
+        <span class="chap-name">第 8 章 · 风险清单</span>
+        <span class="tag t-red">↓ 下行情形</span>
+      </div>
+      <div class="chap-body">13 项风险中，R1、R2（境外断档、境内收缩）确定性高，R3、R5（合同资产、关联资金）影响大；汇兑损失 2026H1 已超 2025 全年；下行情形 2027 归母约 56 亿（-18%）。</div>
+    </div>
+  </div>
+
+  <div class="three-box">
+    <div class="three-title">把八章压成三句话</div>
+    <div class="kitem"><span class="knum">1</span><b>利润是真的，但到顶了：</b>工程主业毛利率稳定，剔除财务公司后 OCF ≈ 净利润。但境内在缩、境外靠即将收尾的俄罗斯项目，2027 年利润大概率下降。</div>
+    <div class="kitem"><span class="knum">2</span><b>净资产不全是股东的：</b>600 亿合同资产低计提、35 亿实业在建没减值，是“账上有、未必值这么多”；120 亿借给集团、80% 利润留存，是“值这么多、但不一定轮到小股东”。</div>
+    <div class="kitem"><span class="knum">3</span><b>0.6 倍 PB 已经定价：</b>市场已经把上述两点计入价格，现价不算错杀。</div>
+  </div>
+
+  <h2>二、2026–2027 年利润判断（推算）</h2>
+  <div class="card">
+    <h3 style="margin-top:0;">2.1 2026 年：约 65–67 亿（低于一致预期）</h3>
+    <ul class="ul-clean">
+      <li>2026 年 1–9 月归母 <b>43.24 亿（+2.17%）</b>；2025 年 Q4 单季 22.04 亿（64.36 − 42.32）。</li>
+      <li>一致预期 68.6 亿要求 Q4 单季约 25.4 亿（<b>同比 +15%</b>）。前三季度仅增 2%，且 Q4 是减值集中计提季，<b>本文取 65–67 亿（+1% ～ +4%）</b>。</li>
+      <li>按 20% 分红率，2026 全年每股分红约 <b>0.21–0.22 元</b>（中期 0.105 已预案）。</li>
+    </ul>
+  </div>
+
+  <h3>2.2 2027 年：约 56–62 亿，大概率下降</h3>
+  <div class="scen-list">
+    <div class="scen up">
+      <div class="scen-head">
+        <span class="scen-name">乐观情形</span>
+        <span class="scen-num" style="color:var(--teal);">约 66–70 亿（0 ～ +5%）</span>
+      </div>
+      <div class="scen-desc">境外新项目基本补上波罗的海缺口；煤制油气核准落地；实业扭亏。</div>
+    </div>
+    <div class="scen base">
+      <div class="scen-head">
+        <span class="scen-name">基准情形</span>
+        <span class="scen-num">约 58–62 亿（-6% ～ -12%）</span>
+      </div>
+      <div class="scen-desc">境外缺口补上一半（-3.4 亿利润总额）；境内收入 -3%（-1.8）；汇兑损失约 2 亿；实业转固部分费用化（-1 ～ -2）。</div>
+    </div>
+    <div class="scen down">
+      <div class="scen-head">
+        <span class="scen-name">下行情形</span>
+        <span class="scen-num" style="color:var(--amber);">约 53–56 亿（-15% ～ -20%）</span>
+      </div>
+      <div class="scen-desc">第 8 章下行情形：再加合同资产计提率 +1pp（-6 亿）。</div>
+    </div>
+    <div class="scen ext">
+      <div class="scen-head">
+        <span class="scen-name">极端情形</span>
+        <span class="scen-num" style="color:var(--red);">约 25 亿（-60%）</span>
+      </div>
+      <div class="scen-desc">实业在建全额减值 + PPP 逾期（第 8 章）。</div>
+    </div>
+  </div>
+  <div class="card">
+    <ul class="ul-clean" style="margin:0;">
+      <li><b>基准情形 ROE（推算）：</b>2026 年末归母净资产约 730 亿（每股约 12.0 元），2027 年归母约 60 亿 → <b>ROE 约 8.0–8.5%</b>（低于 2025 年的 9.9%）。</li>
+      <li><b>2028 年之后：</b>取决于已签未开工的 1531 亿订单能否开工、境内煤化工大单能否落地。目前没有足够证据判断 2028 年会反弹。</li>
+    </ul>
+  </div>
+
+  <h2>三、内在价值：PB-ROE 框架</h2>
+  <div class="formula">合理 PB = (ROE − g) ÷ (r − g)，其中 g = 留存率 × ROE</div>
+  <div class="callout">
+    <b>关键数学含义：</b>取股权成本 <b>r = 9.5%</b>（r 每变 0.5pp，合理 PB 变 0.05–0.1）。当 ROE（8–9%）低于股权成本（9.5%）时，<b>留存 80% 利润在数学上是在摊薄价值</b>。<br>
+    按现价 PB 0.61、分红率 20% 反推，<b>市场隐含的长期 ROE 约 8.4%</b>，与本文基准 2027 年 ROE（8.0–8.5%）几乎一致。
+  </div>
+
+  <div class="mat-wrap">
+    <div class="mat-cap">合理 PB 敏感性矩阵（r = 9.5%，推算）</div>
+    <table class="mat">
+      <thead>
+        <tr>
+          <th>长期 ROE ＼ 分红率</th>
+          <th>20%（现状）</th>
+          <th>30%</th>
+          <th>40%</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>7%（下行，减值后）</td>
+          <td>0.36</td>
+          <td>0.46</td>
+          <td>0.53</td>
+        </tr>
+        <tr class="hl">
+          <td>8%（基准）</td>
+          <td class="hl-cell">0.52</td>
+          <td>0.62</td>
+          <td>0.68</td>
+        </tr>
+        <tr>
+          <td>9%（恢复）</td>
+          <td>0.78</td>
+          <td>0.84</td>
+          <td>0.88</td>
+        </tr>
+        <tr>
+          <td>10%（卖方口径）</td>
+          <td>~1.0</td>
+          <td>~1.0</td>
+          <td>~1.0</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mat-wrap">
+    <div class="mat-cap">对应每股合理价值（按 2026 年末每股净资产约 12.0 元，单位：元）</div>
+    <table class="mat">
+      <thead>
+        <tr>
+          <th>长期 ROE ＼ 分红率</th>
+          <th>20%</th>
+          <th>30%</th>
+          <th>40%</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>7%</td>
+          <td>4.3</td>
+          <td>5.5</td>
+          <td>6.4</td>
+        </tr>
+        <tr class="hl">
+          <td>8%（基准）</td>
+          <td class="hl-cell">6.2</td>
+          <td>7.4</td>
+          <td>8.2</td>
+        </tr>
+        <tr>
+          <td>9%</td>
+          <td>9.4</td>
+          <td>10.1</td>
+          <td>10.6</td>
+        </tr>
+        <tr>
+          <td>10%</td>
+          <td>~12</td>
+          <td>~12</td>
+          <td>~12</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <ul class="ul-clean" style="margin:0;">
+      <li><b>基准合理价值 6.2–7.4 元：</b>现价 7.07 元位于区间中上部，不便宜也不贵。</li>
+      <li><b>分红率是最强可控变量：</b>ROE 8% 下，分红率从 20% 提到 40%，价值 <b>+32%（6.2 → 8.2 元）</b>。</li>
+      <li><b>资产质量打折影响不大：</b>合同资产计提提至 3%（约 -11 亿）+ 实业在建按 50% 减值（约 -17 亿），税后合计约 -21 亿（<b>每股约 -0.35 元</b>，占净资产 3%）。真正折价源于“ROE 偏低 + 利润留存无好去处”。</li>
+    </ul>
+  </div>
+
+  <h2>四、未来 12 个月价格判断（至 2027-11）</h2>
+
+  <div class="range-card">
+    <div style="font-size:13px;font-weight:700;margin-bottom:4px;">12 个月概率加权区间（推算）</div>
+    <div style="font-size:12px;color:var(--ink3);">加权中枢 ≈ 7.2 元 + 分红 0.21 元 → <b>预期总回报约 +5%</b>（低于 9.5% 股权成本，赔率主要看分红规划）</div>
+    <div class="range-bar-wrap">
+      <div class="range-track"></div>
+      <div class="range-base" title="基准区间 6.6-7.4"></div>
+      <div class="range-pin"><span>现价 7.07</span></div>
+    </div>
+    <div class="range-labels">
+      <span>4.7 元（下行下沿）</span>
+      <span>中枢 7.2 元</span>
+      <span>10.2 元（乐观上沿）</span>
+    </div>
+  </div>
+
+  <div class="scen-list">
+    <div class="scen up">
+      <div class="scen-head">
+        <span class="scen-name">乐观（概率 25%）</span>
+        <span class="scen-num" style="color:var(--teal);">9.0–10.2 元 · 中枢 9.5</span>
+      </div>
+      <div class="scen-desc">合理 PB 0.75–0.85。触发：2027–2029 分红率 ≥30%；对集团贷款下降；煤制油气核准落地；2026 年报无大额减值。</div>
+    </div>
+    <div class="scen base">
+      <div class="scen-head">
+        <span class="scen-name">基准（概率 50%）</span>
+        <span class="scen-num">6.6–7.4 元 · 中枢 7.0</span>
+      </div>
+      <div class="scen-desc">合理 PB 0.55–0.62。触发：分红率 20–25%；2027 利润 -6% ～ -12%；对集团贷款大致持平；无重大减值。</div>
+    </div>
+    <div class="scen ext">
+      <div class="scen-head">
+        <span class="scen-name">下行（概率 25%）</span>
+        <span class="scen-num" style="color:var(--red);">4.7–5.7 元 · 中枢 5.2</span>
+      </div>
+      <div class="scen-desc">合理 PB 0.40–0.48。触发：2026 年报集中计提减值或实业转固亏损；2027 半年报境外收入断崖；分红率不变。</div>
+    </div>
+  </div>
+
+  <h3>4.2 时间线上的走势预判</h3>
+  <div class="card">
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-date">2026-11 至 2027-02</div>
+        <div class="tl-title">大概率在 6.5–7.8 元震荡</div>
+        <div class="tl-desc">下有支撑（PB 0.58 为近三年低点，2026-10-23 曾至 6.72 元）；上有压力（境内新签下滑、一致预期偏高）。若 11–12 月境外大单集中落地可能冲击上沿。</div>
+      </div>
+      <div class="tl-item key">
+        <div class="tl-date">2027-03 至 2027-06 · 最重要窗口</div>
+        <div class="tl-title">方向选择期</div>
+        <div class="tl-desc">3 月下旬 2026 年报揭晓合同资产计提、实业减值、对集团贷款余额；2027–2029 股东回报规划（随年报或年中发布）揭晓分红率。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">2027-07 至 2027-11</div>
+        <div class="tl-title">跟着基本面走</div>
+        <div class="tl-desc">8 月下旬 2027 半年报验证境外断档是否兑现。基准情形下利润下降压制股价，但分红率提高可以抵消。</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>4.3 参考价位（不构成建议）</h3>
+  <div class="card">
+    <div class="lvl-row">
+      <div class="lvl-price" style="color:var(--teal);">≤ 6.0 元<span class="lvl-pb">PB ≤ 0.50</span></div>
+      <div class="lvl-desc">即使基准情形（ROE 8%、分红 20%）也有安全边际；接近下行情形中枢上沿。</div>
+    </div>
+    <div class="lvl-row">
+      <div class="lvl-price">6.5–7.5 元<span class="lvl-pb">PB 0.54–0.63</span></div>
+      <div class="lvl-desc">合理区间，现价 7.07 元所在位置。</div>
+    </div>
+    <div class="lvl-row">
+      <div class="lvl-price" style="color:var(--red);">≥ 9.0 元<span class="lvl-pb">PB ≥ 0.75</span></div>
+      <div class="lvl-desc">需乐观情形证据（分红率 ≥30% 公告或 ROE 回 9% 以上），否则偏贵。</div>
+    </div>
+  </div>
+
+  <h2>五、改变判断的信号</h2>
+  <div class="sig-box up">
+    <div class="sig-head">▲ 会让本文上调价值的信号</div>
+    <ol class="sig-list">
+      <li>2027–2029 回报规划把最低分红率提到 <b>30% 以上</b>（单项影响最大，约 +1.2 元/股）；</li>
+      <li>2026 年报对集团贷款余额明显下降（如回到 60 亿以下）；</li>
+      <li>国家核准新煤制油气项目，且公司拿到 EPC；</li>
+      <li>2026 Q4 境外新签有单体 300 亿以上大项目，且 2027 年能开工；</li>
+      <li>泉州 HPPO、东华天业 PBAT 转固后不亏，或一次性减值轻装上阵。</li>
+    </ol>
+  </div>
+
+  <div class="sig-box down">
+    <div class="sig-head">▼ 会让本文下调价值的信号</div>
+    <ol class="sig-list">
+      <li>2026 年报合同资产/应收账款集中计提，或实业大额减值；</li>
+      <li>金融服务协议贷款余额继续上升，逼近 170 亿上限；</li>
+      <li>波罗的海项目受袭停工、结算受阻，或公司/子公司被列入 SDN 名单；</li>
+      <li>2027 半年报境外收入同比降超 20%，且境内未止跌；</li>
+      <li>新股东回报规划仍维持 20% 分红率。</li>
+    </ol>
+  </div>
+
+  <h2>六、本文判断的局限</h2>
+  <div class="card">
+    <ul class="ul-clean" style="margin:0;">
+      <li><b>利润预测为粗算：</b>未逐项目建模，沿用 2025 年工程整体利润率与归母比例。</li>
+      <li><b>框架参数敏感：</b>r 从 9.5% 换成 9%，基准合理 PB 从 0.52 升至约 0.62，数字应视为区间。</li>
+      <li><b>概率为主观判断：</b>无历史回测依据。</li>
+      <li><b>数据与覆盖缺口：</b>三季报未见原文（仅新浪报表页与媒体）；施工安全事故检索未完成；与同业应收周转对比、1400 亿在手订单对账差原因、集团体外工程单位同业竞争边界待后续核实。</li>
+    </ul>
+  </div>
+
+  <footer>
+    <div>来源：中国化学（601117）投研系列第 1–8 章汇总 · 截至 2026-11-13</div>
+    <div class="disc">免责声明：本文中的估值、概率与价格区间均为个人研究推算，依赖文中假设，仅供参考，不构成任何投资建议。</div>
+  </footer>
+
+</div>
+</body>
+</html>

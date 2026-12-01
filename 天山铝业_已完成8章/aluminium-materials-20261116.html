@@ -1,0 +1,199 @@
+<style>
+  #aluminium-materials { color:var(--foreground); --am-edge:color-mix(in srgb,var(--foreground) 48%,var(--background)); --am-rule:color-mix(in srgb,var(--foreground) 22%,var(--background)); --am-soft:color-mix(in srgb,var(--foreground) 7%,var(--background)); --am-metal:color-mix(in srgb,var(--foreground) 16%,var(--background)); --am-earth:color-mix(in srgb,var(--orange) 55%,var(--foreground)); --am-clay:color-mix(in srgb,var(--yellow) 18%,var(--background)); }
+  #aluminium-materials .am-heading { display:grid; gap:calc(var(--font-size-base)*.25); margin-bottom:calc(var(--font-size-base)*1.2); padding-right:94px; }
+  #aluminium-materials .am-route { display:grid; grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr) 64px minmax(0,1fr); align-items:start; }
+  #aluminium-materials .am-material { min-width:0; display:grid; justify-items:center; text-align:center; gap:calc(var(--font-size-base)*.4); }
+  #aluminium-materials .am-art { display:block; width:100%; height:122px; overflow:visible; }
+  #aluminium-materials .am-art path, #aluminium-materials .am-art ellipse, #aluminium-materials .am-art circle { stroke-linejoin:round; vector-effect:non-scaling-stroke; }
+  #aluminium-materials .am-descriptions { display:grid; gap:calc(var(--font-size-base)*.25); }
+  #aluminium-materials .am-link { display:grid; justify-items:center; gap:calc(var(--font-size-base)*.3); padding-top:49px; text-align:center; color:var(--muted-foreground); }
+  #aluminium-materials .am-arrow { width:100%; height:20px; display:block; color:var(--foreground); }
+  #aluminium-materials .am-arrow .down { display:none; }
+  #aluminium-materials .am-turn { grid-column:5; display:grid; justify-items:center; text-align:center; padding-block:calc(var(--font-size-base)*.7); gap:calc(var(--font-size-base)*.2); }
+  #aluminium-materials .am-turn svg { width:24px; height:35px; color:var(--foreground); }
+  #aluminium-materials .am-byproduct { grid-column:1 / 5; grid-row:2; display:flex; align-items:center; align-self:center; gap:calc(var(--font-size-base)*.6); padding-right:calc(var(--font-size-base)*1.5); }
+  #aluminium-materials .am-byproduct svg { width:92px; height:60px; flex:none; }
+  #aluminium-materials .am-byproduct div { display:grid; gap:calc(var(--font-size-base)*.2); }
+  #aluminium-materials .am-product { grid-column:1; grid-row:3; }
+  #aluminium-materials .am-form { grid-column:2; grid-row:3; }
+  #aluminium-materials .am-metal { grid-column:3; grid-row:3; }
+  #aluminium-materials .am-electro { grid-column:4; grid-row:3; }
+  #aluminium-materials .am-alumina { grid-column:5; grid-row:3; }
+  #aluminium-materials .am-bottom { margin-top:calc(var(--font-size-base)*1.1); display:grid; gap:calc(var(--font-size-base)*.65); }
+  #aluminium-materials .am-detail-heading { margin-bottom:calc(var(--font-size-base)*.6); }
+  #aluminium-materials .am-detail-body { display:grid; gap:calc(var(--font-size-base)*.4); }
+  #aluminium-materials .am-term { color:var(--muted-foreground); }
+  @media(max-width:560px) {
+    #aluminium-materials .am-heading { padding-right:72px; }
+    #aluminium-materials .am-route { grid-template-columns:1fr; gap:calc(var(--font-size-base)*.25); }
+    #aluminium-materials .am-route > * { grid-column:1; grid-row:auto; }
+    #aluminium-materials .am-material { grid-template-columns:136px minmax(0,1fr); justify-items:start; text-align:left; align-items:center; gap:0 16px; }
+    #aluminium-materials .am-art { grid-row:1 / 3; height:96px; }
+    #aluminium-materials .am-descriptions { padding-top:calc(var(--font-size-base)*.3); }
+    #aluminium-materials .am-link { grid-template-columns:136px minmax(0,1fr); text-align:left; align-items:center; justify-items:start; padding-top:0; gap:0 16px; }
+    #aluminium-materials .am-arrow { width:136px; height:40px; }
+    #aluminium-materials .am-arrow .across { display:none; }
+    #aluminium-materials .am-arrow .down { display:inline; }
+    #aluminium-materials .am-compare { margin-block:calc(var(--font-size-base)*.3); }
+    #aluminium-materials .am-compare .am-arrow { display:none; }
+    #aluminium-materials .am-compare span { grid-column:2; }
+    #aluminium-materials .am-turn { grid-template-columns:136px minmax(0,1fr); justify-items:start; align-items:center; padding:0; gap:0 16px; text-align:left; }
+    #aluminium-materials .am-turn svg { width:136px; height:40px; }
+    #aluminium-materials .am-byproduct { order:20; padding-right:0; margin-top:calc(var(--font-size-base)*.6); }
+    #aluminium-materials .am-alumina { order:8; }
+    #aluminium-materials .am-electro { order:9; }
+    #aluminium-materials .am-metal { order:10; }
+    #aluminium-materials .am-form { order:11; }
+    #aluminium-materials .am-product { order:12; }
+  }
+</style>
+<div id="aluminium-materials">
+  <div class="am-heading">
+    <h2>从含铝的土，到能用的铝</h2>
+    <span class="text-small text-muted">形态 · 转化 · 价值来源</span>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs><marker id="am-arrow-head" orient="auto" markerUnits="userSpaceOnUse" refX="8" refY="5" markerWidth="10" markerHeight="10"><path d="M1 1L8 5 1 9" fill="none" stroke="var(--foreground)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  </svg>
+  <div class="am-route" role="group" aria-label="普通黏土仅作对照。制铝主线为铝土矿、氢氧化铝、氧化铝、金属铝、铝制品。上排向右，下排向左。">
+    <div class="am-material" data-material="clay">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="灰白或黄褐色土块，旁边是长石晶块；普通土壤中可含高岭石等黏土矿物">
+        <ellipse cx="110" cy="104" rx="88" ry="8" fill="var(--am-soft)"/>
+        <path d="M29 88L47 63 71 58 84 40 111 45 124 65 153 68 173 91 149 103 91 107 48 101Z" fill="var(--am-clay)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M47 63L68 81 93 67 111 45M68 81L60 101M93 67L119 91 149 103M119 91L153 68M29 88L68 81" fill="none" stroke="var(--am-rule)" stroke-width="1"/>
+        <path d="M150 44L174 31 195 42 178 57Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M150 44L178 57 178 82 151 68Z" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M178 57L195 42 196 69 178 82Z" fill="var(--am-metal)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M42 91L51 89M77 94L85 96M98 82L104 85M136 89L141 84" fill="none" stroke="var(--am-edge)" stroke-width="1"/>
+      </svg>
+      <button class="btn" type="button" data-select="clay" aria-pressed="false">普通含铝土／黏土</button>
+      <div class="am-descriptions"><span class="text-small">灰白、黄褐色土块</span><span class="text-small text-muted">长石、高岭石等</span><span class="text-small">部分可用于陶瓷、建材</span></div>
+    </div>
+    <div class="am-link am-compare" aria-label="这里只作比较，不是转化步骤">
+      <svg class="am-arrow" aria-hidden="true"><line x1="50%" y1="0" x2="50%" y2="20" stroke="var(--am-rule)"/></svg><span class="text-small">并排比较<br>非转化</span>
+    </div>
+    <div class="am-material" data-material="bauxite">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="红褐色不规则铝土矿块，表面有颗粒；也有黄白色矿石">
+        <ellipse cx="111" cy="105" rx="87" ry="8" fill="var(--am-soft)"/>
+        <path d="M32 85L42 56 69 35 101 36 122 51 133 82 109 106 62 103Z" fill="var(--am-earth)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M42 56L79 67 101 36M79 67L62 103M79 67L111 84 122 51M111 84L109 106" fill="none" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M128 72L149 49 178 53 195 77 183 99 147 103 127 91Z" fill="color-mix(in srgb,var(--orange) 36%,var(--background))" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M149 49L157 76 195 77M157 76L147 103" fill="none" stroke="var(--am-edge)" stroke-width="1"/>
+        <g fill="color-mix(in srgb,var(--yellow) 32%,var(--background))" stroke="var(--am-edge)" stroke-width=".7"><circle cx="55" cy="74" r="5"/><circle cx="71" cy="48" r="4"/><circle cx="88" cy="86" r="6"/><circle cx="102" cy="61" r="4"/><circle cx="164" cy="88" r="5"/><circle cx="173" cy="64" r="4"/></g>
+      </svg>
+      <button class="btn" type="button" data-select="bauxite" aria-pressed="true">铝土矿</button>
+      <div class="am-descriptions"><span class="text-small">多为红褐、黄白色矿块</span><span class="text-small text-muted">富含三水铝石等铝矿物</span><span class="text-small">价值：制氧化铝的矿料</span></div>
+    </div>
+    <div class="am-link" aria-label="拜耳法：热烧碱溶出、分离残渣，再析出氢氧化铝">
+      <svg class="am-arrow" fill="none" aria-hidden="true"><line class="across" x1="3" y1="10" x2="93%" y2="10" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/><line class="down" x1="50%" y1="1" x2="50%" y2="37" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/></svg>
+      <span class="text-small">热碱提取<br>析出白粉</span>
+    </div>
+    <div class="am-material" data-material="hydroxide">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="白色氢氧化铝粉粒，外观像一小堆白色粉末">
+        <ellipse cx="110" cy="105" rx="84" ry="8" fill="var(--am-soft)"/>
+        <path d="M32 96L51 83 65 80 81 58 96 56 108 39 123 47 139 67 156 73 169 88 189 97Q162 111 111 110 60 111 32 96Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M108 39L102 68 82 83M123 47L123 75 144 94M51 83L75 94M139 67L151 85M99 100L111 86" fill="none" stroke="var(--am-rule)" stroke-width="1"/>
+        <g fill="var(--am-soft)" stroke="var(--am-rule)" stroke-width=".8"><circle cx="67" cy="91" r="3"/><circle cx="91" cy="70" r="3"/><circle cx="114" cy="57" r="2.5"/><circle cx="130" cy="91" r="3"/><circle cx="156" cy="95" r="2.5"/><circle cx="108" cy="98" r="3"/><circle cx="45" cy="105" r="2"/><circle cx="177" cy="105" r="2"/></g>
+      </svg>
+      <button class="btn" type="button" data-select="hydroxide" aria-pressed="false">氢氧化铝</button>
+      <div class="am-descriptions"><span class="text-small">白色粉粒</span><span class="text-small text-muted">Al(OH)₃ · 仍是化合物</span><span class="text-small">价值：中间原料、填料</span></div>
+    </div>
+    <div class="am-byproduct" aria-label="拜耳法分离出的赤泥是富含铁等成分的残渣，处置通常带来成本">
+      <svg viewBox="0 0 100 60" role="img" aria-label="红褐色赤泥残渣"><ellipse cx="50" cy="51" rx="44" ry="5" fill="var(--am-soft)"/><path d="M10 43L27 33 42 13 56 20 68 32 88 42Q71 54 50 52 25 54 10 43Z" fill="color-mix(in srgb,var(--red) 45%,var(--orange))" stroke="var(--am-edge)" stroke-width=".9"/><path d="M42 13L45 36 30 46M56 20L60 39 77 46" fill="none" stroke="var(--am-edge)" stroke-width=".8"/></svg>
+      <div><span class="text-small">提取时分离出的残渣：赤泥</span><span class="text-small text-muted">含铁、硅等成分；处置通常是成本</span></div>
+    </div>
+    <div class="am-turn" aria-label="煅烧氢氧化铝，去掉结合水，得到氧化铝">
+      <svg fill="none" aria-hidden="true"><line x1="50%" y1="1" x2="50%" y2="90%" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/></svg><span class="text-small text-muted">煅烧 · 去掉结合水</span>
+    </div>
+    <div class="am-material am-product" data-material="products">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="铝箔卷、铝型材和铝制易拉罐">
+        <ellipse cx="111" cy="106" rx="88" ry="7" fill="var(--am-soft)"/>
+        <path d="M29 77L98 86 110 103 43 94Z" fill="var(--am-metal)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M35 53L79 49 93 76 46 83Z" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M35 53L46 83Q56 89 60 78L49 49Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <ellipse cx="43" cy="51" rx="10" ry="7" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <ellipse cx="43" cy="51" rx="4" ry="3" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width=".8"/>
+        <path d="M124 40Q142 34 160 40L158 97Q143 105 126 97Z" fill="var(--am-metal)" stroke="var(--am-edge)" stroke-width="1"/>
+        <ellipse cx="142" cy="40" rx="18" ry="6" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <ellipse cx="142" cy="40" rx="7" ry="2.5" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width=".8"/>
+        <path d="M132 50L132 88M151 51L151 88" fill="none" stroke="var(--am-rule)" stroke-width="1"/>
+        <path d="M172 75L192 63 208 71 188 85Z M172 75L188 85V104L172 94Z M188 85L208 71V90L188 104Z" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M178 75L192 67 202 72 188 81Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width=".8"/>
+      </svg>
+      <button class="btn" type="button" data-select="products" aria-pressed="false">铝制品</button>
+      <div class="am-descriptions"><span class="text-small">薄箔、型材、易拉罐</span><span class="text-small text-muted">主要仍是铝／铝合金</span><span class="text-small">价值：规格、性能、加工</span></div>
+    </div>
+    <div class="am-link am-form" aria-label="金属铝经轧制、挤压等工艺成为铝制品">
+      <svg class="am-arrow" fill="none" aria-hidden="true"><line class="across" x1="97%" y1="10" x2="7" y2="10" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/><line class="down" x1="50%" y1="1" x2="50%" y2="37" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/></svg><span class="text-small">轧制<br>挤压等</span>
+    </div>
+    <div class="am-material am-metal" data-material="metal">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="银白色金属铝锭，表面有金属反光">
+        <ellipse cx="111" cy="105" rx="90" ry="7" fill="var(--am-soft)"/>
+        <path d="M26 77L108 53 185 76 100 103Z" fill="var(--am-soft)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M26 77L100 103V113L30 89Z" fill="var(--am-metal)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M100 103L185 76 181 89 100 113Z" fill="color-mix(in srgb,var(--foreground) 26%,var(--background))" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M46 55L121 34 190 53 113 77Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M46 55L113 77V91L50 69Z" fill="var(--am-metal)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M113 77L190 53 185 68 113 91Z" fill="color-mix(in srgb,var(--foreground) 26%,var(--background))" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M71 54L128 39M87 61L148 44M75 85L87 88" fill="none" stroke="var(--am-rule)" stroke-width="1"/>
+      </svg>
+      <button class="btn" type="button" data-select="metal" aria-pressed="false">金属铝／铝锭</button>
+      <div class="am-descriptions"><span class="text-small">银白色金属，熔融时为铝液</span><span class="text-small text-muted">Al · 已成为金属</span><span class="text-small">价值：通用工业金属</span></div>
+    </div>
+    <div class="am-link am-electro" aria-label="氧化铝溶于熔融冰晶石体系，投入电力和碳阳极，电解得到金属铝">
+      <svg class="am-arrow" fill="none" aria-hidden="true"><line class="across" x1="97%" y1="10" x2="7" y2="10" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/><line class="down" x1="50%" y1="1" x2="50%" y2="37" stroke="currentColor" stroke-width="1.2" marker-end="url(#am-arrow-head)"/></svg><span class="text-small">熔盐电解<br>电＋阳极</span>
+    </div>
+    <div class="am-material am-alumina" data-material="alumina">
+      <svg class="am-art" viewBox="0 0 220 122" role="img" aria-label="白色砂状氧化铝粉末，与氢氧化铝外观相似，但化学组成不同">
+        <ellipse cx="110" cy="105" rx="84" ry="8" fill="var(--am-soft)"/>
+        <path d="M29 98L48 89 65 72 82 68 100 50 115 48 129 63 146 72 162 87 191 99Q157 112 110 110 62 112 29 98Z" fill="var(--background)" stroke="var(--am-edge)" stroke-width="1"/>
+        <path d="M115 48L111 72 93 91M82 68L77 83M129 63L137 86 159 97M48 89L68 98" fill="none" stroke="var(--am-rule)" stroke-width="1"/>
+        <g fill="var(--am-metal)"><circle cx="60" cy="92" r="1.3"/><circle cx="72" cy="87" r="1.2"/><circle cx="84" cy="79" r="1.2"/><circle cx="99" cy="68" r="1.2"/><circle cx="112" cy="59" r="1.2"/><circle cx="119" cy="79" r="1.2"/><circle cx="127" cy="92" r="1.4"/><circle cx="104" cy="101" r="1.2"/><circle cx="91" cy="95" r="1.2"/><circle cx="76" cy="103" r="1.2"/><circle cx="145" cy="98" r="1.2"/><circle cx="158" cy="91" r="1.2"/><circle cx="172" cy="101" r="1.4"/><circle cx="40" cy="105" r="1.4"/><circle cx="53" cy="109" r="1.4"/><circle cx="183" cy="108" r="1.4"/></g>
+      </svg>
+      <button class="btn" type="button" data-select="alumina" aria-pressed="false">氧化铝</button>
+      <div class="am-descriptions"><span class="text-small">白色砂状粉末</span><span class="text-small text-muted">Al₂O₃ · 仍是化合物</span><span class="text-small">价值：电解铝原料、陶瓷等</span></div>
+    </div>
+  </div>
+  <div class="am-bottom">
+    <div class="card" aria-live="polite" aria-atomic="true">
+      <div class="am-detail-heading"><h3 data-detail="name">铝土矿</h3></div>
+      <div class="am-detail-body">
+        <div><span class="am-term">里面是什么　</span><span data-detail="inside">三水铝石 Al(OH)₃、一水软／硬铝石 AlO(OH)，以及铁、硅等杂质。</span></div>
+        <div><span class="am-term">价值来自哪　</span><span data-detail="value">可回收的氧化铝，以及相对合适的工业提取条件。</span></div>
+        <div><span class="am-term">赚钱看什么　</span><span data-detail="cost">品位、反应性硅、回收率、剥采与运输成本。</span></div>
+      </div>
+    </div>
+    <span class="text-small text-muted">形态为示意；颜色不能判定矿石品位。各材料名称可点选。</span>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('aluminium-materials');
+  const materials = {
+    clay: { name:'普通含铝土／黏土', inside:'长石、高岭石等铝硅酸盐；高岭石常呈细粉，矿物集合体可呈土块。', value:'部分可用于陶瓷、建材、填料；其中的铝与硅结合，常规制铝通常不划算。', cost:'矿物组成、白度、杂质和用途；不能把“含铝”直接当作“可炼铝”。' },
+    bauxite: { name:'铝土矿', inside:'三水铝石 Al(OH)₃、一水软／硬铝石 AlO(OH)，以及铁、硅等杂质。', value:'可回收的氧化铝，以及相对合适的工业提取条件。', cost:'品位、反应性硅、回收率、剥采与运输成本。' },
+    hydroxide: { name:'氢氧化铝', inside:'Al(OH)₃；工业提纯后多为白色粉粒，仍然含氧、氢。', value:'煅烧制氧化铝的中间原料，也可用于阻燃填料等产品。', cost:'矿石、烧碱、热能、回收率；用途不同，对纯度和粒径的要求不同。' },
+    alumina: { name:'氧化铝', inside:'Al₂O₃；白色砂状粉末，与氢氧化铝外观相似，但组成不同。', value:'电解铝的主要原料；特定品种也用于陶瓷、磨料等。', cost:'矿石、烧碱、燃料、运输及赤泥处置；卖价更高不等于利润更高。' },
+    metal: { name:'金属铝／铝锭', inside:'Al；电解产出为高温铝液，铸成铝锭后呈银白色金属固体。', value:'轻、导电、耐腐蚀且便于加工；是广泛使用的工业金属。', cost:'氧化铝、电力、碳阳极、折旧等；低成本稳定供电尤其关键。' },
+    products: { name:'铝制品', inside:'主要仍是铝或铝合金；通过轧制、挤压等工艺改变形状和性能。', value:'把通用金属变成客户能直接使用的材料：薄箔、型材、罐材等。', cost:'成材率、设备、工艺、认证与加工费；越往下游不代表一定越赚钱。' }
+  };
+  const allowed = Object.keys(materials);
+  function show(key) {
+    if (!allowed.includes(key)) key = 'bauxite';
+    const data = materials[key];
+    root.querySelectorAll('[data-select]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.select === key)));
+    for (const field of ['name','inside','value','cost']) root.querySelector('[data-detail="'+field+'"]').textContent = data[field];
+    return key;
+  }
+  show(window.openai?.widgetState?.privateContent?.material || 'bauxite');
+  root.querySelectorAll('[data-select]').forEach(button => button.addEventListener('click',() => {
+    const key = show(button.dataset.select);
+    const save = window.openai?.setWidgetState?.({ modelContent:{ selectedMaterial:materials[key].name }, privateContent:{ material:key } });
+    if (save?.catch) save.catch(() => {});
+  }));
+  window.addEventListener('openai:set_globals',event => {
+    const state = event.detail?.globals?.widgetState;
+    if (state) show(state.privateContent?.material || 'bauxite');
+  });
+})();
+</script>
