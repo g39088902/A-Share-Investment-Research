@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-11-18",
+  "units": "CNY yuan unless specified; exact decimal strings",
+  "base_model_path": "research/天山铝业_已完成8章/原始资料/估值资料_20261117/估值复算与情景_20261117.json",
+  "base_model_sha256": "2225e613518971ab6719a81be1f2e916ab093273f64a61ee97eadeee237c1203",
+  "assumptions": {
+    "freeze_actual_2025_volumes": true,
+    "tax_rate": "0.25",
+    "electricity_kWh_per_tonne": "13000",
+    "electrolytic_production_tonnes": "1185800",
+    "Al_outside_sales_tonnes": "1045500",
+    "conditional_alumina_net_surplus_tonnes": "232735",
+    "no_net_new_borrowing": true,
+    "debt_principal_rollover": true,
+    "dividend_profit_ratio": "0.5",
+    "unverified_project_cash_spend": "2500000000",
+    "combined_incremental_carbon_gap_tonnes": "500000",
+    "combined_carbon_price_CNY_per_tonne": "100",
+    "carbon_must_be_unembedded_in_energy_cost": true
+  },
+  "fx": {
+    "source": "2026H1 printed126-127,132",
+    "book_translated_CNY_inputs": {
+      "USD_cash": "56308695.59",
+      "USD_accounts_receivable": "45117423.42",
+      "USD_other_receivables": "1022069.81",
+      "USD_short_borrowing": "715144500.00",
+      "USD_accounts_payable": "21755433.17",
+      "USD_other_payables": "4086.54"
+    },
+    "arithmetic_net_asset": "-634455830.89",
+    "book_only_USD_CNY_rate_rise5pct_pretax": "-31722791.5445",
+    "company_reported_profit_sensitivity_positive5pct": "2928477.93",
+    "company_reported_profit_sensitivity_negative5pct": "-2928477.93",
+    "not_reconciled": "functional_currency_entity_tax_and_eliminations_not_disclosed; not a company loss estimate",
+    "company_reported_interest_increase25bps_profit_effect": "-5561660.45"
+  },
+  "sensitivities": {
+    "Al_incl_VAT_minus1000_pretax": "-925221238.9380530973451327434",
+    "Al_incl_VAT_minus1000_aftertax": "-693915929.2035398230088495576",
+    "power_plus001_pretax": "-154154000.00",
+    "power_plus001_aftertax": "-115615500.0000",
+    "carbon_example_pretax": "-50000000",
+    "carbon_example_aftertax": "-37500000.00",
+    "alumina_incl_VAT_minus1000_net_pretax": "-205960176.9911504424778761062"
+  },
+  "scenarios": {
+    "base": {
+      "from_chapter6": "base",
+      "profit": "4676140584.654375121407770244",
+      "DA": "1817118221.67",
+      "maintenance": "2000000000",
+      "working_capital_increase": "300000000",
+      "extra_power_pretax": "0",
+      "extra_carbon_pretax": "0",
+      "before_project_cash_proxy": "4193258806.324375121407770244",
+      "after_project_cash_proxy": "1693258806.324375121407770244",
+      "hypothetical_dividend50pct": "2338070292.327187560703885122",
+      "after_project_and_dividend": "-644811486.002812439296114878",
+      "project_budget_after50pct_dividend": "1855188513.997187560703885122",
+      "project_payment_grid_after50pct_dividend": {
+        "1000000000": "855188513.997187560703885122",
+        "2500000000": "-644811486.002812439296114878",
+        "4000000000": "-2144811486.002812439296114878"
+      },
+      "PE_at_20261116_price": "10.86869308067573651155844346"
+    },
+    "down": {
+      "from_chapter6": "down",
+      "profit": "2097546297.043755652381221572",
+      "DA": "1817118221.67",
+      "maintenance": "2000000000",
+      "working_capital_increase": "500000000",
+      "extra_power_pretax": "0",
+      "extra_carbon_pretax": "0",
+      "before_project_cash_proxy": "1414664518.713755652381221572",
+      "after_project_cash_proxy": "-1085335481.286244347618778428",
+      "hypothetical_dividend50pct": "1048773148.521877826190610786",
+      "after_project_and_dividend": "-2134108629.808122173809389214",
+      "project_budget_after50pct_dividend": "365891370.191877826190610786",
+      "project_payment_grid_after50pct_dividend": {
+        "1000000000": "-634108629.808122173809389214",
+        "2500000000": "-2134108629.808122173809389214",
+        "4000000000": "-3634108629.808122173809389214"
+      },
+      "PE_at_20261116_price": "24.22999525127516208076648454"
+    },
+    "combined": {
+      "from_chapter6": "down",
+      "profit": "1944430797.043755652381221572",
+      "DA": "1817118221.67",
+      "maintenance": "2000000000",
+      "working_capital_increase": "800000000",
+      "extra_power_pretax": "154154000.00",
+      "extra_carbon_pretax": "50000000",
+      "before_project_cash_proxy": "961549018.713755652381221572",
+      "after_project_cash_proxy": "-1538450981.286244347618778428",
+      "hypothetical_dividend50pct": "972215398.5218778261906107860",
+      "after_project_and_dividend": "-2510666379.808122173809389214",
+      "project_budget_after50pct_dividend": "-10666379.8081221738093892140",
+      "project_payment_grid_after50pct_dividend": {
+        "1000000000": "-1010666379.808122173809389214",
+        "2500000000": "-2510666379.808122173809389214",
+        "4000000000": "-4010666379.808122173809389214"
+      },
+      "PE_at_20261116_price": "26.13800238813863770208792187"
+    }
+  },
+  "litigation": {
+    "plaintiff_claim_principal": "505940400",
+    "interest_to20250120": "20911000",
+    "claim_subtotal": "526851400",
+    "not_a_judgment_or_remaining_balance": true,
+    "counterclaim_not_netted": "590410000",
+    "plaintiff_H1_consolidated_receivable": "605062303.71",
+    "plaintiff_H1_consolidated_allowance": "287637998.73",
+    "sensitive_cash_overlay_only_if_unpaid_unembedded_and_payable": "526851400"
+  },
+  "safety": {
+    "source": "2025ESG printed72,79",
+    "2024": {
+      "accidents": 22,
+      "major_accidents": 0,
+      "work_related_deaths": 1,
+      "injuries": 27,
+      "lost_workdays": 717
+    },
+    "2025": {
+      "accidents": 20,
+      "major_accidents": 0,
+      "work_related_deaths": 0,
+      "injuries": 21,
+      "lost_workdays": 989,
+      "safety_spend_CNY": "103387600"
+    },
+    "limits": "company_self_disclosure; not external regulatory zero-event certification"
+  }
+}

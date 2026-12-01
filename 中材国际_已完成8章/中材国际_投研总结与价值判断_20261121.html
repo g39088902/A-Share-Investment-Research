@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>中材国际 600970 · 投研总结与价值判断</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #192523;
+      --muted: #4b5e59;
+      --paper: #fff;
+      --rule: #d7e0dc;
+      --green: #205c4d;
+      --green-light: #eaf3ef;
+      --ochre: #f3d49a;
+      --red: #8f4239;
+      --sand: #f6f3ec;
+    }
+    * { box-sizing: border-box; }
+    html { background: #eef2f0; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font: 16px/1.62 "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC",
+        "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    article { background: var(--paper); max-width: 540px; margin-inline: auto; }
+    header, section, footer { padding-inline: 24px; }
+    header { background: #183a32; color: #fff; padding-block: 23px 26px; }
+    p, figure, dl, dd { margin: 0; }
+    section p + p { margin-top: 11px; }
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2px 12px;
+      align-items: baseline;
+      border-bottom: 1px solid #527068;
+      padding-bottom: 9px;
+      color: #d9e9e2;
+      font-size: 13px;
+    }
+    h1 { margin: 17px 0 0; font-size: 36px; line-height: 1.23; }
+    .ticker { margin-top: 3px; color: #c4dbd1; font-size: 14px; }
+    .thesis { margin-top: 15px; font-size: 21px; font-weight: 700; line-height: 1.43; }
+    .quote { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap; margin-top: 16px; }
+    .quote strong { color: var(--ochre); font-size: 38px; line-height: 1; }
+    .quote span { color: #d9e9e2; font-size: 13px; }
+    .contents {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1px 16px;
+      padding: 9px 24px;
+      background: #f1f5f3;
+      border-bottom: 1px solid var(--rule);
+      font-size: 14px;
+    }
+    .contents a { padding-block: 5px; }
+    section { padding-block: 25px; border-bottom: 1px solid var(--rule); }
+    h2 { margin: 0 0 12px; font-size: 23px; line-height: 1.35; }
+    h3 { margin: 0 0 5px; font-size: 17px; line-height: 1.4; }
+    section > h3 { margin-top: 20px; }
+    .scope { margin-bottom: 14px; }
+    .note { color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .cash-chart {
+      margin-top: 17px;
+      padding: 10px 12px 8px;
+      border: 1px solid var(--rule);
+      background: #f8faf9;
+    }
+    .cash-chart figcaption { margin-bottom: 7px; }
+    .cash-chart dl > div { display: grid; gap: 3px 8px; grid-template-columns: 1fr auto; }
+    .cash-chart dl > div + div { margin-top: 9px; }
+    .cash-chart dt { min-width: 0; font-size: 14px; }
+    .cash-chart dd { font-weight: 750; font-size: 15px; }
+    .track { grid-column: 1 / -1; height: 7px; background: #e4ebe7; position: relative; }
+    .track::before {
+      content: "";
+      position: absolute;
+      inset-block: 0;
+      left: var(--start, 0);
+      width: var(--fill);
+      background: var(--bar, var(--green));
+    }
+    .axis { display: flex; justify-content: space-between; margin-top: 2px; }
+    table { width: 100%; border-collapse: collapse; margin-block: 11px 8px; }
+    th, td {
+      padding: 7px 4px;
+      border-bottom: 1px solid var(--rule);
+      text-align: right;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    tr > :first-child { text-align: left; padding-left: 7px; }
+    tr > :last-child { padding-right: 7px; }
+    thead th { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .valuations tbody tr:nth-child(2) { background: var(--green-light); color: #164b3c; font-weight: 750; }
+    .valuations tbody tr:last-child th { white-space: normal; }
+    .rows { margin: 11px 0 14px; }
+    .row + .row { border-top: 1px solid var(--rule); margin-top: 14px; padding-top: 14px; }
+    .row h3 { color: var(--green); }
+    .row p + p { margin-top: 6px; }
+    .judgment { border-left: 2px solid var(--rule); padding-left: 10px; }
+    .management { background: var(--sand); padding: 10px 12px; }
+    .scenarios { margin: 12px 0 15px; }
+    .scenario { border-top: 1px solid var(--rule); padding: 10px 7px 9px; }
+    .scenario.base { background: var(--green-light); }
+    .scenario h3 { color: var(--green); }
+    .scenario table { margin: 7px 0 4px; }
+    .scenario table th { font-weight: 600; }
+    .scenario th:first-child { white-space: normal; padding-left: 2px; }
+    .scenario :is(th, td):last-child { padding-right: 2px; }
+    .signals dt { font-size: 14px; font-weight: 700; color: var(--green); }
+    .signals dd + dt { margin-top: 6px; color: var(--red); }
+    #cash ol, #valuation ul { padding-left: 1.3em; }
+    #cash li + li, #valuation li + li { margin-top: 12px; }
+    #cash li > strong:first-child, #valuation li > strong:first-child {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--green);
+    }
+    footer { padding-block: 15px 20px; background: #f1f5f3; }
+    footer p + p { margin-top: 5px; }
+    a { color: var(--green); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    @media (max-width: 360px) {
+      header, section, footer, .contents { padding-inline: 16px; }
+      h1 { font-size: 32px; }
+      th, td { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <p class="masthead"><span>投研总结与价值判断</span><time datetime="2026-11-21">2026.11.21</time></p>
+        <h1>中材国际</h1>
+        <p class="ticker">600970.SH</p>
+        <p class="thesis">股价已大致反映温和修复，现金支撑要看项目回款</p>
+        <p class="quote"><strong>7.77</strong><span>元 · 2026 年 11 月 20 日收盘</span></p>
+      </header>
+
+<nav class="contents" aria-label="目录"><a href="#thesis">价值判断</a><a href="#growth">业务与订单</a><a href="#cash">现金与分红</a><a href="#valuation">三情景估值</a><a href="#signals">风险与验证</a></nav>
+
+<section id="thesis"><h2>一、价值判断</h2>
+<p class="note scope">研究截至 2026-11-21。股价锚定 2026-11-20 收盘 <strong>7.77 元</strong>，最新财报和订单总量用 2026Q3，部分附注明细用 2026H1。除每股和特注明细外，金额单位为人民币亿元。投资相关内容仅供参考，不构成投资建议。</p><p><strong>7.77 元大致反映了 2027 年基准情景的温和修复，现有现金流对股价的支撑偏薄。</strong> 2026Q3 每股净资产为 8.75 元，现价对应 0.888 倍 PB、9.81 倍滚动 PE。近十二个月中性股东自由现金流为 <strong>14.32 亿</strong>，收益率约 <strong>7.0%</strong>，覆盖上年实派分红只余 <strong>1.74 亿</strong>。若要求 9%–10% 的稳态现金收益率，现价需要 <strong>18.33–20.37 亿</strong>年股东现金，比当前中性估计高 <strong>4.01–6.05 亿</strong>。第六章的 2027 年基准情景给出归母净利 <strong>22.37 亿</strong>、股东自由现金流 <strong>18.80 亿</strong>，盈利与现金两种估值区间均覆盖 7.77 元。这个价格对基准修复已有要求，安全边际取决于实际到账能否持续改善。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%B4%A2%E5%8A%A1%E8%B4%A8%E9%87%8F%E7%A0%94%E7%A9%B6_20261120.md">财务质量</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">估值与反推</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E9%A3%8E%E9%99%A9%E6%B8%85%E5%8D%95%E7%A0%94%E7%A9%B6_20261121.md">风险压力测试</a></p>
+<p>支持盈利恢复的基础是有效订单和既有水泥工程、装备、运维交付能力。最先改变判断的证据是清峰、天山材料和 Itori 的银行到账，以及境外工程开工和毛利回稳。装备外销和运营年费若能持续转成独立客户现金，并披露相应资本投入，才有依据重估分部价值。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%AE%A2%E5%8D%95%E4%B8%8E%E9%A1%B9%E7%9B%AE%E6%89%A7%E8%A1%8C%E7%A0%94%E7%A9%B6_20261117.md">订单与执行</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%A3%85%E5%A4%87%E4%B8%8E%E7%94%9F%E4%BA%A7%E8%BF%90%E8%90%A5%E6%9C%8D%E5%8A%A1%E7%A0%94%E7%A9%B6_20261120.md">装备与运营</a></p>
+ <figure class="cash-chart">
+          <figcaption class="note">股东自由现金流 · 亿元</figcaption>
+          <dl>
+            <div>
+              <dt>近十二个月 · 中性估计</dt><dd>14.32</dd>
+              <div class="track" style="--fill: 70.3%" aria-hidden="true"></div>
+            </div>
+            <div>
+              <dt>2027 年 · 基准情景</dt><dd>18.80</dd>
+              <div class="track" style="--fill: 92.3%" aria-hidden="true"></div>
+            </div>
+            <div>
+              <dt>7.77 元所需 · 按 9%–10% 收益率</dt><dd>18.33–20.37</dd>
+              <div class="track" style="--start: 90%; --fill: 10%; --bar: #a86a19" aria-hidden="true"></div>
+            </div>
+          </dl>
+          <div class="axis note" aria-hidden="true"><span>0</span><span>20.37</span></div>
+        </figure>
+</section>
+
+<section id="growth"><h2>二、增长靠什么兑现</h2>
+<div class="rows"><div class="row"><h3>工程仍决定收入规模</h3><p>2025 年工程合并后收入 292.09 亿，占主营 59.26%。境外主营收入从 2024 年 222.68 亿增至 2025 年 271.62 亿，毛利同期约 51.37／51.36 亿，毛利率从 23.07% 降到 18.91%。2026H1 境外收入占比 60.46%，毛利率 16.60%。</p><p class="judgment">海外扩张已反映在收入。预计总成本、合同报价和工程组合决定增量能留下多少利润。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E4%B8%9A%E5%8A%A1%E7%BB%93%E6%9E%84%E4%B8%8E%E5%B9%B6%E8%A1%A8%E7%A0%94%E7%A9%B6_20261117.md">第一章</a></p></div>
+<div class="row"><h3>订单总量仍有支撑，工程补单走弱</h3><p>9M26 新签 642.71 亿（+7.33%），境外工程新签 −11.30%（Q3 单季约 −39%）。9 月末有效未完 707.98 亿（较年初 +6.54%，环比 −1.19%）；2025 年末全部在手中未开工 519.72 亿。</p><p class="judgment">有效余额还需区分在建与竣工待结算。按第二章中性进度假设，以 2025 工程收入为标尺，2027 年仍需其他批次贡献约 76.72 亿；若该批有效余额只有九成能映射为后续收入，要求升至 98.25 亿。该算式检验接续压力。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%AE%A2%E5%8D%95%E4%B8%8E%E9%A1%B9%E7%9B%AE%E6%89%A7%E8%A1%8C%E7%A0%94%E7%A9%B6_20261117.md">第二章</a></p></div>
+<div class="row"><h3>境内外的订单机会分化</h3><p>国内 2026 年 1–10 月水泥产量同比 −7.9%，2025 年公司水泥工程技改新签 16.80 亿（+61%）。中东和非洲占 2025 年境外在建结转的约 62%。Itori 一期已进入施工收尾，据业主披露。</p><p class="judgment">境内技改需看业主预算和中标，境外扩产需看当地供给、融资、预付款和验收。Itori 一期与 3、4 号线供货要分别追合同与回款。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E4%B8%8B%E6%B8%B8%E6%99%AF%E6%B0%94%E4%B8%8E%E7%AB%9E%E4%BA%89%E6%A0%BC%E5%B1%80%E7%A0%94%E7%A9%B6_20261118.md">第三章</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E9%A3%8E%E9%99%A9%E6%B8%85%E5%8D%95%E7%A0%94%E7%A9%B6_20261121.md">第八章</a></p></div>
+<div class="row"><h3>运营贡献毛利，订单质量待核</h3><p>2025 年运营抵销前毛利 30.11 亿，2026H1 合并后运营收入同比 −2.95%。9M26 运营新签同比增加 63.13 亿，其中水泥和矿山运维以外的复算差额增加 <strong>51.32 亿</strong>。</p><p class="judgment">两类明确披露的运维新签合计约增 11.9%，差额合同、统计口径、最低工作量及车队投入待确认。可持续服务收入要用年费、续约和实际到账检验。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%A3%85%E5%A4%87%E4%B8%8E%E7%94%9F%E4%BA%A7%E8%BF%90%E8%90%A5%E6%9C%8D%E5%8A%A1%E7%A0%94%E7%A9%B6_20261120.md">第四章</a></p></div>
+<div class="row"><h3>装备销售修复，盈利与补单滞后</h3><p>2026H1 合并后装备收入 +26.12%，经营毛利率由 19.28% 降至 16.74%，Q3 装备新签 −34.80%。合肥院两组承诺累计达标，利润承诺末年单年完成 88.58%。</p><p class="judgment">自制配套和售后网络提供协同基础。独立第三方毛利、营运资金和资本回报仍待确认。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E4%B8%9A%E5%8A%A1%E7%BB%93%E6%9E%84%E4%B8%8E%E5%B9%B6%E8%A1%A8%E7%A0%94%E7%A9%B6_20261117.md">第一章</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%A3%85%E5%A4%87%E4%B8%8E%E7%94%9F%E4%BA%A7%E8%BF%90%E8%90%A5%E6%9C%8D%E5%8A%A1%E7%A0%94%E7%A9%B6_20261120.md">第四章</a></p></div></div><p class="management"><strong>管理层目标与业主展望。</strong> 中材国际 2025 年报的 2026 经营计划提出“一利稳步提升、五率持续优化”，继续推进国际化、装备和运维，培育数字智能、绿能环保和矿业。该节给出方向性经营目标。2024 年回报行动方案提出，满足所列条件时，2026 年现金分红比例不低于当年实现可供分配利润的 <strong>53.24%</strong>。Dangote 更正版业绩公告预计 Itori 一期在 2027 年首次贡献销量，项目款的付款时点仍待核。下文盈利和现金均为研究情景。 <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf">2025 年报第 30 页</a> · <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/%E4%BC%B0%E5%80%BC%E4%B8%8E%E5%90%8C%E4%B8%9A_20261121/%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_2024%E6%8F%90%E8%B4%A8%E5%A2%9E%E6%95%88%E9%87%8D%E5%9B%9E%E6%8A%A5%E8%A1%8C%E5%8A%A8%E6%96%B9%E6%A1%88_20240713.pdf">回报行动方案</a> · <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/%E8%A1%8C%E4%B8%9A%E4%B8%8E%E7%AB%9E%E4%BA%89_20261118/Dangote_Cement_9M_2026_results.pdf">Dangote 更正版公告</a></p>
+
+</section>
+
+<section id="cash"><h2>三、股东实际能拿到多少现金</h2>
+<ol>
+<li><strong>报表收现改善，采购和垫资继续吃掉现金。</strong> 9M26 营收 319.41 亿（−3.20%），归母净利 12.88 亿（−37.91%）。经营净现金从同期 −6.29 亿升至 2.26 亿，扣除现金购建支出后为 <strong>−1.35 亿</strong>。预付较年初增 27.30 亿，比合同负债多增 8.03 亿，应付票据增 9.56 亿。Itori 两期无追索保理出表 16.45 亿、损失约 1.39 亿，原分期到期表与现金分类仍待确认。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%B4%A2%E5%8A%A1%E8%B4%A8%E9%87%8F%E7%A0%94%E7%A9%B6_20261120.md">第五章</a></li>
+<li><strong>分红覆盖高度依赖回款时点。</strong> TTM 表观购建后现金 20.93 亿。中性口径把 2026H1 Itori 保理款的 50% 视为提前收取，并假设新增采矿权价款分三年支付，扣少数股东股利后股东现金 <strong>14.32 亿</strong>。同口径表观、极端边界为 <strong>19.78／7.30 亿</strong>，对 FY25 实派 12.58 亿的覆盖约 <strong>157%／58%</strong>，中性约 <strong>114%</strong>。保理分类、第三季度受限资金变化、2025 年末潜在提前保理仍是误差来源。若天山材料 41.16 亿应收账款中有 10% 原应在同一窗口到账却延后，且无现金对冲，中性覆盖会降至约 <strong>81%</strong>。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%B4%A2%E5%8A%A1%E8%B4%A8%E9%87%8F%E7%A0%94%E7%A9%B6_20261120.md#74-ttm-%E8%B4%AD%E5%BB%BA%E5%90%8E%E7%8E%B0%E9%87%91%E7%9A%84%E6%83%85%E6%99%AF%E8%BF%98%E5%8E%9F%E9%9D%9E%E9%A2%84%E6%B5%8B">第五章现金情景</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E9%A3%8E%E9%99%A9%E6%B8%85%E5%8D%95%E7%A0%94%E7%A9%B6_20261121.md">第八章</a></li>
+<li><strong>母公司利润和章程条件约束派息。</strong> FY25 实派 <strong>0.48 元/股</strong>，按 7.77 元算历史股息率 <strong>6.18%</strong>。2026E 基准归母 19.01 亿，若沿用第六章按归母利润 90% 推算可供分配利润的口径，53.24% 对应约 <strong>0.35 元/股</strong>、股息率 <strong>4.47%</strong>。若仍派 0.48 元，合并归母派息比例需约 66%，且要核 Q3 仅 11.29 亿的母公司未分配利润能否在年末补足。章程还要求年度经营现金流为正、符合审计和重大现金支出等条件。2027–2029 回报规划待披露。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">分红对账</a> · <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/%E4%BC%B0%E5%80%BC%E4%B8%8E%E5%90%8C%E4%B8%9A_20261121/%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E5%85%AC%E5%8F%B8%E7%AB%A0%E7%A8%8B_20260212.pdf">公司章程</a></li>
+<li><strong>资本配置要看回流和支取。</strong> 2026H1 关联应收原值 96.98 亿，其中天山材料组 69.96 亿。财务公司期末存款 22.98 亿、同期贷款 9.34 亿，存款已从年初压降，现有证据支持基准估值保留该存款。监管贷款比例 77.11%，距离报告所列 80% 上限还有 2.89 个百分点。中材水泥 40% 股权已实缴 18.21 亿，尚有 22.64 亿待缴，截至半年报累计现金回流约 0.15 亿。若以 2027 年基准现金试算，当年另行缴付剩余承诺的四分之一且无其他对冲，股东可用现金从 18.80 亿降至 <strong>13.14 亿</strong>，相对 7.77 元的现金收益率约 <strong>6.45%</strong>。实际缴付时间待确认。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E6%B2%BB%E7%90%86%E4%B8%8E%E9%9B%86%E5%9B%A2%E5%85%B3%E7%B3%BB%E7%A0%94%E7%A9%B6_20261121.md">第七章</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E9%A3%8E%E9%99%A9%E6%B8%85%E5%8D%95%E7%A0%94%E7%A9%B6_20261121.md">第八章</a></li>
+</ol>
+
+</section>
+
+<section id="valuation"><h2>四、三情景盈利、现金与估值</h2>
+<p>复用第六章合并模型。2026E 由前三季度实绩和四季度假设组成，2027E–2028E 按收入、毛利率、减值、汇兑保理、税率、营运资金和现金支出逐项推演。股东自由现金流采用该章的股东可得现金近似口径，考虑现金购建及矿权分期、营运资金和少数股东现金股利。未来净借款及中材水泥新增出资、保函代偿等事件需按实际排程另测。2026E 缺全年营运资金和付款验证，近端现金判断以 2026Q3 TTM 区间为锚。 <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/%E4%BC%B0%E5%80%BC%E4%B8%8E%E5%90%8C%E4%B8%9A_20261121/%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E7%AC%AC%E5%85%AD%E7%AB%A0%E4%BC%B0%E5%80%BC%E5%A4%8D%E7%AE%97_20261121.json">第六章模型与可复算底稿</a></p>
+<h3>各情景假设与年度测算</h3><div class="scenarios"><div class="scenario">
+        <h3>下行情景</h3><p>境外补单与激活偏弱，收入 −5%，毛利率 16.5%，减值 11.50 亿，汇兑及保理净损 3.20 亿</p>
+        <table aria-label="下行情景全年测算">
+          <thead><tr><th scope="col">亿元</th><th scope="col">2026E</th><th scope="col">2027E</th><th scope="col">2028E</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">归母净利</th><td>13.93</td><td>10.60</td><td>12.70</td></tr>
+            <tr><th scope="row">股东自由现金流</th><td>—</td><td>4.71</td><td>8.54</td></tr>
+          </tbody>
+        </table>
+        <p class="note">2027E 每股收益 0.4042 元</p>
+      </div>
+<div class="scenario base">
+        <h3>基准情景</h3><p>存量交付支撑收入 +1%，毛利率 17.8%，减值 8.00 亿，汇兑及保理净损 2.20 亿，新增营运资金占用 4.00 亿</p>
+        <table aria-label="基准情景全年测算">
+          <thead><tr><th scope="col">亿元</th><th scope="col">2026E</th><th scope="col">2027E</th><th scope="col">2028E</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">归母净利</th><td>19.01</td><td>22.37</td><td>25.22</td></tr>
+            <tr><th scope="row">股东自由现金流</th><td>—</td><td>18.80</td><td>22.68</td></tr>
+          </tbody>
+        </table>
+        <p class="note">2027E 每股收益 0.8532 元</p>
+      </div>
+<div class="scenario">
+        <h3>乐观情景</h3><p>有资金保障的工程补单、装备交付和运营回款同步改善，收入 +5%，毛利率 18.6%，减值 6.50 亿，汇兑及保理净损 1.50 亿</p>
+        <table aria-label="乐观情景全年测算">
+          <thead><tr><th scope="col">亿元</th><th scope="col">2026E</th><th scope="col">2027E</th><th scope="col">2028E</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">归母净利</th><td>23.10</td><td>30.69</td><td>35.68</td></tr>
+            <tr><th scope="row">股东自由现金流</th><td>—</td><td>28.65</td><td>34.26</td></tr>
+          </tbody>
+        </table>
+        <p class="note">2027E 每股收益 1.1704 元</p>
+      </div></div><p>基准 2027E 的收入仍低于 2025 年，利润回升依赖毛利、减值和费用共同改善。在 2027E 基准下，综合毛利率每变动 <strong>1 个百分点</strong>约传导 <strong>3.63 亿归母净利</strong>，相当于基准利润的 16%。这使收入尚未完全恢复时的毛利和现金验证尤为重要。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章敏感性</a></p>
+<p>以下区间采用相同的 2027E 情景财务数据。PE 倍数从第六章 7–12 倍敏感性网格中选取，下行取 7–8 倍、基准取 9–10 倍、乐观取 10–12 倍。这是本文对兑现程度和风险变化的估值假设。现金估值统一按 9%–10% 稳态收益率、零增长，检验把该情景一年现金当作可持续水平时的价格。每股现金估值等于股东自由现金流除以收益率，再除以 26.2181 亿股。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章估值网格</a></p>
+<h3>每股条件估值</h3><table class="valuations"><thead><tr><th scope="col">情景</th><th scope="col">盈利估值（元/股）</th><th scope="col">现金估值（元/股）</th></tr></thead><tbody><tr><th scope="row">下行</th><td>2.83–3.23</td><td>1.80–2.00</td></tr>
+<tr><th scope="row">基准</th><td><strong>7.68–8.53</strong></td><td><strong>7.17–7.97</strong></td></tr>
+<tr><th scope="row">乐观</th><td>11.70–14.05</td><td>10.93–12.14</td></tr>
+<tr><th scope="row">TTM 中性现金延续</th><td>—</td><td>5.46–6.07</td></tr></tbody></table><p>下行情景里现金区间更低，因为新增营运资金占用、维持性投入和矿权付款使股东现金承压。乐观情景的较高盈利倍数需要连续的开工、毛利和回款验证。各区间是条件值，模型未配置概率。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章估值网格</a></p>
+<ul>
+<li><strong>净资产校验。</strong> 7.77 元按 0.888 倍 PB 反推，在股权成本 9.5%–10.0%、长期增长 0%–1% 的第六章参数组合下，隐含稳态 ROE <strong>8.44%–8.99%</strong>。第六章重度资产减记压力下 BPS 约 8.18 元，现价对应压力 PB 约 0.95 倍。若资产回报长期偏低，折价仍可持续。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章</a></li>
+<li><strong>EV 与同业校验。</strong> 广义债务和可用现金口径 EV② 为 231.44 亿，计入跨境汇回摩擦后 EV④ 为 <strong>236.90–238.42 亿</strong>，对应约 5.98–6.02 倍截至半年末的滚动 EBITDA。作为横比，统一口径下中国化学滚动 PE 约 6.59 倍、北方国际约 13.04 倍，中材国际约 9.81 倍。回报率、派息和现金结构各有差异。2025 年装备经营与合并后分类收入相差 21.57 亿，分部现金流、资本回报及独立第三方定价尚缺，估值沿用整体合并口径。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%E4%B8%8E%E4%BC%B0%E5%80%BC%E7%A0%94%E7%A9%B6_20261121.md">第六章同业与分部估值</a> · <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E6%B2%BB%E7%90%86%E4%B8%8E%E9%9B%86%E5%9B%A2%E5%85%B3%E7%B3%BB%E7%A0%94%E7%A9%B6_20261121.md">第七章 EV 核定</a></li>
+</ul>
+
+</section>
+
+<section id="signals"><h2>五、催化剂与失效条件</h2>
+<div class="rows signals"><div class="row"><h3>1. 实际到账与股东现金</h3><dl>
+      <dt>上调判断需要看到</dt><dd>清峰验收结算后真实回款，天山材料旧账余额下降，Itori 按合同节点收款。扣除保理提前收款、受限资金释放及超常票据周转后，股东现金持续接近 <strong>18.33–20.37 亿</strong>。</dd>
+      <dt>下调或重建模型的条件</dt><dd>应收及合同资产周转继续长于 TTM 的 180.4 天，供应商预付继续跑赢客户预收，或到账延迟耗尽分红覆盖余量。</dd>
+    </dl></div>
+<div class="row"><h3>2. 工程接续与盈利</h3><dl>
+      <dt>上调判断需要看到</dt><dd>境外工程补单恢复，有开工令、预付和融资支持。重点项目预计成本稳定，综合毛利率回到约 18% 并延续。</dd>
+      <dt>下调或重建模型的条件</dt><dd>境外新签和有效余额继续下滑，未开工项目迟迟未激活，或综合毛利率连续低于约 17%。</dd>
+    </dl></div>
+<div class="row"><h3>3. 减值与现金排程</h3><dl>
+      <dt>上调判断需要看到</dt><dd>锦象拍卖分配和银行到账，长应到期兑付，矿权分期及境外汇回有清晰时间表。</dd>
+      <dt>下调或重建模型的条件</dt><dd>锦象净回收不足、分期款展期或商誉测试下修。按本金和既有准备测算，锦象需要约 <strong>93.35%</strong> 净回收才覆盖扣准备后的本金余额。单列减值和现金影响，避免重复计价。</dd>
+    </dl></div>
+<div class="row"><h3>4. 资金归集、分红和治理</h3><dl>
+      <dt>上调判断需要看到</dt><dd>实际支取、独立融资和净筹资得到验证，新的回报规划、换届和激励能支持股东现金回报。</dd>
+      <dt>下调或重建模型的条件</dt><dd>出现支取延迟、资金受限、集中缴资或担保兑付，或母公司可分配利润与章程要求无法支撑派息。财务公司贷款比例 <strong>78%</strong> 是研究观察线，<strong>80%</strong> 为披露所列监管上限。</dd>
+    </dl></div>
+<div class="row"><h3>5. 装备与运营增值</h3><dl>
+      <dt>上调判断需要看到</dt><dd>查明运营差额合同的客户、期限、年费和投入强度，装备独立客户毛利率、收款和资本回报同步改善。</dd>
+      <dt>下调或重建模型的条件</dt><dd>合同金额主要由长年期总额驱动，年服务费、工作量和现金增长有限，或设备增收持续伴随低毛利和库存占用。</dd>
+    </dl></div></div><p>优先补证资料为项目结算和银行回款、境外工程开工及生效台账、运营差额合同、矿权付款表与汇回记录。2026 年报适合复核账龄、资产减值、项目转化和合并现金。执行处置、债券实际发行、资本催缴及保函兑付按相关公告更新。三地勘承诺复用既有复核节点，确切届满日待确认。 <a href="%E4%B8%AD%E6%9D%90%E5%9B%BD%E9%99%85_%E9%A3%8E%E9%99%A9%E6%B8%85%E5%8D%95%E7%A0%94%E7%A9%B6_20261121.md">风险清单与更新条件</a></p>
+<p>项目逐笔现金、分部资本回报和第三方可比定价仍存在公开资料缺口。估值受毛利率、现金支出时点和倍数假设影响，2027 年经营情景与三情景估值按上述条件使用。 <a href="%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99/README.md">原始资料与复算索引</a> · <a href="README.md">中材国际研究目录</a></p>
+
+</section>
+
+<footer class="note"><p><a href="中材国际_投研总结与价值判断_20261121.md">原始 Markdown 研究总结</a></p></footer>
+    </article>
+  </main>
+</body>
+</html>

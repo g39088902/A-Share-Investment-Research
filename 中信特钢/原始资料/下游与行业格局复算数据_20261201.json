@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "title": "中信特钢（000708）第三章：下游需求与行业格局复算底稿",
+    "date": "2026-12-01",
+    "method": "Decimal exact verification linked with Ch1 & Ch2"
+  },
+  "module1_downstream_and_products": {
+    "downstream_2024_2025": {
+      "能源行业": {
+        "pct_2024": 33.8,
+        "est_vol_2024_wan_t": 638.5,
+        "pct_2025": 33.7,
+        "est_vol_2025_wan_t": 658.4,
+        "vol_chg_wan_t": 20.0,
+        "vol_chg_pct": 3.13
+      },
+      "汽车行业": {
+        "pct_2024": 28.2,
+        "est_vol_2024_wan_t": 532.7,
+        "pct_2025": 26.3,
+        "est_vol_2025_wan_t": 513.9,
+        "vol_chg_wan_t": -18.8,
+        "vol_chg_pct": -3.54
+      },
+      "机械设备": {
+        "pct_2024": 19.0,
+        "est_vol_2024_wan_t": 358.9,
+        "pct_2025": 20.4,
+        "est_vol_2025_wan_t": 398.6,
+        "vol_chg_wan_t": 39.7,
+        "vol_chg_pct": 11.05
+      },
+      "轴承行业": {
+        "pct_2024": 10.3,
+        "est_vol_2024_wan_t": 194.6,
+        "pct_2025": 10.6,
+        "est_vol_2025_wan_t": 207.1,
+        "vol_chg_wan_t": 12.5,
+        "vol_chg_pct": 6.45
+      },
+      "高端特材": {
+        "pct_2024": 2.1,
+        "est_vol_2024_wan_t": 39.7,
+        "pct_2025": 2.0,
+        "est_vol_2025_wan_t": 39.1,
+        "vol_chg_wan_t": -0.6,
+        "vol_chg_pct": -1.49
+      },
+      "其它行业": {
+        "pct_2024": 6.6,
+        "est_vol_2024_wan_t": 124.7,
+        "pct_2025": 7.0,
+        "est_vol_2025_wan_t": 136.8,
+        "vol_chg_wan_t": 12.1,
+        "vol_chg_pct": 9.7
+      }
+    },
+    "products_2026H1": {
+      "特殊钢棒材": {
+        "rev_26h1_yi": 224.4,
+        "rev_yoy_pct": 4.55,
+        "gp_26h1_yi": 40.78,
+        "gp_share_pct": 51.5,
+        "gpm_26h1_pct": 18.17,
+        "gpm_yoy_pct": 1.67
+      },
+      "特殊钢线材": {
+        "rev_26h1_yi": 72.0,
+        "rev_yoy_pct": 0.36,
+        "gp_26h1_yi": 8.23,
+        "gp_share_pct": 10.4,
+        "gpm_26h1_pct": 11.43,
+        "gpm_yoy_pct": 0.23
+      },
+      "特种钢板": {
+        "rev_26h1_yi": 48.23,
+        "rev_yoy_pct": -10.22,
+        "gp_26h1_yi": 6.24,
+        "gp_share_pct": 7.9,
+        "gpm_26h1_pct": 12.94,
+        "gpm_yoy_pct": -1.29
+      },
+      "特种无缝钢管": {
+        "rev_26h1_yi": 133.74,
+        "rev_yoy_pct": -10.12,
+        "gp_26h1_yi": 19.69,
+        "gp_share_pct": 24.8,
+        "gpm_26h1_pct": 14.73,
+        "gpm_yoy_pct": -1.42
+      },
+      "其他业务": {
+        "rev_26h1_yi": 58.35,
+        "rev_yoy_pct": 0.17,
+        "gp_26h1_yi": 4.32,
+        "gp_share_pct": 5.5,
+        "gpm_26h1_pct": 7.4,
+        "gpm_yoy_pct": 1.43
+      }
+    }
+  },
+  "module2_auto_electrification_model": {
+    "per_vehicle_core3_kg": {
+      "ICE": {
+        "gear": 20.0,
+        "bearing": 8.0,
+        "spring": 12.5,
+        "total_core3": 40.5
+      },
+      "PHEV": {
+        "gear": 15.0,
+        "bearing": 8.5,
+        "spring": 13.0,
+        "total_core3": 36.5
+      },
+      "BEV": {
+        "gear": 7.5,
+        "bearing": 6.5,
+        "spring": 12.0,
+        "total_core3": 26.0
+      }
+    },
+    "nev_weighted_65bev_35phev": {
+      "gear_kg": 10.13,
+      "core3_kg": 29.68,
+      "gear_chg_vs_ice_pct": -49.4,
+      "core3_chg_vs_ice_pct": -26.7
+    },
+    "per_10pct_nev_pen_increase_from_2025_base": {
+      "core3_kg_change": -1.08,
+      "core3_pct_change": -3.07,
+      "gear_kg_change": -0.99,
+      "gear_pct_change": -6.47
+    },
+    "penetration_table": [
+      {
+        "nev_pen_pct": 0,
+        "bev_pen_pct": 0.0,
+        "phev_pen_pct": 0.0,
+        "avg_gear_kg": 20.0,
+        "avg_core3_kg": 40.5,
+        "gear_vs_ice_pct": 0.0,
+        "core3_vs_ice_pct": 0.0
+      },
+      {
+        "nev_pen_pct": 30,
+        "bev_pen_pct": 19.5,
+        "phev_pen_pct": 10.5,
+        "avg_gear_kg": 17.04,
+        "avg_core3_kg": 37.25,
+        "gear_vs_ice_pct": -14.8,
+        "core3_vs_ice_pct": -8.0
+      },
+      {
+        "nev_pen_pct": 40,
+        "bev_pen_pct": 26.0,
+        "phev_pen_pct": 14.0,
+        "avg_gear_kg": 16.05,
+        "avg_core3_kg": 36.17,
+        "gear_vs_ice_pct": -19.8,
+        "core3_vs_ice_pct": -10.7
+      },
+      {
+        "nev_pen_pct": 48,
+        "bev_pen_pct": 31.2,
+        "phev_pen_pct": 16.8,
+        "avg_gear_kg": 15.26,
+        "avg_core3_kg": 35.3,
+        "gear_vs_ice_pct": -23.7,
+        "core3_vs_ice_pct": -12.8
+      },
+      {
+        "nev_pen_pct": 55,
+        "bev_pen_pct": 35.8,
+        "phev_pen_pct": 19.3,
+        "avg_gear_kg": 14.57,
+        "avg_core3_kg": 34.55,
+        "gear_vs_ice_pct": -27.2,
+        "core3_vs_ice_pct": -14.7
+      },
+      {
+        "nev_pen_pct": 65,
+        "bev_pen_pct": 42.3,
+        "phev_pen_pct": 22.8,
+        "avg_gear_kg": 13.58,
+        "avg_core3_kg": 33.46,
+        "gear_vs_ice_pct": -32.1,
+        "core3_vs_ice_pct": -17.4
+      },
+      {
+        "nev_pen_pct": 75,
+        "bev_pen_pct": 48.8,
+        "phev_pen_pct": 26.3,
+        "avg_gear_kg": 12.59,
+        "avg_core3_kg": 32.38,
+        "gear_vs_ice_pct": -37.0,
+        "core3_vs_ice_pct": -20.0
+      }
+    ],
+    "export_indirect_special_steel_wan_t": {
+      "inc_300w_veh_at_250_300kg": [
+        75.0,
+        90.0
+      ],
+      "tot_1100w_veh_at_250_300kg": [
+        275.0,
+        330.0
+      ]
+    }
+  },
+  "module4_supply_anti_involution_paths": {
+    "base_vol_wan_t": 1953.82,
+    "mc_with_fixed_leverage_yuan": 1148.0,
+    "attr_coeff_etr15_eq98": 0.833,
+    "scenarios": [
+      {
+        "scenario": "路径A1·弱自律/小幅一刀切（同步控产−3%、价差+20元）",
+        "vol_chg_pct": -3.0,
+        "new_vol_wan_t": 1895.2,
+        "spread_chg_yuan": 20.0,
+        "pretax_vol_yi": -6.73,
+        "pretax_spread_yi": 3.79,
+        "pretax_net_yi": -2.94,
+        "attr_net_yi": -2.45,
+        "breakeven_spread_yuan": 35.5
+      },
+      {
+        "scenario": "路径A2·温和行政一刀切（同步控产−5%、价差+60元）",
+        "vol_chg_pct": -5.0,
+        "new_vol_wan_t": 1856.1,
+        "spread_chg_yuan": 60.0,
+        "pretax_vol_yi": -11.21,
+        "pretax_spread_yi": 11.14,
+        "pretax_net_yi": -0.08,
+        "attr_net_yi": -0.07,
+        "breakeven_spread_yuan": 60.4
+      },
+      {
+        "scenario": "路径A3·强行政一刀切（同步强压−8%、价差+100元）",
+        "vol_chg_pct": -8.0,
+        "new_vol_wan_t": 1797.5,
+        "spread_chg_yuan": 100.0,
+        "pretax_vol_yi": -17.94,
+        "pretax_spread_yi": 17.98,
+        "pretax_net_yi": 0.03,
+        "attr_net_yi": 0.03,
+        "breakeven_spread_yuan": 99.8
+      },
+      {
+        "scenario": "路径B1·差异化豁免稳产（中信0%、普转特受抑价差+40元）",
+        "vol_chg_pct": 0.0,
+        "new_vol_wan_t": 1953.8,
+        "spread_chg_yuan": 40.0,
+        "pretax_vol_yi": 0.0,
+        "pretax_spread_yi": 7.82,
+        "pretax_net_yi": 7.82,
+        "attr_net_yi": 6.51,
+        "breakeven_spread_yuan": 0.0
+      },
+      {
+        "scenario": "路径B2·差异化稳产+格局改善（中信0%、行业价差+80元）",
+        "vol_chg_pct": 0.0,
+        "new_vol_wan_t": 1953.8,
+        "spread_chg_yuan": 80.0,
+        "pretax_vol_yi": 0.0,
+        "pretax_spread_yi": 15.63,
+        "pretax_net_yi": 15.63,
+        "attr_net_yi": 13.02,
+        "breakeven_spread_yuan": 0.0
+      },
+      {
+        "scenario": "路径B3·差异化稳产+高端替代提量（中信+2%、价差+100元）",
+        "vol_chg_pct": 2.0,
+        "new_vol_wan_t": 1992.9,
+        "spread_chg_yuan": 100.0,
+        "pretax_vol_yi": 4.49,
+        "pretax_spread_yi": 19.93,
+        "pretax_net_yi": 24.41,
+        "attr_net_yi": 20.34,
+        "breakeven_spread_yuan": 0.0
+      }
+    ]
+  },
+  "module5_import_and_export_audit": {
+    "special_steel_import": {
+      "2024_vol_wan_t": 255.5,
+      "2024_val_100m_usd": 52.48,
+      "2024_asp_usd_t": 2054.0,
+      "2025_vol_wan_t": 221.96,
+      "2025_val_100m_usd": 45.24,
+      "2025_asp_usd_t": 2038.2,
+      "vol_yoy_pct": -13.13
+    },
+    "citic_export_series": [
+      {
+        "period": "2023",
+        "export_vol_wan_t": 238.0,
+        "ovs_rev_yi": 158.52,
+        "ovs_gp_yi": 34.81,
+        "ovs_gpm_pct": 21.96,
+        "dom_gpm_pct": 11.71,
+        "gpm_premium_pct": 10.25,
+        "implied_asp_yuan_t": 6661.0,
+        "implied_gp_yuan_t": 1463.0
+      },
+      {
+        "period": "2024",
+        "export_vol_wan_t": 220.2,
+        "ovs_rev_yi": 139.17,
+        "ovs_gp_yi": 26.53,
+        "ovs_gpm_pct": 19.06,
+        "dom_gpm_pct": 11.94,
+        "gpm_premium_pct": 7.12,
+        "implied_asp_yuan_t": 6320.0,
+        "implied_gp_yuan_t": 1205.0
+      },
+      {
+        "period": "2025",
+        "export_vol_wan_t": 230.29,
+        "ovs_rev_yi": 138.31,
+        "ovs_gp_yi": 30.7,
+        "ovs_gpm_pct": 22.2,
+        "dom_gpm_pct": 13.86,
+        "gpm_premium_pct": 8.34,
+        "implied_asp_yuan_t": 6006.0,
+        "implied_gp_yuan_t": 1333.0
+      },
+      {
+        "period": "2025H1",
+        "export_vol_wan_t": 112.16,
+        "ovs_rev_yi": 69.89,
+        "ovs_gp_yi": 13.36,
+        "ovs_gpm_pct": 19.11,
+        "dom_gpm_pct": 13.67,
+        "gpm_premium_pct": 5.44,
+        "implied_asp_yuan_t": 6231.0,
+        "implied_gp_yuan_t": 1191.0
+      },
+      {
+        "period": "2026H1",
+        "export_vol_wan_t": 120.09,
+        "ovs_rev_yi": 64.96,
+        "ovs_gp_yi": 9.63,
+        "ovs_gpm_pct": 14.82,
+        "dom_gpm_pct": 14.76,
+        "gpm_premium_pct": 0.06,
+        "implied_asp_yuan_t": 5409.0,
+        "implied_gp_yuan_t": 802.0
+      }
+    ],
+    "export_gp_change_26h1_vs_25h1_yi": -3.73
+  },
+  "module6_cbam_and_trade_stress": {
+    "cbam_eu_scenarios": [
+      {
+        "assumed_eu_share_of_export_pct": 10,
+        "est_eu_vol_wan_t": 24.0,
+        "cbam_2026_all_bf_pretax_yi": 0.99,
+        "cbam_2026_all_bf_attr_yi": 0.82,
+        "cbam_2030_all_bf_pretax_yi": 1.95,
+        "cbam_2030_all_bf_attr_yi": 1.63,
+        "cbam_2026_if_eaf_switch_pretax_yi": 0.1,
+        "saving_by_eaf_2026_pretax_yi": 0.89
+      },
+      {
+        "assumed_eu_share_of_export_pct": 15,
+        "est_eu_vol_wan_t": 36.0,
+        "cbam_2026_all_bf_pretax_yi": 1.48,
+        "cbam_2026_all_bf_attr_yi": 1.24,
+        "cbam_2030_all_bf_pretax_yi": 2.93,
+        "cbam_2030_all_bf_attr_yi": 2.44,
+        "cbam_2026_if_eaf_switch_pretax_yi": 0.14,
+        "saving_by_eaf_2026_pretax_yi": 1.34
+      },
+      {
+        "assumed_eu_share_of_export_pct": 20,
+        "est_eu_vol_wan_t": 48.0,
+        "cbam_2026_all_bf_pretax_yi": 1.98,
+        "cbam_2026_all_bf_attr_yi": 1.65,
+        "cbam_2030_all_bf_pretax_yi": 3.91,
+        "cbam_2030_all_bf_attr_yi": 3.25,
+        "cbam_2026_if_eaf_switch_pretax_yi": 0.19,
+        "saving_by_eaf_2026_pretax_yi": 1.79
+      }
+    ],
+    "direct_vs_indirect_stress": [
+      {
+        "scenario": "直接出口敞口A：240万t出口吨毛利再损 −100 元/吨",
+        "affected_vol_wan_t": 240.0,
+        "margin_hit_yuan_t": -100.0,
+        "pretax_impact_yi": -2.4,
+        "attr_impact_yi": -2.0,
+        "pct_of_2025_attr_59_29yi": -3.4
+      },
+      {
+        "scenario": "直接出口敞口B：240万t出口吨毛利再损 −200 元/吨",
+        "affected_vol_wan_t": 240.0,
+        "margin_hit_yuan_t": -200.0,
+        "pretax_impact_yi": -4.8,
+        "attr_impact_yi": -4.0,
+        "pct_of_2025_attr_59_29yi": -6.7
+      },
+      {
+        "scenario": "直接出口敞口C：240万t出口吨毛利极端再损 −300 元/吨",
+        "affected_vol_wan_t": 240.0,
+        "margin_hit_yuan_t": -300.0,
+        "pretax_impact_yi": -7.2,
+        "attr_impact_yi": -6.0,
+        "pct_of_2025_attr_59_29yi": -10.1
+      },
+      {
+        "scenario": "间接回流①（轻度）：全国出口回落−1,500万t，普转特外溢压低中信内销价差 −30 元/吨",
+        "affected_vol_wan_t": 1670.0,
+        "margin_hit_yuan_t": -30.0,
+        "pretax_impact_yi": -5.01,
+        "attr_impact_yi": -4.17,
+        "pct_of_2025_attr_59_29yi": -7.0
+      },
+      {
+        "scenario": "间接回流②（中度）：全国出口回落−2,500万t，压低中信内销价差 −60 元/吨",
+        "affected_vol_wan_t": 1670.0,
+        "margin_hit_yuan_t": -60.0,
+        "pretax_impact_yi": -10.02,
+        "attr_impact_yi": -8.35,
+        "pct_of_2025_attr_59_29yi": -14.1
+      },
+      {
+        "scenario": "间接回流③（重度）：全国出口回落−3,500万t，普转特共振压低内销价差 −100 元/吨",
+        "affected_vol_wan_t": 1670.0,
+        "margin_hit_yuan_t": -100.0,
+        "pretax_impact_yi": -16.7,
+        "attr_impact_yi": -13.91,
+        "pct_of_2025_attr_59_29yi": -23.5
+      }
+    ]
+  }
+}

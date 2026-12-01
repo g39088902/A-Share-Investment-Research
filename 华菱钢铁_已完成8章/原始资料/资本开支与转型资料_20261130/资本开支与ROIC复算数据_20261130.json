@@ -1,0 +1,1233 @@
+{
+  "meta": {
+    "as_of": "2026-11-30",
+    "precision": "Decimal(28)",
+    "unit": "亿元 / 元每吨 / %"
+  },
+  "module1_group_capex": {
+    "historical": {
+      "2023": {
+        "cash_capex": 62.09,
+        "bill_capex": 22.43,
+        "da_fa": 36.73,
+        "cip_end": 53.91,
+        "cap_int": 1.53,
+        "full_capex": 84.52,
+        "capex_to_da": 2.3
+      },
+      "2024": {
+        "cash_capex": 47.26,
+        "bill_capex": 27.91,
+        "da_fa": 37.65,
+        "cip_end": 81.88,
+        "cap_int": 1.7,
+        "full_capex": 75.17,
+        "capex_to_da": 2.0
+      },
+      "2025": {
+        "cash_capex": 61.36,
+        "bill_capex": 33.27,
+        "da_fa": 38.89,
+        "cip_end": 71.97,
+        "cap_int": 1.91,
+        "full_capex": 94.63,
+        "capex_to_da": 2.43
+      },
+      "2026H1": {
+        "cash_capex": 26.24,
+        "bill_capex": 17.68,
+        "da_fa": 20.29,
+        "cip_end": 79.43,
+        "cap_int": 0.74,
+        "full_capex": 43.92,
+        "capex_to_da": 2.16
+      }
+    },
+    "unpaid_capex_overhang_26h1": {
+      "ap_maint_equip_yi": 11.16,
+      "other_ap_proj_maint_yi": 35.7,
+      "total_yi": 46.87
+    },
+    "cip_other_opacity_26h1": {
+      "xianggang_other": 28.23,
+      "liangang_other": 5.96,
+      "henggang_other": 11.97,
+      "vama_other": 0.5,
+      "total_cip_26h1": 79.43,
+      "other_sum_yi": 46.66,
+      "other_share_pct": 58.75
+    },
+    "ledger_totals": {
+      "total_budget_incl_unstarted_yi": 165.22,
+      "total_budget_active_only_yi": 151.23,
+      "total_spent_26h1_yi": 33.74,
+      "total_rem_incl_unstarted_yi": 131.48,
+      "total_rem_active_only_yi": 117.49,
+      "attr_budget_incl_unstarted_yi": 118.62,
+      "attr_rem_incl_unstarted_yi": 90.8,
+      "attr_rem_active_only_yi": 83.11,
+      "weighted_stake_active_rem_pct": 70.74,
+      "weighted_stake_all_rem_pct": 69.06,
+      "weighted_stake_two_growth_pillars_pct": 52.97
+    },
+    "projects": [
+      {
+        "id": "P01",
+        "category": "战略高端扩张",
+        "entity": "VAMA（汽车板公司）",
+        "stake": 0.5,
+        "name": "汽车板三期（85万t JVD + 100万t连退）",
+        "budget": 31.47,
+        "spent_26h1": 0.0,
+        "phase_26h2": 1.5,
+        "phase_27": 12.0,
+        "phase_28": 13.5,
+        "phase_29": 4.47,
+        "funding": "50%自有+50%银行贷款",
+        "status": "2026-11-13开工（28个月，预计2029Q1机械竣工）",
+        "source": "公告2026-53",
+        "rem_26h1": 31.47,
+        "attr_budget": 15.74,
+        "attr_rem": 15.74
+      },
+      {
+        "id": "P02",
+        "category": "战略高端扩张",
+        "entity": "涟钢电磁材料",
+        "stake": 0.55,
+        "name": "冷轧硅钢一期二步（2#常化酸洗、TCM连轧机）",
+        "budget": 11.0,
+        "spent_26h1": 1.88,
+        "phase_26h2": 2.5,
+        "phase_27": 4.5,
+        "phase_28": 2.12,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款（原计划2024-12投产，已延期约2年）",
+        "status": "26H1进度23%（投入17.08%）",
+        "source": "26H1半年报P103/P106、公告2022-35",
+        "rem_26h1": 9.12,
+        "attr_budget": 6.05,
+        "attr_rem": 5.01
+      },
+      {
+        "id": "P03",
+        "category": "战略高端扩张",
+        "entity": "涟钢电磁材料",
+        "stake": 0.55,
+        "name": "冷轧硅钢二期二步（第二、三个取向单元，20万t GOES）",
+        "budget": 22.64,
+        "spent_26h1": 1.14,
+        "phase_26h2": 2.5,
+        "phase_27": 9.5,
+        "phase_28": 9.5,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款（第2个10万t单元26H2土建，拟2027投产）",
+        "status": "26H1进度1%（投入5.05%）",
+        "source": "26H1半年报P103/P106、公告2023-29",
+        "rem_26h1": 21.5,
+        "attr_budget": 12.45,
+        "attr_rem": 11.82
+      },
+      {
+        "id": "P04",
+        "category": "战略高端扩张",
+        "entity": "涟钢电磁材料",
+        "stake": 0.55,
+        "name": "冷轧硅钢二期二步（极薄带冷轧机、6.5%Si高硅钢CVD）",
+        "budget": 2.48,
+        "spent_26h1": 1.13,
+        "phase_26h2": 0.85,
+        "phase_27": 0.5,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款+1.3877亿中央预算内补助",
+        "status": "26H1进度50%（投入45.40%）",
+        "source": "26H1半年报P103/P106、评估报告S419",
+        "rem_26h1": 1.35,
+        "attr_budget": 1.36,
+        "attr_rem": 0.74
+      },
+      {
+        "id": "P05",
+        "category": "战略高端扩张（未入表规划）",
+        "entity": "涟钢电磁材料",
+        "stake": 0.55,
+        "name": "冷轧硅钢二期二步剩余未开工（40万t无取向单元）",
+        "budget": 13.99,
+        "spent_26h1": 0.0,
+        "phase_26h2": 0.0,
+        "phase_27": 0.0,
+        "phase_28": 0.0,
+        "phase_29": 13.99,
+        "funding": "待定（原计划2024-09开工，若履约2029对赌需2027-2028启动）",
+        "status": "尚未转入在建工程（高度延期）",
+        "source": "公告2023-29（39.11-22.64-2.48=13.99亿推算）",
+        "rem_26h1": 13.99,
+        "attr_budget": 7.69,
+        "attr_rem": 7.69
+      },
+      {
+        "id": "P06",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱衡钢",
+        "stake": 0.86,
+        "name": "特大口径630无缝钢管连轧项目（80万t）",
+        "budget": 29.99,
+        "spent_26h1": 16.23,
+        "phase_26h2": 7.5,
+        "phase_27": 5.0,
+        "phase_28": 1.27,
+        "phase_29": 0.0,
+        "funding": "银行借款10-15亿+股东增资（仅落地1.2亿）+自筹",
+        "status": "26H1热试投产（进度80%，预算由24.99亿上调+20%至29.99亿）",
+        "source": "公告2024-54、26H1半年报P104/P107",
+        "rem_26h1": 13.77,
+        "attr_budget": 25.76,
+        "attr_rem": 11.83
+      },
+      {
+        "id": "P07",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱衡钢",
+        "stake": 0.86,
+        "name": "一炼钢新增5#圆坯连铸机项目",
+        "budget": 2.92,
+        "spent_26h1": 2.27,
+        "phase_26h2": 0.65,
+        "phase_27": 0.0,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款",
+        "status": "26H1进度95%（投入77.80%），收尾结算",
+        "source": "26H1半年报P104/P107",
+        "rem_26h1": 0.65,
+        "attr_budget": 2.51,
+        "attr_rem": 0.56
+      },
+      {
+        "id": "P08",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱湘钢",
+        "stake": 1.0,
+        "name": "精品大棒及扁钢生产线（80万t齿轮/轴承钢）",
+        "budget": 8.8,
+        "spent_26h1": 0.0,
+        "phase_26h2": 4.2,
+        "phase_27": 4.6,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹资金",
+        "status": "26H1进度1%（建设期13个月，预计2027H1投产）",
+        "source": "公告2026-18、26H1半年报P102/P105",
+        "rem_26h1": 8.8,
+        "attr_budget": 8.8,
+        "attr_rem": 8.8
+      },
+      {
+        "id": "P09",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱湘钢",
+        "stake": 1.0,
+        "name": "炼钢厂新建大方坯连铸机（四机四流）",
+        "budget": 5.12,
+        "spent_26h1": 0.85,
+        "phase_26h2": 2.6,
+        "phase_27": 1.67,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自有资金",
+        "status": "26H1进度17%（建设期15个月，预计2027年初投产）",
+        "source": "公告2025-71、26H1半年报P102/P105",
+        "rem_26h1": 4.27,
+        "attr_budget": 5.12,
+        "attr_rem": 4.27
+      },
+      {
+        "id": "P10",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱湘钢",
+        "stake": 1.0,
+        "name": "极限规格高品质调质宽厚板品种升级土地征拆",
+        "budget": 2.6,
+        "spent_26h1": 1.99,
+        "phase_26h2": 0.61,
+        "phase_27": 0.0,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款",
+        "status": "26H1进度76%（为后续超厚板调质新产线预留用地）",
+        "source": "26H1半年报P102/P105",
+        "rem_26h1": 0.61,
+        "attr_budget": 2.6,
+        "attr_rem": 0.61
+      },
+      {
+        "id": "P11",
+        "category": "品种升级与产线扩建",
+        "entity": "华菱湘钢",
+        "stake": 1.0,
+        "name": "棒材厂精整三期建设（含入湘钢其他汇总）",
+        "budget": 1.44,
+        "spent_26h1": 1.15,
+        "phase_26h2": 0.29,
+        "phase_27": 0.0,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹",
+        "status": "2025末已投0.90亿，2026计划0.50亿，26H1设备安装调试",
+        "source": "联合资信2026跟踪评级报告P9",
+        "rem_26h1": 0.29,
+        "attr_budget": 1.44,
+        "attr_rem": 0.29
+      },
+      {
+        "id": "P12",
+        "category": "品种升级与产线扩建",
+        "entity": "阳春新钢",
+        "stake": 0.51,
+        "name": "高速线材提质升级项目（60万t工业线材）",
+        "budget": 4.7,
+        "spent_26h1": 2.1,
+        "phase_26h2": 2.0,
+        "phase_27": 0.6,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自有资金/贷款",
+        "status": "26H1进度46.8%（财务投入45%，计划2026-10竣工）",
+        "source": "公告2025-62、26H1半年报P103/P106",
+        "rem_26h1": 2.6,
+        "attr_budget": 2.4,
+        "attr_rem": 1.33
+      },
+      {
+        "id": "P13",
+        "category": "品种升级与产线扩建",
+        "entity": "阳春新钢",
+        "stake": 0.51,
+        "name": "炼钢厂连铸机配套技术升级+220KV变电站",
+        "budget": 2.79,
+        "spent_26h1": 0.85,
+        "phase_26h2": 1.2,
+        "phase_27": 0.75,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款",
+        "status": "26H1连铸35%、变电站23%",
+        "source": "26H1半年报P103/P106",
+        "rem_26h1": 1.95,
+        "attr_budget": 1.43,
+        "attr_rem": 0.99
+      },
+      {
+        "id": "P14",
+        "category": "防御性大修与维持",
+        "entity": "华菱涟钢",
+        "stake": 1.0,
+        "name": "炼铁厂7#高炉及烧结等配套提质升级（停炉65天减铁水60万t）",
+        "budget": 7.68,
+        "spent_26h1": 0.0,
+        "phase_26h2": 3.0,
+        "phase_27": 4.68,
+        "phase_28": 0.0,
+        "phase_29": 0.0,
+        "funding": "自筹资金（26H1高炉线单项入表6.90亿）",
+        "status": "26H1投入0%，2026-12下旬停炉，集中影响2027Q1",
+        "source": "公告2026-26、26H1半年报P103/P106",
+        "rem_26h1": 7.68,
+        "attr_budget": 7.68,
+        "attr_rem": 7.68
+      },
+      {
+        "id": "P15",
+        "category": "防御性大修与维持",
+        "entity": "华菱涟钢",
+        "stake": 1.0,
+        "name": "焦化厂6m焦炉原地大修（两座运行20年）",
+        "budget": 4.5,
+        "spent_26h1": 0.32,
+        "phase_26h2": 1.5,
+        "phase_27": 2.1,
+        "phase_28": 0.58,
+        "phase_29": 0.0,
+        "funding": "自有资金",
+        "status": "26H1投入7.12%（进度1%，总工期19个月）",
+        "source": "公告2026-5、26H1半年报P103/P106",
+        "rem_26h1": 4.18,
+        "attr_budget": 4.5,
+        "attr_rem": 4.18
+      },
+      {
+        "id": "P16",
+        "category": "环保超低排与配套技改",
+        "entity": "华菱涟钢",
+        "stake": 1.0,
+        "name": "炼钢精炼匹配性改造+智慧能碳+信息系统二期",
+        "budget": 6.3,
+        "spent_26h1": 2.1,
+        "phase_26h2": 1.5,
+        "phase_27": 1.7,
+        "phase_28": 1.0,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款",
+        "status": "精炼71%、能碳24%、信息14%",
+        "source": "26H1半年报P103-107",
+        "rem_26h1": 4.2,
+        "attr_budget": 6.3,
+        "attr_rem": 4.2
+      },
+      {
+        "id": "P17",
+        "category": "环保超低排与配套技改",
+        "entity": "华菱湘钢",
+        "stake": 1.0,
+        "name": "无组织超低排封闭(2.8亿)+三高炉中修(1.6亿)+烧结料场尾款",
+        "budget": 6.79,
+        "spent_26h1": 1.74,
+        "phase_26h2": 2.5,
+        "phase_27": 2.05,
+        "phase_28": 0.5,
+        "phase_29": 0.0,
+        "funding": "自筹/贷款（烧结料场7.2亿已转固5亿，剩余按2.39亿计）",
+        "status": "超低排49.6%、三高炉中修1%、烧结料场66.8%",
+        "source": "26H1半年报P102/P105",
+        "rem_26h1": 5.05,
+        "attr_budget": 6.79,
+        "attr_rem": 5.05
+      }
+    ],
+    "group_capex_forecast_2026_2028": {
+      "CaseA_延缓无取向二期二步": {
+        "2026H1_actual_full": 43.92,
+        "2026H2_est_full": 44.61,
+        "2026E_full_capex": 88.53,
+        "2027E_full_capex": 70.66,
+        "2028E_full_capex": 48.46,
+        "2026_2028_3yr_sum": 207.65,
+        "2026E_vs_DA_40_6yi": 2.18,
+        "2027E_vs_DA_42_5yi": 1.66,
+        "2028E_vs_DA_44_5yi": 1.09
+      },
+      "CaseB_强履约2029无取向产能": {
+        "2026H1_actual_full": 43.92,
+        "2026H2_est_full": 44.61,
+        "2026E_full_capex": 88.53,
+        "2027E_full_capex": 75.66,
+        "2028E_full_capex": 55.96,
+        "2026_2028_3yr_sum": 220.15,
+        "2026E_vs_DA_40_6yi": 2.18,
+        "2027E_vs_DA_42_5yi": 1.78,
+        "2028E_vs_DA_44_5yi": 1.26
+      }
+    }
+  },
+  "module2_vama": {
+    "historical_2021_2026H1": [
+      {
+        "year": "2021",
+        "rev": 93.59,
+        "np": 6.14,
+        "ocf": 7.53,
+        "assets": 61.87,
+        "liab": 30.25,
+        "div_total": 0.0,
+        "npm_pct": 6.56,
+        "da_ratio_pct": 48.89,
+        "equity": 31.62,
+        "ocf_to_np_pct": 122.64
+      },
+      {
+        "year": "2022",
+        "rev": 100.41,
+        "np": 16.52,
+        "ocf": 25.25,
+        "assets": 89.23,
+        "liab": 41.09,
+        "div_total": 0.0,
+        "npm_pct": 16.45,
+        "da_ratio_pct": 46.05,
+        "equity": 48.14,
+        "ocf_to_np_pct": 152.85
+      },
+      {
+        "year": "2023",
+        "rev": 126.59,
+        "np": 24.74,
+        "ocf": 23.58,
+        "assets": 116.05,
+        "liab": 43.18,
+        "div_total": 0.0,
+        "npm_pct": 19.54,
+        "da_ratio_pct": 37.21,
+        "equity": 72.87,
+        "ocf_to_np_pct": 95.31
+      },
+      {
+        "year": "2024",
+        "rev": 124.86,
+        "np": 20.49,
+        "ocf": 29.05,
+        "assets": 126.32,
+        "liab": 49.76,
+        "div_total": 16.8,
+        "npm_pct": 16.41,
+        "da_ratio_pct": 39.39,
+        "equity": 76.56,
+        "ocf_to_np_pct": 141.78
+      },
+      {
+        "year": "2025",
+        "rev": 110.3,
+        "np": 19.7,
+        "ocf": 17.44,
+        "assets": 123.53,
+        "liab": 42.24,
+        "div_total": 13.26,
+        "npm_pct": 17.86,
+        "da_ratio_pct": 34.19,
+        "equity": 81.29,
+        "ocf_to_np_pct": 88.53
+      },
+      {
+        "year": "2026H1",
+        "rev": 41.93,
+        "np": 6.53,
+        "ocf": 3.79,
+        "assets": 128.74,
+        "liab": 40.77,
+        "div_total": 0.0,
+        "npm_pct": 15.57,
+        "da_ratio_pct": 31.67,
+        "equity": 87.97,
+        "ocf_to_np_pct": 58.04
+      }
+    ],
+    "phase2_backtest": {
+      "announced_budget_yi": 10.7,
+      "revised_budget_2023ar_yi": 12.64,
+      "budget_overrun_pct": 18.12,
+      "actual_spend_90pct_yi": 11.38,
+      "actual_vs_announced_pct": 6.31,
+      "planned_months": 18,
+      "actual_months_2021_01_to_2023_04": 26,
+      "delay_months": 8,
+      "unit_capex_planned_yuan_per_t": 2377.84,
+      "unit_capex_revised_yuan_per_t": 2808.67,
+      "unit_capex_actual_yuan_per_t": 2527.8,
+      "ph3_unit_capex_per_net_100wt_yuan": 3147.02,
+      "ph3_unit_capex_per_jvd_85wt_yuan": 3702.38,
+      "ph3_vs_ph2_unit_capex_chg_pct": 32.35
+    },
+    "phase3_basics": {
+      "capex_incl_vat_yi": 31.47,
+      "capex_exvat_blended_yi": 28.15,
+      "loan_50pct_yi": 15.74,
+      "self_50pct_yi": 15.74,
+      "da_20yr_yi": 1.34,
+      "da_15yr_yi": 1.78,
+      "annual_interest_3pct_yi": 0.47,
+      "implied_ebitda_t_exvat_100wt": 656.77,
+      "implied_ebitda_t_invat_100wt": 729.7,
+      "implied_ebitda_t_exvat_85wt": 761.35
+    },
+    "phase3_scenarios": {
+      "0_公司可研反推(不含税28.15亿/15.6%IRR)": {
+        "irr_exvat_pct": 15.59,
+        "irr_inclvat_pct": 13.98,
+        "dyn_payback_8pct_excl_build_exvat": 7.56,
+        "dyn_payback_10pct_excl_build_exvat": 8.75,
+        "dyn_payback_10pct_excl_build_inclvat": 10.48,
+        "steady_state": {
+          "vol_wt": 100.0,
+          "rev_yi": 68.0,
+          "royalty_yi": 0.0,
+          "ebitda_yi": 6.57,
+          "da_yi": 1.34,
+          "ebit_yi": 5.23,
+          "nopat_yi": 4.45,
+          "int_yi": 0.47,
+          "np_standalone_yi": 4.04,
+          "np_per_t_yuan": 404.46,
+          "np_attr_50pct_yi": 2.02,
+          "ufcf_steady_yi": 5.78,
+          "fcfe_attr_50pct_yi": 2.69,
+          "roic_exvat_pct": 13.79,
+          "roic_inclvat_pct": 12.51
+        }
+      },
+      "0b_公司可研反推(含税31.47亿/15.6%IRR)": {
+        "irr_exvat_pct": 17.33,
+        "irr_inclvat_pct": 15.59,
+        "dyn_payback_8pct_excl_build_exvat": 6.51,
+        "dyn_payback_10pct_excl_build_exvat": 7.38,
+        "dyn_payback_10pct_excl_build_inclvat": 8.73,
+        "steady_state": {
+          "vol_wt": 100.0,
+          "rev_yi": 68.0,
+          "royalty_yi": 0.0,
+          "ebitda_yi": 7.3,
+          "da_yi": 1.34,
+          "ebit_yi": 5.96,
+          "nopat_yi": 5.07,
+          "int_yi": 0.47,
+          "np_standalone_yi": 4.66,
+          "np_per_t_yuan": 466.45,
+          "np_attr_50pct_yi": 2.33,
+          "ufcf_steady_yi": 6.4,
+          "fcfe_attr_50pct_yi": 3.0,
+          "roic_exvat_pct": 15.72,
+          "roic_inclvat_pct": 14.25
+        }
+      },
+      "1_基准情景(加工费-15%即-210元/爬坡+0.5年/无额外提成)": {
+        "irr_exvat_pct": 9.25,
+        "irr_inclvat_pct": 8.03,
+        "dyn_payback_8pct_excl_build_exvat": 16.24,
+        "dyn_payback_10pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_inclvat": null,
+        "steady_state": {
+          "vol_wt": 95.0,
+          "rev_yi": 61.75,
+          "royalty_yi": 0.0,
+          "ebitda_yi": 4.24,
+          "da_yi": 1.34,
+          "ebit_yi": 2.91,
+          "nopat_yi": 2.47,
+          "int_yi": 0.47,
+          "np_standalone_yi": 2.07,
+          "np_per_t_yuan": 217.86,
+          "np_attr_50pct_yi": 1.03,
+          "ufcf_steady_yi": 3.81,
+          "fcfe_attr_50pct_yi": 1.7,
+          "roic_exvat_pct": 7.76,
+          "roic_inclvat_pct": 7.02
+        }
+      },
+      "1b_基准+1.5%技术提成情景": {
+        "irr_exvat_pct": 6.64,
+        "irr_inclvat_pct": 5.55,
+        "dyn_payback_8pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_inclvat": null,
+        "steady_state": {
+          "vol_wt": 95.0,
+          "rev_yi": 61.75,
+          "royalty_yi": 0.93,
+          "ebitda_yi": 3.32,
+          "da_yi": 1.34,
+          "ebit_yi": 1.98,
+          "nopat_yi": 1.68,
+          "int_yi": 0.47,
+          "np_standalone_yi": 1.28,
+          "np_per_t_yuan": 134.99,
+          "np_attr_50pct_yi": 0.64,
+          "ufcf_steady_yi": 3.02,
+          "fcfe_attr_50pct_yi": 1.31,
+          "roic_exvat_pct": 5.28,
+          "roic_inclvat_pct": 4.79
+        }
+      },
+      "2_压力情景(加工费-25%即-350元/爬坡延迟1年/1.5%提成)": {
+        "irr_exvat_pct": 1.79,
+        "irr_inclvat_pct": 0.94,
+        "dyn_payback_8pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_inclvat": null,
+        "steady_state": {
+          "vol_wt": 90.0,
+          "rev_yi": 55.8,
+          "royalty_yi": 0.84,
+          "ebitda_yi": 1.92,
+          "da_yi": 1.34,
+          "ebit_yi": 0.59,
+          "nopat_yi": 0.5,
+          "int_yi": 0.47,
+          "np_standalone_yi": 0.1,
+          "np_per_t_yuan": 10.82,
+          "np_attr_50pct_yi": 0.05,
+          "ufcf_steady_yi": 1.84,
+          "fcfe_attr_50pct_yi": 0.72,
+          "roic_exvat_pct": 1.58,
+          "roic_inclvat_pct": 1.43
+        }
+      },
+      "3_极端情景(压力+3%提成+15年折旧+25%税率)": {
+        "irr_exvat_pct": -1.73,
+        "irr_inclvat_pct": -2.44,
+        "dyn_payback_8pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_exvat": null,
+        "dyn_payback_10pct_excl_build_inclvat": null,
+        "steady_state": {
+          "vol_wt": 90.0,
+          "rev_yi": 55.8,
+          "royalty_yi": 1.67,
+          "ebitda_yi": 1.09,
+          "da_yi": 1.78,
+          "ebit_yi": -0.7,
+          "nopat_yi": -0.7,
+          "int_yi": 0.47,
+          "np_standalone_yi": -1.17,
+          "np_per_t_yuan": -129.8,
+          "np_attr_50pct_yi": -0.58,
+          "ufcf_steady_yi": 1.09,
+          "fcfe_attr_50pct_yi": 0.31,
+          "roic_exvat_pct": -2.21,
+          "roic_inclvat_pct": -2.0
+        }
+      }
+    },
+    "royalty_sensitivity": {
+      "可研基准": {
+        "royalty_0.0pct": {
+          "irr_exvat_pct": 15.66,
+          "roic_exvat_pct": 13.87,
+          "np_yi": 4.04,
+          "np_attr_yi": 2.02,
+          "royalty_yi": 0.0
+        },
+        "royalty_1.5pct": {
+          "irr_exvat_pct": 13.24,
+          "roic_exvat_pct": 11.28,
+          "np_yi": 3.22,
+          "np_attr_yi": 1.61,
+          "royalty_yi": 0.98
+        },
+        "royalty_3.0pct": {
+          "irr_exvat_pct": 10.67,
+          "roic_exvat_pct": 8.7,
+          "np_yi": 2.39,
+          "np_attr_yi": 1.19,
+          "royalty_yi": 1.95
+        }
+      },
+      "加工费-15%基准": {
+        "royalty_0.0pct": {
+          "irr_exvat_pct": 9.25,
+          "roic_exvat_pct": 7.76,
+          "np_yi": 2.07,
+          "np_attr_yi": 1.03,
+          "royalty_yi": 0.0
+        },
+        "royalty_1.5pct": {
+          "irr_exvat_pct": 6.64,
+          "roic_exvat_pct": 5.28,
+          "np_yi": 1.28,
+          "np_attr_yi": 0.64,
+          "royalty_yi": 0.93
+        },
+        "royalty_3.0pct": {
+          "irr_exvat_pct": 3.7,
+          "roic_exvat_pct": 2.81,
+          "np_yi": 0.5,
+          "np_attr_yi": 0.25,
+          "royalty_yi": 1.85
+        }
+      }
+    },
+    "dividend_squeeze_sim_2026_2028": {
+      "Base_NP12.5亿_维持65%高分红": {
+        "2026E_end": {
+          "assets": 122.69,
+          "liab": 41.52,
+          "eq": 81.17,
+          "da_pct": 33.84,
+          "cash_delta": -7.2
+        },
+        "2027E_end": {
+          "assets": 134.07,
+          "liab": 48.52,
+          "eq": 85.55,
+          "da_pct": 36.19,
+          "ocf": 14.13,
+          "div_total": 8.13,
+          "div_valin": 4.06,
+          "fcf_before_div": 7.13,
+          "cash_after_div": -1.0,
+          "extra_debt": 1.0
+        },
+        "2028E_end": {
+          "assets": 146.94,
+          "liab": 57.02,
+          "eq": 89.92,
+          "da_pct": 38.8,
+          "ocf": 14.13,
+          "div_total": 8.13,
+          "div_valin": 4.06,
+          "fcf_before_div": 6.38,
+          "cash_after_div": -1.75,
+          "extra_debt": 1.75
+        }
+      },
+      "Base_NP12.5亿_降至30%分红": {
+        "2026E_end": {
+          "assets": 122.69,
+          "liab": 41.52,
+          "eq": 81.17,
+          "da_pct": 33.84,
+          "cash_delta": -7.2
+        },
+        "2027E_end": {
+          "assets": 137.44,
+          "liab": 47.52,
+          "eq": 89.92,
+          "da_pct": 34.58,
+          "ocf": 14.13,
+          "div_total": 3.75,
+          "div_valin": 1.88,
+          "fcf_before_div": 7.13,
+          "cash_after_div": 3.38,
+          "extra_debt": 0.0
+        },
+        "2028E_end": {
+          "assets": 152.94,
+          "liab": 54.27,
+          "eq": 98.67,
+          "da_pct": 35.48,
+          "ocf": 14.13,
+          "div_total": 3.75,
+          "div_valin": 1.88,
+          "fcf_before_div": 6.38,
+          "cash_after_div": 2.63,
+          "extra_debt": 0.0
+        }
+      },
+      "Stress_NP9.5亿_维持65%高分红(需举债分红)": {
+        "2026E_end": {
+          "assets": 122.69,
+          "liab": 41.52,
+          "eq": 81.17,
+          "da_pct": 33.84,
+          "cash_delta": -7.8
+        },
+        "2027E_end": {
+          "assets": 134.57,
+          "liab": 50.07,
+          "eq": 84.5,
+          "da_pct": 37.21,
+          "ocf": 10.63,
+          "div_total": 6.18,
+          "div_valin": 3.09,
+          "fcf_before_div": 3.63,
+          "cash_after_div": -2.55,
+          "extra_debt": 2.55
+        },
+        "2028E_end": {
+          "assets": 147.94,
+          "liab": 60.12,
+          "eq": 87.82,
+          "da_pct": 40.64,
+          "ocf": 10.63,
+          "div_total": 6.18,
+          "div_valin": 3.09,
+          "fcf_before_div": 2.88,
+          "cash_after_div": -3.3,
+          "extra_debt": 3.3
+        }
+      },
+      "Stress_NP9.5亿_停发0%分红(复刻二期)": {
+        "2026E_end": {
+          "assets": 122.69,
+          "liab": 41.52,
+          "eq": 81.17,
+          "da_pct": 33.84,
+          "cash_delta": -7.8
+        },
+        "2027E_end": {
+          "assets": 138.19,
+          "liab": 47.52,
+          "eq": 90.67,
+          "da_pct": 34.39,
+          "ocf": 10.63,
+          "div_total": 0.0,
+          "div_valin": 0.0,
+          "fcf_before_div": 3.63,
+          "cash_after_div": 3.63,
+          "extra_debt": 0.0
+        },
+        "2028E_end": {
+          "assets": 154.44,
+          "liab": 54.27,
+          "eq": 100.17,
+          "da_pct": 35.14,
+          "ocf": 10.63,
+          "div_total": 0.0,
+          "div_valin": 0.0,
+          "fcf_before_div": 2.88,
+          "cash_after_div": 2.88,
+          "extra_debt": 0.0
+        }
+      }
+    }
+  },
+  "module3_silicon_steel": {
+    "master_plan_reconciliation": {
+      "ph1_announced_yi": 31.37,
+      "ph2_announced_yi": 59.77,
+      "total_master_plan_yi": 91.14,
+      "ph1_1_capitalized_est_yi": 18.52,
+      "ph2_1_capitalized_2025ar_yi": 19.21,
+      "capitalized_subtotal_yi": 37.73,
+      "in_cip_budget_26h1_yi": 36.12,
+      "in_cip_spent_26h1_yi": 4.15,
+      "in_cip_rem_26h1_yi": 31.97,
+      "unstarted_ph2_2_noes_40wt_yi": 13.99,
+      "total_remaining_if_full_91yi": 45.96
+    },
+    "liansteel_parent_64_covenant": {
+      "2025_end": {
+        "assets": 493.81,
+        "eq": 203.42,
+        "liab": 290.39,
+        "da_pct": 58.81
+      },
+      "2026H1_actual": {
+        "assets": 529.95,
+        "eq": 198.98,
+        "liab": 330.98,
+        "da_pct": 62.45
+      },
+      "da_jump_6m_pct": 3.65,
+      "headroom_pct_pts": 1.55,
+      "pure_debt_headroom_if_zero_loss_yi": 22.76,
+      "stress_cases": {
+        "情景1_26H2至27Q1盈亏平衡+新增债15亿(硅钢/高炉大修)": {
+          "add_loss_yi": 0.0,
+          "add_debt_yi": 15.0,
+          "end_eq_yi": 198.98,
+          "end_liab_yi": 345.98,
+          "end_assets_yi": 544.95,
+          "end_da_pct": 63.49,
+          "breach_64_00_covenant": false
+        },
+        "情景2_仅7#高炉停产与行业拖累再亏5亿+新增债15亿": {
+          "add_loss_yi": 5.0,
+          "add_debt_yi": 15.0,
+          "end_eq_yi": 193.98,
+          "end_liab_yi": 345.98,
+          "end_assets_yi": 539.95,
+          "end_da_pct": 64.08,
+          "breach_64_00_covenant": true
+        },
+        "情景3_延续26H1亏损态势再亏8亿+新增债20亿": {
+          "add_loss_yi": 8.0,
+          "add_debt_yi": 20.0,
+          "end_eq_yi": 190.98,
+          "end_liab_yi": 350.98,
+          "end_assets_yi": 541.95,
+          "end_da_pct": 64.76,
+          "breach_64_00_covenant": true
+        }
+      }
+    },
+    "em_69_63_covenant_sim": {
+      "情景A_仅完成在建32亿_温和盈利(3年累盈6亿)": {
+        "new_capex_yi": 31.97,
+        "internal_cash_yi": 10.5,
+        "new_debt_needed_yi": 21.47,
+        "end_equity_yi": 46.5,
+        "end_liab_yi": 44.97,
+        "end_da_pct": 49.16,
+        "breach_69_63_covenant": false
+      },
+      "情景B_强推全部46亿含无取向_温和盈利(3年累盈6亿)": {
+        "new_capex_yi": 45.96,
+        "internal_cash_yi": 10.5,
+        "new_debt_needed_yi": 35.46,
+        "end_equity_yi": 46.5,
+        "end_liab_yi": 58.96,
+        "end_da_pct": 55.91,
+        "breach_69_63_covenant": false
+      },
+      "情景C_仅完成在建32亿_行业低谷(3年累亏3亿)": {
+        "new_capex_yi": 31.97,
+        "internal_cash_yi": 4.5,
+        "new_debt_needed_yi": 27.47,
+        "end_equity_yi": 40.5,
+        "end_liab_yi": 50.97,
+        "end_da_pct": 55.72,
+        "breach_69_63_covenant": false
+      },
+      "情景D_强推全部46亿_行业低谷(3年累亏3亿)": {
+        "new_capex_yi": 45.96,
+        "internal_cash_yi": 4.5,
+        "new_debt_needed_yi": 41.46,
+        "end_equity_yi": 40.5,
+        "end_liab_yi": 64.96,
+        "end_da_pct": 61.6,
+        "breach_69_63_covenant": false
+      }
+    },
+    "roic_scenarios": {
+      "乐观情景_全产110万t(GOES吨EBITDA2600/NOES1000)": {
+        "capex_total_yi": 91.14,
+        "goes_vol_wt": 27.0,
+        "noes_vol_wt": 72.0,
+        "ebitda_yi": 14.22,
+        "da_yi": 4.31,
+        "ebit_yi": 9.91,
+        "nopat_yi": 8.42,
+        "int_yi": 1.2,
+        "np_standalone_yi": 7.4,
+        "np_attr_55pct_yi": 4.07,
+        "roic_pct": 9.38,
+        "fcfe_attr_55pct_yi": 6.44
+      },
+      "基准情景_在建70万t达产(GOES1900/NOES700)": {
+        "capex_total_yi": 77.15,
+        "goes_vol_wt": 27.0,
+        "noes_vol_wt": 36.0,
+        "ebitda_yi": 7.65,
+        "da_yi": 3.65,
+        "ebit_yi": 4.0,
+        "nopat_yi": 3.4,
+        "int_yi": 1.05,
+        "np_standalone_yi": 2.51,
+        "np_attr_55pct_yi": 1.38,
+        "roic_pct": 4.4,
+        "fcfe_attr_55pct_yi": 3.39
+      },
+      "基准情景_全产110万t(加工费-15%:GOES1800/NOES650)": {
+        "capex_total_yi": 91.14,
+        "goes_vol_wt": 27.0,
+        "noes_vol_wt": 72.0,
+        "ebitda_yi": 9.54,
+        "da_yi": 4.31,
+        "ebit_yi": 5.23,
+        "nopat_yi": 4.44,
+        "int_yi": 1.35,
+        "np_standalone_yi": 3.29,
+        "np_attr_55pct_yi": 1.81,
+        "roic_pct": 4.95,
+        "fcfe_attr_55pct_yi": 4.18
+      },
+      "压力情景_全产110万t(加工费-25%+低谷:GOES1100/NOES350)": {
+        "capex_total_yi": 91.14,
+        "goes_vol_wt": 24.0,
+        "noes_vol_wt": 60.0,
+        "ebitda_yi": 4.74,
+        "da_yi": 4.31,
+        "ebit_yi": 0.43,
+        "nopat_yi": 0.36,
+        "int_yi": 1.5,
+        "np_standalone_yi": -1.07,
+        "np_attr_55pct_yi": -0.59,
+        "roic_pct": 0.4,
+        "fcfe_attr_55pct_yi": 1.78
+      },
+      "极端情景_望变/智新26H1式价格战(GOES700/NOES200)": {
+        "capex_total_yi": 77.15,
+        "goes_vol_wt": 24.0,
+        "noes_vol_wt": 32.0,
+        "ebitda_yi": 2.32,
+        "da_yi": 3.65,
+        "ebit_yi": -1.33,
+        "nopat_yi": -1.33,
+        "int_yi": 1.26,
+        "np_standalone_yi": -2.59,
+        "np_attr_55pct_yi": -1.43,
+        "roic_pct": -1.73,
+        "fcfe_attr_55pct_yi": 0.58
+      }
+    }
+  },
+  "module4_other_projects": {
+    "growth_upgrade_roic": {
+      "衡钢630_基准(65万t/吨EBITDA650)": {
+        "project": "衡钢630",
+        "capex_incl_yi": 29.99,
+        "stake_pct": 85.91,
+        "vol_wt": 65.0,
+        "ebitda_t": 650.0,
+        "da_yi": 1.42,
+        "int_yi": 0.38,
+        "ebit_yi": 2.81,
+        "nopat_yi": 2.38,
+        "np_yi": 2.07,
+        "np_attr_yi": 1.77,
+        "roic_pct": 7.98,
+        "breakeven_ebitda_t": 276.09
+      },
+      "衡钢630_压力(50万t/吨EBITDA400)": {
+        "project": "衡钢630",
+        "capex_incl_yi": 29.99,
+        "stake_pct": 85.91,
+        "vol_wt": 50.0,
+        "ebitda_t": 400.0,
+        "da_yi": 1.42,
+        "int_yi": 0.38,
+        "ebit_yi": 0.58,
+        "nopat_yi": 0.49,
+        "np_yi": 0.17,
+        "np_attr_yi": 0.15,
+        "roic_pct": 1.65,
+        "breakeven_ebitda_t": 358.91
+      },
+      "湘钢大棒+大方坯(13.92亿)_基准(70万t/吨增量EBITDA450)": {
+        "project": "湘钢大棒+大方坯",
+        "capex_incl_yi": 13.92,
+        "stake_pct": 100.0,
+        "vol_wt": 70.0,
+        "ebitda_t": 450.0,
+        "da_yi": 0.74,
+        "int_yi": 0.0,
+        "ebit_yi": 2.41,
+        "nopat_yi": 2.05,
+        "np_yi": 2.05,
+        "np_attr_yi": 2.05,
+        "roic_pct": 14.64,
+        "breakeven_ebitda_t": 105.92
+      },
+      "湘钢大棒+大方坯(13.92亿)_压力(55万t/吨增量EBITDA300)": {
+        "project": "湘钢大棒+大方坯",
+        "capex_incl_yi": 13.92,
+        "stake_pct": 100.0,
+        "vol_wt": 55.0,
+        "ebitda_t": 300.0,
+        "da_yi": 0.74,
+        "int_yi": 0.0,
+        "ebit_yi": 0.91,
+        "nopat_yi": 0.77,
+        "np_yi": 0.77,
+        "np_attr_yi": 0.77,
+        "roic_pct": 5.52,
+        "breakeven_ebitda_t": 134.81
+      },
+      "阳春高线(4.70亿)_基准(50万t/吨增量EBITDA250)": {
+        "project": "阳春高线",
+        "capex_incl_yi": 4.7,
+        "stake_pct": 51.0,
+        "vol_wt": 50.0,
+        "ebitda_t": 250.0,
+        "da_yi": 0.27,
+        "int_yi": 0.04,
+        "ebit_yi": 0.98,
+        "nopat_yi": 0.84,
+        "np_yi": 0.8,
+        "np_attr_yi": 0.41,
+        "roic_pct": 16.64,
+        "breakeven_ebitda_t": 61.24
+      },
+      "阳春高线(4.70亿)_压力(40万t/吨增量EBITDA150)": {
+        "project": "阳春高线",
+        "capex_incl_yi": 4.7,
+        "stake_pct": 51.0,
+        "vol_wt": 40.0,
+        "ebitda_t": 150.0,
+        "da_yi": 0.27,
+        "int_yi": 0.04,
+        "ebit_yi": 0.33,
+        "nopat_yi": 0.28,
+        "np_yi": 0.25,
+        "np_attr_yi": 0.13,
+        "roic_pct": 5.64,
+        "breakeven_ebitda_t": 76.55
+      }
+    },
+    "liansteel_7bf_shutdown_drag": {
+      "capex_yi": 7.68,
+      "coke_oven_capex_yi": 4.5,
+      "defensive_subtotal_yi": 12.18,
+      "hot_metal_loss_wt": 60,
+      "pretax_drag_low_yi_250t": 1.5,
+      "pretax_drag_mid_yi_350t": 2.1,
+      "pretax_drag_high_yi_450t": 2.7,
+      "aftertax_drag_mid_15pct_yi": 1.79
+    }
+  },
+  "module5_portfolio_summary": {
+    "portfolio_roic": {
+      "wacc_range_pct": [
+        6.65,
+        7.32
+      ],
+      "Optimistic_乐观可研口径": {
+        "scenario": "乐观/可研口径（含全部110万t硅钢）",
+        "total_capex_cons_yi": 171.23,
+        "total_capex_attr_yi": 107.95,
+        "weighted_equity_stake_pct": 63.04,
+        "total_nopat_yi": 18.14,
+        "portfolio_roic_pct": 10.62,
+        "total_np_cons_yi": 16.36,
+        "total_np_attr_yi": 10.32,
+        "total_attr_ocf_steady_yi": 15.46,
+        "attr_np_to_cons_np_pct": 63.08,
+        "implied_attr_roe_on_capex_pct": 9.56
+      },
+      "Base_基准情景(不含额外提成/在建70万t硅钢)": {
+        "scenario": "基准情景（加工费-15%/在建硅钢70万t）",
+        "total_capex_cons_yi": 157.24,
+        "total_capex_attr_yi": 100.25,
+        "weighted_equity_stake_pct": 63.76,
+        "total_nopat_yi": 11.14,
+        "portfolio_roic_pct": 7.04,
+        "total_np_cons_yi": 9.5,
+        "total_np_attr_yi": 6.64,
+        "total_attr_ocf_steady_yi": 11.42,
+        "attr_np_to_cons_np_pct": 69.89,
+        "implied_attr_roe_on_capex_pct": 6.62
+      },
+      "Base_含1.5%提成情景": {
+        "scenario": "基准+VAMA 1.5%提成情景（加工费-15%/在建70万t硅钢）",
+        "total_capex_cons_yi": 157.24,
+        "total_capex_attr_yi": 100.25,
+        "weighted_equity_stake_pct": 63.76,
+        "total_nopat_yi": 10.35,
+        "portfolio_roic_pct": 6.54,
+        "total_np_cons_yi": 8.71,
+        "total_np_attr_yi": 6.25,
+        "total_attr_ocf_steady_yi": 11.03,
+        "attr_np_to_cons_np_pct": 71.76,
+        "implied_attr_roe_on_capex_pct": 6.23
+      },
+      "Stress_压力情景(加工费-25%/爬坡延迟1年)": {
+        "scenario": "压力情景（加工费-25%/爬坡延迟1年/1.5%提成）",
+        "total_capex_cons_yi": 171.23,
+        "total_capex_attr_yi": 107.95,
+        "weighted_equity_stake_pct": 63.04,
+        "total_nopat_yi": 2.4,
+        "portfolio_roic_pct": 1.4,
+        "total_np_cons_yi": 0.22,
+        "total_np_attr_yi": 0.51,
+        "total_attr_ocf_steady_yi": 5.65,
+        "attr_np_to_cons_np_pct": 231.82,
+        "implied_attr_roe_on_capex_pct": 0.47
+      }
+    },
+    "attributable_fcfe_jcurve_2026_2030": {
+      "2026H2": {
+        "attr_growth_capex_yi": 18.23,
+        "base_attr_ocf_yi": 0.5,
+        "base_net_attr_fcf_yi": -17.73,
+        "stress_attr_ocf_yi": 0.0,
+        "stress_net_attr_fcf_yi": -18.23
+      },
+      "2027E": {
+        "attr_growth_capex_yi": 24.86,
+        "base_attr_ocf_yi": 3.8,
+        "base_net_attr_fcf_yi": -21.06,
+        "stress_attr_ocf_yi": 1.2,
+        "stress_net_attr_fcf_yi": -23.66
+      },
+      "2028E": {
+        "attr_growth_capex_yi": 14.23,
+        "base_attr_ocf_yi": 7.2,
+        "base_net_attr_fcf_yi": -7.03,
+        "stress_attr_ocf_yi": 2.5,
+        "stress_net_attr_fcf_yi": -11.73
+      },
+      "2029E": {
+        "attr_growth_capex_yi": 2.24,
+        "base_attr_ocf_yi": 10.8,
+        "base_net_attr_fcf_yi": 8.56,
+        "stress_attr_ocf_yi": 4.0,
+        "stress_net_attr_fcf_yi": 1.76
+      },
+      "2030E": {
+        "attr_growth_capex_yi": 0.0,
+        "base_attr_ocf_yi": 13.0,
+        "base_net_attr_fcf_yi": 13.0,
+        "stress_attr_ocf_yi": 5.5,
+        "stress_net_attr_fcf_yi": 5.5
+      }
+    }
+  }
+}

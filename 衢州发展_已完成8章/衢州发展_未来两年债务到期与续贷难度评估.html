@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>衢州发展（600208）未来两年债务到期与续贷难度评估</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  :root{
+    --ink:#1a1a1a; --ink2:#4a4a4a; --ink3:#767676;
+    --line:#e3e3e0; --bg:#faf9f7; --card:#ffffff;
+    --red:#a8342a; --redbg:#fbeeec;
+    --orange:#b06a12; --orangebg:#fdf3e3;
+    --amber:#8a6d1f; --amberbg:#fbf6e5;
+    --teal:#1f6b63; --tealbg:#eaf4f2;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:15px; line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:44px 28px 80px;}
+  header{border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:32px;}
+  .kicker{font-size:12px;letter-spacing:.14em;color:var(--ink3);text-transform:uppercase;margin-bottom:10px;}
+  h1{font-size:31px;line-height:1.32;margin:0 0 12px;font-weight:700;letter-spacing:-.01em;}
+  .sub{color:var(--ink2);font-size:14.5px;margin:0;}
+  .meta{margin-top:14px;font-size:12.5px;color:var(--ink3);display:flex;gap:18px;flex-wrap:wrap;}
+  h2{font-size:20px;margin:46px 0 8px;padding-left:11px;border-left:4px solid var(--ink);line-height:1.3;}
+  h3{font-size:16px;margin:26px 0 8px;}
+  p{margin:10px 0;}
+  .lede{color:var(--ink2);font-size:14px;margin:0 0 16px;}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 8px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 16px 14px;}
+  .card .lab{font-size:12px;color:var(--ink3);margin-bottom:6px;}
+  .card .num{font-size:26px;font-weight:700;line-height:1.15;letter-spacing:-.02em;}
+  .card .num span{font-size:13px;font-weight:500;color:var(--ink2);margin-left:3px;}
+  .card .foot{font-size:11.5px;color:var(--ink3);margin-top:7px;}
+  .card.warn{border-color:#e8cfca;background:var(--redbg);}
+  .card.warn .num{color:var(--red);}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);margin:14px 0 6px;}
+  caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--ink3);padding-bottom:7px;}
+  th{background:#f3f2ee;font-weight:600;text-align:left;padding:9px 10px;border-bottom:1px solid #d9d8d3;white-space:nowrap;}
+  td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  tbody tr:hover{background:#fcfbf9;}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  td.c,th.c{text-align:center;}
+  .tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:3px;white-space:nowrap;font-weight:600;}
+  .t5{background:#f4e0dd;color:var(--red);}
+  .t4{background:#fbe8d5;color:var(--orange);}
+  .t3{background:#f8f0d4;color:var(--amber);}
+  .t2{background:var(--tealbg);color:var(--teal);}
+  .badge{display:inline-block;font-size:11px;padding:1px 6px;border:1px solid var(--line);border-radius:3px;color:var(--ink3);margin-left:4px;}
+  .chart{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 8px 0;margin:16px 0 4px;}
+  .note{font-size:12px;color:var(--ink3);margin:6px 0 0;line-height:1.65;}
+  .box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:4px;padding:14px 18px;margin:18px 0;}
+  .box p{margin:6px 0;font-size:14px;}
+  .box.soft{border-left-color:#c9c7c0;}
+  ul{padding-left:20px;margin:10px 0;}
+  li{margin:7px 0;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .klist{counter-reset:k;}
+  .kitem{position:relative;padding:12px 0 12px 44px;border-bottom:1px dashed var(--line);}
+  .kitem:last-child{border-bottom:none;}
+  .kitem::before{counter-increment:k;content:counter(k);position:absolute;left:0;top:12px;width:28px;height:28px;
+    background:var(--ink);color:#fff;border-radius:50%;font-size:13px;line-height:28px;text-align:center;font-weight:600;}
+  .kitem b{display:block;font-size:14.5px;margin-bottom:2px;}
+  .kitem span{font-size:13px;color:var(--ink2);}
+  .tl{border-left:2px solid var(--line);margin:16px 0 0 6px;padding-left:22px;}
+  .tl .ev{position:relative;padding-bottom:18px;}
+  .tl .ev::before{content:"";position:absolute;left:-29px;top:7px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--ink3);}
+  .tl .ev.peak::before{border-color:var(--red);background:var(--red);}
+  .tl .d{font-size:12.5px;color:var(--ink3);font-variant-numeric:tabular-nums;}
+  .tl .t{font-size:14px;}
+  footer{margin-top:54px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);line-height:1.75;}
+  .disc{background:#f3f2ee;border-radius:4px;padding:12px 16px;font-size:12px;color:var(--ink2);margin-top:20px;}
+  @media (max-width:820px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .two{grid-template-columns:1fr;}
+    h1{font-size:24px;}
+    .wrap{padding:28px 16px 60px;}
+    table{font-size:12.5px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">信用与流动性评估 · 房地产 / 产业投资</div>
+  <h1>衢州发展（600208.SH）未来两年债务到期地图<br>与续贷难度分级</h1>
+  <p class="sub">截至 2026 年 6 月末有息负债 319.68 亿元，未来 24 个月约 210 亿元需到期偿还或滚动续作。本文按<strong>债务科目</strong>拆解到期节奏，并逐项给出续贷难度判断。</p>
+  <div class="meta">
+    <span>数据基准：2026 年半年度报告（2026-08-31 披露）</span>
+    <span>股价基准：2026-10-23 收盘 2.74 元</span>
+    <span>下一观察点：2026 年三季报（预约 10-31）</span>
+  </div>
+</header>
+
+<div class="cards">
+  <div class="card warn">
+    <div class="lab">有息负债合计</div>
+    <div class="num">319.68<span>亿元</span></div>
+    <div class="foot">占总资产 33.80%，较年初 +13.39 亿</div>
+  </div>
+  <div class="card warn">
+    <div class="lab">未来 24 个月到期 / 需续作</div>
+    <div class="num">约 210<span>亿元</span></div>
+    <div class="foot">测算区间 195–225 亿，占有息负债 ~65%</div>
+  </div>
+  <div class="card">
+    <div class="lab">现金 / 短期有息负债</div>
+    <div class="num">0.34<span>倍</span></div>
+    <div class="foot">剔除受限资金后仅 0.16 倍</div>
+  </div>
+  <div class="card">
+    <div class="lab">未使用银行授信</div>
+    <div class="num">33.56<span>亿元</span></div>
+    <div class="foot">授信总额 364.01 亿（2026-03 末）</div>
+  </div>
+</div>
+
+<div class="box">
+  <p><strong>一句话结论：</strong>公司不是"还不上"，而是"必须一直借得到"。未来两年约 210 亿元到期债务中，真正难续的约 190 亿元，集中在三类——<strong>港币计价的境外借款（54.9 亿）、境外"股权融资计划"（27.6 亿）、三四线项目开发贷（62.4 亿）与境内非标（25.4 亿）</strong>。银行借款占比 60.6%、国资背书、20 亿元债融授权构成缓冲，12 个月内公开违约概率低；但 2027 年是压力峰值，更可能的结果是"展期 + 置换"而非足额现金偿还。</p>
+</div>
+
+<h2>一、债务全景：319.68 亿元由什么构成</h2>
+<p class="lede">公司披露口径（319.68 亿）与报表科目加总（321.06 亿）差异不足 1.5 亿元，可以互相印证。下表按科目还原，便于对应到具体到期日与增信方式。</p>
+
+<table>
+  <caption>表 1 · 有息负债按科目拆解（2026-06-30，亿元）</caption>
+  <thead>
+    <tr><th>债务科目</th><th class="n">余额</th><th class="n">占有息负债</th><th>性质与增信</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>短期借款</td><td class="n">88.34</td><td class="n">27.6%</td><td>全部有担保：质押 28.79、保证类 58.98、抵押 0.40、利息 0.17；<strong>纯信用借款为 0</strong></td></tr>
+    <tr><td>应付票据</td><td class="n">1.22</td><td class="n">0.4%</td><td>商业承兑汇票</td></tr>
+    <tr><td>一年内到期的非流动负债（有息）</td><td class="n">79.94</td><td class="n">25.0%</td><td>长期借款 62.38、债券 7.98（含 7.00 亿元中票，2026-07-14 到期）、非标 8.68、长期应付款 0.14、利息 0.75</td></tr>
+    <tr><td>长期借款</td><td class="n">98.58</td><td class="n">30.8%</td><td>境内 43.70 + 港币计价 54.88；质押 57.23、抵押及保证 20.01、质押及保证 11.74 等，<strong>全部有担保</strong></td></tr>
+    <tr><td>应付债券（新湖广场 ABS）</td><td class="n">8.67</td><td class="n">2.7%</td><td>票息 6.50%/6.80%，2021 年发行、期限 17.92 年，摊还中</td></tr>
+    <tr><td>短期债权融资计划</td><td class="n">7.00</td><td class="n">2.2%</td><td>列于其他流动负债，非标</td></tr>
+    <tr><td>其他非流动负债</td><td class="n">37.31</td><td class="n">11.7%</td><td>债权融资计划 9.67 + 股权融资计划 27.64（港币 31.82 亿）</td></tr>
+    <tr style="background:#f8f7f3;font-weight:600;"><td>科目加总</td><td class="n">321.06</td><td class="n">100.4%</td><td>与公司披露 319.68 亿基本一致</td></tr>
+  </tbody>
+</table>
+<p class="note">来源：衢州发展 2026 年半年度报告（附注七·19/27/28/29/30/35/59）。差异系应付利息与四舍五入所致。</p>
+
+<div class="two">
+  <div class="chart"><div id="pie" style="width:100%;height:290px;"></div></div>
+  <div>
+    <h3 style="margin-top:14px;">三个容易被忽略的结构特征</h3>
+    <ul>
+      <li><strong>境内公开债几乎"断档"。</strong>半年报"债券相关情况"对"公司债券（含企业债券）和非金融企业债务融资工具"明确勾选"不适用"——7 亿元"23 新湖中宝 MTN001"已于 2026 年 7 月 14 日到期，此后除新湖广场 ABS 约 9.65 亿元外，<strong>无存续公司债、中票、短融</strong>。</li>
+      <li><strong>非银与境外占比 34.23%（109.4 亿）。</strong>公司整体融资成本 5.53%，但银行借款仅 4.22%——倒推非银部分成本约 7.5%，且期限更短、审批更逐笔。</li>
+      <li><strong>外币负债 89.4 亿元（占 28.0%）。</strong>全部为港币计价，其中长期借款 54.88 亿、股权融资计划 27.64 亿、短期 6.89 亿。美元现金仅 320 万美元，<strong>说明此前市场流传的"4.27 亿美元存续债"与半年报不符</strong>，境外压力实为港币口径。</li>
+    </ul>
+  </div>
+</div>
+<p class="note">左图：按融资机构拆分（银行 60.56% / 信用类债券 5.21% / 其他 34.23%）。来源：2026 年半年报。</p>
+
+<h2>二、到期节奏：未来 24 个月约 210 亿元</h2>
+<p class="lede">半年报附注"金融负债按剩余到期日分类"给出了合同未折现的硬约束口径，这是判断到期压力最可靠的底稿。</p>
+
+<table>
+  <caption>表 2 · 金融负债按剩余到期日分布（2026-06-30，未折现合同金额，亿元）</caption>
+  <thead>
+    <tr><th>项目</th><th class="n">1 年以内</th><th class="n">1–3 年</th><th class="n">3 年以上</th><th class="n">合计</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>金融机构借款（含非标）</td><td class="n">170.97</td><td class="n">132.61</td><td class="n">13.44</td><td class="n">317.02</td></tr>
+    <tr><td>应付债券（ABS）</td><td class="n">16.90</td><td class="n">1.15</td><td class="n">14.47</td><td class="n">32.51</td></tr>
+    <tr><td>长期应付款 / 租赁</td><td class="n">0.18</td><td class="n">0.36</td><td class="n">0.36</td><td class="n">0.90</td></tr>
+    <tr style="background:#f8f7f3;font-weight:600;"><td>有息债务小计</td><td class="n">188.05</td><td class="n">134.12</td><td class="n">28.26</td><td class="n">350.43</td></tr>
+    <tr><td style="color:#767676;">（另：应付账款 + 其他应付款，非有息）</td><td class="n" style="color:#767676;">76.31</td><td class="n">—</td><td class="n">—</td><td class="n" style="color:#767676;">76.31</td></tr>
+  </tbody>
+</table>
+<p class="note">来源：2026 年半年报附注十一·（二）流动性风险。账面口径的 1 年内有息负债为 174.24 亿元，与未折现 188.05 亿元的差额为尚未支付的利息。应付债券栏为未折现口径，含合同利息与摊还安排，与账面 16.65 亿元不可直接比较（表内 1 年内 16.90 亿元已包含 7 亿元中票本金及其利息）。</p>
+
+<div class="chart"><div id="stack" style="width:100%;height:330px;"></div></div>
+<p class="note">账面口径：1 年以内 174.24 亿（占 54.51%）、1 年以上 145.44 亿（45.49%）。一年内到期占比已从 2025 年末的 45.53% 升至 54.51%，长期借款较年初减少 17.86%（-21.4 亿），而一年内到期非流动负债增加 51.08%——<strong>长债正在被不断滚动成短债</strong>。</p>
+
+<table>
+  <caption>表 3 · 未来 24 个月到期测算（2026Q4–2028Q3）</caption>
+  <thead>
+    <tr><th>窗口</th><th class="n">月数</th><th class="n">到期/需续作（亿元）</th><th>测算方法</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2026Q4 – 2027H1</td><td class="n">9</td><td class="n">约 125</td><td>1 年内 174.24 亿，扣除 7 月已到期中票 7 亿元后按剩余 9/12 折算</td></tr>
+    <tr><td>2027H2 – 2028Q3</td><td class="n">12</td><td class="n">约 85</td><td>1 年以上 145.44 亿剔除 3 年以上部分，按 16/24 线性折算</td></tr>
+    <tr style="background:#f8f7f3;font-weight:600;"><td>合计（账面口径）</td><td class="n">21</td><td class="n">约 210</td><td>相当于全部有息负债的 65%</td></tr>
+  </tbody>
+</table>
+<p class="note">折算为作者测算：1–3 年桶内部到期日不均匀，若长债集中在 2029 年，则 24 个月窗口内的实际压力会更低；反之则更高。公司未披露逐年到期明细，此为可复核的近似，不应视为精确值。</p>
+
+<h2>三、续贷难度清单（核心）</h2>
+<p class="lede">按"是否能在原到期日顺利换一笔新的"排序，而非按"是否还得起"排序。金额为 2026-06-30 余额，各项互不重复，合计 320.5 亿元。</p>
+
+<table>
+  <caption>表 4 · 有息负债逐项续贷难度评估</caption>
+  <thead>
+    <tr>
+      <th style="width:26px;">#</th><th>债务项目</th><th class="n">余额<br>(亿元)</th><th>到期窗口</th><th>增信 / 还款来源</th><th class="c">难度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td><strong>港币计价长期借款</strong><br><span style="color:#767676;font-size:12.5px;">境外 / 跨境融资主体</span></td>
+      <td class="n">54.88</td>
+      <td>2027–2029</td>
+      <td>境外资产及股权质押、跨境担保</td>
+      <td class="c"><span class="tag t5">★★★★★</span></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td><strong>境外"股权融资计划"产品</strong><br><span style="color:#767676;font-size:12.5px;">其他非流动负债，港币 31.82 亿</span></td>
+      <td class="n">27.64</td>
+      <td>2027–2028</td>
+      <td>境外结构化安排，实质类明股实债</td>
+      <td class="c"><span class="tag t5">★★★★★</span></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td><strong>一年内到期的长期借款</strong><br><span style="color:#767676;font-size:12.5px;">以境内项目开发贷为主</span></td>
+      <td class="n">62.38</td>
+      <td>2026Q4–2027H1</td>
+      <td>土地 / 在建工程抵押 + 项目销售回款</td>
+      <td class="c"><span class="tag t4">★★★★☆</span></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td><strong>境内非标（债权融资计划）</strong><br><span style="color:#767676;font-size:12.5px;">短融计划 7.00 + 一年内到期 8.68 + 长期 9.67</span></td>
+      <td class="n">25.35</td>
+      <td>2026Q4–2028</td>
+      <td>项目抵押 + 关联方担保</td>
+      <td class="c"><span class="tag t4">★★★★☆</span></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td><strong>短期借款 — 保证类</strong><br><span style="color:#767676;font-size:12.5px;">保证 18.79 + 抵押及保证 16.39 + 质押及保证 23.75</span></td>
+      <td class="n">58.98</td>
+      <td>滚动（≤1 年）</td>
+      <td>第三方 / 关联方保证，依赖衢州工业集团 30 亿担保额度</td>
+      <td class="c"><span class="tag t4">★★★★</span></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td><strong>短期借款 — 质押类</strong></td>
+      <td class="n">28.79</td>
+      <td>滚动（≤1 年）</td>
+      <td>股票质押（中信银行等）</td>
+      <td class="c"><span class="tag t3">★★★</span></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td><strong>境内长期借款（1 年以上）</strong></td>
+      <td class="n">43.70</td>
+      <td>2028–2029</td>
+      <td>项目抵押，期限与项目匹配</td>
+      <td class="c"><span class="tag t3">★★★</span></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td><strong>新湖广场 ABS</strong><br><span style="color:#767676;font-size:12.5px;">一年内摊还 0.98 + 一年以上 8.67</span></td>
+      <td class="n">9.65</td>
+      <td>摊还至 2039</td>
+      <td>上海物业抵押 + 租金现金流</td>
+      <td class="c"><span class="tag t3">★★★</span></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td><strong>23 新湖中宝 MTN001</strong><br><span style="color:#767676;font-size:12.5px;">中债增进全额担保，AAA</span></td>
+      <td class="n">7.00</td>
+      <td>已于 2026-07-14 到期</td>
+      <td>中债信用增进连带责任保证</td>
+      <td class="c"><span class="tag t2">已兑付</span></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>应付票据、长期应付款及应付利息等</td>
+      <td class="n">2.11</td>
+      <td>≤1 年 / 分散</td>
+      <td>信用 / 保证金</td>
+      <td class="c"><span class="tag t2">★★</span></td>
+    </tr>
+    <tr style="background:#f8f7f3;font-weight:600;">
+      <td></td><td>合计</td><td class="n">320.48</td><td colspan="2">其中"高难度及以上"（★★★★ 以上）229.2 亿元，占 71.5%</td><td class="c"></td>
+    </tr>
+  </tbody>
+</table>
+<p class="note">难度定义：★★★★★ = 到期后基本无同类新增渠道，只能靠资产变现或股东注入；★★★★☆ = 需逐笔重审、抵押物或项目现金流不达标即被压缩；★★★★ = 可续但额度/条件大概率劣化；★★★ = 正常展期，成本可能上浮；★★ = 影响可忽略。</p>
+
+<div class="chart"><div id="diff" style="width:100%;height:250px;"></div></div>
+<p class="note">按续贷难度归集的存量债务规模（不含 7 亿元已到期中票）。含义：71.5% 的债务在到期时不是"签字续一下"，而是需要重新找钱。</p>
+
+<h2>四、为什么这几类最难续</h2>
+
+<div class="klist">
+  <div class="kitem">
+    <b>抵押品已经用到 55%，剩下的多是"不好卖的地"</b>
+    <span>受限资产 521.60 亿元，占总资产 55.2%（2026-06-30）：存货抵押 177.16 亿、长期股权投资质押 243.27 亿、货币资金受限 31.13 亿、其他非流动金融资产 28.73 亿。未受限的存货约 120 亿，但集中在平阳、启东、天津、沈阳、三亚等去化困难区域——银行认可度低。真正还能拿去做质押的，主要是尚未质押的中信银行股权（账面约 172 亿），但那是分红来源，用一次少一次。</span>
+  </div>
+  <div class="kitem">
+    <b>现金"看着有 58 亿，能动的只有 27 亿"</b>
+    <span>货币资金 58.42 亿元中，受限 31.13 亿元（质押定期存款、贷款保证金、按揭保证金），2025 年末还另有预售监管资金 5.77 亿元。更关键的是，<strong>33.86 亿元存款就存在中信银行</strong>——而中信银行同时是公司 53.61 亿元借款的提供方。存款与贷款高度重合，意味着这部分现金的"可自由调用度"打折。</span>
+  </div>
+  <div class="kitem">
+    <b>经营端已不再造血，利息却还在 21 亿/年</b>
+    <span>2026H1 经营活动现金流净额 -5.44 亿元（上年同期 +1.94 亿）；合同销售 48.50 亿元，同比 -73.68%；无新增土储、无新开工。同期财务费用 10.83 亿元（同比 +29.74%），年化利息负担约 21 亿元。2025 年 EBITDA 利息保障倍数仅 <strong>0.94 倍</strong>，全部债务/EBITDA 高达 17.89 倍——经营利润已无法覆盖利息，偿债完全依赖再融资与投资收益。</span>
+  </div>
+  <div class="kitem">
+    <b>银行集中度异常高，一家银行的态度就能决定缺口</b>
+    <span>向关联方借款明细显示：<strong>中信银行 53.61 亿元、温州银行 8.77 亿元</strong>，合计 62.4 亿元，占总有息负债 19.5%。公司持有中信银行 4.40%、温州银行 8.62% 股权，属于典型的"股东行"融资。这类额度稳定性依赖银行自身房地产敞口政策与关联交易审查，一旦压降，市场上没有同等体量的替补。</span>
+  </div>
+  <div class="kitem">
+    <b>境外通道：89 亿港币负债，却没有公开债市场存在感</b>
+    <span>外币有息负债折人民币 89.4 亿元（28.0%），全部港币计价。境内公开债除 9.65 亿元 ABS 外为零，2026 年 8 月才拿到不超过 20 亿元的债务融资工具授权（9 月 8 日股东会通过）。<strong>长期不在公开市场发债的主体，重启发行的定价与认购基础都弱</strong>，这也是"20 亿授权"难以对冲 210 亿到期的主要原因。</span>
+  </div>
+  <div class="kitem">
+    <b>股东层面的信用传导在变差，而不是变好</b>
+    <span>控股股东衢州智宝质押其持股的 97.23%，黄伟 99.8%，新湖集团 100%，全公司质押比例 46.15%。2026 年 9 月 11 日公告"5% 以上股东股份被轮候冻结"；5 月终止发行股份购买资产（原拟收购先导电科 95.46%），股权融资通道阶段性关闭。媒体估算的质押预警线约 2.76 元、平仓线约 2.42 元，<strong>当前股价 2.74 元已贴近预警线</strong>——这会反向影响银行对增信有效性的判断。</span>
+  </div>
+</div>
+
+<h2>五、缓冲垫：还有多少牌可打</h2>
+<table>
+  <caption>表 5 · 可用流动性来源与真实可用度</caption>
+  <thead>
+    <tr><th>来源</th><th class="n">规模</th><th>可用度判断</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>可动用货币资金</td><td class="n">约 27.3 亿元</td><td>中。扣除受限 31.13 亿后；若再扣预售监管，实际更低</td></tr>
+    <tr><td>未质押中信银行股权</td><td class="n">约 172 亿元（账面）</td><td>低–中。可质押融资或减持，但受持股地位、减持规则、市场容量约束，且削减分红来源</td></tr>
+    <tr><td>未使用银行授信</td><td class="n">33.56 亿元</td><td>中。授信总额 364.01 亿，已用 90.8%，提款仍需抵押物</td></tr>
+    <tr><td>股权分红（年度）</td><td class="n">14.17 亿元（2025 实际）</td><td>高。现金到账，是最稳定的还款来源；但 2026H1 应收股利已增至 5.58 亿，说明到账有时滞</td></tr>
+    <tr><td>销售回款</td><td class="n">48.50 亿元（2026H1 全口径，权益 25.47）</td><td>中。同比 -73.68%，且上海亚龙项目 50% 非并表，回款不全额归母</td></tr>
+    <tr><td>新增债融工具</td><td class="n">≤20 亿元</td><td>待发行。相对 210 亿到期规模，量级偏小</td></tr>
+    <tr><td>国资股东支持</td><td class="n">担保额度 30 亿（已用 23.20 亿，2025 年末）；借款额度 15 亿（已用 2.2 亿，剩约 12.8 亿）</td><td>高，但两项合计可增量仅约 20 亿元，覆盖未来两年到期不足 10%</td></tr>
+  </tbody>
+</table>
+<p class="note">来源：2026 年半年报、联合资信 2026 年跟踪评级报告（联合〔2026〕3956 号）、2026-08-21《关于授权发行债务融资工具的公告》。</p>
+
+<h2>六、时间轴：压力峰值在 2027 年</h2>
+<div class="tl">
+  <div class="ev">
+    <div class="d">2026Q4</div>
+    <div class="t">短期债权融资计划 7.00 亿元到期；短期借款进入集中续作期；三季报（10-31）验证一年内到期占比是否继续上升</div>
+  </div>
+  <div class="ev peak">
+    <div class="d">2027H1</div>
+    <div class="t"><strong>一年内到期长期借款 62.38 亿元集中到期</strong>——这是境内压力最实的一段，对应三四线项目开发贷，续作需项目现金流配合</div>
+  </div>
+  <div class="ev peak">
+    <div class="d">2027 年内</div>
+    <div class="t"><strong>境外股权融资计划 27.64 亿元 + 境内非标长期部分 9.67 亿元</strong>陆续到期；港币长期借款 54.88 亿元进入首个到期窗口</div>
+  </div>
+  <div class="ev">
+    <div class="d">2028 年</div>
+    <div class="t">境内长期借款 43.70 亿元到期；ABS 按计划摊还（年约 8 亿）；港币借款剩余部分继续到期</div>
+  </div>
+  <div class="ev">
+    <div class="d">2029 年及以后</div>
+    <div class="t">3 年以上有息债务仅 28.26 亿元（未折现），其中 ABS 14.47 亿元——<strong>2029 年后债务墙明显变薄，问题的性质是"能不能熬过 2027–2028"</strong></div>
+  </div>
+</div>
+
+<h2>七、结论与跟踪清单</h2>
+<div class="box soft">
+  <p><strong>结论一：结构风险大于偿付风险。</strong>资产负债率 55.78%（扣预收 53.39%）在房企中偏低，净资产 416.53 亿元，理论上还有加杠杆空间；问题是一年内到期占比 54.51%、现金短债比 0.34、未使用授信仅 33.56 亿元，<strong>安全垫薄到经不起一次银行抽贷</strong>。</p>
+  <p><strong>结论二：最难的不是银行开发贷，而是境外与非标。</strong>开发贷有抵押物、有项目、有保交楼政策托底，大概率"展期 + 追加担保"；而港币借款 54.88 亿与境外股权融资计划 27.64 亿，合计 82.5 亿元，到期时几乎只能靠资产变现或股东注资，是真正的硬约束。</p>
+  <p><strong>结论三：2027 年是分水岭。</strong>若 2027 年上半年开发贷顺利续作、20 亿债融成功发行、中信银行分红正常到账，则风险可控；若三者中有一项落空，就需要动用未质押的中信银行股权——那意味着长期分红能力被提前透支。</p>
+</div>
+
+<h3>需要盯住的 7 个指标</h3>
+<ul>
+  <li><strong>一年内到期有息负债占比</strong>：54.51% 是警戒位，若三季报继续上行即为恶化。</li>
+  <li><strong>货币资金 / 受限资金 / 存放中信银行存款</strong>：三个数一起看，58.42 / 31.13 / 33.86 的组合比单看货币资金有意义。</li>
+  <li><strong>未使用授信</strong>：33.56 亿元是 2026-03 末数据，若跌破 20 亿元，续作空间实质收窄。</li>
+  <li><strong>20 亿元债务融资工具的注册与发行进度、票面利率</strong>：这是观察公开市场是否重新接纳该主体的唯一窗口。</li>
+  <li><strong>中信银行分红到账节奏与股权质押比例变化</strong>：分红是现金，质押率是空间。</li>
+  <li><strong>股价与 2.76 元 / 2.42 元（媒体估算质押预警线、平仓线）的距离</strong>：跌破预警线会削弱增信效力。</li>
+  <li><strong>对外担保代偿</strong>：对外担保余额 55.82 亿元，其中为新湖集团及其关联方 27.67 亿元，已计提预计负债 1.26 亿元。</li>
+</ul>
+
+<h2>八、定增与股东借款：两条"外部输血"通道的成功率</h2>
+<p class="lede">这两个工具性质完全不同：定增是权益，能真正降杠杆；股东借款是负债，只补流动性。前者卡在"发不出去"，后者卡在"额度不够"。</p>
+
+<table>
+  <caption>表 6 · 定增 vs 股东借款（截至 2026-10-23）</caption>
+  <thead>
+    <tr><th style="width:120px;">维度</th><th>定增（股权融资）</th><th>股东借款（衢州工业集团）</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>当前状态</strong></td>
+      <td>无在审项目。2025-08 方案（发行价 3.46 元/股、购买先导电科 95.4559% 股份、配套募资 ≤30 亿元）已于 2026-05-17 终止</td>
+      <td>15 亿元额度已获批，2025-05-23 股东会通过、2 年内有效（至 2027-05）、可循环；已用约 2.2 亿元，<strong>剩余约 12.8 亿元</strong></td>
+    </tr>
+    <tr>
+      <td><strong>决策链条</strong></td>
+      <td>董事会预案 → 股东大会 → 交易所审核 → 证监会注册 → 询价发行，6–12 个月起</td>
+      <td>额度内提款：管理层执行即可；扩额：关联交易审议 + 股东大会，1–2 个月</td>
+    </tr>
+    <tr>
+      <td><strong>硬约束</strong></td>
+      <td>PB 0.56（股价 2.74 元 / 每股净资产 4.90 元）已构成破净，触发再融资"从严限制"；2023–2025 连续三年现金分红为 0，靠 2023 年回购注销 3.28 亿元才把分红比例做到 33.82%，属擦线。发行价低于净资产，国资评估备案与中小股东问询都难过</td>
+      <td>额度上限 15 亿元；利率区间为 1 年期 LPR 至 10%、且不高于公司金融机构融资最高利率；计入有息负债，<strong>不降杠杆</strong></td>
+    </tr>
+    <tr>
+      <td><strong>关键变量</strong></td>
+      <td>能否找到愿意按 2.2–2.7 元接受股份的标的；控股股东质押其持股 97.23%，无认购能力</td>
+      <td>衢州工业集团的支持意愿与自身资金安排（资产 863 亿、净资产 340 亿，四家机构 AAA）</td>
+    </tr>
+    <tr>
+      <td><strong>规模与作用</strong></td>
+      <td>30 亿元可降有息负债约 9%、资产负债率约 3 个百分点，覆盖未来两年到期约 14%</td>
+      <td>剩余 12.8 亿元覆盖到期约 6%，只能做"过桥"，且会推高财务费用（借款成本高于银行 4.22%）</td>
+    </tr>
+    <tr style="background:#f8f7f3;">
+      <td><strong>成功率判断</strong><br><span style="font-size:11.5px;color:#767676;">（主观概率）</span></td>
+      <td><strong>纯募资型 &lt;15%</strong>；"发股买资产 + 配套融资"型 12 个月内 <strong>20–30%</strong>、24 个月内 <strong>35–45%</strong></td>
+      <td>额度内提款 <strong>&gt;80%</strong>；扩额至 30 亿元以上 <strong>50–60%</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>定增：不是"能不能批"，是"发不出去"</h3>
+<ul>
+  <li><strong>监管口径已经卡住纯融资型定增。</strong>2023 年"8·27"新政对破发、破净、近三年分红不达标的公司从严限制再融资。衢州发展 PB 仅 0.56，破净这一条就已命中；分红端三年零派现（2023–2025 年度现金分红均为 0），靠 2023 年回购注销 3.28 亿元才把"分红 + 回购注销"比例做到 33.82%，刚好过 30% 的线。换句话说，<strong>能不能发，取决于监管对"破净"的执行尺度</strong>，而不取决于公司自己的意愿。</li>
+  <li><strong>前次方案的价格已经失效。</strong>2025 年 8 月定的发行价是 3.46 元/股，现价 2.74 元，折价 21%。若按现价重定，发行价要落到 2.2–2.5 元，相当于每股净资产 4.90 元的五折，标的方与国资审批都难以接受；若坚持 3.46 元，认购方不会进来。</li>
+  <li><strong>失败的根因是撮合能力，不是政策。</strong>2026 年 5 月终止的原因是先导电科 48 名股东在定价与核心条款上分歧（含央企、地方国企、民营资本、产业基金），控股股东先导稀材主动发函要求终止——这说明公司"发股买资产"的执行链条偏弱，重启同类交易的说服成本不低。</li>
+  <li><strong>唯一现实路径是国资资产注入。</strong>衢州工业集团旗下有产业园区、工业投资等资产，通过"发股买资产"避开纯融资限制，是政策鼓励方向，也是市场对"国资平台"的期待。但这需要 6–12 个月，且取决于集团是否愿意把优质资产装进一个 PB 0.56 的上市平台。</li>
+</ul>
+
+<h3>股东借款：额度是真的，但只够"过桥"</h3>
+<ul>
+  <li><strong>通道已经在用，不是纸面额度。</strong>2025 年公司从衢州智宝累计拆入 22.94 亿元、归还 25.68 亿元，循环使用顺畅；2026 年上半年再拆入 3 亿元、归还 1 亿元，期末余额 2.05 亿元。</li>
+  <li><strong>剩余空间约 12.8 亿元，对应 210 亿元到期只有 6%。</strong>真正解决问题需要把额度提到 50 亿元以上，那要重新走关联交易审议与股东大会，且国资方需评估自身负债率与资金成本。</li>
+  <li><strong>利率不便宜。</strong>区间是 1 年期 LPR 至 10%，且不高于公司金融机构融资最高利率。对比银行借款加权成本 4.22%，用股东借款替换银行贷款会直接抬高财务费用——它是"救急钱"，不是"便宜钱"。</li>
+  <li><strong>支持意愿在上升。</strong>2026 年 9 月总裁换帅（林俊波离任、国企背景的濮志江接任），"新湖系"进一步退出、"国资操盘"加深；叠加 30 亿元担保额度（已用 23.20 亿元）与反担保安排，股东层面的支持是可信的。</li>
+</ul>
+
+<div class="box">
+  <p><strong>结论：两条通道加起来，也只能覆盖未来两年到期的约 9%。</strong>股东借款（剩余 12.8 亿）确定性最高但规模最小；定增（若成 30 亿）弹性最大但 12 个月内落地概率不足三成。真正决定 2027 年能不能过关的，仍然是 193.6 亿元银行借款的续作意愿、25.4 亿元非标的置换，以及中信银行股权的变现节奏——按重要性排序：<strong>银行续贷 &gt; 非标置换 &gt; 股权变现 &gt; 股东借款 &gt; 定增</strong>。</p>
+</div>
+
+<footer>
+  <strong>数据来源与口径</strong><br>
+  ① 衢州发展《2026 年半年度报告》（2026-08-31，上交所），合并口径、未经审计；<br>
+  ② 联合资信《衢州信安发展股份有限公司 2026 年跟踪评级报告》（联合〔2026〕3956 号，2026-06-26），主体 AA+/稳定，债项 AAA（中债增进全额担保）；<br>
+  ③ 公司公告：2026-08-21《关于授权发行债务融资工具的公告》、2026-09-11《关于 5% 以上股东股份被轮候冻结的公告》、2026-08-31《关于 2026 年半年度经营数据的公告》；<br>
+  ④ 股价与市值：新浪财经行情接口，2026-10-23 收盘 2.74 元，总股本 85.09 亿股；<br>
+  ⑤ 表 3 的 24 个月折算、表 4 的难度分级、第四节判断均为本文测算，非公司披露。<br><br>
+  说明：市场流传的"存续 4.27 亿美元境外债、2027 年 9 月到期 2.5 亿美元"说法，与半年报"应付债券仅新湖广场 ABS、外币负债全部为港币"的披露不一致，本文以半年报为准，未采用该说法。
+  <div class="disc">
+    <strong>免责声明</strong>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
+  </div>
+</footer>
+
+</div>
+
+<script>
+var pieChart = echarts.init(document.getElementById('pie'));
+pieChart.setOption({
+  tooltip: { trigger: 'item', formatter: '{b}<br/>{c} 亿元 ({d}%)' },
+  legend: { bottom: 0, itemWidth: 10, itemHeight: 10, textStyle: { fontSize: 11, color: '#4a4a4a' } },
+  series: [{
+    type: 'pie',
+    radius: ['46%', '70%'],
+    center: ['50%', '44%'],
+    avoidLabelOverlap: true,
+    label: { show: false },
+    data: [
+      { name: '银行借款', value: 193.6, itemStyle: { color: '#3f5c78' } },
+      { name: '信用类债券(ABS)', value: 16.7, itemStyle: { color: '#8a9a7b' } },
+      { name: '其他类型借款', value: 109.4, itemStyle: { color: '#b06a12' } }
+    ]
+  }]
+});
+
+var stackChart = echarts.init(document.getElementById('stack'));
+stackChart.setOption({
+  tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: function (v) { return v + ' 亿元'; } },
+  legend: { top: 0, itemWidth: 10, itemHeight: 10, textStyle: { fontSize: 11, color: '#4a4a4a' } },
+  grid: { left: 54, right: 24, top: 42, bottom: 30 },
+  xAxis: { type: 'category', data: ['1 年以内', '1–3 年', '3 年以上'], axisLine: { lineStyle: { color: '#d9d8d3' } }, axisLabel: { color: '#4a4a4a', fontSize: 12 } },
+  yAxis: { type: 'value', name: '亿元', nameTextStyle: { fontSize: 11, color: '#767676' }, splitLine: { lineStyle: { color: '#eeece8' } }, axisLabel: { color: '#767676', fontSize: 11 } },
+  series: [
+    { name: '金融机构借款', type: 'bar', stack: 'total', barWidth: '46%', data: [170.97, 132.61, 13.44], itemStyle: { color: '#3f5c78' } },
+    { name: '应付债券(ABS)', type: 'bar', stack: 'total', data: [16.90, 1.15, 14.47], itemStyle: { color: '#8a9a7b' } },
+    { name: '其他', type: 'bar', stack: 'total', data: [0.18, 0.36, 0.36], itemStyle: { color: '#c9b48a' } }
+  ]
+});
+
+var diffChart = echarts.init(document.getElementById('diff'));
+diffChart.setOption({
+  tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: function (v) { return v + ' 亿元'; } },
+  grid: { left: 92, right: 42, top: 14, bottom: 26 },
+  xAxis: { type: 'value', splitLine: { lineStyle: { color: '#eeece8' } }, axisLabel: { color: '#767676', fontSize: 11 } },
+  yAxis: {
+    type: 'category',
+    data: ['★★ 低', '★★★ 中等', '★★★★ 较高', '★★★★☆ 高', '★★★★★ 极高'],
+    axisLine: { lineStyle: { color: '#d9d8d3' } },
+    axisLabel: { color: '#4a4a4a', fontSize: 11.5 }
+  },
+  series: [{
+    type: 'bar',
+    barWidth: '54%',
+    label: { show: true, position: 'right', formatter: '{c} 亿', fontSize: 11, color: '#4a4a4a' },
+    data: [
+      { value: 9.1, itemStyle: { color: '#5b8a80' } },
+      { value: 82.1, itemStyle: { color: '#9aa87a' } },
+      { value: 59.0, itemStyle: { color: '#c9a227' } },
+      { value: 87.7, itemStyle: { color: '#c4772b' } },
+      { value: 82.5, itemStyle: { color: '#a8342a' } }
+    ]
+  }]
+});
+
+window.addEventListener('resize', function () {
+  pieChart.resize();
+  stackChart.resize();
+  diffChart.resize();
+});
+</script>
+</body>
+</html>

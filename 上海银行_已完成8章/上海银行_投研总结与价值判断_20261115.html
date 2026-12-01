@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>上海银行（601229）投研总结与价值判断</title>
+<style>
+:root{
+  --ink:#18212b; --muted:#68727e; --line:#e5e9ee; --paper:#ffffff; --bg:#f4f6f8;
+  --navy:#173b5f; --blue:#286da8; --cyan:#0c8a9b; --green:#187a63;
+  --amber:#a76a00; --amber-bg:#fff7e7; --red:#ad3d36; --red-bg:#fff0ee;
+  --shadow:0 8px 24px rgba(22,45,70,.06);
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.72;-webkit-font-smoothing:antialiased}
+.page{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+.hero{background:linear-gradient(145deg,#12365a 0%,#1c5b84 58%,#25818f 100%);color:#fff;border-radius:20px;padding:28px 22px 24px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-80px;top:-80px;background:rgba(255,255,255,.08)}
+.eyebrow{font-size:11px;letter-spacing:.14em;opacity:.78;text-transform:uppercase}
+h1{font-size:29px;line-height:1.25;margin:10px 0 12px;letter-spacing:-.02em}
+.hero p{margin:0;color:rgba(255,255,255,.84);font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:11px;color:rgba(255,255,255,.78)}
+.meta span{border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:3px 9px}
+.section{margin-top:20px;background:var(--paper);border-radius:16px;padding:20px 18px;box-shadow:var(--shadow)}
+h2{font-size:20px;line-height:1.35;margin:0 0 12px;color:var(--navy);display:flex;align-items:center;gap:9px}
+h2:before{content:"";width:5px;height:22px;border-radius:8px;background:var(--cyan);display:inline-block;flex:none}
+h3{font-size:16px;line-height:1.4;margin:18px 0 8px;color:var(--navy)}
+p{margin:9px 0}.small{font-size:12px;color:var(--muted)}
+.verdict{background:linear-gradient(135deg,#fff8e8,#fffdf8);border:1px solid #f2dfb0;border-left:5px solid var(--amber);border-radius:12px;padding:14px 15px;margin-top:16px;font-size:15px}
+.verdict strong{color:#8b5800}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0 0}
+.metric{border:1px solid var(--line);border-radius:12px;padding:12px 11px;background:#fbfcfd}
+.metric .label{font-size:11px;color:var(--muted);margin-bottom:3px}.metric .value{font-size:24px;font-weight:750;line-height:1.15;color:var(--navy);font-variant-numeric:tabular-nums}.metric .unit{font-size:12px;font-weight:500;color:var(--muted);margin-left:2px}.metric .note{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.45}
+.metric.warn{background:var(--red-bg);border-color:#f2cbc7}.metric.warn .value{color:var(--red)}
+.metric.good{background:#eef9f5;border-color:#c6e9dc}.metric.good .value{color:var(--green)}
+.chapters{display:grid;gap:9px}
+.chapter{border:1px solid var(--line);border-radius:12px;padding:12px 13px;background:#fcfdfe}
+.chapter .top{display:flex;align-items:flex-start;gap:8px}.chapter .num{width:25px;height:25px;border-radius:8px;background:#eaf2f8;color:var(--navy);font-weight:750;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}.chapter b{font-size:14px;line-height:1.4}.chapter p{font-size:13px;color:#4d5965;margin:5px 0 0}.direction{display:inline-block;margin-top:6px;font-size:11px;padding:2px 7px;border-radius:99px;background:#f1f4f7;color:var(--muted)}.direction.down{background:#fff0ee;color:var(--red)}.direction.up{background:#eef9f5;color:var(--green)}
+.three-lines{margin:12px 0 0;padding:0;list-style:none;counter-reset:line}.three-lines li{counter-increment:line;position:relative;padding:8px 0 8px 30px;border-top:1px dashed var(--line);font-size:13px}.three-lines li:before{content:counter(line);position:absolute;left:0;top:8px;width:21px;height:21px;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;line-height:21px;text-align:center}
+.callout{border-left:4px solid var(--blue);background:#eef6fc;padding:11px 13px;border-radius:8px;font-size:13px;margin:13px 0}.callout.red{border-left-color:var(--red);background:var(--red-bg)}.callout.green{border-left-color:var(--green);background:#eef9f5}
+.bars{display:grid;gap:10px;margin:13px 0}.bar-row{display:grid;grid-template-columns:60px 1fr 42px;gap:8px;align-items:center;font-size:12px}.bar-track{height:12px;background:#edf1f4;border-radius:99px;overflow:hidden}.bar{height:100%;border-radius:99px}.bar.up{background:linear-gradient(90deg,#40a783,#1f7f68)}.bar.base{background:linear-gradient(90deg,#4f91c5,#286da8)}.bar.down{background:linear-gradient(90deg,#d68472,#ad3d36)}.bar-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.scenario{display:grid;gap:10px;margin-top:13px}.scenario-card{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fbfcfd}.scenario-card.up{border-left:4px solid var(--green)}.scenario-card.base{border-left:4px solid var(--blue)}.scenario-card.down{border-left:4px solid var(--red)}.scenario-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.scenario-head b{font-size:15px}.prob{font-size:12px;color:var(--muted)}.scenario-card p{font-size:12.5px;color:#4d5965;margin:6px 0}.scenario-price{font-size:22px;font-weight:750;color:var(--navy);font-variant-numeric:tabular-nums}.scenario-price small{font-size:11px;color:var(--muted);font-weight:500}
+.formula{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;background:#f5f7f9;border:1px solid var(--line);border-radius:9px;padding:11px;text-align:center;color:var(--navy);margin:12px 0}
+.sensitivity{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:12px}.sens{border:1px solid var(--line);border-radius:9px;padding:9px 6px;text-align:center;background:#fff}.sens .title{font-size:11px;color:var(--muted)}.sens .big{font-size:18px;font-weight:750;color:var(--navy);margin-top:2px}.sens .caption{font-size:10px;color:var(--muted)}
+.list{margin:9px 0 0;padding-left:19px}.list li{margin:6px 0;font-size:13px}.list li::marker{color:var(--cyan)}
+.timeline{display:grid;gap:10px;margin:13px 0}.event{display:grid;grid-template-columns:74px 1fr;gap:10px;font-size:12.5px}.event .date{color:var(--blue);font-weight:700}.event .text{border-left:2px solid #dbe5ed;padding-left:11px;color:#4d5965}
+.source-grid{display:grid;gap:7px}.source{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:#fbfcfd;font-size:12px;color:#56616c}.source b{color:var(--navy)}
+.footer{color:var(--muted);font-size:11.5px;line-height:1.65;text-align:center;padding:18px 4px 0}.footer a{color:var(--blue)}
+@media(min-width:700px){.page{padding:44px 28px 80px}.hero{padding:34px 34px 30px}.metrics{grid-template-columns:repeat(4,1fr)}.chapters{grid-template-columns:repeat(2,1fr)}.scenario{grid-template-columns:repeat(3,1fr)}.section{padding:24px 24px}}
+@media(max-width:360px){h1{font-size:25px}.page{padding-left:11px;padding-right:11px}.section{padding:17px 14px}.metric .value{font-size:21px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div class="eyebrow">投研总结 · 601229.SH · 2026-11-15</div>
+    <h1>上海银行<br>投研总结与价值判断</h1>
+    <p>把前八章压缩成一张手机长图：业务底座、信用风险、资本约束与 PB-ROE 估值放在同一条判断链上。</p>
+    <div class="meta"><span>行情基准：8.37 元</span><span>2026Q3 BVPS：17.80 元</span><span>投资内容仅供参考</span></div>
+  </header>
+
+  <section class="section">
+    <h2>一句话结论</h2>
+    <div class="verdict"><strong>上海银行的业务基础仍有价值，但 2026Q3 的信用风险确认已经成为短期利润和估值的主约束。</strong> 现价 PB 约 0.47 倍并不自动等于错杀：市场大致在定价可持续普通股 ROE 只有 6.3%—6.8%，接近 2026Q3 年化 ROE 7.20%。只有不良率和拨备覆盖率先稳定、净息差降幅收窄、CET1 与 RWA 恢复匹配，PB 才有修复空间。</div>
+    <div class="metrics">
+      <div class="metric warn"><div class="label">2026Q3 不良率</div><div class="value">1.99<span class="unit">%</span></div><div class="note">不良余额 298.06 亿元</div></div>
+      <div class="metric warn"><div class="label">拨备覆盖率</div><div class="value">163.76<span class="unit">%</span></div><div class="note">较 2025 年末明显下降</div></div>
+      <div class="metric warn"><div class="label">信用减值损失</div><div class="value">144.15<span class="unit">亿</span></div><div class="note">前三季度同比 +40.43%</div></div>
+      <div class="metric good"><div class="label">LCR</div><div class="value">168.76<span class="unit">%</span></div><div class="note">短期流动性仍有缓冲</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>八章一页版</h2>
+    <div class="chapters">
+      <article class="chapter"><div class="top"><span class="num">1</span><b>业务与资产结构</b></div><p>2025 年末客户贷款 14,408.10 亿元、占总资产 43.55%；金融投资 14,075.16 亿元、占 42.54%。贷款和存款以公司业务、上海及长三角为主，定期存款约占存款 67.11%。</p><span class="direction">护城河仍在，但信用与市场风险双暴露</span></article>
+      <article class="chapter"><div class="top"><span class="num">2</span><b>净息差与利润弹性</b></div><p>NIM 从 2023 年 1.34% 降至 2025 年 1.16%；负债成本下降抵消部分资产端定价压力。2026 年前三季度利息净收入增 5.37%，但投资收益下降、信用减值上升。</p><span class="direction down">息差是长期慢压</span></article>
+      <article class="chapter"><div class="top"><span class="num">3</span><b>资产质量与信用成本</b></div><p>2026Q3 不良率升至 1.99%，拨备覆盖率降至 163.76%，信用减值损失 144.15 亿元。房地产 2025 年不良率 2.91%，上海贡献约 68.1% 的不良余额。</p><span class="direction down">当前最高优先级风险</span></article>
+      <article class="chapter"><div class="top"><span class="num">4</span><b>资本与流动性</b></div><p>CET1 10.47%、资本充足率 13.35%、RWA 24,097.05 亿元；RWA 增长快于核心资本。LCR 168.76%，但 NSFR、受限资产和最终融资人资料待补。</p><span class="direction down">资本缓冲收窄</span></article>
+      <article class="chapter"><div class="top"><span class="num">5</span><b>增长战略与客户经营</b></div><p>科技、制造、司库、跨境、财富管理和养老金融过程指标较快增长；金融科技投入 26.59 亿元、人员 1,538 人。战略条线利润、RAROC、获客成本和数字化 ROI 尚未披露。</p><span class="direction up">增长抓手明确，回报待验证</span></article>
+      <article class="chapter"><div class="top"><span class="num">6</span><b>股东回报与估值</b></div><p>2023—2025 年现金分红率约 30%—32%，普通股 ROE 从 10.36% 降至 9.69%；2026Q3 年化 ROE 仅 7.20%。8.37 元对应 PB 约 0.47 倍。</p><span class="direction">低 PB 的财务解释是 ROE 与风险不确定性</span></article>
+      <article class="chapter"><div class="top"><span class="num">7</span><b>治理、股东与政策</b></div><p>无控股股东或实际控制人，多元国资和境外战略股东并存；2025 年关联法人授信 192.18 亿元，董事会设六个专门委员会。关联交易透明度仍需观察。</p><span class="direction">治理框架完整，信息颗粒度待提升</span></article>
+      <article class="chapter"><div class="top"><span class="num">8</span><b>风险清单</b></div><p>房地产/建筑与信用成本最高优先级；息差、金融投资、RWA、批发融资、战略 RAROC、消保/数据安全和关联授信构成持续或尾部风险。</p><span class="direction down">研究重点是风险是否停止恶化</span></article>
+    </div>
+    <ol class="three-lines"><li><b>业务基础仍在，但盈利进入验证期。</b>区域公司客户、存款和交易银行场景支持规模；贷款与金融投资各占资产约四成，风险也会同时进入利润表。</li><li><b>信用风险确认压过短期规模增长。</b>不良余额增加、覆盖率下降、信用减值超过上年全年，NII 增长仍未阻止归母净利润同比下降 24.49%。</li><li><b>破净是结果，不是理由。</b>PB 折价反映中个位数 ROE、较高不良率和资本约束；要等风险指标稳定并形成高于资本成本的回报。</li></ol>
+  </section>
+
+  <section class="section">
+    <h2>经营质量：底座没有坏，但组合在变重</h2>
+    <p>2025 年末贷款和金融投资各占总资产约四成，负债端客户存款 17,344.12 亿元，公司存款占 63.42%，公司与个人定期存款合计约占 67.11%。这带来稳定资金来源，也让房地产、建筑、地方项目和区域产业周期通过多个资产池传导。</p>
+    <div class="callout">2025 年利息净收入 333.44 亿元，占营业收入 60.89%；投资收益 208.08 亿元、公允价值变动损益 -25.61 亿元。2026 年前三季度投资收益 137.72 亿元、同比下降 17.90%，营业收入同比下降 1.29%。单看 NII 增速，无法确认盈利底座已经企稳。</div>
+    <p>增长战略与政策方向一致，但“规模增长”尚未等同于“超过资本成本的回报”。需要看到新客户定价、手续费、资本占用、迁徙率、RAROC 和客户终身价值，才能判断科技、制造、普惠、绿色与跨境业务是否真正改善 ROE。</p>
+  </section>
+
+  <section class="section">
+    <h2>2026—2027 三情景（推算）</h2>
+    <p class="small">以下是将前八章连成一条判断链的分析假设，不是公司指引、盈利预测或目标价。股权成本统一取 10.5%，估值锚使用 2026Q3 每股净资产 17.80 元。</p>
+    <div class="scenario">
+      <article class="scenario-card up"><div class="scenario-head"><b>上行</b><span class="prob">概率 25%</span></div><p>NIM 1.18%—1.22%；信用成本 ≤0.8%；不良 ≤1.8%；覆盖率 ≥180%；CET1 ≥10.5%；ROE 8%—8.5%。</p><div class="scenario-price">约 11.6—13.4 元 <small>中枢约 12.7 元</small></div></article>
+      <article class="scenario-card base"><div class="scenario-head"><b>基准</b><span class="prob">概率 50%</span></div><p>NIM 1.10%—1.16%；信用成本 0.95%—1.10%；不良 1.8%—2.1%；覆盖率 150%—180%；CET1 10.0%—10.5%；ROE 6.5%—7.5%。</p><div class="scenario-price">约 8.9—10.7 元 <small>中枢约 10.0 元</small></div></article>
+      <article class="scenario-card down"><div class="scenario-head"><b>下行</b><span class="prob">概率 25%</span></div><p>NIM ≤1.05%；信用成本 1.2%—1.5%；不良 &gt;2.2%；覆盖率 &lt;150%；RWA 增速 &gt;7%—8%；CET1 &lt;10%；ROE ≤5.5%—6%。</p><div class="scenario-price">约 6.8—8.0 元 <small>中枢约 7.9 元</small></div></article>
+    </div>
+    <div class="bars"><div class="bar-row"><span>上行</span><div class="bar-track"><div class="bar up" style="width:72%"></div></div><strong>12.7</strong></div><div class="bar-row"><span>基准</span><div class="bar-track"><div class="bar base" style="width:56%"></div></div><strong>10.0</strong></div><div class="bar-row"><span>下行</span><div class="bar-track"><div class="bar down" style="width:44%"></div></div><strong>7.9</strong></div></div>
+    <div class="callout">按 25% / 50% / 25% 主观概率加权，三种情景中枢约 <b>10.2 元</b>。数字高度依赖不良出清、长期 ROE 和 PB 假设，不能视为目标价；未来每股净资产变化时，价格区间也要同步调整。</div>
+  </section>
+
+  <section class="section">
+    <h2>PB-ROE：市场在隐含什么</h2>
+    <p>以 8.37 元收盘价和 17.80 元 BVPS 计算，PB 约 0.47 倍。在股权成本 10.0%—11.0%、长期增长率 2.5%—3.0% 的组合下，市场隐含长期普通股 ROE 约 <b>6.3%—6.8%</b>，接近 2026Q3 年化 ROE 7.20%。</p>
+    <div class="formula">PB = (ROE − g) ÷ (Kₑ − g)</div>
+    <div class="sensitivity"><div class="sens"><div class="title">下行 ROE</div><div class="big">0.44×</div><div class="caption">5.5% · 约 7.9 元</div></div><div class="sens"><div class="title">基准 ROE</div><div class="big">0.56×</div><div class="caption">7.0% · 约 10.0 元</div></div><div class="sens"><div class="title">上行 ROE</div><div class="big">0.71×</div><div class="caption">8.5% · 约 12.7 元</div></div></div>
+    <p class="small">若 ROE 低于股权成本，留存利润不会自动增加股东价值。历史 30%—32% 分红率是执行结果，不是无条件承诺；2026 年中期已派发 0.30 元/股，全年末期分红待年报和权益分派公告。</p>
+    <div class="callout red"><b>估值含义：</b>PB 折价本身不是安全边际。真正的修复条件是“不良停止恶化 + 拨备回升 + NIM 降幅收窄 + CET1 与 RWA 重新匹配”，最终体现为可持续 ROE 回到资本成本之上。</div>
+  </section>
+
+  <section class="section">
+    <h2>会改变判断的信号</h2>
+    <h3>上调价值的证据</h3>
+    <ul class="list"><li>2026 年报显示三季报不良增加主要是个案集中确认，逾期、重组和关注迁徙率回落，覆盖率企稳或回升。</li><li>集团 NIM 连续两个报告期降幅收窄，存款成本下降快于资产收益率下降。</li><li>RWA 增速降至与核心一级资本内生增长匹配，分红、拨备和资产扩张形成一致资本规划。</li><li>科技、制造、交易银行、跨境、财富管理和养老业务披露出更高 RAROC、更低不良率。</li><li>关联授信实际余额和历史整改进展透明度改善，未出现新增重大监管、消保或数据安全事件。</li></ul>
+    <h3>下调或使判断失效的证据</h3>
+    <ul class="list"><li>不良率超过 2.2%、覆盖率降至 150% 以下，或逾期、重组、阶段二余额同步扩张。</li><li>集团 NIM 继续下破 1.10%，利息净收入转负增长，投资收益也无法稳定补偿。</li><li>RWA 持续快于核心一级资本，CET1 跌破内部缓冲，分红被迫下调或需要高成本补充资本。</li><li>金融投资信用利差、利率或 OCI 变动引发大额损失，叠加批发融资滚续或存款流失。</li><li>出现关联授信违规、重大消费者保护/数据安全事件或新的监管处罚。</li></ul>
+  </section>
+
+  <section class="section">
+    <h2>未来跟踪清单</h2>
+    <div class="timeline"><div class="event"><div class="date">2026 年报</div><div class="text">核对不良、逾期、重组、迁徙、核销、回收；房地产/建筑/区域分项；信用成本和关联授信实际余额。决定是集中出清还是信用成本中枢抬升。</div></div><div class="event"><div class="date">年报 / 第三支柱</div><div class="text">补金融投资久期、城投/地产债、最终融资人、减值和资本占用；核对 NSFR、受限资产和压力测试。</div></div><div class="event"><div class="date">2027 年 1 月前后</div><div class="text">跟踪上银转债转股、赎回或偿付安排，更新每股净资产、股本、CET1 与分红敏感性。</div></div><div class="event"><div class="date">2027—2029</div><div class="text">看股东回报规划的最低分红比例和中期分红安排，判断低 PB 能否通过现金回报改善。</div></div><div class="event"><div class="date">每季</div><div class="text">持续看 NIM、贷款/存款定价、分产品不良、拨备、CET1/RWA、LCR/NSFR，以及战略业务 RAROC。</div></div></div>
+  </section>
+
+  <section class="section">
+    <h2>局限与资料来源</h2>
+    <ul class="list"><li>2026 年全年利润、信用成本、ROE 和末期分红尚未披露，本文没有用简单年化利润替代全年预测。</li><li>PB-ROE 对股权成本、增长率和可持续 ROE 很敏感；情景概率是主观判断，没有历史回测依据。</li><li>2026Q3 尚缺完整逾期、重组、迁徙、核销回收、行业/区域不良、NSFR、受限资产、最终融资人和战略条线 RAROC。</li><li>同业 PB/PE 来自行情接口，报告期、滚动利润和会计口径未逐家统一，只能作为折价线索。</li></ul>
+    <div class="source-grid"><div class="source"><b>研究底稿：</b>前八章研究报告（业务结构、净息差、资产质量、资本流动性、增长战略、股东回报、治理政策、风险清单）。</div><div class="source"><b>原始资料：</b>上海银行 2024 年报、2025 年报、2026 年第三季度报告。</div><div class="source"><b>数据时点：</b>行情截至 2026-11-13 收盘；本页总结更新时间 2026-11-15。</div></div>
+    <div class="footer">投资相关内容仅供参考，不构成投资建议。估值、概率与价格区间均为推算 / 推断。<br>对应报告：上海银行_投研总结与价值判断_20261115.md</div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,2158 @@
+{
+  "meta": {
+    "company": "湖南华菱钢铁股份有限公司",
+    "code": "000932.SZ",
+    "chapter": "第二章 吨钢盈利、成本曲线与周期穿透",
+    "date": "2026-11-27",
+    "precision": "Python Decimal 元级精确复算，所有单季差分与年度合计数残差 == 0.00 元"
+  },
+  "module1_cost_and_inland": {
+    "raw_materials_24_25_bridge": {
+      "进口铁矿石": {
+        "qty_2024_wan_t": 3069.3,
+        "price_2024": 907.0,
+        "qty_2025_wan_t": 3340.1,
+        "price_2025": 819.0,
+        "price_yoy_pct": -9.7,
+        "spend_2025_yi": 273.55,
+        "cost_per_t_steel_2025": 1209,
+        "price_effect_profit_yi": 29.39,
+        "price_effect_per_t_steel": 130
+      },
+      "国内铁矿石": {
+        "qty_2024_wan_t": 274.5,
+        "price_2024": 791.0,
+        "qty_2025_wan_t": 204.9,
+        "price_2025": 792.0,
+        "price_yoy_pct": 0.13,
+        "spend_2025_yi": 16.23,
+        "cost_per_t_steel_2025": 72,
+        "price_effect_profit_yi": -0.02,
+        "price_effect_per_t_steel": 0
+      },
+      "废钢": {
+        "qty_2024_wan_t": 626.3,
+        "price_2024": 2421.0,
+        "qty_2025_wan_t": 605.0,
+        "price_2025": 2177.0,
+        "price_yoy_pct": -10.08,
+        "spend_2025_yi": 131.71,
+        "cost_per_t_steel_2025": 582,
+        "price_effect_profit_yi": 14.76,
+        "price_effect_per_t_steel": 65
+      },
+      "炼焦煤": {
+        "qty_2024_wan_t": 785.9,
+        "price_2024": 1782.0,
+        "qty_2025_wan_t": 750.7,
+        "price_2025": 1320.0,
+        "price_yoy_pct": -25.93,
+        "spend_2025_yi": 99.09,
+        "cost_per_t_steel_2025": 438,
+        "price_effect_profit_yi": 34.68,
+        "price_effect_per_t_steel": 153
+      },
+      "喷吹煤": {
+        "qty_2024_wan_t": 403.3,
+        "price_2024": 1129.0,
+        "qty_2025_wan_t": 405.4,
+        "price_2025": 945.0,
+        "price_yoy_pct": -16.3,
+        "spend_2025_yi": 38.31,
+        "cost_per_t_steel_2025": 169,
+        "price_effect_profit_yi": 7.46,
+        "price_effect_per_t_steel": 33
+      },
+      "外购焦炭": {
+        "qty_2024_wan_t": 406.9,
+        "price_2024": 1972.0,
+        "qty_2025_wan_t": 361.4,
+        "price_2025": 1599.0,
+        "price_yoy_pct": -18.91,
+        "spend_2025_yi": 57.79,
+        "cost_per_t_steel_2025": 255,
+        "price_effect_profit_yi": 13.48,
+        "price_effect_per_t_steel": 60
+      }
+    },
+    "power_metrics": {
+      "self_gen_rate_2023_pct": 61.27,
+      "self_gen_rate_2024_pct": 62.72,
+      "self_gen_rate_2025_pct": 65.79,
+      "weighted_power_price_2024": 0.3115,
+      "weighted_power_price_2025": 0.3042,
+      "ext_power_spend_2025_yi": 32.24,
+      "self_power_spend_2025_yi": 14.0,
+      "total_power_per_t_steel_2025": 204,
+      "ext_power_per_t_steel_2025": 142,
+      "ext_power_price_effect_yi": -1.04,
+      "self_share_gain_saving_yi": 2.24,
+      "static_self_vs_all_ext_saving_yi": 48.0,
+      "static_self_vs_all_ext_per_t_steel": 212,
+      "excess_vs_peer_48pct_self_saving_yi_low": 11.67,
+      "excess_vs_peer_48pct_self_saving_yi_high": 14.59,
+      "excess_vs_peer_48pct_per_t_low": 52,
+      "excess_vs_peer_48pct_per_t_high": 64
+    },
+    "summary_24_25_bridge": {
+      "total_6_raw_spend_2025_yi": 616.68,
+      "total_raw_and_power_spend_2025_yi": 662.92,
+      "steel_segment_raw_power_cost_2025_yi": 710.3,
+      "total_price_saving_7items_yi": 98.72,
+      "total_price_saving_7items_per_t_steel": 436,
+      "coal_coke_saving_yi": 55.62,
+      "coal_coke_saving_per_t_steel": 246,
+      "coal_coke_share_of_saving_pct": 56.3,
+      "steel_asp_change_per_t": -240,
+      "steel_unit_cost_change_per_t": -364,
+      "steel_unit_gp_change_per_t": 124,
+      "retention_ratio_pct": 28.4,
+      "est_coke_self_sufficiency_pct": 61.0,
+      "iron_ore_import_share_2025_pct": 94.2,
+      "ore_per_t_steel_2025": 1.57
+    },
+    "inland_vs_coastal_quant": {
+      "disclosed_ore_port_to_plant_dry_freight_yuan_per_t": "110-115",
+      "disclosed_water_logistics_saving_yuan_per_t_steel": 50,
+      "valin_import_ore_price_2025": 819,
+      "citic_ore_price_2025": 769.93,
+      "nominal_ore_premium_vs_citic": 49.07,
+      "valin_non_mainstream_ore_share_2025_pct": 55.6,
+      "est_true_ore_freight_disadvantage_per_t_steel": "125-160",
+      "est_total_inland_logistics_disadvantage_per_t_steel_group": "135-195",
+      "est_self_power_excess_offset_per_t_steel": "52-64",
+      "est_non_mainstream_ore_offset_per_t_steel": "15-25",
+      "est_net_residual_inland_drag_per_t_steel": "60-110"
+    }
+  },
+  "module2_11_quarters": {
+    "zero_residual_verified": true,
+    "quarters": {
+      "2024Q1": {
+        "rev_yi": 369.12,
+        "cost_yi": 347.48,
+        "gp_yi": 21.64,
+        "gm_pct": 5.86,
+        "rd_yi": 12.88,
+        "gp_ex_rd_yi": 8.76,
+        "gm_ex_rd_pct": 2.37,
+        "other_inc_yi": 5.93,
+        "ebt_yi": 9.06,
+        "tax_yi": 1.8,
+        "etr_pct": 19.91,
+        "np_yi": 7.26,
+        "attr_yi": 3.92,
+        "minor_yi": 3.34,
+        "minor_share_pct": 46.05,
+        "ded_yi": 3.23,
+        "nonrec_yi": 0.69,
+        "futures": {
+          "JM0": 1737.8,
+          "J0": 2332.0,
+          "I0": 909.6,
+          "HC0": 3931.7,
+          "RB0": 3787.2,
+          "spread_HC_coke": 1310.3,
+          "spread_HC_cokingcoal": 1329.4,
+          "spread_RB_coke": 1165.8
+        }
+      },
+      "2024Q2": {
+        "rev_yi": 387.58,
+        "cost_yi": 356.04,
+        "gp_yi": 31.54,
+        "gm_pct": 8.14,
+        "rd_yi": 18.54,
+        "gp_ex_rd_yi": 13.0,
+        "gm_ex_rd_pct": 3.35,
+        "other_inc_yi": 6.67,
+        "ebt_yi": 15.14,
+        "tax_yi": 2.7,
+        "etr_pct": 17.82,
+        "np_yi": 12.44,
+        "attr_yi": 9.4,
+        "minor_yi": 3.04,
+        "minor_share_pct": 24.45,
+        "ded_yi": 8.4,
+        "nonrec_yi": 0.99,
+        "futures": {
+          "JM0": 1680.3,
+          "J0": 2245.5,
+          "I0": 848.1,
+          "HC0": 3801.7,
+          "RB0": 3645.1,
+          "spread_HC_coke": 1322.0,
+          "spread_HC_cokingcoal": 1335.7,
+          "spread_RB_coke": 1165.4
+        }
+      },
+      "2024Q3": {
+        "rev_yi": 355.71,
+        "cost_yi": 331.33,
+        "gp_yi": 24.38,
+        "gm_pct": 6.85,
+        "rd_yi": 13.37,
+        "gp_ex_rd_yi": 11.02,
+        "gm_ex_rd_pct": 3.1,
+        "other_inc_yi": 3.53,
+        "ebt_yi": 9.13,
+        "tax_yi": 1.41,
+        "etr_pct": 15.39,
+        "np_yi": 7.73,
+        "attr_yi": 4.4,
+        "minor_yi": 3.33,
+        "minor_share_pct": 43.11,
+        "ded_yi": 3.3,
+        "nonrec_yi": 1.1,
+        "futures": {
+          "JM0": 1409.8,
+          "J0": 2019.3,
+          "I0": 754.4,
+          "HC0": 3429.9,
+          "RB0": 3305.3,
+          "spread_HC_coke": 1213.2,
+          "spread_HC_cokingcoal": 1292.4,
+          "spread_RB_coke": 1088.6
+        }
+      },
+      "2024Q4": {
+        "rev_yi": 328.7,
+        "cost_yi": 307.75,
+        "gp_yi": 20.95,
+        "gm_pct": 6.37,
+        "rd_yi": 12.43,
+        "gp_ex_rd_yi": 8.52,
+        "gm_ex_rd_pct": 2.59,
+        "other_inc_yi": 6.44,
+        "ebt_yi": 8.08,
+        "tax_yi": 3.51,
+        "etr_pct": 43.44,
+        "np_yi": 4.57,
+        "attr_yi": 2.61,
+        "minor_yi": 1.96,
+        "minor_share_pct": 42.94,
+        "ded_yi": -1.87,
+        "nonrec_yi": 4.47,
+        "futures": {
+          "JM0": 1283.5,
+          "J0": 1936.2,
+          "I0": 781.7,
+          "HC0": 3513.2,
+          "RB0": 3360.3,
+          "spread_HC_coke": 1294.4,
+          "spread_HC_cokingcoal": 1415.4,
+          "spread_RB_coke": 1141.5
+        }
+      },
+      "2025Q1": {
+        "rev_yi": 300.75,
+        "cost_yi": 273.44,
+        "gp_yi": 27.31,
+        "gm_pct": 9.08,
+        "rd_yi": 12.96,
+        "gp_ex_rd_yi": 14.35,
+        "gm_ex_rd_pct": 4.77,
+        "other_inc_yi": 2.82,
+        "ebt_yi": 12.02,
+        "tax_yi": 3.71,
+        "etr_pct": 30.82,
+        "np_yi": 8.32,
+        "attr_yi": 5.62,
+        "minor_yi": 2.7,
+        "minor_share_pct": 32.44,
+        "ded_yi": 4.51,
+        "nonrec_yi": 1.11,
+        "futures": {
+          "JM0": 1096.8,
+          "J0": 1689.3,
+          "I0": 790.2,
+          "HC0": 3399.8,
+          "RB0": 3274.7,
+          "spread_HC_coke": 1290.8,
+          "spread_HC_cokingcoal": 1411.6,
+          "spread_RB_coke": 1165.7
+        }
+      },
+      "2025Q2": {
+        "rev_yi": 327.19,
+        "cost_yi": 292.62,
+        "gp_yi": 34.57,
+        "gm_pct": 10.57,
+        "rd_yi": 13.7,
+        "gp_ex_rd_yi": 20.87,
+        "gm_ex_rd_pct": 6.38,
+        "other_inc_yi": 3.55,
+        "ebt_yi": 17.81,
+        "tax_yi": 3.03,
+        "etr_pct": 16.99,
+        "np_yi": 14.79,
+        "attr_yi": 11.86,
+        "minor_yi": 2.92,
+        "minor_share_pct": 19.77,
+        "ded_yi": 10.71,
+        "nonrec_yi": 1.15,
+        "futures": {
+          "JM0": 864.7,
+          "J0": 1454.6,
+          "I0": 711.2,
+          "HC0": 3175.3,
+          "RB0": 3051.6,
+          "spread_HC_coke": 1310.1,
+          "spread_HC_cokingcoal": 1466.7,
+          "spread_RB_coke": 1186.4
+        }
+      },
+      "2025Q3": {
+        "rev_yi": 318.04,
+        "cost_yi": 286.84,
+        "gp_yi": 31.19,
+        "gm_pct": 9.81,
+        "rd_yi": 15.22,
+        "gp_ex_rd_yi": 15.97,
+        "gm_ex_rd_pct": 5.02,
+        "other_inc_yi": 2.69,
+        "ebt_yi": 12.46,
+        "tax_yi": 1.92,
+        "etr_pct": 15.39,
+        "np_yi": 10.54,
+        "attr_yi": 7.62,
+        "minor_yi": 2.92,
+        "minor_share_pct": 27.75,
+        "ded_yi": 7.71,
+        "nonrec_yi": -0.1,
+        "futures": {
+          "JM0": 1108.9,
+          "J0": 1631.5,
+          "I0": 782.0,
+          "HC0": 3352.2,
+          "RB0": 3158.2,
+          "spread_HC_coke": 1285.2,
+          "spread_HC_cokingcoal": 1369.1,
+          "spread_RB_coke": 1091.2
+        }
+      },
+      "2025Q4": {
+        "rev_yi": 265.4,
+        "cost_yi": 240.8,
+        "gp_yi": 24.6,
+        "gm_pct": 9.27,
+        "rd_yi": 11.9,
+        "gp_ex_rd_yi": 12.7,
+        "gm_ex_rd_pct": 4.78,
+        "other_inc_yi": 1.96,
+        "ebt_yi": 5.9,
+        "tax_yi": 0.84,
+        "etr_pct": 14.29,
+        "np_yi": 5.06,
+        "attr_yi": 1.01,
+        "minor_yi": 4.05,
+        "minor_share_pct": 80.07,
+        "ded_yi": 0.16,
+        "nonrec_yi": 0.85,
+        "futures": {
+          "JM0": 1156.7,
+          "J0": 1672.2,
+          "I0": 779.7,
+          "HC0": 3272.7,
+          "RB0": 3088.0,
+          "spread_HC_coke": 1189.1,
+          "spread_HC_cokingcoal": 1261.8,
+          "spread_RB_coke": 1004.4
+        }
+      },
+      "2026Q1": {
+        "rev_yi": 292.65,
+        "cost_yi": 275.61,
+        "gp_yi": 17.04,
+        "gm_pct": 5.82,
+        "rd_yi": 10.87,
+        "gp_ex_rd_yi": 6.17,
+        "gm_ex_rd_pct": 2.11,
+        "other_inc_yi": 3.13,
+        "ebt_yi": 4.78,
+        "tax_yi": 1.1,
+        "etr_pct": 23.05,
+        "np_yi": 3.68,
+        "attr_yi": 1.98,
+        "minor_yi": 1.7,
+        "minor_share_pct": 46.28,
+        "ded_yi": 0.41,
+        "nonrec_yi": 1.56,
+        "futures": {
+          "JM0": 1156.9,
+          "J0": 1713.7,
+          "I0": 789.3,
+          "HC0": 3274.6,
+          "RB0": 3115.4,
+          "spread_HC_coke": 1154.9,
+          "spread_HC_cokingcoal": 1248.2,
+          "spread_RB_coke": 995.7
+        }
+      },
+      "2026Q2": {
+        "rev_yi": 316.52,
+        "cost_yi": 289.96,
+        "gp_yi": 26.56,
+        "gm_pct": 8.39,
+        "rd_yi": 14.2,
+        "gp_ex_rd_yi": 12.36,
+        "gm_ex_rd_pct": 3.91,
+        "other_inc_yi": 1.44,
+        "ebt_yi": 3.64,
+        "tax_yi": 1.61,
+        "etr_pct": 44.26,
+        "np_yi": 2.03,
+        "attr_yi": 0.28,
+        "minor_yi": 1.75,
+        "minor_share_pct": 86.39,
+        "ded_yi": 1.79,
+        "nonrec_yi": -1.51,
+        "futures": {
+          "JM0": 1256.8,
+          "J0": 1859.6,
+          "I0": 778.7,
+          "HC0": 3371.5,
+          "RB0": 3164.8,
+          "spread_HC_coke": 1195.8,
+          "spread_HC_cokingcoal": 1296.1,
+          "spread_RB_coke": 989.1
+        }
+      },
+      "2026Q3": {
+        "rev_yi": 310.89,
+        "cost_yi": 290.71,
+        "gp_yi": 20.19,
+        "gm_pct": 6.49,
+        "rd_yi": 13.33,
+        "gp_ex_rd_yi": 6.86,
+        "gm_ex_rd_pct": 2.21,
+        "other_inc_yi": 2.13,
+        "ebt_yi": 4.57,
+        "tax_yi": 2.38,
+        "etr_pct": 51.96,
+        "np_yi": 2.2,
+        "attr_yi": 0.25,
+        "minor_yi": 1.95,
+        "minor_share_pct": 88.81,
+        "ded_yi": -1.37,
+        "nonrec_yi": 1.61,
+        "futures": {
+          "JM0": 1429.7,
+          "J0": 1970.8,
+          "I0": 724.6,
+          "HC0": 3299.2,
+          "RB0": 3080.1,
+          "spread_HC_coke": 1154.4,
+          "spread_HC_cokingcoal": 1196.2,
+          "spread_RB_coke": 935.3
+        }
+      }
+    },
+    "futures_2026Q4_to_1127": {
+      "JM0": 1434.3,
+      "J0": 1947.0,
+      "I0": 671.2,
+      "HC0": 3188.0,
+      "RB0": 3041.0,
+      "spread_HC_coke": 1140.6,
+      "spread_HC_cokingcoal": 1167.4,
+      "spread_RB_coke": 993.6
+    },
+    "futures_monthly_2026_06_to_11": {
+      "2026-06": {
+        "JM0": 1334.9,
+        "J0": 2004.8,
+        "I0": 759.0,
+        "HC0": 3359.5,
+        "RB0": 3144.5,
+        "spread_HC_coke": 1142.7,
+        "spread_HC_cokingcoal": 1264.1
+      },
+      "2026-07": {
+        "JM0": 1264.3,
+        "J0": 1876.4,
+        "I0": 744.3,
+        "HC0": 3289.7,
+        "RB0": 3077.6,
+        "spread_HC_coke": 1160.6,
+        "spread_HC_cokingcoal": 1264.4
+      },
+      "2026-08": {
+        "JM0": 1455.4,
+        "J0": 1976.2,
+        "I0": 710.5,
+        "HC0": 3276.4,
+        "RB0": 3033.5,
+        "spread_HC_coke": 1151.5,
+        "spread_HC_cokingcoal": 1179.0
+      },
+      "2026-09": {
+        "JM0": 1585.2,
+        "J0": 2068.7,
+        "I0": 717.3,
+        "HC0": 3332.3,
+        "RB0": 3129.5,
+        "spread_HC_coke": 1150.3,
+        "spread_HC_cokingcoal": 1138.4
+      },
+      "2026-10": {
+        "JM0": 1457.9,
+        "J0": 1954.1,
+        "I0": 676.5,
+        "HC0": 3223.9,
+        "RB0": 3064.5,
+        "spread_HC_coke": 1164.5,
+        "spread_HC_cokingcoal": 1179.3
+      },
+      "2026-11": {
+        "JM0": 1414.2,
+        "J0": 1941.0,
+        "I0": 666.6,
+        "HC0": 3157.4,
+        "RB0": 3021.0,
+        "spread_HC_coke": 1120.3,
+        "spread_HC_cokingcoal": 1157.5
+      }
+    }
+  },
+  "module3_12yr_series": {
+    "rows": [
+      {
+        "period": "2015",
+        "phase": "重组前",
+        "vol_wan_t": 1429.26,
+        "rev_yi": 414.06,
+        "gp_yi": 11.64,
+        "gm_pct": 2.81,
+        "steel_gm_pct": 2.38,
+        "rd_yi": 0.0,
+        "rd_to_rev_pct": 0.0,
+        "gm_ex_rd_pct": 2.81,
+        "ebitda_yi": 8.01,
+        "da_yi": 29.12,
+        "attr_yi": -29.59,
+        "ded_yi": -29.8,
+        "roe_pct": -33.84,
+        "per_t_cons_gp": 81,
+        "per_t_steel_gp": 64,
+        "per_t_gp_ex_rd": 81,
+        "per_t_ebitda": 56,
+        "per_t_attr": -207,
+        "per_t_ded": -209
+      },
+      {
+        "period": "2016",
+        "phase": "重组前",
+        "vol_wan_t": 1514.59,
+        "rev_yi": 498.11,
+        "gp_yi": 33.44,
+        "gm_pct": 6.71,
+        "steel_gm_pct": 7.04,
+        "rd_yi": 0.0,
+        "rd_to_rev_pct": 0.0,
+        "gm_ex_rd_pct": 6.71,
+        "ebitda_yi": 31.29,
+        "da_yi": 29.06,
+        "attr_yi": -10.55,
+        "ded_yi": -11.12,
+        "roe_pct": -15.61,
+        "per_t_cons_gp": 221,
+        "per_t_steel_gp": 208,
+        "per_t_gp_ex_rd": 221,
+        "per_t_ebitda": 207,
+        "per_t_attr": -70,
+        "per_t_ded": -73
+      },
+      {
+        "period": "2017",
+        "phase": "重组前",
+        "vol_wan_t": 1656.04,
+        "rev_yi": 765.11,
+        "gp_yi": 105.7,
+        "gm_pct": 13.82,
+        "steel_gm_pct": 15.06,
+        "rd_yi": 2.04,
+        "rd_to_rev_pct": 0.27,
+        "gm_ex_rd_pct": 13.55,
+        "ebitda_yi": 100.04,
+        "da_yi": 28.06,
+        "attr_yi": 41.21,
+        "ded_yi": 40.94,
+        "roe_pct": 49.69,
+        "per_t_cons_gp": 638,
+        "per_t_steel_gp": 637,
+        "per_t_gp_ex_rd": 626,
+        "per_t_ebitda": 604,
+        "per_t_attr": 249,
+        "per_t_ded": 247
+      },
+      {
+        "period": "2018原",
+        "phase": "重组前",
+        "vol_wan_t": 1849.48,
+        "rev_yi": 911.79,
+        "gp_yi": 158.93,
+        "gm_pct": 17.43,
+        "steel_gm_pct": 18.13,
+        "rd_yi": 4.79,
+        "rd_to_rev_pct": 0.52,
+        "gm_ex_rd_pct": 16.91,
+        "ebitda_yi": 140.42,
+        "da_yi": 30.13,
+        "attr_yi": 67.8,
+        "ded_yi": 67.64,
+        "roe_pct": 48.66,
+        "per_t_cons_gp": 859,
+        "per_t_steel_gp": 847,
+        "per_t_gp_ex_rd": 833,
+        "per_t_ebitda": 759,
+        "per_t_attr": 367,
+        "per_t_ded": 366
+      },
+      {
+        "period": "2018溯",
+        "phase": "整体上市旧研发",
+        "vol_wan_t": 2157.62,
+        "rev_yi": 1012.04,
+        "gp_yi": 181.43,
+        "gm_pct": 17.93,
+        "steel_gm_pct": 18.7,
+        "rd_yi": 10.02,
+        "rd_to_rev_pct": 0.99,
+        "gm_ex_rd_pct": 16.94,
+        "ebitda_yi": 158.25,
+        "da_yi": 33.9,
+        "attr_yi": 73.78,
+        "ded_yi": 67.64,
+        "roe_pct": 45.59,
+        "per_t_cons_gp": 841,
+        "per_t_steel_gp": 836,
+        "per_t_gp_ex_rd": 794,
+        "per_t_ebitda": 733,
+        "per_t_attr": 342,
+        "per_t_ded": 313
+      },
+      {
+        "period": "2019",
+        "phase": "整体上市旧研发",
+        "vol_wan_t": 2318.06,
+        "rev_yi": 1071.16,
+        "gp_yi": 144.79,
+        "gm_pct": 13.52,
+        "steel_gm_pct": 14.07,
+        "rd_yi": 11.38,
+        "rd_to_rev_pct": 1.06,
+        "gm_ex_rd_pct": 12.46,
+        "ebitda_yi": 123.21,
+        "da_yi": 34.79,
+        "attr_yi": 43.91,
+        "ded_yi": 41.62,
+        "roe_pct": 20.93,
+        "per_t_cons_gp": 625,
+        "per_t_steel_gp": 618,
+        "per_t_gp_ex_rd": 576,
+        "per_t_ebitda": 532,
+        "per_t_attr": 189,
+        "per_t_ded": 180
+      },
+      {
+        "period": "2020",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2512.7,
+        "rev_yi": 1162.76,
+        "gp_yi": 166.12,
+        "gm_pct": 14.29,
+        "steel_gm_pct": 14.96,
+        "rd_yi": 43.33,
+        "rd_to_rev_pct": 3.73,
+        "gm_ex_rd_pct": 10.56,
+        "ebitda_yi": 121.15,
+        "da_yi": 33.28,
+        "attr_yi": 63.95,
+        "ded_yi": 63.75,
+        "roe_pct": 20.97,
+        "per_t_cons_gp": 661,
+        "per_t_steel_gp": 658,
+        "per_t_gp_ex_rd": 489,
+        "per_t_ebitda": 482,
+        "per_t_attr": 255,
+        "per_t_ded": 254
+      },
+      {
+        "period": "2021",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2575.0,
+        "rev_yi": 1711.76,
+        "gp_yi": 220.03,
+        "gm_pct": 12.85,
+        "steel_gm_pct": 13.5,
+        "rd_yi": 60.78,
+        "rd_to_rev_pct": 3.55,
+        "gm_ex_rd_pct": 9.3,
+        "ebitda_yi": 156.56,
+        "da_yi": 32.58,
+        "attr_yi": 96.8,
+        "ded_yi": 95.74,
+        "roe_pct": 24.57,
+        "per_t_cons_gp": 854,
+        "per_t_steel_gp": 848,
+        "per_t_gp_ex_rd": 618,
+        "per_t_ebitda": 608,
+        "per_t_attr": 376,
+        "per_t_ded": 372
+      },
+      {
+        "period": "2022",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2655.0,
+        "rev_yi": 1680.99,
+        "gp_yi": 173.53,
+        "gm_pct": 10.32,
+        "steel_gm_pct": 12.15,
+        "rd_yi": 64.41,
+        "rd_to_rev_pct": 3.83,
+        "gm_ex_rd_pct": 6.49,
+        "ebitda_yi": 123.84,
+        "da_yi": 33.94,
+        "attr_yi": 63.79,
+        "ded_yi": 62.11,
+        "roe_pct": 13.42,
+        "per_t_cons_gp": 654,
+        "per_t_steel_gp": 616,
+        "per_t_gp_ex_rd": 411,
+        "per_t_ebitda": 466,
+        "per_t_attr": 240,
+        "per_t_ded": 234
+      },
+      {
+        "period": "2023",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2653.0,
+        "rev_yi": 1638.97,
+        "gp_yi": 154.11,
+        "gm_pct": 9.4,
+        "steel_gm_pct": 11.66,
+        "rd_yi": 68.28,
+        "rd_to_rev_pct": 4.17,
+        "gm_ex_rd_pct": 5.24,
+        "ebitda_yi": 117.66,
+        "da_yi": 38.56,
+        "attr_yi": 50.79,
+        "ded_yi": 46.8,
+        "roe_pct": 9.87,
+        "per_t_cons_gp": 581,
+        "per_t_steel_gp": 542,
+        "per_t_gp_ex_rd": 324,
+        "per_t_ebitda": 444,
+        "per_t_attr": 191,
+        "per_t_ded": 176
+      },
+      {
+        "period": "2024",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2530.0,
+        "rev_yi": 1441.12,
+        "gp_yi": 98.52,
+        "gm_pct": 6.84,
+        "steel_gm_pct": 7.56,
+        "rd_yi": 57.22,
+        "rd_to_rev_pct": 3.97,
+        "gm_ex_rd_pct": 2.87,
+        "ebitda_yi": 86.24,
+        "da_yi": 40.19,
+        "attr_yi": 20.32,
+        "ded_yi": 13.06,
+        "roe_pct": 3.81,
+        "per_t_cons_gp": 389,
+        "per_t_steel_gp": 328,
+        "per_t_gp_ex_rd": 163,
+        "per_t_ebitda": 341,
+        "per_t_attr": 80,
+        "per_t_ded": 52
+      },
+      {
+        "period": "2025",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 2263.0,
+        "rev_yi": 1211.38,
+        "gp_yi": 117.68,
+        "gm_pct": 9.71,
+        "steel_gm_pct": 11.02,
+        "rd_yi": 53.78,
+        "rd_to_rev_pct": 4.44,
+        "gm_ex_rd_pct": 5.27,
+        "ebitda_yi": 91.23,
+        "da_yi": 40.7,
+        "attr_yi": 26.11,
+        "ded_yi": 23.09,
+        "roe_pct": 4.77,
+        "per_t_cons_gp": 520,
+        "per_t_steel_gp": 452,
+        "per_t_gp_ex_rd": 282,
+        "per_t_ebitda": 403,
+        "per_t_attr": 115,
+        "per_t_ded": 102
+      },
+      {
+        "period": "2026H1",
+        "phase": "整体上市新研发",
+        "vol_wan_t": 1140.0,
+        "rev_yi": 609.17,
+        "gp_yi": 43.6,
+        "gm_pct": 7.16,
+        "steel_gm_pct": 8.66,
+        "rd_yi": 25.07,
+        "rd_to_rev_pct": 4.12,
+        "gm_ex_rd_pct": 3.04,
+        "ebitda_yi": 30.53,
+        "da_yi": 21.17,
+        "attr_yi": 2.25,
+        "ded_yi": 2.2,
+        "roe_pct": 0.41,
+        "per_t_cons_gp": 382,
+        "per_t_steel_gp": 339,
+        "per_t_gp_ex_rd": 163,
+        "per_t_ebitda": 268,
+        "per_t_attr": 20,
+        "per_t_ded": 19
+      }
+    ],
+    "stats_2020_2025_6yr": {
+      "gm_pct": {
+        "mean": 10.57,
+        "std": 2.42,
+        "cv_pct": 22.9,
+        "min": 6.84,
+        "max": 14.29
+      },
+      "steel_gm_pct": {
+        "mean": 11.81,
+        "std": 2.3,
+        "cv_pct": 19.4,
+        "min": 7.56,
+        "max": 14.96
+      },
+      "gm_ex_rd_pct": {
+        "mean": 6.62,
+        "std": 2.6,
+        "cv_pct": 39.2,
+        "min": 2.87,
+        "max": 10.56
+      },
+      "per_t_cons_gp": {
+        "mean": 609.83,
+        "std": 142.51,
+        "cv_pct": 23.4,
+        "min": 389,
+        "max": 854
+      },
+      "per_t_steel_gp": {
+        "mean": 574.0,
+        "std": 163.46,
+        "cv_pct": 28.5,
+        "min": 328,
+        "max": 848
+      },
+      "per_t_gp_ex_rd": {
+        "mean": 381.17,
+        "std": 146.8,
+        "cv_pct": 38.5,
+        "min": 163,
+        "max": 618
+      },
+      "per_t_ebitda": {
+        "mean": 457.33,
+        "std": 81.7,
+        "cv_pct": 17.9,
+        "min": 341,
+        "max": 608
+      },
+      "per_t_attr": {
+        "mean": 209.5,
+        "std": 97.27,
+        "cv_pct": 46.4,
+        "min": 80,
+        "max": 376
+      },
+      "per_t_ded": {
+        "mean": 198.33,
+        "std": 104.66,
+        "cv_pct": 52.8,
+        "min": 52,
+        "max": 372
+      }
+    }
+  },
+  "module4_7peers_benchmark": {
+    "peers": {
+      "中信特钢": {
+        "rd_mat_share_2025_pct": 64.9,
+        "dep_rate_2025_pct": 5.11,
+        "by_year": {
+          "2020": {
+            "vol_wan": 1399.23,
+            "rev_yi": 762.89,
+            "gm_pct": 17.63,
+            "rd_pct": 3.55,
+            "gm_ex_rd_pct": 14.09,
+            "per_t_gp": 961,
+            "per_t_gp_ex_rd": 768,
+            "per_t_ebitda": 792,
+            "per_t_attr": 431,
+            "per_t_da": 218
+          },
+          "2021": {
+            "vol_wan": 1453.41,
+            "rev_yi": 973.32,
+            "gm_pct": 17.12,
+            "rd_pct": 3.58,
+            "gm_ex_rd_pct": 13.54,
+            "per_t_gp": 1147,
+            "per_t_gp_ex_rd": 907,
+            "per_t_ebitda": 909,
+            "per_t_attr": 547,
+            "per_t_da": 213
+          },
+          "2022": {
+            "vol_wan": 1517.82,
+            "rev_yi": 983.45,
+            "gm_pct": 14.74,
+            "rd_pct": 3.92,
+            "gm_ex_rd_pct": 10.82,
+            "per_t_gp": 955,
+            "per_t_gp_ex_rd": 701,
+            "per_t_ebitda": 807,
+            "per_t_attr": 468,
+            "per_t_da": 216
+          },
+          "2023": {
+            "vol_wan": 1888.96,
+            "rev_yi": 1140.19,
+            "gm_pct": 13.14,
+            "rd_pct": 3.9,
+            "gm_ex_rd_pct": 9.23,
+            "per_t_gp": 793,
+            "per_t_gp_ex_rd": 557,
+            "per_t_ebitda": 651,
+            "per_t_attr": 303,
+            "per_t_da": 249
+          },
+          "2024": {
+            "vol_wan": 1888.98,
+            "rev_yi": 1092.03,
+            "gm_pct": 12.85,
+            "rd_pct": 4.21,
+            "gm_ex_rd_pct": 8.63,
+            "per_t_gp": 743,
+            "per_t_gp_ex_rd": 499,
+            "per_t_ebitda": 635,
+            "per_t_attr": 271,
+            "per_t_da": 268
+          },
+          "2025": {
+            "vol_wan": 1953.82,
+            "rev_yi": 1073.73,
+            "gm_pct": 14.94,
+            "rd_pct": 4.1,
+            "gm_ex_rd_pct": 10.83,
+            "per_t_gp": 821,
+            "per_t_gp_ex_rd": 595,
+            "per_t_ebitda": 664,
+            "per_t_attr": 303,
+            "per_t_da": 252
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 15.07,
+            "std": 1.8,
+            "cv_pct": 12.0,
+            "min": 12.85,
+            "max": 17.63,
+            "y2024": 12.85,
+            "y2025": 14.94
+          },
+          "gm_ex_rd_pct": {
+            "mean": 11.19,
+            "std": 2.02,
+            "cv_pct": 18.1,
+            "min": 8.63,
+            "max": 14.09,
+            "y2024": 8.63,
+            "y2025": 10.83
+          },
+          "per_t_gp": {
+            "mean": 903.33,
+            "std": 135.42,
+            "cv_pct": 15.0,
+            "min": 743,
+            "max": 1147,
+            "y2024": 743,
+            "y2025": 821
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 671.17,
+            "std": 138.06,
+            "cv_pct": 20.6,
+            "min": 499,
+            "max": 907,
+            "y2024": 499,
+            "y2025": 595
+          },
+          "per_t_ebitda": {
+            "mean": 743.0,
+            "std": 100.35,
+            "cv_pct": 13.5,
+            "min": 635,
+            "max": 909,
+            "y2024": 635,
+            "y2025": 664
+          },
+          "per_t_attr": {
+            "mean": 387.17,
+            "std": 101.38,
+            "cv_pct": 26.2,
+            "min": 271,
+            "max": 547,
+            "y2024": 271,
+            "y2025": 303
+          },
+          "per_t_da": {
+            "mean": 236.0,
+            "std": 21.22,
+            "cv_pct": 9.0,
+            "min": 213,
+            "max": 268,
+            "y2024": 268,
+            "y2025": 252
+          }
+        }
+      },
+      "南钢股份": {
+        "rd_mat_share_2025_pct": 71.5,
+        "dep_rate_2025_pct": 3.98,
+        "by_year": {
+          "2020": {
+            "vol_wan": 983.24,
+            "rev_yi": 531.23,
+            "gm_pct": 10.91,
+            "rd_pct": 1.6,
+            "gm_ex_rd_pct": 9.31,
+            "per_t_gp": 589,
+            "per_t_gp_ex_rd": 503,
+            "per_t_ebitda": 631,
+            "per_t_attr": 289,
+            "per_t_da": 192
+          },
+          "2021": {
+            "vol_wan": 1040.37,
+            "rev_yi": 756.74,
+            "gm_pct": 11.68,
+            "rd_pct": 2.82,
+            "gm_ex_rd_pct": 8.86,
+            "per_t_gp": 850,
+            "per_t_gp_ex_rd": 645,
+            "per_t_ebitda": 683,
+            "per_t_attr": 393,
+            "per_t_da": 165
+          },
+          "2022": {
+            "vol_wan": 975.02,
+            "rev_yi": 706.67,
+            "gm_pct": 10.75,
+            "rd_pct": 3.27,
+            "gm_ex_rd_pct": 7.48,
+            "per_t_gp": 779,
+            "per_t_gp_ex_rd": 542,
+            "per_t_ebitda": 570,
+            "per_t_attr": 222,
+            "per_t_da": 234
+          },
+          "2023": {
+            "vol_wan": 1032.64,
+            "rev_yi": 725.43,
+            "gm_pct": 10.6,
+            "rd_pct": 3.31,
+            "gm_ex_rd_pct": 7.29,
+            "per_t_gp": 745,
+            "per_t_gp_ex_rd": 512,
+            "per_t_ebitda": 580,
+            "per_t_attr": 206,
+            "per_t_da": 250
+          },
+          "2024": {
+            "vol_wan": 932.9,
+            "rev_yi": 618.11,
+            "gm_pct": 11.91,
+            "rd_pct": 3.94,
+            "gm_ex_rd_pct": 7.97,
+            "per_t_gp": 789,
+            "per_t_gp_ex_rd": 528,
+            "per_t_ebitda": 637,
+            "per_t_attr": 242,
+            "per_t_da": 279
+          },
+          "2025": {
+            "vol_wan": 928.24,
+            "rev_yi": 579.94,
+            "gm_pct": 14.07,
+            "rd_pct": 3.99,
+            "gm_ex_rd_pct": 10.09,
+            "per_t_gp": 879,
+            "per_t_gp_ex_rd": 630,
+            "per_t_ebitda": 726,
+            "per_t_attr": 309,
+            "per_t_da": 288
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 11.65,
+            "std": 1.18,
+            "cv_pct": 10.1,
+            "min": 10.6,
+            "max": 14.07,
+            "y2024": 11.91,
+            "y2025": 14.07
+          },
+          "gm_ex_rd_pct": {
+            "mean": 8.5,
+            "std": 1.01,
+            "cv_pct": 11.9,
+            "min": 7.29,
+            "max": 10.09,
+            "y2024": 7.97,
+            "y2025": 10.09
+          },
+          "per_t_gp": {
+            "mean": 771.83,
+            "std": 93.17,
+            "cv_pct": 12.1,
+            "min": 589,
+            "max": 879,
+            "y2024": 789,
+            "y2025": 879
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 560.0,
+            "std": 56.31,
+            "cv_pct": 10.1,
+            "min": 503,
+            "max": 645,
+            "y2024": 528,
+            "y2025": 630
+          },
+          "per_t_ebitda": {
+            "mean": 637.83,
+            "std": 54.48,
+            "cv_pct": 8.5,
+            "min": 570,
+            "max": 726,
+            "y2024": 637,
+            "y2025": 726
+          },
+          "per_t_attr": {
+            "mean": 276.83,
+            "std": 63.13,
+            "cv_pct": 22.8,
+            "min": 206,
+            "max": 393,
+            "y2024": 242,
+            "y2025": 309
+          },
+          "per_t_da": {
+            "mean": 234.67,
+            "std": 44.2,
+            "cv_pct": 18.8,
+            "min": 165,
+            "max": 288,
+            "y2024": 279,
+            "y2025": 288
+          }
+        }
+      },
+      "宝钢股份": {
+        "rd_mat_share_2025_pct": 3.0,
+        "dep_rate_2025_pct": 3.9,
+        "by_year": {
+          "2020": {
+            "vol_wan": 4598.0,
+            "rev_yi": 2815.19,
+            "gm_pct": 10.49,
+            "rd_pct": 3.12,
+            "gm_ex_rd_pct": 7.37,
+            "per_t_gp": 642,
+            "per_t_gp_ex_rd": 451,
+            "per_t_ebitda": 790,
+            "per_t_attr": 276,
+            "per_t_da": 401
+          },
+          "2021": {
+            "vol_wan": 4658.0,
+            "rev_yi": 3643.49,
+            "gm_pct": 13.26,
+            "rd_pct": 3.12,
+            "gm_ex_rd_pct": 10.14,
+            "per_t_gp": 1037,
+            "per_t_gp_ex_rd": 793,
+            "per_t_ebitda": 1115,
+            "per_t_attr": 507,
+            "per_t_da": 415
+          },
+          "2022": {
+            "vol_wan": 4976.0,
+            "rev_yi": 3677.78,
+            "gm_pct": 5.84,
+            "rd_pct": 0.86,
+            "gm_ex_rd_pct": 4.98,
+            "per_t_gp": 432,
+            "per_t_gp_ex_rd": 368,
+            "per_t_ebitda": 735,
+            "per_t_attr": 245,
+            "per_t_da": 401
+          },
+          "2023": {
+            "vol_wan": 5190.0,
+            "rev_yi": 3445.0,
+            "gm_pct": 6.2,
+            "rd_pct": 0.99,
+            "gm_ex_rd_pct": 5.21,
+            "per_t_gp": 412,
+            "per_t_gp_ex_rd": 346,
+            "per_t_ebitda": 698,
+            "per_t_attr": 230,
+            "per_t_da": 379
+          },
+          "2024": {
+            "vol_wan": 5163.0,
+            "rev_yi": 3221.16,
+            "gm_pct": 5.45,
+            "rd_pct": 1.17,
+            "gm_ex_rd_pct": 4.28,
+            "per_t_gp": 340,
+            "per_t_gp_ex_rd": 267,
+            "per_t_ebitda": 592,
+            "per_t_attr": 143,
+            "per_t_da": 382
+          },
+          "2025": {
+            "vol_wan": 5246.0,
+            "rev_yi": 3175.08,
+            "gm_pct": 7.24,
+            "rd_pct": 1.23,
+            "gm_ex_rd_pct": 6.01,
+            "per_t_gp": 438,
+            "per_t_gp_ex_rd": 364,
+            "per_t_ebitda": 649,
+            "per_t_attr": 197,
+            "per_t_da": 375
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 8.08,
+            "std": 2.85,
+            "cv_pct": 35.3,
+            "min": 5.45,
+            "max": 13.26,
+            "y2024": 5.45,
+            "y2025": 7.24
+          },
+          "gm_ex_rd_pct": {
+            "mean": 6.33,
+            "std": 1.96,
+            "cv_pct": 30.9,
+            "min": 4.28,
+            "max": 10.14,
+            "y2024": 4.28,
+            "y2025": 6.01
+          },
+          "per_t_gp": {
+            "mean": 550.17,
+            "std": 236.38,
+            "cv_pct": 43.0,
+            "min": 340,
+            "max": 1037,
+            "y2024": 340,
+            "y2025": 438
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 431.5,
+            "std": 170.3,
+            "cv_pct": 39.5,
+            "min": 267,
+            "max": 793,
+            "y2024": 267,
+            "y2025": 364
+          },
+          "per_t_ebitda": {
+            "mean": 763.17,
+            "std": 169.25,
+            "cv_pct": 22.2,
+            "min": 592,
+            "max": 1115,
+            "y2024": 592,
+            "y2025": 649
+          },
+          "per_t_attr": {
+            "mean": 266.33,
+            "std": 115.33,
+            "cv_pct": 43.3,
+            "min": 143,
+            "max": 507,
+            "y2024": 143,
+            "y2025": 197
+          },
+          "per_t_da": {
+            "mean": 392.17,
+            "std": 14.43,
+            "cv_pct": 3.7,
+            "min": 375,
+            "max": 415,
+            "y2024": 382,
+            "y2025": 375
+          }
+        }
+      },
+      "华菱钢铁": {
+        "rd_mat_share_2025_pct": 82.5,
+        "dep_rate_2025_pct": 3.26,
+        "by_year": {
+          "2020": {
+            "vol_wan": 2512.7,
+            "rev_yi": 1162.76,
+            "gm_pct": 14.29,
+            "rd_pct": 3.73,
+            "gm_ex_rd_pct": 10.56,
+            "per_t_gp": 661,
+            "per_t_gp_ex_rd": 489,
+            "per_t_ebitda": 482,
+            "per_t_attr": 255,
+            "per_t_da": 132
+          },
+          "2021": {
+            "vol_wan": 2575.0,
+            "rev_yi": 1711.76,
+            "gm_pct": 12.85,
+            "rd_pct": 3.55,
+            "gm_ex_rd_pct": 9.3,
+            "per_t_gp": 854,
+            "per_t_gp_ex_rd": 618,
+            "per_t_ebitda": 608,
+            "per_t_attr": 376,
+            "per_t_da": 127
+          },
+          "2022": {
+            "vol_wan": 2655.0,
+            "rev_yi": 1680.99,
+            "gm_pct": 10.32,
+            "rd_pct": 3.83,
+            "gm_ex_rd_pct": 6.49,
+            "per_t_gp": 654,
+            "per_t_gp_ex_rd": 411,
+            "per_t_ebitda": 466,
+            "per_t_attr": 240,
+            "per_t_da": 128
+          },
+          "2023": {
+            "vol_wan": 2653.0,
+            "rev_yi": 1638.97,
+            "gm_pct": 9.4,
+            "rd_pct": 4.17,
+            "gm_ex_rd_pct": 5.24,
+            "per_t_gp": 581,
+            "per_t_gp_ex_rd": 324,
+            "per_t_ebitda": 444,
+            "per_t_attr": 191,
+            "per_t_da": 145
+          },
+          "2024": {
+            "vol_wan": 2530.0,
+            "rev_yi": 1441.12,
+            "gm_pct": 6.84,
+            "rd_pct": 3.97,
+            "gm_ex_rd_pct": 2.87,
+            "per_t_gp": 389,
+            "per_t_gp_ex_rd": 163,
+            "per_t_ebitda": 341,
+            "per_t_attr": 80,
+            "per_t_da": 159
+          },
+          "2025": {
+            "vol_wan": 2263.0,
+            "rev_yi": 1211.38,
+            "gm_pct": 9.71,
+            "rd_pct": 4.44,
+            "gm_ex_rd_pct": 5.27,
+            "per_t_gp": 520,
+            "per_t_gp_ex_rd": 282,
+            "per_t_ebitda": 403,
+            "per_t_attr": 115,
+            "per_t_da": 180
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 10.57,
+            "std": 2.42,
+            "cv_pct": 22.9,
+            "min": 6.84,
+            "max": 14.29,
+            "y2024": 6.84,
+            "y2025": 9.71
+          },
+          "gm_ex_rd_pct": {
+            "mean": 6.62,
+            "std": 2.6,
+            "cv_pct": 39.2,
+            "min": 2.87,
+            "max": 10.56,
+            "y2024": 2.87,
+            "y2025": 5.27
+          },
+          "per_t_gp": {
+            "mean": 609.83,
+            "std": 142.51,
+            "cv_pct": 23.4,
+            "min": 389,
+            "max": 854,
+            "y2024": 389,
+            "y2025": 520
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 381.17,
+            "std": 146.8,
+            "cv_pct": 38.5,
+            "min": 163,
+            "max": 618,
+            "y2024": 163,
+            "y2025": 282
+          },
+          "per_t_ebitda": {
+            "mean": 457.33,
+            "std": 81.7,
+            "cv_pct": 17.9,
+            "min": 341,
+            "max": 608,
+            "y2024": 341,
+            "y2025": 403
+          },
+          "per_t_attr": {
+            "mean": 209.5,
+            "std": 97.27,
+            "cv_pct": 46.4,
+            "min": 80,
+            "max": 376,
+            "y2024": 80,
+            "y2025": 115
+          },
+          "per_t_da": {
+            "mean": 145.17,
+            "std": 19.16,
+            "cv_pct": 13.2,
+            "min": 127,
+            "max": 180,
+            "y2024": 159,
+            "y2025": 180
+          }
+        }
+      },
+      "河钢股份": {
+        "rd_mat_share_2025_pct": 72.5,
+        "dep_rate_2025_pct": 4.15,
+        "by_year": {
+          "2020": {
+            "vol_wan": 2348.99,
+            "rev_yi": 1076.57,
+            "gm_pct": 12.37,
+            "rd_pct": 2.62,
+            "gm_ex_rd_pct": 9.75,
+            "per_t_gp": 567,
+            "per_t_gp_ex_rd": 447,
+            "per_t_ebitda": 581,
+            "per_t_attr": 72,
+            "per_t_da": 293
+          },
+          "2021": {
+            "vol_wan": 2554.85,
+            "rev_yi": 1496.26,
+            "gm_pct": 10.98,
+            "rd_pct": 2.47,
+            "gm_ex_rd_pct": 8.5,
+            "per_t_gp": 643,
+            "per_t_gp_ex_rd": 498,
+            "per_t_ebitda": 670,
+            "per_t_attr": 105,
+            "per_t_da": 312
+          },
+          "2022": {
+            "vol_wan": 2650.61,
+            "rev_yi": 1434.7,
+            "gm_pct": 9.3,
+            "rd_pct": 2.13,
+            "gm_ex_rd_pct": 7.16,
+            "per_t_gp": 503,
+            "per_t_gp_ex_rd": 388,
+            "per_t_ebitda": 535,
+            "per_t_attr": 53,
+            "per_t_da": 288
+          },
+          "2023": {
+            "vol_wan": 2605.42,
+            "rev_yi": 1227.44,
+            "gm_pct": 10.22,
+            "rd_pct": 2.09,
+            "gm_ex_rd_pct": 8.13,
+            "per_t_gp": 481,
+            "per_t_gp_ex_rd": 383,
+            "per_t_ebitda": 530,
+            "per_t_attr": 42,
+            "per_t_da": 281
+          },
+          "2024": {
+            "vol_wan": 2725.0,
+            "rev_yi": 1216.17,
+            "gm_pct": 9.65,
+            "rd_pct": 1.93,
+            "gm_ex_rd_pct": 7.73,
+            "per_t_gp": 431,
+            "per_t_gp_ex_rd": 345,
+            "per_t_ebitda": 510,
+            "per_t_attr": 26,
+            "per_t_da": 287
+          },
+          "2025": {
+            "vol_wan": 2812.0,
+            "rev_yi": 1181.37,
+            "gm_pct": 10.65,
+            "rd_pct": 2.28,
+            "gm_ex_rd_pct": 8.37,
+            "per_t_gp": 448,
+            "per_t_gp_ex_rd": 352,
+            "per_t_ebitda": 521,
+            "per_t_attr": 36,
+            "per_t_da": 305
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 10.53,
+            "std": 1.0,
+            "cv_pct": 9.5,
+            "min": 9.3,
+            "max": 12.37,
+            "y2024": 9.65,
+            "y2025": 10.65
+          },
+          "gm_ex_rd_pct": {
+            "mean": 8.27,
+            "std": 0.8,
+            "cv_pct": 9.6,
+            "min": 7.16,
+            "max": 9.75,
+            "y2024": 7.73,
+            "y2025": 8.37
+          },
+          "per_t_gp": {
+            "mean": 512.17,
+            "std": 72.9,
+            "cv_pct": 14.2,
+            "min": 431,
+            "max": 643,
+            "y2024": 431,
+            "y2025": 448
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 402.17,
+            "std": 54.08,
+            "cv_pct": 13.4,
+            "min": 345,
+            "max": 498,
+            "y2024": 345,
+            "y2025": 352
+          },
+          "per_t_ebitda": {
+            "mean": 557.83,
+            "std": 54.86,
+            "cv_pct": 9.8,
+            "min": 510,
+            "max": 670,
+            "y2024": 510,
+            "y2025": 521
+          },
+          "per_t_attr": {
+            "mean": 55.67,
+            "std": 26.34,
+            "cv_pct": 47.3,
+            "min": 26,
+            "max": 105,
+            "y2024": 26,
+            "y2025": 36
+          },
+          "per_t_da": {
+            "mean": 294.33,
+            "std": 10.8,
+            "cv_pct": 3.7,
+            "min": 281,
+            "max": 312,
+            "y2024": 287,
+            "y2025": 305
+          }
+        }
+      },
+      "新钢股份": {
+        "rd_mat_share_2025_pct": 53.0,
+        "dep_rate_2025_pct": 3.5,
+        "by_year": {
+          "2020": {
+            "vol_wan": 925.5,
+            "rev_yi": 724.12,
+            "gm_pct": 5.92,
+            "rd_pct": 0.87,
+            "gm_ex_rd_pct": 5.05,
+            "per_t_gp": 463,
+            "per_t_gp_ex_rd": 395,
+            "per_t_ebitda": 492,
+            "per_t_attr": 292,
+            "per_t_da": 110
+          },
+          "2021": {
+            "vol_wan": 975.94,
+            "rev_yi": 1049.13,
+            "gm_pct": 6.23,
+            "rd_pct": 0.58,
+            "gm_ex_rd_pct": 5.65,
+            "per_t_gp": 670,
+            "per_t_gp_ex_rd": 607,
+            "per_t_ebitda": 671,
+            "per_t_attr": 445,
+            "per_t_da": 108
+          },
+          "2022": {
+            "vol_wan": 1025.6,
+            "rev_yi": 990.01,
+            "gm_pct": 3.21,
+            "rd_pct": 0.66,
+            "gm_ex_rd_pct": 2.55,
+            "per_t_gp": 310,
+            "per_t_gp_ex_rd": 246,
+            "per_t_ebitda": 247,
+            "per_t_attr": 102,
+            "per_t_da": 112
+          },
+          "2023": {
+            "vol_wan": 1081.52,
+            "rev_yi": 711.43,
+            "gm_pct": 1.9,
+            "rd_pct": 1.0,
+            "gm_ex_rd_pct": 0.89,
+            "per_t_gp": 125,
+            "per_t_gp_ex_rd": 59,
+            "per_t_ebitda": 165,
+            "per_t_attr": 46,
+            "per_t_da": 102
+          },
+          "2024": {
+            "vol_wan": 998.0,
+            "rev_yi": 418.04,
+            "gm_pct": 0.95,
+            "rd_pct": 1.28,
+            "gm_ex_rd_pct": -0.34,
+            "per_t_gp": 40,
+            "per_t_gp_ex_rd": -14,
+            "per_t_ebitda": 131,
+            "per_t_attr": 3,
+            "per_t_da": 112
+          },
+          "2025": {
+            "vol_wan": 901.64,
+            "rev_yi": 358.09,
+            "gm_pct": 3.52,
+            "rd_pct": 1.1,
+            "gm_ex_rd_pct": 2.43,
+            "per_t_gp": 140,
+            "per_t_gp_ex_rd": 96,
+            "per_t_ebitda": 177,
+            "per_t_attr": 5,
+            "per_t_da": 150
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 3.62,
+            "std": 1.93,
+            "cv_pct": 53.3,
+            "min": 0.95,
+            "max": 6.23,
+            "y2024": 0.95,
+            "y2025": 3.52
+          },
+          "gm_ex_rd_pct": {
+            "mean": 2.71,
+            "std": 2.11,
+            "cv_pct": 78.2,
+            "min": -0.34,
+            "max": 5.65,
+            "y2024": -0.34,
+            "y2025": 2.43
+          },
+          "per_t_gp": {
+            "mean": 291.33,
+            "std": 218.69,
+            "cv_pct": 75.1,
+            "min": 40,
+            "max": 670,
+            "y2024": 40,
+            "y2025": 140
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 231.5,
+            "std": 214.6,
+            "cv_pct": 92.7,
+            "min": -14,
+            "max": 607,
+            "y2024": -14,
+            "y2025": 96
+          },
+          "per_t_ebitda": {
+            "mean": 313.83,
+            "std": 199.2,
+            "cv_pct": 63.5,
+            "min": 131,
+            "max": 671,
+            "y2024": 131,
+            "y2025": 177
+          },
+          "per_t_attr": {
+            "mean": 148.83,
+            "std": 164.79,
+            "cv_pct": 110.7,
+            "min": 3,
+            "max": 445,
+            "y2024": 3,
+            "y2025": 5
+          },
+          "per_t_da": {
+            "mean": 115.67,
+            "std": 15.72,
+            "cv_pct": 13.6,
+            "min": 102,
+            "max": 150,
+            "y2024": 112,
+            "y2025": 150
+          }
+        }
+      },
+      "鞍钢股份": {
+        "rd_mat_share_2025_pct": 26.6,
+        "dep_rate_2025_pct": 2.68,
+        "by_year": {
+          "2020": {
+            "vol_wan": 2461.0,
+            "rev_yi": 1009.03,
+            "gm_pct": 6.53,
+            "rd_pct": 0.41,
+            "gm_ex_rd_pct": 6.12,
+            "per_t_gp": 268,
+            "per_t_gp_ex_rd": 251,
+            "per_t_ebitda": 292,
+            "per_t_attr": 80,
+            "per_t_da": 157
+          },
+          "2021": {
+            "vol_wan": 2440.0,
+            "rev_yi": 1366.74,
+            "gm_pct": 9.69,
+            "rd_pct": 0.47,
+            "gm_ex_rd_pct": 9.22,
+            "per_t_gp": 543,
+            "per_t_gp_ex_rd": 516,
+            "per_t_ebitda": 549,
+            "per_t_attr": 284,
+            "per_t_da": 160
+          },
+          "2022": {
+            "vol_wan": 2581.5,
+            "rev_yi": 1310.72,
+            "gm_pct": 2.33,
+            "rd_pct": 0.55,
+            "gm_ex_rd_pct": 1.77,
+            "per_t_gp": 118,
+            "per_t_gp_ex_rd": 90,
+            "per_t_ebitda": 153,
+            "per_t_attr": 4,
+            "per_t_da": 149
+          },
+          "2023": {
+            "vol_wan": 2485.49,
+            "rev_yi": 1135.02,
+            "gm_pct": -0.47,
+            "rd_pct": 0.43,
+            "gm_ex_rd_pct": -0.9,
+            "per_t_gp": -22,
+            "per_t_gp_ex_rd": -41,
+            "per_t_ebitda": -4,
+            "per_t_attr": -131,
+            "per_t_da": 152
+          },
+          "2024": {
+            "vol_wan": 2395.1,
+            "rev_yi": 1051.01,
+            "gm_pct": -3.54,
+            "rd_pct": 0.45,
+            "gm_ex_rd_pct": -3.99,
+            "per_t_gp": -155,
+            "per_t_gp_ex_rd": -175,
+            "per_t_ebitda": -110,
+            "per_t_attr": -297,
+            "per_t_da": 171
+          },
+          "2025": {
+            "vol_wan": 2384.32,
+            "rev_yi": 960.52,
+            "gm_pct": -1.25,
+            "rd_pct": 0.5,
+            "gm_ex_rd_pct": -1.75,
+            "per_t_gp": -50,
+            "per_t_gp_ex_rd": -71,
+            "per_t_ebitda": 34,
+            "per_t_attr": -171,
+            "per_t_da": 183
+          }
+        },
+        "summary_6yr": {
+          "gm_pct": {
+            "mean": 2.21,
+            "std": 4.6,
+            "cv_pct": 207.6,
+            "min": -3.54,
+            "max": 9.69,
+            "y2024": -3.54,
+            "y2025": -1.25
+          },
+          "gm_ex_rd_pct": {
+            "mean": 1.75,
+            "std": 4.6,
+            "cv_pct": 263.8,
+            "min": -3.99,
+            "max": 9.22,
+            "y2024": -3.99,
+            "y2025": -1.75
+          },
+          "per_t_gp": {
+            "mean": 117.0,
+            "std": 232.91,
+            "cv_pct": 199.1,
+            "min": -155,
+            "max": 543,
+            "y2024": -155,
+            "y2025": -50
+          },
+          "per_t_gp_ex_rd": {
+            "mean": 95.0,
+            "std": 231.14,
+            "cv_pct": 243.3,
+            "min": -175,
+            "max": 516,
+            "y2024": -175,
+            "y2025": -71
+          },
+          "per_t_ebitda": {
+            "mean": 152.33,
+            "std": 217.61,
+            "cv_pct": 142.8,
+            "min": -110,
+            "max": 549,
+            "y2024": -110,
+            "y2025": 34
+          },
+          "per_t_attr": {
+            "mean": -38.5,
+            "std": 188.32,
+            "cv_pct": 489.1,
+            "min": -297,
+            "max": 284,
+            "y2024": -297,
+            "y2025": -171
+          },
+          "per_t_da": {
+            "mean": 162.0,
+            "std": 11.69,
+            "cv_pct": 7.2,
+            "min": 149,
+            "max": 183,
+            "y2024": 171,
+            "y2025": 183
+          }
+        }
+      }
+    },
+    "valin_ex_vama_split": {
+      "2023": {
+        "total_attr_yi": 50.79,
+        "vama_50pct_attr_yi": 12.37,
+        "ex_vama_attr_yi": 38.42,
+        "vama_share_of_attr_pct": 24.4,
+        "ex_vama_per_t_attr": 145,
+        "total_per_t_attr": 191,
+        "ex_vama_ebt_proxy_yi": 45.77
+      },
+      "2024": {
+        "total_attr_yi": 20.32,
+        "vama_50pct_attr_yi": 10.25,
+        "ex_vama_attr_yi": 10.08,
+        "vama_share_of_attr_pct": 50.4,
+        "ex_vama_per_t_attr": 40,
+        "total_per_t_attr": 80,
+        "ex_vama_ebt_proxy_yi": 15.79
+      },
+      "2025": {
+        "total_attr_yi": 26.11,
+        "vama_50pct_attr_yi": 9.85,
+        "ex_vama_attr_yi": 16.26,
+        "vama_share_of_attr_pct": 37.7,
+        "ex_vama_per_t_attr": 72,
+        "total_per_t_attr": 115,
+        "ex_vama_ebt_proxy_yi": 25.07
+      },
+      "2026H1": {
+        "total_attr_yi": 2.25,
+        "vama_50pct_attr_yi": 3.27,
+        "ex_vama_attr_yi": -1.02,
+        "vama_share_of_attr_pct": 145.1,
+        "ex_vama_per_t_attr": -9,
+        "total_per_t_attr": 20,
+        "ex_vama_ebt_proxy_yi": 0.83
+      }
+    },
+    "q3_2026_stress_test": {
+      "中信特钢": {
+        "rev_9m26_yi": 807.06,
+        "gm_9m25_pct": 14.72,
+        "gm_9m26_pct": 14.09,
+        "gm_yoy_pct": -0.63,
+        "rd_9m26_pct": 3.91,
+        "gm_ex_rd_9m26_pct": 10.19,
+        "attr_9m26_yi": 41.6,
+        "attr_9m26_yoy_pct": -3.94,
+        "attr_26q3_yi": 11.7,
+        "attr_26q3_yoy_pct": -23.64,
+        "ded_26q3_yi": 11.34,
+        "ded_26q3_yoy_pct": -25.38
+      },
+      "南钢股份": {
+        "rev_9m26_yi": 478.77,
+        "gm_9m25_pct": 13.8,
+        "gm_9m26_pct": 12.29,
+        "gm_yoy_pct": -1.51,
+        "rd_9m26_pct": 3.82,
+        "gm_ex_rd_9m26_pct": 8.47,
+        "attr_9m26_yi": 17.99,
+        "attr_9m26_yoy_pct": -17.35,
+        "attr_26q3_yi": 4.77,
+        "attr_26q3_yoy_pct": -33.18,
+        "ded_26q3_yi": 3.87,
+        "ded_26q3_yoy_pct": -41.92
+      },
+      "宝钢股份": {
+        "rev_9m26_yi": 2456.48,
+        "gm_9m25_pct": 7.19,
+        "gm_9m26_pct": 5.8,
+        "gm_yoy_pct": -1.39,
+        "rd_9m26_pct": 0.96,
+        "gm_ex_rd_9m26_pct": 4.84,
+        "attr_9m26_yi": 67.39,
+        "attr_9m26_yoy_pct": -15.33,
+        "attr_26q3_yi": 21.67,
+        "attr_26q3_yoy_pct": -29.67,
+        "ded_26q3_yi": 19.61,
+        "ded_26q3_yoy_pct": -40.5
+      },
+      "华菱钢铁": {
+        "rev_9m26_yi": 920.06,
+        "gm_9m25_pct": 9.84,
+        "gm_9m26_pct": 6.93,
+        "gm_yoy_pct": -2.91,
+        "rd_9m26_pct": 4.17,
+        "gm_ex_rd_9m26_pct": 2.76,
+        "attr_9m26_yi": 2.5,
+        "attr_9m26_yoy_pct": -90.04,
+        "attr_26q3_yi": 0.25,
+        "attr_26q3_yoy_pct": -96.77,
+        "ded_26q3_yi": -1.37,
+        "ded_26q3_yoy_pct": -117.71
+      },
+      "河钢股份": {
+        "rev_9m26_yi": 990.18,
+        "gm_9m25_pct": 8.05,
+        "gm_9m26_pct": 8.25,
+        "gm_yoy_pct": 0.21,
+        "rd_9m26_pct": 1.57,
+        "gm_ex_rd_9m26_pct": 6.68,
+        "attr_9m26_yi": 6.95,
+        "attr_9m26_yoy_pct": -15.6,
+        "attr_26q3_yi": 0.57,
+        "attr_26q3_yoy_pct": -74.63,
+        "ded_26q3_yi": -0.04,
+        "ded_26q3_yoy_pct": -104.35
+      },
+      "新钢股份": {
+        "rev_9m26_yi": 242.04,
+        "gm_9m25_pct": 3.97,
+        "gm_9m26_pct": 0.12,
+        "gm_yoy_pct": -3.85,
+        "rd_9m26_pct": 1.16,
+        "gm_ex_rd_9m26_pct": -1.04,
+        "attr_9m26_yi": -8.09,
+        "attr_9m26_yoy_pct": -326.02,
+        "attr_26q3_yi": -2.03,
+        "attr_26q3_yoy_pct": -181.5,
+        "ded_26q3_yi": -2.38,
+        "ded_26q3_yoy_pct": -232.3
+      },
+      "鞍钢股份": {
+        "rev_9m26_yi": 698.66,
+        "gm_9m25_pct": 0.25,
+        "gm_9m26_pct": -2.83,
+        "gm_yoy_pct": -3.08,
+        "rd_9m26_pct": 0.41,
+        "gm_ex_rd_9m26_pct": -3.23,
+        "attr_9m26_yi": -40.34,
+        "attr_9m26_yoy_pct": -102.61,
+        "attr_26q3_yi": -19.87,
+        "attr_26q3_yoy_pct": -126.83,
+        "ded_26q3_yi": -19.98,
+        "ded_26q3_yoy_pct": -113.01
+      }
+    }
+  },
+  "module5_sensitivity": {
+    "assumptions": {
+      "sales_vol_base_wan_t": 2263,
+      "fx_usd_cny": 7.1,
+      "weighted_attr_equity_all_pct": 88.9,
+      "weighted_attr_equity_raw_pct": 92.0,
+      "combined_coeff_normal_all": 0.729,
+      "combined_coeff_low_all": 0.8,
+      "combined_coeff_normal_raw": 0.755,
+      "combined_coeff_low_raw": 0.828
+    },
+    "table": [
+      {
+        "factor": "吨钢价差 (±50元)",
+        "shock": "±50 元/吨",
+        "pre_tax_yi": 11.32,
+        "attr_normal_etr18_yi": 8.25,
+        "attr_low_etr10_yi": 9.05,
+        "pct_of_2025_attr_normal": 31.6
+      },
+      {
+        "factor": "吨钢价差 (±100元)",
+        "shock": "±100 元/吨",
+        "pre_tax_yi": 22.63,
+        "attr_normal_etr18_yi": 16.49,
+        "attr_low_etr10_yi": 18.1,
+        "pct_of_2025_attr_normal": 63.2
+      },
+      {
+        "factor": "进口铁矿石",
+        "shock": "±10 美元/吨 (折±71元×3,340万t)",
+        "pre_tax_yi": 23.71,
+        "attr_normal_etr18_yi": 17.89,
+        "attr_low_etr10_yi": 19.64,
+        "pct_of_2025_attr_normal": 68.5,
+        "lag_quarter_shock_attr_normal_yi": 1.49
+      },
+      {
+        "factor": "炼焦煤",
+        "shock": "±200 元/吨 (×750.7万t)",
+        "pre_tax_yi": 15.01,
+        "attr_normal_etr18_yi": 11.33,
+        "attr_low_etr10_yi": 12.43,
+        "pct_of_2025_attr_normal": 43.4,
+        "lag_quarter_shock_attr_normal_yi": 0.47
+      },
+      {
+        "factor": "喷吹煤",
+        "shock": "±200 元/吨 (×405.4万t)",
+        "pre_tax_yi": 8.11,
+        "attr_normal_etr18_yi": 6.12,
+        "attr_low_etr10_yi": 6.71,
+        "pct_of_2025_attr_normal": 23.4,
+        "lag_quarter_shock_attr_normal_yi": 0.25
+      },
+      {
+        "factor": "外购焦炭",
+        "shock": "±200 元/吨 (×361.4万t)",
+        "pre_tax_yi": 7.23,
+        "attr_normal_etr18_yi": 5.45,
+        "attr_low_etr10_yi": 5.99,
+        "pct_of_2025_attr_normal": 20.9,
+        "lag_quarter_shock_attr_normal_yi": 0.23
+      },
+      {
+        "factor": "废钢",
+        "shock": "±200 元/吨 (×605.0万t)",
+        "pre_tax_yi": 12.1,
+        "attr_normal_etr18_yi": 9.13,
+        "attr_low_etr10_yi": 10.02,
+        "pct_of_2025_attr_normal": 35.0,
+        "lag_quarter_shock_attr_normal_yi": 0.38
+      },
+      {
+        "factor": "外购电力",
+        "shock": "±0.05 元/度 (×52.0亿度)",
+        "pre_tax_yi": 2.6,
+        "attr_normal_etr18_yi": 1.96,
+        "attr_low_etr10_yi": 2.15,
+        "pct_of_2025_attr_normal": 7.5
+      },
+      {
+        "factor": "钢材销量 (保守无杠杆)",
+        "shock": "±5% (±113.2万t × 452元)",
+        "pre_tax_yi": 5.11,
+        "attr_normal_etr18_yi": 3.73,
+        "attr_low_etr10_yi": 4.09,
+        "pct_of_2025_attr_normal": 14.3
+      },
+      {
+        "factor": "钢材销量 (含固定成本杠杆)",
+        "shock": "±5% (±113.2万t × 733元)",
+        "pre_tax_yi": 8.29,
+        "attr_normal_etr18_yi": 6.04,
+        "attr_low_etr10_yi": 6.63,
+        "pct_of_2025_attr_normal": 23.2
+      }
+    ]
+  },
+  "module6_midcycle_and_floor": {
+    "post_property_3yr_avg_2023_2025": {
+      "steel_per_t_gp": 441,
+      "cons_per_t_gp_ex_rd": 256,
+      "per_t_ebitda": 396,
+      "attr_yi": 32.41,
+      "ded_yi": 27.65,
+      "vama_50pct_attr_yi": 10.82,
+      "ex_vama_attr_yi": 21.58
+    },
+    "midcycle_estimates_2280wan_t": {
+      "reported_basis": {
+        "steel_per_t_gp": "400-460 元/吨",
+        "per_t_gp_ex_rd": "240-290 元/吨",
+        "per_t_ebitda": "360-420 元/吨 (年化 EBITDA 82-96 亿)",
+        "attr_np_incl_vama_yi": "24-34 亿元 (其中 VAMA 50% 贡献约 7-10 亿元)",
+        "attr_np_ex_vama_yi": "15-24 亿元"
+      },
+      "economic_normalized_ex_vat_and_dep_aligned": {
+        "dep_alignment_drag_pretax_yi": "-7.6 至 -8.5 亿元 (向宝钢 3.90% / 南钢 3.98% 靠拢)",
+        "vat_5pct_expiry_drag_pretax_yi": "-4.9 亿元 (2025口径, 2027-12-31到期)",
+        "attr_np_incl_vama_yi": "15-24 亿元",
+        "attr_np_ex_vama_yi": "7-15 亿元"
+      },
+      "cycle_floor_deducted_np": {
+        "normal_trough_2024_like": "含 VAMA 扣非归母 5-12 亿元 (剔 VAMA 本部 0 至 -4 亿元)",
+        "extreme_scissor_2026Q3_annualized": "含 VAMA 扣非归母 -5 至 +2 亿元 (单季 -1.37 亿; 剔 VAMA 本部深亏 -8 至 -15 亿元)"
+      }
+    }
+  }
+}
