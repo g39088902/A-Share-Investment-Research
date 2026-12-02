@@ -3,7 +3,7 @@ title: 中信特钢（000708）原始资料清单
 updated: 2026-12-02
 type: index
 tags: [research, 中信特钢, 000708, 原始资料]
-related: [中信特钢/README.md]
+related: [中信特钢_已完成8章/README.md]
 ---
 
 # 中信特钢原始资料
