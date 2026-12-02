@@ -1,0 +1,1140 @@
+{
+  "meta": {
+    "chapter": "Chapter 8: Risk Register, Joint Stress Test & Falsification Check",
+    "valuation_anchor_date": "2026-12-01",
+    "announcement_cutoff_date": "2026-12-02",
+    "njgk_close_1201": "7.14",
+    "njgk_close_1202_note": "7.08",
+    "nb_close_1201": "13.21",
+    "nb_close_1202_note": "13.04",
+    "grcb_close_1201_hkd": "1.280",
+    "grcb_close_1202_hkd_note": "1.275",
+    "fvtpl_stocks_26h1_wan": "101021.34",
+    "fvtpl_stocks_0930_wan": "95994.15",
+    "fvtpl_stocks_1201_wan": "83932.76",
+    "fvtpl_stocks_1202_wan_note": "83736.76",
+    "shares_total": "1730339644",
+    "mcap_1201_yi": "123.5463",
+    "nb_held_mcap_1201_yi": "163.3227",
+    "mcap_inversion_1201_yi": "39.7765",
+    "mcap_inversion_1202_yi_note": "38.7129"
+  },
+  "module1_new_verifications": {
+    "rate_sensitivity_official_history": [
+      {
+        "period": "2022-12-31",
+        "bp100_np_yuan": "14542500.00",
+        "implied_float_principal_25tax_yi": "19.39"
+      },
+      {
+        "period": "2023-12-31",
+        "bp100_np_yuan": "12367500.00",
+        "implied_float_principal_25tax_yi": "16.49"
+      },
+      {
+        "period": "2024-12-31",
+        "bp100_np_yuan": "7800000.00",
+        "implied_float_principal_25tax_yi": "10.40"
+      },
+      {
+        "period": "2025-12-31",
+        "bp100_np_yuan": "11550000.00",
+        "implied_float_principal_25tax_yi": "15.40"
+      },
+      {
+        "period": "2026-06-30",
+        "bp100_np_yuan": "12750000.00",
+        "implied_float_principal_25tax_yi": "17.00"
+      }
+    ],
+    "price_sensitivity_official_history": [
+      {
+        "period": "2022-12-31",
+        "pct10_np_yuan": "151610912.27",
+        "implied_listed_fv_25tax_yi": "20.21"
+      },
+      {
+        "period": "2023-12-31",
+        "pct10_np_yuan": "147957907.19",
+        "implied_listed_fv_25tax_yi": "19.73"
+      },
+      {
+        "period": "2024-12-31",
+        "pct10_np_yuan": "88794821.42",
+        "implied_listed_fv_25tax_yi": "11.84"
+      },
+      {
+        "period": "2025-12-31",
+        "pct10_np_yuan": "89346265.20",
+        "implied_listed_fv_25tax_yi": "11.91"
+      },
+      {
+        "period": "2026-06-30",
+        "pct10_np_yuan": "76368552.95",
+        "implied_listed_fv_25tax_yi": "10.18"
+      }
+    ],
+    "frozen_cash_litigation_trajectory_yuan": {
+      "2023-12-31": "23973274.15",
+      "2024-12-31": "8628867.10",
+      "2025-12-31": "27544038.82",
+      "2026-06-30_note_p111": "40856233.13",
+      "2026-09-30_cf_stmt": "49022793.73",
+      "multiple_26q3_vs_2024": "5.68"
+    },
+    "mortgage_guarantees_wan": {
+      "2023-12-31": "7757.00",
+      "2025-12-31": "10235.15",
+      "2026-06-30": "9550.18"
+    },
+    "q4_seasonality_2023_2025": {
+      "2023": {
+        "9M_attr_yi": "16.6988",
+        "Q4_attr_yi": "-1.0973",
+        "FY_attr_yi": "15.6015",
+        "FY_asset_imp_yi": "-6.0824",
+        "FY_fv_chg_yi": "-1.4077"
+      },
+      "2024": {
+        "9M_attr_yi": "18.3821",
+        "Q4_attr_yi": "-1.1298",
+        "FY_attr_yi": "17.2523",
+        "FY_asset_imp_yi": "-7.7378",
+        "FY_fv_chg_yi": "0.2478"
+      },
+      "2025": {
+        "9M_attr_yi": "24.3820",
+        "Q4_attr_yi": "-6.0797",
+        "FY_attr_yi": "18.3023",
+        "FY_asset_imp_yi": "-6.3905",
+        "FY_fv_chg_yi": "-2.1105"
+      }
+    },
+    "q4_2026_conditional_scenarios": [
+      {
+        "scenario": "情景1_无大额地产及广农商减值(仅FVTPL+常规创投微调)",
+        "9m26_attr_yi": "17.53",
+        "q4_regular_pre_imp_yi": "5.00",
+        "re_imp_attr_yi": "0.00",
+        "grcb_imp_yi": "0.00",
+        "vc_q4_adj_yi": "-1.00",
+        "fvtpl_q4_aftertax_yi": "-0.90",
+        "q4_implied_attr_yi": "3.10",
+        "fy26_implied_attr_yi": "20.63",
+        "implied_30pct_div_total_yi": "6.19",
+        "implied_30pct_dps_yuan": "0.3576",
+        "implied_div_yield_at_714_pct": "5.01"
+      },
+      {
+        "scenario": "情景2_基准减值出清(地产基准-5.50亿+广农商市价-3.77亿+FVTPL/创投)",
+        "9m26_attr_yi": "17.53",
+        "q4_regular_pre_imp_yi": "5.00",
+        "re_imp_attr_yi": "-5.50",
+        "grcb_imp_yi": "-3.77",
+        "vc_q4_adj_yi": "-1.50",
+        "fvtpl_q4_aftertax_yi": "-0.90",
+        "q4_implied_attr_yi": "-6.67",
+        "fy26_implied_attr_yi": "10.86",
+        "implied_30pct_div_total_yi": "3.26",
+        "implied_30pct_dps_yuan": "0.1883",
+        "implied_div_yield_at_714_pct": "2.64"
+      },
+      {
+        "scenario": "情景3_重度出清(地产悲观-14.01亿+广农商-4.26亿+创投-2.50亿+FVTPL)",
+        "9m26_attr_yi": "17.53",
+        "q4_regular_pre_imp_yi": "5.00",
+        "re_imp_attr_yi": "-14.01",
+        "grcb_imp_yi": "-4.26",
+        "vc_q4_adj_yi": "-2.50",
+        "fvtpl_q4_aftertax_yi": "-0.90",
+        "q4_implied_attr_yi": "-16.67",
+        "fy26_implied_attr_yi": "0.86",
+        "implied_30pct_div_total_yi": "0.26",
+        "implied_30pct_dps_yuan": "0.0149",
+        "implied_div_yield_at_714_pct": "0.21"
+      }
+    ]
+  },
+  "module2_joint_cashflow_stress_2026Q4_2029": {
+    "scenarios": [
+      {
+        "scenario_id": "A_Base",
+        "label": "情景 A：基准平稳退出（银行股利微增+地产80%去化+利率平稳+维持30%分红5.54亿）",
+        "periods": [
+          {
+            "period": "2026Q4_stub",
+            "nb_div_yi": "4.10",
+            "other_div_yi": "0.15",
+            "entity_cf_yi": "0.15",
+            "re_pre_loan_cf_yi": "1.50",
+            "re_minority_leak_yi": "0.00",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-0.55",
+            "maint_and_vc_yi": "-0.20",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.65",
+            "total_pre_fin_cf_yi": "5.15",
+            "div_paid_yi": "0.00",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "5.15",
+            "dev_loan_repay_yi": "0.00",
+            "end_gross_debt_yi": "92.84",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "80.84",
+            "div_to_interest_cover_x": "7.73",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2027E",
+            "nb_div_yi": "7.06",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "13.00",
+            "re_minority_leak_yi": "-2.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-2.00",
+            "maint_and_vc_yi": "-0.80",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "5.76",
+            "total_pre_fin_cf_yi": "16.26",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "-2.93",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "7.80",
+            "dev_loan_repay_yi": "8.67",
+            "end_gross_debt_yi": "85.04",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "73.04",
+            "div_to_interest_cover_x": "3.99",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2028E",
+            "nb_div_yi": "7.27",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "16.50",
+            "re_minority_leak_yi": "-4.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-1.83",
+            "maint_and_vc_yi": "-0.60",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "6.34",
+            "total_pre_fin_cf_yi": "18.34",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "12.80",
+            "dev_loan_repay_yi": "9.77",
+            "end_gross_debt_yi": "72.24",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "60.24",
+            "div_to_interest_cover_x": "4.47",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2029E",
+            "nb_div_yi": "7.49",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "13.20",
+            "re_minority_leak_yi": "-4.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-1.55",
+            "maint_and_vc_yi": "-0.40",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "7.04",
+            "total_pre_fin_cf_yi": "15.74",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "10.20",
+            "dev_loan_repay_yi": "1.60",
+            "end_gross_debt_yi": "62.05",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "50.05",
+            "div_to_interest_cover_x": "5.40",
+            "residual_yi": "0.0000"
+          }
+        ],
+        "summary_2026Q4_2029": {
+          "start_net_debt_26q3_yi": "85.99",
+          "end_net_debt_2029_yi": "50.05",
+          "net_debt_change_yi": "-35.94",
+          "end_gross_debt_2029_yi": "62.05",
+          "cum_pre_fin_cf_yi": "55.49",
+          "cum_shareholder_out_yi": "19.55",
+          "cum_interest_yi": "5.93",
+          "peak_net_debt_yi": "80.84"
+        }
+      },
+      {
+        "scenario_id": "A_Buyback",
+        "label": "情景 A-Buyback：基准情景 + 2027 年实施 3.00 亿元注销式回购",
+        "periods": [
+          {
+            "period": "2026Q4_stub",
+            "nb_div_yi": "4.10",
+            "other_div_yi": "0.15",
+            "entity_cf_yi": "0.15",
+            "re_pre_loan_cf_yi": "1.50",
+            "re_minority_leak_yi": "0.00",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-0.55",
+            "maint_and_vc_yi": "-0.20",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.65",
+            "total_pre_fin_cf_yi": "5.15",
+            "div_paid_yi": "0.00",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "5.15",
+            "dev_loan_repay_yi": "0.00",
+            "end_gross_debt_yi": "92.84",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "80.84",
+            "div_to_interest_cover_x": "7.73",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2027E",
+            "nb_div_yi": "7.06",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "13.00",
+            "re_minority_leak_yi": "-2.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-2.00",
+            "maint_and_vc_yi": "-0.80",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "5.76",
+            "total_pre_fin_cf_yi": "16.26",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "-2.93",
+            "buyback_yi": "-3.00",
+            "net_cash_chg_ex_debt_yi": "4.80",
+            "dev_loan_repay_yi": "8.67",
+            "end_gross_debt_yi": "88.04",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "76.04",
+            "div_to_interest_cover_x": "3.99",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2028E",
+            "nb_div_yi": "7.27",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "16.50",
+            "re_minority_leak_yi": "-4.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-1.89",
+            "maint_and_vc_yi": "-0.60",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "6.28",
+            "total_pre_fin_cf_yi": "18.28",
+            "div_paid_yi": "-5.41",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "12.87",
+            "dev_loan_repay_yi": "9.77",
+            "end_gross_debt_yi": "75.18",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "63.18",
+            "div_to_interest_cover_x": "4.32",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2029E",
+            "nb_div_yi": "7.49",
+            "other_div_yi": "0.90",
+            "entity_cf_yi": "0.60",
+            "re_pre_loan_cf_yi": "13.20",
+            "re_minority_leak_yi": "-4.50",
+            "eff_rate_pct": "2.15",
+            "gross_interest_yi": "-1.62",
+            "maint_and_vc_yi": "-0.40",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "6.97",
+            "total_pre_fin_cf_yi": "15.67",
+            "div_paid_yi": "-5.41",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "10.26",
+            "dev_loan_repay_yi": "1.60",
+            "end_gross_debt_yi": "64.91",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "52.91",
+            "div_to_interest_cover_x": "5.19",
+            "residual_yi": "0.0000"
+          }
+        ],
+        "summary_2026Q4_2029": {
+          "start_net_debt_26q3_yi": "85.99",
+          "end_net_debt_2029_yi": "52.91",
+          "net_debt_change_yi": "-33.08",
+          "end_gross_debt_2029_yi": "64.91",
+          "cum_pre_fin_cf_yi": "55.36",
+          "cum_shareholder_out_yi": "22.29",
+          "cum_interest_yi": "6.05",
+          "peak_net_debt_yi": "80.84"
+        }
+      },
+      {
+        "scenario_id": "B_Downside",
+        "label": "情景 B：下行承压（银行分红-5%+地产缩水至28亿+利率+50bp+浮动分红4.80亿）",
+        "periods": [
+          {
+            "period": "2026Q4_stub",
+            "nb_div_yi": "4.10",
+            "other_div_yi": "0.10",
+            "entity_cf_yi": "0.05",
+            "re_pre_loan_cf_yi": "0.80",
+            "re_minority_leak_yi": "0.00",
+            "eff_rate_pct": "2.25",
+            "gross_interest_yi": "-0.57",
+            "maint_and_vc_yi": "-0.25",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.42",
+            "total_pre_fin_cf_yi": "4.22",
+            "div_paid_yi": "0.00",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "4.22",
+            "dev_loan_repay_yi": "0.00",
+            "end_gross_debt_yi": "93.77",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "81.77",
+            "div_to_interest_cover_x": "7.30",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2027E",
+            "nb_div_yi": "6.51",
+            "other_div_yi": "0.65",
+            "entity_cf_yi": "0.10",
+            "re_pre_loan_cf_yi": "7.50",
+            "re_minority_leak_yi": "-1.20",
+            "eff_rate_pct": "2.65",
+            "gross_interest_yi": "-2.48",
+            "maint_and_vc_yi": "-1.30",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.48",
+            "total_pre_fin_cf_yi": "9.78",
+            "div_paid_yi": "-4.80",
+            "xg_backlog_settle_yi": "-2.93",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "2.05",
+            "dev_loan_repay_yi": "8.67",
+            "end_gross_debt_yi": "91.72",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "79.72",
+            "div_to_interest_cover_x": "2.88",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2028E",
+            "nb_div_yi": "6.51",
+            "other_div_yi": "0.65",
+            "entity_cf_yi": "0.10",
+            "re_pre_loan_cf_yi": "10.50",
+            "re_minority_leak_yi": "-2.50",
+            "eff_rate_pct": "2.70",
+            "gross_interest_yi": "-2.48",
+            "maint_and_vc_yi": "-1.30",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.48",
+            "total_pre_fin_cf_yi": "11.48",
+            "div_paid_yi": "-4.80",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "6.68",
+            "dev_loan_repay_yi": "9.77",
+            "end_gross_debt_yi": "85.04",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "73.04",
+            "div_to_interest_cover_x": "2.89",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2029E",
+            "nb_div_yi": "6.51",
+            "other_div_yi": "0.65",
+            "entity_cf_yi": "0.10",
+            "re_pre_loan_cf_yi": "10.00",
+            "re_minority_leak_yi": "-2.50",
+            "eff_rate_pct": "2.70",
+            "gross_interest_yi": "-2.30",
+            "maint_and_vc_yi": "-1.00",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.96",
+            "total_pre_fin_cf_yi": "11.46",
+            "div_paid_yi": "-4.80",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "6.66",
+            "dev_loan_repay_yi": "1.60",
+            "end_gross_debt_yi": "78.37",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "66.37",
+            "div_to_interest_cover_x": "3.12",
+            "residual_yi": "0.0000"
+          }
+        ],
+        "summary_2026Q4_2029": {
+          "start_net_debt_26q3_yi": "85.99",
+          "end_net_debt_2029_yi": "66.37",
+          "net_debt_change_yi": "-19.62",
+          "end_gross_debt_2029_yi": "78.37",
+          "cum_pre_fin_cf_yi": "36.94",
+          "cum_shareholder_out_yi": "17.33",
+          "cum_interest_yi": "7.83",
+          "peak_net_debt_yi": "81.77"
+        }
+      },
+      {
+        "scenario_id": "C1_Extreme_FlexDiv",
+        "label": "情景 C1：极端共振+浮动降息（银行-15%+地产16亿+利率+120bp+创信实缴+4.29亿案半数败诉，派息降至3.80亿）",
+        "periods": [
+          {
+            "period": "2026Q4_stub",
+            "nb_div_yi": "4.10",
+            "other_div_yi": "0.05",
+            "entity_cf_yi": "-0.10",
+            "re_pre_loan_cf_yi": "0.30",
+            "re_minority_leak_yi": "0.00",
+            "eff_rate_pct": "2.40",
+            "gross_interest_yi": "-0.61",
+            "maint_and_vc_yi": "-0.30",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.13",
+            "total_pre_fin_cf_yi": "3.43",
+            "div_paid_yi": "0.00",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "3.43",
+            "dev_loan_repay_yi": "0.00",
+            "end_gross_debt_yi": "94.56",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "82.56",
+            "div_to_interest_cover_x": "6.76",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2027E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "4.00",
+            "re_minority_leak_yi": "-0.50",
+            "eff_rate_pct": "3.20",
+            "gross_interest_yi": "-3.03",
+            "maint_and_vc_yi": "-2.00",
+            "litigation_shock_yi": "-2.15",
+            "recurring_fcfe_yi": "0.59",
+            "total_pre_fin_cf_yi": "1.94",
+            "div_paid_yi": "-3.80",
+            "xg_backlog_settle_yi": "-2.93",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "-4.78",
+            "dev_loan_repay_yi": "8.67",
+            "end_gross_debt_yi": "99.34",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "87.34",
+            "div_to_interest_cover_x": "2.06",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2028E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "6.00",
+            "re_minority_leak_yi": "-1.00",
+            "eff_rate_pct": "3.40",
+            "gross_interest_yi": "-3.38",
+            "maint_and_vc_yi": "-1.50",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "0.74",
+            "total_pre_fin_cf_yi": "5.74",
+            "div_paid_yi": "-3.80",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "1.94",
+            "dev_loan_repay_yi": "9.77",
+            "end_gross_debt_yi": "97.40",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "85.40",
+            "div_to_interest_cover_x": "1.84",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2029E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "6.00",
+            "re_minority_leak_yi": "-1.00",
+            "eff_rate_pct": "3.40",
+            "gross_interest_yi": "-3.31",
+            "maint_and_vc_yi": "-1.00",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "1.31",
+            "total_pre_fin_cf_yi": "6.31",
+            "div_paid_yi": "-3.80",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "2.51",
+            "dev_loan_repay_yi": "1.60",
+            "end_gross_debt_yi": "94.89",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "82.89",
+            "div_to_interest_cover_x": "1.88",
+            "residual_yi": "0.0000"
+          }
+        ],
+        "summary_2026Q4_2029": {
+          "start_net_debt_26q3_yi": "85.99",
+          "end_net_debt_2029_yi": "82.89",
+          "net_debt_change_yi": "-3.10",
+          "end_gross_debt_2029_yi": "94.89",
+          "cum_pre_fin_cf_yi": "17.43",
+          "cum_shareholder_out_yi": "14.33",
+          "cum_interest_yi": "10.33",
+          "peak_net_debt_yi": "87.34"
+        }
+      },
+      {
+        "scenario_id": "C2_Extreme_RigidDiv",
+        "label": "情景 C2：极端共振+强撑刚性派息（同 C1 极端冲击下仍维持 5.54 亿/年刚性派息）",
+        "periods": [
+          {
+            "period": "2026Q4_stub",
+            "nb_div_yi": "4.10",
+            "other_div_yi": "0.05",
+            "entity_cf_yi": "-0.10",
+            "re_pre_loan_cf_yi": "0.30",
+            "re_minority_leak_yi": "0.00",
+            "eff_rate_pct": "2.40",
+            "gross_interest_yi": "-0.61",
+            "maint_and_vc_yi": "-0.30",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "3.13",
+            "total_pre_fin_cf_yi": "3.43",
+            "div_paid_yi": "0.00",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "3.43",
+            "dev_loan_repay_yi": "0.00",
+            "end_gross_debt_yi": "94.56",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "82.56",
+            "div_to_interest_cover_x": "6.76",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2027E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "4.00",
+            "re_minority_leak_yi": "-0.50",
+            "eff_rate_pct": "3.20",
+            "gross_interest_yi": "-3.03",
+            "maint_and_vc_yi": "-2.00",
+            "litigation_shock_yi": "-2.15",
+            "recurring_fcfe_yi": "0.59",
+            "total_pre_fin_cf_yi": "1.94",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "-2.93",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "-6.52",
+            "dev_loan_repay_yi": "8.67",
+            "end_gross_debt_yi": "101.08",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "89.08",
+            "div_to_interest_cover_x": "2.06",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2028E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "6.00",
+            "re_minority_leak_yi": "-1.00",
+            "eff_rate_pct": "3.40",
+            "gross_interest_yi": "-3.44",
+            "maint_and_vc_yi": "-1.50",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "0.68",
+            "total_pre_fin_cf_yi": "5.68",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "0.14",
+            "dev_loan_repay_yi": "9.77",
+            "end_gross_debt_yi": "100.93",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "88.93",
+            "div_to_interest_cover_x": "1.81",
+            "residual_yi": "0.0000"
+          },
+          {
+            "period": "2029E",
+            "nb_div_yi": "5.82",
+            "other_div_yi": "0.40",
+            "entity_cf_yi": "-0.60",
+            "re_pre_loan_cf_yi": "6.00",
+            "re_minority_leak_yi": "-1.00",
+            "eff_rate_pct": "3.40",
+            "gross_interest_yi": "-3.43",
+            "maint_and_vc_yi": "-1.00",
+            "litigation_shock_yi": "0.00",
+            "recurring_fcfe_yi": "1.19",
+            "total_pre_fin_cf_yi": "6.19",
+            "div_paid_yi": "-5.54",
+            "xg_backlog_settle_yi": "0.00",
+            "buyback_yi": "0.00",
+            "net_cash_chg_ex_debt_yi": "0.65",
+            "dev_loan_repay_yi": "1.60",
+            "end_gross_debt_yi": "100.29",
+            "end_cash_yi": "12.00",
+            "end_net_debt_yi": "88.29",
+            "div_to_interest_cover_x": "1.81",
+            "residual_yi": "0.0000"
+          }
+        ],
+        "summary_2026Q4_2029": {
+          "start_net_debt_26q3_yi": "85.99",
+          "end_net_debt_2029_yi": "88.29",
+          "net_debt_change_yi": "2.30",
+          "end_gross_debt_2029_yi": "100.29",
+          "cum_pre_fin_cf_yi": "17.25",
+          "cum_shareholder_out_yi": "19.55",
+          "cum_interest_yi": "10.51",
+          "peak_net_debt_yi": "89.08"
+        }
+      }
+    ],
+    "maturity_wall_2027h1_check": {
+      "rigid_bond_plus_keao_27h1_yi": "17.67",
+      "parent_bank_loans_maturing_27h1_yi": "26.69",
+      "total_27h1_gross_maturities_yi": "44.36",
+      "unused_bank_credit_26h1_yi": "59.39",
+      "unused_bond_quota_1117pf_yi": "42.20",
+      "total_credit_and_bond_headroom_yi": "101.59",
+      "nb_50pct_pledge_backup_yi": "81.66",
+      "headroom_to_27h1_rigid_x": "5.75",
+      "headroom_to_27h1_all_x": "2.29",
+      "boc_remaining_credit_yi": "1.00",
+      "boc_note": "中国银行授信余额仅1.00亿元（已用22.44/总额23.44亿），而科奥8.67亿与宁燕9.77亿开发贷均在中行城东支行，故紫星堂去化不足时中行端需额外授信/展期或由母公司过桥"
+    }
+  },
+  "module3_stressed_nav_matrix": {
+    "stressed_cases": [
+      {
+        "case": "基准（12-01市价13.21元 + 资产基准）",
+        "nb_price": "13.21",
+        "nb_val_yi": "163.32",
+        "nav_i_yi": "157.58",
+        "nav_i_sh": "9.11",
+        "nav_ii_yi": "171.65",
+        "nav_ii_sh": "9.92",
+        "nav_iii_yi": "143.56",
+        "nav_iii_sh": "8.30",
+        "vs_714_ii_pct": "38.93"
+      },
+      {
+        "case": "压力 S1（银行85折11.23元 + 资产悲观，对应第6章综合悲观）",
+        "nb_price": "11.23",
+        "nb_val_yi": "138.82",
+        "nav_i_yi": "112.96",
+        "nav_i_sh": "6.53",
+        "nav_ii_yi": "123.50",
+        "nav_ii_sh": "7.14",
+        "nav_iii_yi": "101.54",
+        "nav_iii_sh": "5.87",
+        "vs_714_ii_pct": "-0.04"
+      },
+      {
+        "case": "压力 S1+（银行85折11.23元 + 极端共振含诉讼利率）",
+        "nb_price": "11.23",
+        "nb_val_yi": "138.82",
+        "nav_i_yi": "107.24",
+        "nav_i_sh": "6.20",
+        "nav_ii_yi": "117.78",
+        "nav_ii_sh": "6.81",
+        "nav_iii_yi": "95.82",
+        "nav_iii_sh": "5.54",
+        "vs_714_ii_pct": "-4.67"
+      },
+      {
+        "case": "压力 S2（极端共振：银行75折9.91元/0.62×PB + 极端共振）",
+        "nb_price": "9.91",
+        "nb_val_yi": "122.49",
+        "nav_i_yi": "90.90",
+        "nav_i_sh": "5.25",
+        "nav_ii_yi": "97.93",
+        "nav_ii_sh": "5.66",
+        "nav_iii_yi": "80.06",
+        "nav_iii_sh": "4.63",
+        "vs_714_ii_pct": "-20.73"
+      }
+    ],
+    "sensitivity_2d_matrix": [
+      {
+        "nonbank_profile": "乐观情景",
+        "dtl_addback_factor": "1.00",
+        "grid": {
+          "nb_9.50": {
+            "nav_ii_sh": "8.32",
+            "nav_i_sh": "7.51",
+            "p_nav_ii_at_714": "0.8582"
+          },
+          "nb_10.50": {
+            "nav_ii_sh": "9.04",
+            "nav_i_sh": "8.22",
+            "p_nav_ii_at_714": "0.7898"
+          },
+          "nb_11.23": {
+            "nav_ii_sh": "9.56",
+            "nav_i_sh": "8.74",
+            "p_nav_ii_at_714": "0.7469"
+          },
+          "nb_12.00": {
+            "nav_ii_sh": "10.11",
+            "nav_i_sh": "9.29",
+            "p_nav_ii_at_714": "0.7062"
+          },
+          "nb_13.21": {
+            "nav_ii_sh": "10.97",
+            "nav_i_sh": "10.16",
+            "p_nav_ii_at_714": "0.6509"
+          },
+          "nb_14.50": {
+            "nav_ii_sh": "11.89",
+            "nav_i_sh": "11.08",
+            "p_nav_ii_at_714": "0.6005"
+          }
+        }
+      },
+      {
+        "nonbank_profile": "基准情景",
+        "dtl_addback_factor": "1.00",
+        "grid": {
+          "nb_9.50": {
+            "nav_ii_sh": "7.27",
+            "nav_i_sh": "6.46",
+            "p_nav_ii_at_714": "0.9821"
+          },
+          "nb_10.50": {
+            "nav_ii_sh": "7.98",
+            "nav_i_sh": "7.17",
+            "p_nav_ii_at_714": "0.8947"
+          },
+          "nb_11.23": {
+            "nav_ii_sh": "8.51",
+            "nav_i_sh": "7.69",
+            "p_nav_ii_at_714": "0.8390"
+          },
+          "nb_12.00": {
+            "nav_ii_sh": "9.06",
+            "nav_i_sh": "8.24",
+            "p_nav_ii_at_714": "0.7881"
+          },
+          "nb_13.21": {
+            "nav_ii_sh": "9.92",
+            "nav_i_sh": "9.11",
+            "p_nav_ii_at_714": "0.7198"
+          },
+          "nb_14.50": {
+            "nav_ii_sh": "10.84",
+            "nav_i_sh": "10.03",
+            "p_nav_ii_at_714": "0.6587"
+          }
+        }
+      },
+      {
+        "nonbank_profile": "资产悲观",
+        "dtl_addback_factor": "0.75",
+        "grid": {
+          "nb_9.50": {
+            "nav_ii_sh": "5.90",
+            "nav_i_sh": "5.29",
+            "p_nav_ii_at_714": "1.2102"
+          },
+          "nb_10.50": {
+            "nav_ii_sh": "6.62",
+            "nav_i_sh": "6.01",
+            "p_nav_ii_at_714": "1.0785"
+          },
+          "nb_11.23": {
+            "nav_ii_sh": "7.14",
+            "nav_i_sh": "6.53",
+            "p_nav_ii_at_714": "1.0000"
+          },
+          "nb_12.00": {
+            "nav_ii_sh": "7.69",
+            "nav_i_sh": "7.08",
+            "p_nav_ii_at_714": "0.9285"
+          },
+          "nb_13.21": {
+            "nav_ii_sh": "8.55",
+            "nav_i_sh": "7.94",
+            "p_nav_ii_at_714": "0.8351"
+          },
+          "nb_14.50": {
+            "nav_ii_sh": "9.47",
+            "nav_i_sh": "8.87",
+            "p_nav_ii_at_714": "0.7540"
+          }
+        }
+      },
+      {
+        "nonbank_profile": "极端共振(含诉讼与利率冲击)",
+        "dtl_addback_factor": "0.75",
+        "grid": {
+          "nb_9.50": {
+            "nav_ii_sh": "5.57",
+            "nav_i_sh": "4.96",
+            "p_nav_ii_at_714": "1.2819"
+          },
+          "nb_10.50": {
+            "nav_ii_sh": "6.29",
+            "nav_i_sh": "5.68",
+            "p_nav_ii_at_714": "1.1351"
+          },
+          "nb_11.23": {
+            "nav_ii_sh": "6.81",
+            "nav_i_sh": "6.20",
+            "p_nav_ii_at_714": "1.0485"
+          },
+          "nb_12.00": {
+            "nav_ii_sh": "7.36",
+            "nav_i_sh": "6.75",
+            "p_nav_ii_at_714": "0.9701"
+          },
+          "nb_13.21": {
+            "nav_ii_sh": "8.22",
+            "nav_i_sh": "7.61",
+            "p_nav_ii_at_714": "0.8686"
+          },
+          "nb_14.50": {
+            "nav_ii_sh": "9.14",
+            "nav_i_sh": "8.53",
+            "p_nav_ii_at_714": "0.7812"
+          }
+        }
+      }
+    ],
+    "nb_26q3_bvps_yuan": "16.01"
+  },
+  "module4_risk_matrix_summary": [
+    {
+      "id": "R1",
+      "priority": "P1",
+      "category": "资产减值与地产退出",
+      "title": "地产尾货二次减值与商业滞销风险",
+      "anchor": "40.41亿零准备存货; 基准归母-5.50亿 / 悲观-14.01亿; 停建时代广场二期2.27亿"
+    },
+    {
+      "id": "R2",
+      "priority": "P1",
+      "category": "资产减值与地产退出",
+      "title": "地产退出回现节奏与科奥/宁燕开发贷错配",
+      "anchor": "2027-06-21 科奥8.67亿 + 2028-07-21 宁燕9.77亿到期; 中行剩余授信仅1.00亿"
+    },
+    {
+      "id": "R3",
+      "priority": "P1",
+      "category": "股权投资与金融重估",
+      "title": "广州农商银行1.80亿股零波动挂账一次性重估冲击",
+      "anchor": "账面5.74亿 vs 12-01港股市值1.97亿(-3.77亿/-65.6%) / 悲观1.48亿(-4.26亿)"
+    },
+    {
+      "id": "R4",
+      "priority": "P1",
+      "category": "股权投资与金融重估",
+      "title": "科创直投/新浚联营基金公允失血与DPI兑现滞后",
+      "anchor": "25年公允-2.11亿+9M26-2.35亿; 创新基金延至26-12; 创信94.44%出表亏-7,307万+余2.74亿未实缴"
+    },
+    {
+      "id": "R5",
+      "priority": "P2",
+      "category": "实业回款与转型",
+      "title": "市政工程/保障房21.43亿应收与合同资产沉淀风险",
+      "anchor": "12.84亿非关联合同资产+1.40亿红枫零坏账; 5%/10%补提损归母-0.56/-1.11亿"
+    },
+    {
+      "id": "R6",
+      "priority": "P2",
+      "category": "实业回款与转型",
+      "title": "晨牌药业42.88%并表第二曲线证伪与商誉/利润天花板",
+      "anchor": "26H1毛利率47.85%->44.02%; 年归母贡献仅~1,845-1,977万, 近六成归少数股东"
+    },
+    {
+      "id": "R7",
+      "priority": "P1",
+      "category": "核心金融资产与估值",
+      "title": "南京银行基本面、分红率与高科“控股折价固化”风险",
+      "anchor": "9.99999975%锁定不可套现; 每年~14亿未分配利润不进高科现金流; 股价±1元=NAV±0.71元"
+    },
+    {
+      "id": "R8",
+      "priority": "P1",
+      "category": "债务结构与流动性",
+      "title": "母公司“借短投长”百亿短债滚续与利率上行风险",
+      "anchor": "11-17 Pro-forma一年内占比62.05%(母公司82.59亿债); +100bp滚动税前+1.02亿(官报浮息仅1,275万)"
+    },
+    {
+      "id": "R9",
+      "priority": "P1",
+      "category": "股东回报与资本配置",
+      "title": "母公司分红紧平衡、Q4洗大澡压低FY26派息与零回购惯性",
+      "anchor": "5.54亿派息耗银行股利80.82%; 若Q4出清10.86亿则30%分红降至0.188元; 十年零回购"
+    },
+    {
+      "id": "R10",
+      "priority": "P2",
+      "category": "财务质量与税项",
+      "title": "结构性DTA到期作废与28.08亿假想清算DTL摩擦",
+      "anchor": "母公司1.67亿亏损DTA面临5年过期; 15.64亿DTL中14.06亿系银行重估; 未确认差异6.47亿"
+    },
+    {
+      "id": "R11",
+      "priority": "T",
+      "category": "法律诉讼与或有负债",
+      "title": "涉诉冻结现金21个月暴增5.68×与高科置业4.29亿二审案",
+      "anchor": "冻结现金863万->4,902万; 冻结非流金融2,474万; 4.29亿二审未决案; 按揭担保0.96亿"
+    },
+    {
+      "id": "R12",
+      "priority": "P2",
+      "category": "证券组合与套保裸奔",
+      "title": "二级市场FVTPL高波动与全品种零套期保值风险",
+      "anchor": "12-01静态较26H1回落-1.71亿(较Q3-1.21亿); 套保与汇率对冲均不适用; 股价±10%损益±0.76亿"
+    },
+    {
+      "id": "R13",
+      "priority": "P1",
+      "category": "控股股东与筹码供给",
+      "title": "新港开发8.16%法拍折价尾款缺口与T+6M二级抛压",
+      "anchor": "1.41亿股未挂拍; 7折留3.44亿缺口(2.93亿应付股利作缓冲); 禁售期满需2.72-8.16季消化"
+    },
+    {
+      "id": "R14",
+      "priority": "P2",
+      "category": "控股股东体外信用",
+      "title": "新港开发母体现金枯竭(0.11亿)与东区系22.92亿担保外溢",
+      "anchor": "新港本部现金短债比0.003x; 东区/兴智现终本限高; 对上市非经营占用0且担保0"
+    },
+    {
+      "id": "R15",
+      "priority": "P2",
+      "category": "公司治理与激励机制",
+      "title": "全员“四零绑定”与中小股东反对率连续三年跃升",
+      "anchor": "董监高0持股/0激励/0回购/0增持; 分红及薪酬反对率达11.28%; 内控零缺陷偏松"
+    },
+    {
+      "id": "R16",
+      "priority": "P2",
+      "category": "关联交易与监管合规",
+      "title": "关联工程/银行往来摩擦与中票无交叉保护硬条款边界",
+      "anchor": "红枫1.40亿/东区651万零坏账合同资产; 金埔1.76亿合同终止; 中票仅设10%净资产损失持有人会议"
+    }
+  ],
+  "module5_monitoring_thresholds": [
+    {
+      "id": "M1",
+      "indicator": "新港开发1.41亿股司法拍卖结果",
+      "current": "尚未挂拍(12-02)",
+      "green": "国资/险资>=85折整体承接",
+      "yellow": "私募分散75-85折拍入",
+      "red": "<7折流拍触发二次执行+游资接盘",
+      "next_check": "阿里/京东法拍网及临公告(2026-12~2027Q1)"
+    },
+    {
+      "id": "M2",
+      "indicator": "2026年报存货与广农商一次性计提",
+      "current": "9M26计提0元",
+      "green": "合计计提<=5亿元",
+      "yellow": "合计计提5-10亿元(近基准)",
+      "red": "合计计提>15亿元击穿净利致分红大幅缩水",
+      "next_check": "2026年度业绩预告(2027-01)/2026年报(2027-04)"
+    },
+    {
+      "id": "M3",
+      "indicator": "紫星堂/江悦堂累计去化与回款",
+      "current": "26H1预售7.14%/8.07%",
+      "green": "2027H1前单盘累计预售>35%",
+      "yellow": "预售15%-35%(依赖以价换量)",
+      "red": "预售<15%且2027-06科奥8.67亿违约/展期困难",
+      "next_check": "2026Q4及2027Q1-Q2地产经营公告"
+    },
+    {
+      "id": "M4",
+      "indicator": "南京银行股利覆盖与P/B修复",
+      "current": "13.21元 / 0.825x PB / 股利6.85亿",
+      "green": "股利>=7.0亿且PB>=0.85x",
+      "yellow": "股利6.5-7.0亿且PB 0.70-0.85x",
+      "red": "股利<6.0亿或股价跌破11.0元",
+      "next_check": "南京银行2026年报(2027-04)"
+    },
+    {
+      "id": "M5",
+      "indicator": "合并及母公司可用现金与短债滚续",
+      "current": "11-17PF短债62.05%/1.78%中票",
+      "green": "短债比<55%, 票面利率<=2.2%",
+      "yellow": "短债比55%-65%, 利率2.2%-2.8%",
+      "red": "短债比>70%, 利率>3.2%或未用授信<30亿",
+      "next_check": "2027-01(24MTN001) / 2027-04(26SCP003)"
+    },
+    {
+      "id": "M6",
+      "indicator": "涉诉冻结资金与4.29亿二审诉讼",
+      "current": "冻结现金4,902万(5.68x)",
+      "green": "冻结<3,000万且4.29亿二审维持胜诉",
+      "yellow": "冻结4,000-8,000万或二审发回重审",
+      "red": "冻结>1亿元或二审改判败诉>2亿元",
+      "next_check": "2026年报受限资产与或有事项附注(2027-04)"
+    },
+    {
+      "id": "M7",
+      "indicator": "市政合同资产+应收回款与坏账率",
+      "current": "26Q3 21.43亿(12.84亿零坏账)",
+      "green": "余额降至<18亿且无大额核销",
+      "yellow": "余额18-22亿且计提5%坏账",
+      "red": "余额>23亿或审计强制补提>=10%",
+      "next_check": "2026年报应收及合同资产附注"
+    },
+    {
+      "id": "M8",
+      "indicator": "科创创投IPO退出DPI兑现",
+      "current": "原力过会/海纳备案/同心问询",
+      "green": ">=2家顺利上市并启动减持回现",
+      "yellow": "1家上市且新浚创新再延/免费",
+      "red": "IPO全面撤回+公允年亏>2.5亿",
+      "next_check": "北交所/港交所/科创板审核动态(2027全年)"
+    },
+    {
+      "id": "M9",
+      "indicator": "年度分红率与注销式回购破冰",
+      "current": "30.25%分红 / 0回购 / 11.28%反对率",
+      "green": "启动>=2亿元注销回购或分红>=35%",
+      "yellow": "维持30%分红(0回购)但稳态推进缩表",
+      "red": "借减值削减FY26分红>40%且0回购",
+      "next_check": "2027-04《估值提升计划》年度评估及分配预案"
+    },
+    {
+      "id": "M10",
+      "indicator": "陆阳俊/史志迅新班子与临时会态度",
+      "current": "12-22临时股东会补选史志迅",
+      "green": "高票通过且2027启动激励/回购",
+      "yellow": "顺利通过但延续保守零激励",
+      "red": "中小反对率继续攀升>15%",
+      "next_check": "2026-12-22 临时股东会决议公告"
+    }
+  ]
+}
