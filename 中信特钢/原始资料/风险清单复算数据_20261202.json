@@ -1,0 +1,849 @@
+{
+  "meta": {
+    "company": "中信特钢（000708.SZ）",
+    "chapter": "第八章：风险清单与反证检查",
+    "date": "2026-12-02",
+    "precision": "Decimal(28)",
+    "baseline_stock_date": "2026-12-01",
+    "baseline_stock_close": 12.58
+  },
+  "module1_start_2026Q3": {
+    "date": "2026-09-30",
+    "shares_yi": 5047159056,
+    "close_px_261201": 12.58,
+    "mcap_261201_yi": 634.93,
+    "parent_equity_26q3_yi": 444.79,
+    "bvps_26q3": 8.8127,
+    "audited_bvps_2025": 8.6361,
+    "free_cash_yi": 71.69,
+    "restr_cash_est_yi": 4.48,
+    "total_cash_yi": 76.17,
+    "st_ib_debt_yi": 178.46,
+    "st_debt_share_pct": 53.78,
+    "cash_to_st_debt_x": 0.4,
+    "total_ib_debt_yi": 331.85,
+    "net_debt_free_yi": 260.15,
+    "ebitda_ttm_yi": 122.89,
+    "net_debt_to_ebitda_x": 2.12,
+    "lc_supply_chain_annual_pool_yi": [
+      53.3,
+      68.05
+    ],
+    "cb_127056_remaining_face_yi": 49.9961,
+    "cb_127056_book_val_26q3_yi": 50.73,
+    "cb_127056_maturity_redemption_yi": 52.9959,
+    "backup_liquidity": {
+      "bank_total_credit_24end_yi": 879.52,
+      "bank_unused_24end_yi": 500.71,
+      "citic_finance_total_26h1_yi": 150.0,
+      "citic_finance_unused_26h1_yi": 88.54,
+      "citic_bank_cap_26h1_yi": 80.0,
+      "citic_bank_unused_26h1_yi": 57.5,
+      "shareholder_loan_framework_2610_yi": 25.0,
+      "note": "银行总授信与中信财务/中信银行存在部分统计重叠，不作简单机械相加，但单一银行未用500.71亿已覆盖全部短期有息债(178.46亿)约2.81×"
+    }
+  },
+  "module2_futures_and_q4_pressure": {
+    "last_date": "2026-12-01",
+    "total_days_since_2016": 2448,
+    "total_quarters_since_2016": 43,
+    "hc_spread_quarterly_quantiles": {
+      "min": 1137.64,
+      "p10": 1189.03,
+      "p25": 1290.8,
+      "p50": 1491.42,
+      "max": 2742.3
+    },
+    "rb_spread_quarterly_quantiles": {
+      "min": 935.33,
+      "p10": 1004.35,
+      "p25": 1122.74,
+      "p50": 1402.75,
+      "max": 2445.47
+    },
+    "last_day_hc_spread": 1080.85,
+    "last_day_hc_pct": 0.49,
+    "last_day_rb_spread": 932.85,
+    "last_day_rb_pct": 2.74,
+    "series": [
+      {
+        "period": "2025Q3",
+        "days": 66,
+        "HC0": 3352.24,
+        "RB0": 3158.18,
+        "I0": 781.98,
+        "J0": 1631.48,
+        "JM0": 1108.92,
+        "SM0": 5890.39,
+        "SF0": 5673.52,
+        "spread_hc": 1285.34,
+        "spread_rb": 1091.28
+      },
+      {
+        "period": "2025Q4",
+        "days": 60,
+        "HC0": 3272.72,
+        "RB0": 3088.03,
+        "I0": 779.74,
+        "J0": 1672.19,
+        "JM0": 1156.72,
+        "SM0": 5758.5,
+        "SF0": 5509.9,
+        "spread_hc": 1189.03,
+        "spread_rb": 1004.35
+      },
+      {
+        "period": "2026Q1",
+        "days": 56,
+        "HC0": 3274.61,
+        "RB0": 3115.39,
+        "I0": 789.29,
+        "J0": 1713.7,
+        "JM0": 1156.92,
+        "SM0": 6024.86,
+        "SF0": 5741.75,
+        "spread_hc": 1154.9,
+        "spread_rb": 995.69
+      },
+      {
+        "period": "2026Q2",
+        "days": 60,
+        "HC0": 3371.5,
+        "RB0": 3164.83,
+        "I0": 778.68,
+        "J0": 1859.64,
+        "JM0": 1256.79,
+        "SM0": 6037.07,
+        "SF0": 5791.93,
+        "spread_hc": 1195.8,
+        "spread_rb": 989.13
+      },
+      {
+        "period": "2026Q3",
+        "days": 65,
+        "HC0": 3299.17,
+        "RB0": 3080.12,
+        "I0": 724.63,
+        "J0": 1970.77,
+        "JM0": 1429.71,
+        "SM0": 5842.06,
+        "SF0": 5952.77,
+        "spread_hc": 1154.38,
+        "spread_rb": 935.33
+      },
+      {
+        "period": "2026-10",
+        "days": 17,
+        "HC0": 3223.94,
+        "RB0": 3064.53,
+        "I0": 676.47,
+        "J0": 1954.12,
+        "JM0": 1457.94,
+        "SM0": 5864.12,
+        "SF0": 5913.88,
+        "spread_hc": 1164.53,
+        "spread_rb": 1005.12
+      },
+      {
+        "period": "2026-11",
+        "days": 21,
+        "HC0": 3159.05,
+        "RB0": 3022.0,
+        "I0": 666.52,
+        "J0": 1948.07,
+        "JM0": 1418.79,
+        "SM0": 5830.57,
+        "SF0": 5805.33,
+        "spread_hc": 1118.57,
+        "spread_rb": 981.53
+      },
+      {
+        "period": "2026Q4_to_1201",
+        "days": 39,
+        "HC0": 3188.15,
+        "RB0": 3041.08,
+        "I0": 670.79,
+        "J0": 1954.49,
+        "JM0": 1438.38,
+        "SM0": 5846.82,
+        "SF0": 5855.9,
+        "spread_hc": 1137.64,
+        "spread_rb": 990.56
+      },
+      {
+        "period": "last_6d",
+        "days": 6,
+        "HC0": 3165.33,
+        "RB0": 3047.17,
+        "I0": 659.83,
+        "J0": 2049.42,
+        "JM0": 1485.5,
+        "SM0": 5868.67,
+        "SF0": 5907.0,
+        "spread_hc": 1084.89,
+        "spread_rb": 966.72
+      },
+      {
+        "period": "2026-12-01",
+        "days": 1,
+        "HC0": 3191.0,
+        "RB0": 3043.0,
+        "I0": 664.0,
+        "J0": 2095.5,
+        "JM0": 1517.5,
+        "SM0": 5894.0,
+        "SF0": 5932.0,
+        "spread_hc": 1080.85,
+        "spread_rb": 932.85
+      }
+    ],
+    "q4_2026_conditional_pressure": {
+      "base_2025q4_np_yi": 15.98,
+      "base_2025q4_pengheng_yi": 3.81,
+      "9m26_actual_np_yi": 41.6,
+      "scenarios": [
+        {
+          "scenario": "承压下沿（煤焦高滞后+管板偏弱）",
+          "q4_26_parent_np_yi": 9.5,
+          "q4_yoy_pct": -40.55,
+          "fy26_parent_np_yi": 51.1,
+          "fy26_yoy_pct": -13.81
+        },
+        {
+          "scenario": "中性延续（接近26Q3水位）",
+          "q4_26_parent_np_yi": 11.2,
+          "q4_yoy_pct": -29.91,
+          "fy26_parent_np_yi": 52.8,
+          "fy26_yoy_pct": -10.95
+        },
+        {
+          "scenario": "弱修复（年末调价补回部分滞后）",
+          "q4_26_parent_np_yi": 12.8,
+          "q4_yoy_pct": -19.9,
+          "fy26_parent_np_yi": 54.4,
+          "fy26_yoy_pct": -8.25
+        }
+      ]
+    }
+  },
+  "module3_joint_cash_stress_2027_2029": {
+    "anti_double_counting_rules": [
+      "1. 2028-02-24中特转债到期赎回52.9959亿(约53.00亿)已含第6年2.00%票息(1.00亿)，故2028年常规利息扣除项扣减1.00亿避免双计",
+      "2. 2027-12-31到期的5%VAT加计抵减(-3.70亿税后)、ETS碳成本及情景C局部高新失利(-1.35亿)均作为显性冲击扣除，未重复压低基线FCF",
+      "3. 情景C中信用证融资收缩25亿(2027/2028各12.5亿)计为净现金流出并直接抬升年末净负债，体现银企表外搬运回表效应",
+      "4. 天津钢管/负极非流动资产减值属于非现金费用，不进入Module 3现金流表，单独在Module 4联动BVPS与转债下修底线",
+      "5. 2029南钢同业竞争潜在整合单独列示于Module 4叠加表，不与Module 3海外并购重复计数"
+    ],
+    "cases": [
+      {
+        "name": "A1_基准中周期_转债转股_55%分红_30亿出海",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 12.0,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 12.0,
+          "end_net_debt_yi": 248.15
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 248.15,
+            "eff_parent_np_yi": 53.31,
+            "eff_ebitda_yi": 122.66,
+            "policy_shock_aftertax_yi": 0.29,
+            "fcfe_true_yi": 60.21,
+            "div_paid_yi": 29.32,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 50.73,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 15.89,
+            "end_net_debt_yi": 181.53,
+            "net_debt_to_ebitda_x": 1.48
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 181.53,
+            "eff_parent_np_yi": 49.61,
+            "eff_ebitda_yi": 118.31,
+            "policy_shock_aftertax_yi": 3.99,
+            "fcfe_true_yi": 57.51,
+            "div_paid_yi": 27.29,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 15.22,
+            "end_net_debt_yi": 166.31,
+            "net_debt_to_ebitda_x": 1.41
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 166.31,
+            "eff_parent_np_yi": 49.61,
+            "eff_ebitda_yi": 118.31,
+            "policy_shock_aftertax_yi": 3.99,
+            "fcfe_true_yi": 57.51,
+            "div_paid_yi": 27.29,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 30.22,
+            "end_net_debt_yi": 136.08,
+            "net_debt_to_ebitda_x": 1.15
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 175.23,
+          "cum_div_yi": 83.89,
+          "cum_cb_cash_yi": 0.0,
+          "cum_ma_yi": 30.0,
+          "cum_lc_shrink_yi": 0.0,
+          "cum_net_cash_chg_yi": 61.34,
+          "end_2029_net_debt_yi": 136.08,
+          "peak_net_debt_yi": 181.53,
+          "peak_net_debt_to_ebitda_x": 1.48,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 999.0
+        }
+      },
+      {
+        "name": "A2_基准中周期_2028现金兑付53亿_55%分红_30亿出海",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 12.0,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 12.0,
+          "end_net_debt_yi": 248.15
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 248.15,
+            "eff_parent_np_yi": 53.31,
+            "eff_ebitda_yi": 122.66,
+            "policy_shock_aftertax_yi": 0.29,
+            "fcfe_true_yi": 60.21,
+            "div_paid_yi": 29.32,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 15.89,
+            "end_net_debt_yi": 232.26,
+            "net_debt_to_ebitda_x": 1.89
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 232.26,
+            "eff_parent_np_yi": 49.61,
+            "eff_ebitda_yi": 118.31,
+            "policy_shock_aftertax_yi": 3.99,
+            "fcfe_true_yi": 57.51,
+            "div_paid_yi": 27.29,
+            "cb_cash_yi": 53.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": -37.78,
+            "end_net_debt_yi": 270.04,
+            "net_debt_to_ebitda_x": 2.28
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 270.04,
+            "eff_parent_np_yi": 49.61,
+            "eff_ebitda_yi": 118.31,
+            "policy_shock_aftertax_yi": 3.99,
+            "fcfe_true_yi": 56.51,
+            "div_paid_yi": 27.29,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 29.22,
+            "end_net_debt_yi": 240.81,
+            "net_debt_to_ebitda_x": 2.04
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 174.23,
+          "cum_div_yi": 83.89,
+          "cum_cb_cash_yi": 53.0,
+          "cum_ma_yi": 30.0,
+          "cum_lc_shrink_yi": 0.0,
+          "cum_net_cash_chg_yi": 7.34,
+          "end_2029_net_debt_yi": 240.81,
+          "peak_net_debt_yi": 270.04,
+          "peak_net_debt_to_ebitda_x": 2.28,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 50.63
+        }
+      },
+      {
+        "name": "B1_下行压价_刚性30亿分红_53亿兑付_30亿出海(不可能三角)",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 8.5,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 8.5,
+          "end_net_debt_yi": 251.65
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 251.65,
+            "eff_parent_np_yi": 36.42,
+            "eff_ebitda_yi": 102.32,
+            "policy_shock_aftertax_yi": 0.58,
+            "fcfe_true_yi": 33.62,
+            "div_paid_yi": 30.0,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": -11.38,
+            "end_net_debt_yi": 263.03,
+            "net_debt_to_ebitda_x": 2.57
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 263.03,
+            "eff_parent_np_yi": 32.72,
+            "eff_ebitda_yi": 97.96,
+            "policy_shock_aftertax_yi": 4.28,
+            "fcfe_true_yi": 30.92,
+            "div_paid_yi": 30.0,
+            "cb_cash_yi": 53.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 15.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": -67.08,
+            "end_net_debt_yi": 330.11,
+            "net_debt_to_ebitda_x": 3.37
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 330.11,
+            "eff_parent_np_yi": 32.72,
+            "eff_ebitda_yi": 97.96,
+            "policy_shock_aftertax_yi": 4.28,
+            "fcfe_true_yi": 29.92,
+            "div_paid_yi": 30.0,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": -0.08,
+            "end_net_debt_yi": 330.19,
+            "net_debt_to_ebitda_x": 3.37
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 94.46,
+          "cum_div_yi": 90.0,
+          "cum_cb_cash_yi": 53.0,
+          "cum_ma_yi": 30.0,
+          "cum_lc_shrink_yi": 0.0,
+          "cum_net_cash_chg_yi": -78.54,
+          "end_2029_net_debt_yi": 330.19,
+          "peak_net_debt_yi": 330.19,
+          "peak_net_debt_to_ebitda_x": 3.37,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 7.15
+        }
+      },
+      {
+        "name": "B2_下行压价_55%浮动分红_53亿兑付_缓并购(守红线)",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 8.5,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 8.5,
+          "end_net_debt_yi": 251.65
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 251.65,
+            "eff_parent_np_yi": 36.42,
+            "eff_ebitda_yi": 102.32,
+            "policy_shock_aftertax_yi": 0.58,
+            "fcfe_true_yi": 33.62,
+            "div_paid_yi": 20.03,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 13.59,
+            "end_net_debt_yi": 238.06,
+            "net_debt_to_ebitda_x": 2.33
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 238.06,
+            "eff_parent_np_yi": 32.72,
+            "eff_ebitda_yi": 97.96,
+            "policy_shock_aftertax_yi": 4.28,
+            "fcfe_true_yi": 30.92,
+            "div_paid_yi": 18.0,
+            "cb_cash_yi": 53.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": -40.08,
+            "end_net_debt_yi": 278.14,
+            "net_debt_to_ebitda_x": 2.84
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 278.14,
+            "eff_parent_np_yi": 32.72,
+            "eff_ebitda_yi": 97.96,
+            "policy_shock_aftertax_yi": 4.28,
+            "fcfe_true_yi": 29.92,
+            "div_paid_yi": 18.0,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 11.92,
+            "end_net_debt_yi": 266.21,
+            "net_debt_to_ebitda_x": 2.72
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 94.46,
+          "cum_div_yi": 56.02,
+          "cum_cb_cash_yi": 53.0,
+          "cum_ma_yi": 0.0,
+          "cum_lc_shrink_yi": 0.0,
+          "cum_net_cash_chg_yi": -14.56,
+          "end_2029_net_debt_yi": 266.21,
+          "peak_net_debt_yi": 278.14,
+          "peak_net_debt_to_ebitda_x": 2.84,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 27.83
+        }
+      },
+      {
+        "name": "C1_极端共振_55%浮动分红_53亿兑付_LC收缩25亿_局部高新失利",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 5.0,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 5.0,
+          "end_net_debt_yi": 255.15
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 255.15,
+            "eff_parent_np_yi": 22.79,
+            "eff_ebitda_yi": 83.99,
+            "policy_shock_aftertax_yi": 2.21,
+            "fcfe_true_yi": 14.59,
+            "div_paid_yi": 12.53,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 12.5,
+            "net_cash_chg_yi": -10.44,
+            "end_net_debt_yi": 265.59,
+            "net_debt_to_ebitda_x": 3.16
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 265.59,
+            "eff_parent_np_yi": 19.09,
+            "eff_ebitda_yi": 79.64,
+            "policy_shock_aftertax_yi": 5.91,
+            "fcfe_true_yi": 11.89,
+            "div_paid_yi": 10.5,
+            "cb_cash_yi": 53.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 12.5,
+            "net_cash_chg_yi": -64.11,
+            "end_net_debt_yi": 329.7,
+            "net_debt_to_ebitda_x": 4.14
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 329.7,
+            "eff_parent_np_yi": 19.09,
+            "eff_ebitda_yi": 79.64,
+            "policy_shock_aftertax_yi": 5.91,
+            "fcfe_true_yi": 10.89,
+            "div_paid_yi": 10.5,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 0.39,
+            "end_net_debt_yi": 329.31,
+            "net_debt_to_ebitda_x": 4.14
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 37.37,
+          "cum_div_yi": 33.53,
+          "cum_cb_cash_yi": 53.0,
+          "cum_ma_yi": 0.0,
+          "cum_lc_shrink_yi": 25.0,
+          "cum_net_cash_chg_yi": -74.16,
+          "end_2029_net_debt_yi": 329.31,
+          "peak_net_debt_yi": 329.7,
+          "peak_net_debt_to_ebitda_x": 4.14,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 7.2
+        }
+      },
+      {
+        "name": "C2_极端共振_章程30%底线分红_53亿兑付_LC收缩25亿_局部高新失利",
+        "q4_2026_stub": {
+          "period": "2026Q4_stub",
+          "start_net_debt_yi": 260.15,
+          "fcfe_true_yi": 5.0,
+          "div_paid_yi": 0.0,
+          "cb_cash_yi": 0.0,
+          "ma_cash_yi": 0.0,
+          "lc_shrink_yi": 0.0,
+          "net_cash_chg_yi": 5.0,
+          "end_net_debt_yi": 255.15
+        },
+        "years": [
+          {
+            "year": 2027,
+            "start_net_debt_yi": 255.15,
+            "eff_parent_np_yi": 22.79,
+            "eff_ebitda_yi": 83.99,
+            "policy_shock_aftertax_yi": 2.21,
+            "fcfe_true_yi": 14.59,
+            "div_paid_yi": 6.84,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 12.5,
+            "net_cash_chg_yi": -4.75,
+            "end_net_debt_yi": 259.9,
+            "net_debt_to_ebitda_x": 3.09
+          },
+          {
+            "year": 2028,
+            "start_net_debt_yi": 259.9,
+            "eff_parent_np_yi": 19.09,
+            "eff_ebitda_yi": 79.64,
+            "policy_shock_aftertax_yi": 5.91,
+            "fcfe_true_yi": 11.89,
+            "div_paid_yi": 5.73,
+            "cb_cash_yi": 53.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 12.5,
+            "net_cash_chg_yi": -59.34,
+            "end_net_debt_yi": 319.23,
+            "net_debt_to_ebitda_x": 4.01
+          },
+          {
+            "year": 2029,
+            "start_net_debt_yi": 319.23,
+            "eff_parent_np_yi": 19.09,
+            "eff_ebitda_yi": 79.64,
+            "policy_shock_aftertax_yi": 5.91,
+            "fcfe_true_yi": 10.89,
+            "div_paid_yi": 5.73,
+            "cb_cash_yi": 0.0,
+            "cb_noncash_conv_yi": 0.0,
+            "ma_cash_yi": 0.0,
+            "lc_shrink_yi": 0.0,
+            "net_cash_chg_yi": 5.16,
+            "end_net_debt_yi": 314.07,
+            "net_debt_to_ebitda_x": 3.94
+          }
+        ],
+        "summary_2027_2029": {
+          "cum_fcfe_yi": 37.37,
+          "cum_div_yi": 18.29,
+          "cum_cb_cash_yi": 53.0,
+          "cum_ma_yi": 0.0,
+          "cum_lc_shrink_yi": 25.0,
+          "cum_net_cash_chg_yi": -58.92,
+          "end_2029_net_debt_yi": 314.07,
+          "peak_net_debt_yi": 319.23,
+          "peak_net_debt_to_ebitda_x": 4.01,
+          "bank_unused_500_cov_of_peak_inc_nd_x": 8.48
+        }
+      }
+    ]
+  },
+  "module4_tail_boundaries": {
+    "impairment_vs_cb_floor": [
+      {
+        "scenario": "基准无大额减值",
+        "gross_imp_yi": 0.0,
+        "parent_imp_yi": 0.0,
+        "proforma_parent_eq_yi": 444.79,
+        "proforma_bvps": 8.8127,
+        "cb_reset_floor_px": 8.6361,
+        "max_new_shares_yi": 5.7892,
+        "max_dilution_pct": 11.47
+      },
+      {
+        "scenario": "天管+负极合计减值10亿(归母约8亿)",
+        "gross_imp_yi": 10.0,
+        "parent_imp_yi": 8.0,
+        "proforma_parent_eq_yi": 436.79,
+        "proforma_bvps": 8.6542,
+        "cb_reset_floor_px": 8.6361,
+        "max_new_shares_yi": 5.7892,
+        "max_dilution_pct": 11.47
+      },
+      {
+        "scenario": "天管+负极合计减值20亿(归母约16亿)",
+        "gross_imp_yi": 20.0,
+        "parent_imp_yi": 16.0,
+        "proforma_parent_eq_yi": 428.79,
+        "proforma_bvps": 8.4957,
+        "cb_reset_floor_px": 8.4957,
+        "max_new_shares_yi": 5.8849,
+        "max_dilution_pct": 11.66
+      },
+      {
+        "scenario": "极端减值30亿(归母约24亿)",
+        "gross_imp_yi": 30.0,
+        "parent_imp_yi": 24.0,
+        "proforma_parent_eq_yi": 420.79,
+        "proforma_bvps": 8.3372,
+        "cb_reset_floor_px": 8.3372,
+        "max_new_shares_yi": 5.9968,
+        "max_dilution_pct": 11.88
+      }
+    ],
+    "nangang_2029_overlay": {
+      "nangang_26q3_net_debt_yi": 159.86,
+      "path_1b_55pct_ng_group_30cash_70stock": {
+        "cash_out_yi": 33.0,
+        "new_shares_yi": 6.12,
+        "dilution_pct": 12.13,
+        "post_nd_on_A2_yi": 433.67,
+        "post_nd_on_B2_yi": 459.07,
+        "note": "收购南钢集团55.2482%需并表南钢股份全部净债159.86亿(另加南钢集团本部留存净债待核)"
+      },
+      "path_2_full_stock_absorption": {
+        "cash_out_yi": 0.0,
+        "new_shares_yi": 21.91,
+        "dilution_pct": 43.4,
+        "post_nd_on_A2_yi": 400.67,
+        "post_nd_on_B2_yi": 426.07
+      }
+    },
+    "fx_hedging_coverage": {
+      "fx_net_long_26h1_yi": 12.45,
+      "fx_annual_export_25_yi": 138.31,
+      "fx_imported_ore_25_yi": 106.0,
+      "fx_forward_cap_usd_yi": 1.3,
+      "fx_forward_cap_cny_yi": 8.72,
+      "margin_cap_usd_wan": 1000,
+      "coverage_of_net_long_pct": 70.03,
+      "commodity_futures_hedging_announcements": 0
+    }
+  },
+  "module5_historical_thresholds": {
+    "thresholds": [
+      {
+        "metric": "全口径吨钢毛利（元/吨）",
+        "current": "719–750（26Q3 推算）；25A 821 / 26H1 799",
+        "yellow_line": "<750 元/吨（跌破 2023–2025 区间下沿及中周期下界）",
+        "red_line": "<700 元/吨 或 煤焦回落后仍 <743 元（2024 谷底，结构性护城河受损信号）",
+        "basis": "2019–2025 年报实测：743（2024 低谷）~ 1,133（2021 峰值）"
+      },
+      {
+        "metric": "特殊钢棒材毛利率（%）",
+        "current": "18.17%（26H1）",
+        "yellow_line": "<16.0%（回落至 2023–2024 低谷带下侧）",
+        "red_line": "<14.0%（普转特实质攻破汽车/轴承核心棒材堡垒）",
+        "basis": "2023–2026H1 披露及第 3 章防火墙监测锚（25A 16.94%、26H1 18.17%）"
+      },
+      {
+        "metric": "境外毛利率溢价（境外−国内，pct）",
+        "current": "+0.06 pct（26H1 14.82% vs 14.76%）",
+        "yellow_line": "<+2.0 pct（2023–2025 常态溢价 +7.12 至 +10.25 pct 丧失）",
+        "red_line": "<0.0 pct（境外连续两期低于国内，类似华菱海外贴水）",
+        "basis": "2023–2026H1 地区分部附注"
+      },
+      {
+        "metric": "期货长流程模拟价差 HC−1.6I−0.5J（元/吨）",
+        "current": "1,137.6（26Q4 至今）；1,080.8（12-01）",
+        "yellow_line": "<1,250 元/吨（接近 2016 来 25 分位）",
+        "red_line": "<1,150 元/吨连续两季（已触发：26Q1 1,155 / Q3 1,154 / Q4 1,138）",
+        "basis": "2016Q1–2026-12-01 共 44 季、2,448 日期货日 K 分布"
+      },
+      {
+        "metric": "真实企业 FCF / 归母净利转换率（剔信用证）",
+        "current": "1.44×（2025：85.35/59.29）；0.52×（26H1：15.62/29.90）",
+        "yellow_line": "<0.80×（接近 2024 谷底 0.66×）",
+        "red_line": "<0.50× 连续两个完整年度（对应 2023 0.45×）",
+        "basis": "2023–2026H1 第 5 章剔信用证真实 FCF 复算"
+      },
+      {
+        "metric": "狭义现金短债比（非受限现金 / 狭义短债）",
+        "current": "0.40×（26Q3）",
+        "yellow_line": "<0.60×（已跌破 2023–2024 年 0.64×–0.65× 低位）",
+        "red_line": "<0.35× 且银行/财司授信同步收紧",
+        "basis": "2023–2026Q3 资产负债表附注（2025 年高点 0.88×）"
+      },
+      {
+        "metric": "短债占总有息债比重（%）",
+        "current": "53.78%（26Q3）",
+        "yellow_line": ">50%（已触及，系 26H1 转债重分类+斯坦科并表所致）",
+        "red_line": ">65%（叠加 2027 年 2 月后中特转债进入一年内到期重分类）",
+        "basis": "2023–2026Q3 有息债结构（23–25 年 34.5%–37.3%）"
+      },
+      {
+        "metric": "净负债 / TTM EBITDA（×）",
+        "current": "2.12×（26Q3：260.15 / 122.89）",
+        "yellow_line": ">2.30×（2023–2024 刚并表天管峰值 2.25×–2.29×）",
+        "red_line": ">3.00×（触发情景 B1/C 或南钢全额并债压力区）",
+        "basis": "2023–2026Q3 第 5 章计算序列（2025 年低点 1.72×）"
+      },
+      {
+        "metric": "狭义现金循环周期 CCC（天）",
+        "current": "48.92 天（9M26，斯坦科并表后）",
+        "yellow_line": ">45 天（较 2024 年 24.93 天接近翻倍）",
+        "red_line": ">60 天且国内应收 1–2 年账龄占比 >10%",
+        "basis": "2024–9M26 第 5 章周转率复算"
+      },
+      {
+        "metric": "未决诉讼涉案总额 / 归母净资产（%）",
+        "current": "1.21%（26H1：5.26 亿 / 435.88 亿）",
+        "yellow_line": ">2.0%（或单案超 25 内控重要缺陷门槛 2.16 亿）",
+        "red_line": ">5.0%（内控重大缺陷门槛 ~3.59 亿 EBT 级冲击）",
+        "basis": "2023–2026H1 定期报告诉讼表（0.69%→0.56%→1.21%）及内控报告"
+      },
+      {
+        "metric": "市净率 PB 与 7 年分位（26Q3 归母 Anchored）",
+        "current": "1.43×（8.66% 分位，12.58 元）",
+        "yellow_line": "<1.26×（7 年历史最低 2024 底部）",
+        "red_line": "<1.00×（破净，向海外电炉特钢 0.70–1.00× 锚靠拢）",
+        "basis": "2019–2026-12-01 共 1,733 交易日还原估值分布"
+      }
+    ]
+  }
+}
