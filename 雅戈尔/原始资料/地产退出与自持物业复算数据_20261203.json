@@ -1,0 +1,677 @@
+{
+  "meta": {
+    "company": "雅戈尔时尚股份有限公司 (600177.SH)",
+    "chapter": "第4章：地产退出尾声、存货减值与合作项目/自持物业清理",
+    "date": "2026-12-03",
+    "shares": "4623441902",
+    "assertions_passed": 10,
+    "assertion_names": [
+      "26H1_RE_segment_PnL_closed",
+      "2024_inventory_split_0.00_residual",
+      "2025_inventory_split_0.00_residual",
+      "2026H1_inventory_split_0.00_residual",
+      "2025_inventory_to_IP_forensic_reconciled",
+      "2026H1_all_26_projects_gross_and_advances_0.00_residual",
+      "2026H1_full_LTEI_288.22B_cross_chapter_0.00_residual",
+      "Zhuhai_capital_reduction_11.00B_0.00_residual",
+      "2026H1_finance_lease_3.51B_reconciled",
+      "3_layer_property_segregation_26H1_0.00_residual"
+    ]
+  },
+  "seg_re_pnl": {
+    "2023": {
+      "rev": "6430184321.44",
+      "cost": "5044250213.86",
+      "sell_exp": "168670163.06",
+      "admin_exp": "155792099.45",
+      "fin_exp": "-34791008.76",
+      "inv_inc": "282861820.23",
+      "impairment_total": "-417817284.72",
+      "ebt": "899259373.25",
+      "tax": "209562624.53",
+      "np_parent": "573591481.28"
+    },
+    "2024": {
+      "rev": "7470939116.57",
+      "cost": "6188687898.37",
+      "sell_exp": "129770457.48",
+      "admin_exp": "124653735.58",
+      "fin_exp": "-14105579.96",
+      "inv_inc": "-266619450.25",
+      "impairment_total": "-404891844.87",
+      "ebt": "361547198.48",
+      "tax": "216143900.78",
+      "np_parent": "153517433.63"
+    },
+    "2025": {
+      "rev": "4157306808.99",
+      "cost": "3379619109.76",
+      "sell_exp": "79678791.47",
+      "admin_exp": "94878602.07",
+      "fin_exp": "-5376649.19",
+      "inv_inc": "-74332613.56",
+      "impairment_total": "-544181938.24",
+      "ebt": "-28408660.15",
+      "tax": "85693341.05",
+      "np_parent": "-105825041.07"
+    },
+    "2025H1": {
+      "rev": "1424975780.18",
+      "cost": "1147737296.15",
+      "sell_exp": "35228977.58",
+      "admin_exp": "36302367.48",
+      "fin_exp": "-4463602.40",
+      "inv_inc": "-27611407.72",
+      "impairment_total": "-3022490.13",
+      "ebt": "151363974.17",
+      "tax": "64769981.19",
+      "np": "86593992.98",
+      "np_parent": "87437886.39",
+      "np_mi": "-843893.41"
+    },
+    "2026H1": {
+      "rev": "1340251618.28",
+      "cost": "1075979605.45",
+      "sell_exp": "21804838.16",
+      "admin_exp": "36915009.35",
+      "fin_exp": "-404621.54",
+      "inv_inc": "-6249411.58",
+      "impairment_credit": "3513.68",
+      "impairment_asset": "-47897146.99",
+      "impairment_total": "-47893633.31",
+      "ebt": "89849882.37",
+      "tax": "36968066.20",
+      "np": "52881816.17",
+      "np_parent": "63049202.78",
+      "np_mi": "-10167386.61"
+    },
+    "2026_9M": {
+      "rev_re_carryover": "1915586000.00",
+      "presale_order": "386542800.00",
+      "np_parent": "22314600.00"
+    }
+  },
+  "q3_np_parent_re": "-40734602.78",
+  "inventory_split": {
+    "2024": {
+      "apparel_gross": "2034682886.57",
+      "apparel_imp": "127167510.16",
+      "re_dev_cost_gross": "4354192944.02",
+      "re_dev_cost_imp": "303881537.32",
+      "re_dev_prod_gross": "4385343471.63",
+      "re_dev_prod_imp": "662302078.05",
+      "re_land_gross": "173272718.48",
+      "re_land_imp": "0.00",
+      "total_gross": "10947492020.70",
+      "total_imp": "1093351125.53",
+      "total_net": "9854140895.17",
+      "re_gross": "8912809134.13",
+      "re_imp": "966183615.37",
+      "re_net": "7946625518.76",
+      "apparel_net": "1907515376.41"
+    },
+    "2025": {
+      "re_dev_cost_gross": "895886804.80",
+      "re_dev_cost_imp": "430306522.92",
+      "re_dev_prod_gross": "4273707921.87",
+      "re_dev_prod_imp": "788976309.20",
+      "re_land_gross": "173272718.48",
+      "re_land_imp": "25272718.48",
+      "total_gross": "7750310112.86",
+      "total_imp": "1396412635.10",
+      "total_net": "6353897477.76",
+      "re_gross": "5342867445.15",
+      "re_imp": "1244555550.60",
+      "re_net": "4098311894.55",
+      "apparel_gross": "2407442667.71",
+      "apparel_imp": "151857084.50",
+      "apparel_net": "2255585583.21"
+    },
+    "2026H1": {
+      "raw_gross": "503466029.46",
+      "raw_imp": "19060302.33",
+      "wip_gross": "225893956.01",
+      "wip_imp": "4346510.30",
+      "fg_gross": "1713185236.56",
+      "fg_imp": "116489880.41",
+      "turnover_gross": "1275211.46",
+      "turnover_imp": "0.00",
+      "outsourced_gross": "431503.44",
+      "outsourced_imp": "0.00",
+      "shipped_gross": "6906353.53",
+      "shipped_imp": "0.00",
+      "re_dev_prod_gross": "3148168552.40",
+      "re_dev_prod_imp": "766084599.24",
+      "re_dev_cost_gross": "896096270.84",
+      "re_dev_cost_imp": "430306522.92",
+      "re_land_gross": "173382810.27",
+      "re_land_imp": "25272718.48",
+      "total_gross": "6668805923.97",
+      "total_imp": "1361560533.67",
+      "total_net": "5307245390.30",
+      "re_gross": "4217647633.51",
+      "re_imp": "1221663840.64",
+      "re_net": "2995983792.87",
+      "apparel_gross": "2451158290.46",
+      "apparel_imp": "139896693.04",
+      "apparel_net": "2311261597.42"
+    }
+  },
+  "inv_to_ip_2025": {
+    "gross_implied": "252527745.01",
+    "imp_transferred": "160902180.76",
+    "net_implied": "91625564.25",
+    "imp_ratio": "0.6372"
+  },
+  "inv_2026Q3_total_net": "5288823282.60",
+  "inv_q3_change": "-18422107.70",
+  "re_advances": {
+    "2023": "10623316957.17",
+    "2024": "5080278376.81",
+    "2025": "2171347625.34",
+    "2026H1": "1207032043.38",
+    "2026Q3_total_contract_liab": "1043108790.78"
+  },
+  "re_payables_2026H1": {
+    "ap_construction": "80539177.15",
+    "ap_accrued_re_cost": "106665231.32"
+  },
+  "nrv_by_category": {
+    "dev_prod": {
+      "opt": {
+        "gross": "3148168552.40",
+        "nrv": "2605626314.50",
+        "required_imp": "542542237.90",
+        "booked_imp": "766084599.24",
+        "theoretical_diff": "-223542361.34",
+        "additional_imp_gross": "0.00",
+        "additional_imp_parent": "0.00"
+      },
+      "base": {
+        "gross": "3148168552.40",
+        "nrv": "2337382152.04",
+        "required_imp": "810786400.36",
+        "booked_imp": "766084599.24",
+        "theoretical_diff": "44701801.12",
+        "additional_imp_gross": "44701801.12",
+        "additional_imp_parent": "43944033.81"
+      },
+      "pess": {
+        "gross": "3148168552.40",
+        "nrv": "2049194683.03",
+        "required_imp": "1098973869.37",
+        "booked_imp": "766084599.24",
+        "theoretical_diff": "332889270.13",
+        "additional_imp_gross": "332889270.13",
+        "additional_imp_parent": "327698519.17"
+      }
+    },
+    "dev_cost": {
+      "opt": {
+        "gross": "896096270.84",
+        "nrv": "546556323.90",
+        "required_imp": "349539946.94",
+        "booked_imp": "430306522.92",
+        "theoretical_diff": "-80766575.98",
+        "additional_imp_gross": "0.00",
+        "additional_imp_parent": "0.00"
+      },
+      "base": {
+        "gross": "896096270.84",
+        "nrv": "412141883.28",
+        "required_imp": "483954387.56",
+        "booked_imp": "430306522.92",
+        "theoretical_diff": "53647864.64",
+        "additional_imp_gross": "53647864.64",
+        "additional_imp_parent": "51458688.16"
+      },
+      "pess": {
+        "gross": "896096270.84",
+        "nrv": "277727442.65",
+        "required_imp": "618368828.19",
+        "booked_imp": "430306522.92",
+        "theoretical_diff": "188062305.27",
+        "additional_imp_gross": "188062305.27",
+        "additional_imp_parent": "180418277.03"
+      }
+    },
+    "land": {
+      "opt": {
+        "gross": "173382810.27",
+        "nrv": "148110091.79",
+        "required_imp": "25272718.48",
+        "booked_imp": "25272718.48",
+        "theoretical_diff": "0.00",
+        "additional_imp_gross": "0.00",
+        "additional_imp_parent": "0.00"
+      },
+      "base": {
+        "gross": "173382810.27",
+        "nrv": "112698826.68",
+        "required_imp": "60683983.59",
+        "booked_imp": "25272718.48",
+        "theoretical_diff": "35411265.11",
+        "additional_imp_gross": "35411265.11",
+        "additional_imp_parent": "35411265.11"
+      },
+      "pess": {
+        "gross": "173382810.27",
+        "nrv": "78022264.62",
+        "required_imp": "95360545.65",
+        "booked_imp": "25272718.48",
+        "theoretical_diff": "70087827.17",
+        "additional_imp_gross": "70087827.17",
+        "additional_imp_parent": "70087827.17"
+      }
+    }
+  },
+  "nrv_summary": {
+    "opt": {
+      "total_nrv": "3300292730.19",
+      "total_booked_imp": "1221663840.64",
+      "total_required_imp": "917354903.32",
+      "additional_imp_gross": "0.00",
+      "parent_impact_0pct_tax": "0.00",
+      "parent_impact_25pct_tax": "0.00"
+    },
+    "base": {
+      "total_nrv": "2862222862.00",
+      "total_booked_imp": "1221663840.64",
+      "total_required_imp": "1355424771.51",
+      "additional_imp_gross": "133760930.87",
+      "parent_impact_0pct_tax": "130813987.08",
+      "parent_impact_25pct_tax": "98110490.31"
+    },
+    "pess": {
+      "total_nrv": "2404944390.30",
+      "total_booked_imp": "1221663840.64",
+      "total_required_imp": "1812703243.21",
+      "additional_imp_gross": "591039402.57",
+      "parent_impact_0pct_tax": "578204623.37",
+      "parent_impact_25pct_tax": "433653467.53"
+    }
+  },
+  "winddown_fcf": {
+    "opt": {
+      "tier_a_unsold_cash": "150000000.00",
+      "lutaili_cash": "620000000.00",
+      "xinghai_cash": "185000000.00",
+      "lvyayuan1_cash": "350000000.00",
+      "old_tail_cash": "200000000.00",
+      "dev_cost_and_land_cash": "690000000.00",
+      "finish_and_ap_outflow": "-240000000.00",
+      "sell_and_tax_outflow": "-180000000.00",
+      "gross_sales_inflow": "2195000000.00",
+      "net_consolidated_fcf": "1775000000.00",
+      "est_mi_leakage": "25000000.00",
+      "net_parent_fcf": "1750000000.00"
+    },
+    "base": {
+      "tier_a_unsold_cash": "110000000.00",
+      "lutaili_cash": "545000000.00",
+      "xinghai_cash": "160000000.00",
+      "lvyayuan1_cash": "295000000.00",
+      "old_tail_cash": "160000000.00",
+      "dev_cost_and_land_cash": "520000000.00",
+      "finish_and_ap_outflow": "-260000000.00",
+      "sell_and_tax_outflow": "-160000000.00",
+      "gross_sales_inflow": "1790000000.00",
+      "net_consolidated_fcf": "1370000000.00",
+      "est_mi_leakage": "22250000.00",
+      "net_parent_fcf": "1347750000.00"
+    },
+    "pess": {
+      "tier_a_unsold_cash": "70000000.00",
+      "lutaili_cash": "455000000.00",
+      "xinghai_cash": "125000000.00",
+      "lvyayuan1_cash": "240000000.00",
+      "old_tail_cash": "115000000.00",
+      "dev_cost_and_land_cash": "365000000.00",
+      "finish_and_ap_outflow": "-280000000.00",
+      "sell_and_tax_outflow": "-140000000.00",
+      "gross_sales_inflow": "1370000000.00",
+      "net_consolidated_fcf": "950000000.00",
+      "est_mi_leakage": "19500000.00",
+      "net_parent_fcf": "930500000.00"
+    }
+  },
+  "re_ltei": {
+    "items": [
+      {
+        "name": "珠海宝龙嘉纳房地产开发有限公司",
+        "type": "合营",
+        "pct": "50.00",
+        "2023": "1426850288.29",
+        "2024": "1257876483.36",
+        "2025": "1104571034.92",
+        "2026H1": "1104515612.17",
+        "imp": "0.00",
+        "opt": "0.85",
+        "base": "0.65",
+        "pess": "0.45"
+      },
+      {
+        "name": "宁波市开雅开发建设有限公司",
+        "type": "联营",
+        "pct": "35.50",
+        "2023": "188389502.03",
+        "2024": "189079059.75",
+        "2025": "184739097.67",
+        "2026H1": "182829350.30",
+        "imp": "0.00",
+        "opt": "0.95",
+        "base": "0.80",
+        "pess": "0.60"
+      },
+      {
+        "name": "云南雅戈尔置业有限公司",
+        "type": "合营",
+        "pct": "50.00",
+        "2023": "45719328.64",
+        "2024": "45363961.52",
+        "2025": "45268082.57",
+        "2026H1": "45286348.54",
+        "imp": "0.00",
+        "opt": "0.90",
+        "base": "0.75",
+        "pess": "0.55"
+      },
+      {
+        "name": "浙江舟山中轴置业有限公司",
+        "type": "合营",
+        "pct": "50.00",
+        "2023": "56660554.36",
+        "2024": "36473116.17",
+        "2025": "37350459.21",
+        "2026H1": "40368716.42",
+        "imp": "0.00",
+        "opt": "0.80",
+        "base": "0.55",
+        "pess": "0.30"
+      },
+      {
+        "name": "宁波市海雅众湘开发建设有限公司",
+        "type": "联营",
+        "pct": "51.00",
+        "2023": "0.00",
+        "2024": "230465.28",
+        "2025": "38769847.73",
+        "2026H1": "37817883.21",
+        "imp": "0.00",
+        "opt": "0.95",
+        "base": "0.80",
+        "pess": "0.60"
+      },
+      {
+        "name": "宁波雅戈尔宝龙置业有限公司",
+        "type": "合营",
+        "pct": "50.00",
+        "2023": "275563194.16",
+        "2024": "260653218.77",
+        "2025": "30887151.43",
+        "2026H1": "26807665.07",
+        "imp": "0.00",
+        "opt": "0.90",
+        "base": "0.70",
+        "pess": "0.50"
+      },
+      {
+        "name": "上海昉港企业管理有限责任公司",
+        "type": "联营",
+        "pct": "19.00",
+        "2023": "24966259.20",
+        "2024": "20966191.92",
+        "2025": "18156987.41",
+        "2026H1": "14109358.32",
+        "imp": "0.00",
+        "opt": "0.90",
+        "base": "0.70",
+        "pess": "0.45"
+      },
+      {
+        "name": "宁波鸿强房地产信息咨询有限公司",
+        "type": "联营",
+        "pct": "49.00",
+        "2023": "0.00",
+        "2024": "0.00",
+        "2025": "4158368.10",
+        "2026H1": "1192181.38",
+        "imp": "0.00",
+        "opt": "0.80",
+        "base": "0.50",
+        "pess": "0.00"
+      }
+    ],
+    "total_26H1_book": "1452927115.41",
+    "valuations": {
+      "opt": "1259284895.16",
+      "base": "979858497.22",
+      "pess": "686191515.98"
+    }
+  },
+  "re_assistance_and_credit": {
+    "related_re_or_items": [
+      {
+        "name": "宁波市海雅众湘开发建设有限公司",
+        "gross": "123685955.43",
+        "bad_debt": "1855041.75",
+        "opt": "0.98",
+        "base": "0.90",
+        "pess": "0.70"
+      },
+      {
+        "name": "上海港融戈城市建设有限责任公司",
+        "gross": "104972466.46",
+        "bad_debt": "8000.00",
+        "opt": "0.98",
+        "base": "0.85",
+        "pess": "0.60"
+      },
+      {
+        "name": "宁波保隆置业有限公司",
+        "gross": "71049171.73",
+        "bad_debt": "0.00",
+        "opt": "0.90",
+        "base": "0.70",
+        "pess": "0.45"
+      },
+      {
+        "name": "浙江舟山中轴置业有限公司",
+        "gross": "6404444.44",
+        "bad_debt": "320222.22",
+        "opt": "0.80",
+        "base": "0.55",
+        "pess": "0.25"
+      },
+      {
+        "name": "云南雅戈尔置业有限公司",
+        "gross": "1750000.00",
+        "bad_debt": "87500.00",
+        "opt": "0.95",
+        "base": "0.85",
+        "pess": "0.65"
+      },
+      {
+        "name": "珠海鹏湾置业有限公司（26H1期末余额；9月期后另增资助62万）",
+        "gross": "405000.50",
+        "bad_debt": "20250.03",
+        "opt": "0.95",
+        "base": "0.70",
+        "pess": "0.40"
+      }
+    ],
+    "related_re_or_gross": "308267038.56",
+    "related_re_or_bd": "2291014.00",
+    "related_re_or_net": "305976024.56",
+    "shaanxi_tongda": {
+      "gross": "100000000.00",
+      "bd": "50000000.00",
+      "net": "50000000.00"
+    },
+    "qingdao_xinhongyi": {
+      "gross": "139471500.00",
+      "bd": "6973575.00",
+      "net": "132497925.00"
+    },
+    "adjustments": {
+      "opt": {
+        "related_re_or_val": "295200314.04",
+        "related_re_or_delta_vs_net": "-10775710.52",
+        "shaanxi_extra_imp": "0",
+        "pengwan_guarantee_reserve": "0",
+        "total_credit_and_guar_adj": "-10775710.52"
+      },
+      "base": {
+        "related_re_or_val": "255571821.38",
+        "related_re_or_delta_vs_net": "-50404203.18",
+        "shaanxi_extra_imp": "-20000000.00",
+        "pengwan_guarantee_reserve": "-30000000.00",
+        "total_credit_and_guar_adj": "-100404203.18"
+      },
+      "pess": {
+        "related_re_or_val": "184436387.27",
+        "related_re_or_delta_vs_net": "-121539637.29",
+        "shaanxi_extra_imp": "-50000000.00",
+        "pengwan_guarantee_reserve": "-102615650.00",
+        "total_credit_and_guar_adj": "-274155287.29"
+      }
+    }
+  },
+  "finance_lease_26H1": {
+    "within_1y": "346693617.17",
+    "gt_1y": "4202415.38",
+    "total_carrying": "350896032.55",
+    "unearned_income": "20235383.19",
+    "bad_debt": "0.00"
+  },
+  "property_3_layer": {
+    "ip_26H1": {
+      "gross": "2999519163.99",
+      "accum_dep": "665957049.18",
+      "imp": "350389333.00",
+      "net": "1983172781.81",
+      "net_26Q3": "1963161071.85"
+    },
+    "leased_fa_26H1": {
+      "buildings_gross": "1508061672.05",
+      "equip_gross": "71646015.50",
+      "total_gross": "1579707687.55",
+      "buildings_dep": "567948022.42",
+      "equip_dep": "23255102.46",
+      "total_dep": "591203124.88",
+      "buildings_net": "940113649.63",
+      "equip_net": "48390913.04",
+      "total_net": "988504562.67"
+    },
+    "total_fa_buildings_26H1_net": "8939167577.22",
+    "self_use_fa_buildings_26H1_net": "7999053927.59",
+    "rental_property_book_total_with_eq": "2971677344.48",
+    "rental_property_book_re_only": "2923286431.44",
+    "rental_inc": {
+      "2024": "163407484.96",
+      "2025": "189404728.05",
+      "2025H1": "118205880.88",
+      "2026H1": "84995242.18",
+      "2026H1_annualized": "169990484.36",
+      "future_y1_contracted_26H1": "170847454.40",
+      "future_total_undiscounted_26H1": "1444027970.36"
+    },
+    "ip_valuation": {
+      "pess": {
+        "gross_rent": "165000000.00",
+        "noi_margin": "0.78",
+        "noi": "128700000.00",
+        "cap_rate": "0.0600",
+        "implied_noi_yield_on_book": "0.0433",
+        "fair_value": "2145000000.00",
+        "delta_vs_book": "-826677344.48"
+      },
+      "base": {
+        "gross_rent": "175000000.00",
+        "noi_margin": "0.79",
+        "noi": "138250000.00",
+        "cap_rate": "0.0525",
+        "implied_noi_yield_on_book": "0.0465",
+        "fair_value": "2633333333.33",
+        "delta_vs_book": "-338344011.15"
+      },
+      "opt": {
+        "gross_rent": "190000000.00",
+        "noi_margin": "0.80",
+        "noi": "152000000.00",
+        "cap_rate": "0.0475",
+        "implied_noi_yield_on_book": "0.0511",
+        "fair_value": "3200000000.00",
+        "delta_vs_book": "228322655.52"
+      }
+    }
+  },
+  "ch4_sotp_handoff": {
+    "pess": {
+      "consolidated_re_winddown_fcf": "930500000.00",
+      "re_ltei_val": "686191515.98",
+      "re_or_recoverable": "184436387.27",
+      "pengwan_guarantee_reserve": "-102615650.00",
+      "rental_property_noi_val": "2145000000.00",
+      "finance_lease_val": "330000000.00",
+      "ch4_gross_asset_pool": "4173512253.25",
+      "zhuhai_pengwan_ap_offset": "-949049771.63",
+      "ch4_net_pool_after_jv_ap": "3224462481.62",
+      "per_share_gross_pool": "0.90",
+      "per_share_net_after_jv_ap": "0.70",
+      "path_a_delta_nrv_0tax": "-578204623.37",
+      "path_a_delta_ltei": "-766735599.43",
+      "path_a_delta_re_credit_guar": "-224155287.29",
+      "path_a_delta_shaanxi": "-50000000.00",
+      "path_a_delta_credit_guar": "-274155287.29",
+      "path_a_delta_ip": "-826677344.48",
+      "path_a_delta_lease": "-20896032.55",
+      "path_a_total_nav_delta": "-2466668887.12",
+      "path_a_delta_per_share": "-0.53"
+    },
+    "base": {
+      "consolidated_re_winddown_fcf": "1347750000.00",
+      "re_ltei_val": "979858497.22",
+      "re_or_recoverable": "255571821.38",
+      "pengwan_guarantee_reserve": "-30000000.00",
+      "rental_property_noi_val": "2633333333.33",
+      "finance_lease_val": "346693617.17",
+      "ch4_gross_asset_pool": "5533207269.10",
+      "zhuhai_pengwan_ap_offset": "-949049771.63",
+      "ch4_net_pool_after_jv_ap": "4584157497.47",
+      "per_share_gross_pool": "1.20",
+      "per_share_net_after_jv_ap": "0.99",
+      "path_a_delta_nrv_0tax": "-130813987.08",
+      "path_a_delta_ltei": "-473068618.19",
+      "path_a_delta_re_credit_guar": "-80404203.18",
+      "path_a_delta_shaanxi": "-20000000.00",
+      "path_a_delta_credit_guar": "-100404203.18",
+      "path_a_delta_ip": "-338344011.15",
+      "path_a_delta_lease": "-4202415.38",
+      "path_a_total_nav_delta": "-1046833234.98",
+      "path_a_delta_per_share": "-0.23"
+    },
+    "opt": {
+      "consolidated_re_winddown_fcf": "1750000000.00",
+      "re_ltei_val": "1259284895.16",
+      "re_or_recoverable": "295200314.04",
+      "pengwan_guarantee_reserve": "0.00",
+      "rental_property_noi_val": "3200000000.00",
+      "finance_lease_val": "350896032.55",
+      "ch4_gross_asset_pool": "6855381241.75",
+      "zhuhai_pengwan_ap_offset": "-949049771.63",
+      "ch4_net_pool_after_jv_ap": "5906331470.12",
+      "per_share_gross_pool": "1.48",
+      "per_share_net_after_jv_ap": "1.28",
+      "path_a_delta_nrv_0tax": "0.00",
+      "path_a_delta_ltei": "-193642220.25",
+      "path_a_delta_re_credit_guar": "-10775710.52",
+      "path_a_delta_shaanxi": "0.00",
+      "path_a_delta_credit_guar": "-10775710.52",
+      "path_a_delta_ip": "228322655.52",
+      "path_a_delta_lease": "0.00",
+      "path_a_total_nav_delta": "23904724.75",
+      "path_a_delta_per_share": "0.01"
+    }
+  }
+}
