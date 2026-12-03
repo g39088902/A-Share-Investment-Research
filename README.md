@@ -13,6 +13,7 @@ tags: [research, A股, index]
 
 ```
 A-Share-Investment-Research/
+├── AGENTS.md                  ← 仓库规范与 PDF 上下文防爆约定
 ├── README.md                  ← 本索引：各公司每份报告的「结论一句话」
 ├── 衢州发展_已完成8章/          ← 600208（含子公司海南满天星专题）
 ├── 南京高科_已完成8章/                  ← 600064
