@@ -1,0 +1,1320 @@
+{
+  "meta": {
+    "company": "雅戈尔（600177.SH）",
+    "chapter": "第8章：风险清单、联合压力测试与反证检查",
+    "updated": "2026-12-04",
+    "base_anchor_date": "2026-12-02",
+    "post_anchor_quote_date": "2026-12-04 10:12 CST",
+    "shares_26q3": "4623441902",
+    "precision": "Python Decimal(28)"
+  },
+  "module_1_firsthand_audit": {
+    "q4_seasonality": {
+      "2023": {
+        "full_rev_yi": "137.49",
+        "q4_rev_yi": "62.92",
+        "q4_rev_share_pct": "45.76",
+        "full_np_yi": "34.34",
+        "q4_np_yi": "7.41",
+        "q4_np_share_pct": "21.57",
+        "full_total_imp_wan": "50477.87",
+        "full_asset_imp_wan": "47816.83",
+        "full_credit_imp_wan": "2661.04"
+      },
+      "2024": {
+        "full_rev_yi": "141.88",
+        "q4_rev_yi": "57.88",
+        "q4_rev_share_pct": "40.80",
+        "full_np_yi": "27.67",
+        "q4_np_yi": "2.56",
+        "q4_np_share_pct": "9.23",
+        "full_total_imp_wan": "59166.64",
+        "full_asset_imp_wan": "55423.69",
+        "full_credit_imp_wan": "3742.95",
+        "9m_total_imp_wan": "3928.96",
+        "q4_total_imp_wan": "55237.67",
+        "q4_imp_share_pct": "93.36"
+      },
+      "2025": {
+        "full_rev_yi": "115.82",
+        "q4_rev_yi": "48.05",
+        "q4_rev_share_pct": "41.48",
+        "full_np_yi": "24.47",
+        "q4_np_yi": "0.98",
+        "q4_np_share_pct": "4.01",
+        "full_total_imp_wan": "68975.40",
+        "full_asset_imp_wan": "65020.27",
+        "full_credit_imp_wan": "3955.13",
+        "9m_total_imp_wan": "848.95",
+        "q4_total_imp_wan": "68126.45",
+        "q4_imp_share_pct": "98.77"
+      }
+    },
+    "q4_2026_stress_scenarios": [
+      {
+        "scenario": "情景1：温和兑现（地产减值1.31亿，商誉0减值）",
+        "q4_pre_imp_np_yi": "5.50",
+        "bonpoint_gw_imp_yi": "0.00",
+        "re_nrv_imp_yi": "-1.31",
+        "ltei_imp_yi": "-0.50",
+        "q4_total_imp_yi": "-1.81",
+        "q4_net_np_yi": "3.69",
+        "fy26_gaap_np_yi": "34.50",
+        "fy26_incentive_metric_yi": "35.01",
+        "incentive_hurdle_yi": "26.92",
+        "incentive_unlocked_2026": true
+      },
+      {
+        "scenario": "情景2：轻度双杀（商誉轻度-2.08亿 + 地产基准-1.31亿 + UND-0.80亿）",
+        "q4_pre_imp_np_yi": "5.00",
+        "bonpoint_gw_imp_yi": "-2.08",
+        "re_nrv_imp_yi": "-1.31",
+        "ltei_imp_yi": "-0.80",
+        "q4_total_imp_yi": "-4.19",
+        "q4_net_np_yi": "0.81",
+        "fy26_gaap_np_yi": "31.62",
+        "fy26_incentive_metric_yi": "32.13",
+        "incentive_hurdle_yi": "26.92",
+        "incentive_unlocked_2026": true
+      },
+      {
+        "scenario": "情景3：重度洗大澡（商誉全额-6.27亿 + 地产悲观-5.78亿 + UND/其他-1.50亿）",
+        "q4_pre_imp_np_yi": "4.50",
+        "bonpoint_gw_imp_yi": "-6.27",
+        "re_nrv_imp_yi": "-5.78",
+        "ltei_imp_yi": "-1.50",
+        "q4_total_imp_yi": "-13.55",
+        "q4_net_np_yi": "-9.05",
+        "fy26_gaap_np_yi": "21.76",
+        "fy26_incentive_metric_yi": "22.27",
+        "incentive_hurdle_yi": "26.92",
+        "incentive_unlocked_2026": false
+      }
+    ],
+    "frozen_cash_yuan": {
+      "2023": "7757452.87",
+      "2024": "0.00",
+      "2025": "1376852.44",
+      "2026H1": "76430605.21"
+    },
+    "freeze_jump_26h1_vs_25_x": "55.51",
+    "quote_1202_vs_1204": {
+      "1202": {
+        "yg": "9.16",
+        "nb": "34.30",
+        "citic_hkd": "12.34",
+        "gree": "39.89"
+      },
+      "1204": {
+        "yg": "9.19",
+        "nb": "34.40",
+        "citic_hkd": "12.23",
+        "gree": "39.81"
+      },
+      "mcap_1202_yi": "423.51",
+      "mcap_1204_yi": "424.89",
+      "nb_mkt_1202_yi": "226.50",
+      "nb_mkt_1204_yi": "227.16",
+      "citic_delta_yi": "-0.55",
+      "gree_delta_yi": "-0.07",
+      "nav_base_1202_yi": "364.68",
+      "nav_adj_1204_yi": "364.72",
+      "nav_adj_1204_ps": "7.89"
+    },
+    "financial_risk_notes_26h1": {
+      "rate_100bp_net_profit_impact_yi": "1.54",
+      "fx_1pct_net_profit_impact_wan": "576.59",
+      "price_1pct_net_profit_impact_wan": "1689.44",
+      "price_1pct_oci_impact_wan": "5274.03",
+      "undiscounted_1y_fin_liab_yi": "166.69",
+      "undiscounted_total_fin_liab_yi": "217.50",
+      "off_bs_credit_guarantee_max_wan": "25027.19",
+      "mortgage_guarantee_balance_wan": "34729.00",
+      "pengwan_guarantee_50pct_loan_bal_wan": "41046.25"
+    }
+  },
+  "module_3_joint_cashflow_stress": {
+    "Base__High_040": {
+      "scenario_label": "情景 A：基准平稳（时尚微正+股利稳健+地产如期清盘13.48亿）",
+      "policy_label": "策略1：刚性维持0.40元/股（18.49亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "158.83",
+      "net_debt_change_yi": "9.73",
+      "cum_steady_fcfe_yi": "32.26",
+      "cum_total_fcfe_yi": "45.74",
+      "cum_div_paid_yi": "55.47",
+      "cum_gap_after_div_yi": "-9.73",
+      "corp_layer_annual_div_41_45pct_yi": "7.66",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "2.66",
+          "re_winddown_yi": "2.50",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "5.16",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "5.16",
+          "end_net_debt_yi": "143.94",
+          "implied_gross_debt_50cash_yi": "193.94",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "9.00",
+          "re_winddown_yi": "6.75",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "15.75",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-2.74",
+          "end_net_debt_yi": "146.68",
+          "implied_gross_debt_50cash_yi": "196.68",
+          "steady_div_cov_pct": "48.67",
+          "total_div_cov_pct": "85.18"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "9.90",
+          "re_winddown_yi": "4.23",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "14.13",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-4.36",
+          "end_net_debt_yi": "151.04",
+          "implied_gross_debt_50cash_yi": "201.04",
+          "steady_div_cov_pct": "53.54",
+          "total_div_cov_pct": "76.42"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "10.70",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "10.70",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-7.79",
+          "end_net_debt_yi": "158.83",
+          "implied_gross_debt_50cash_yi": "208.83",
+          "steady_div_cov_pct": "57.87",
+          "total_div_cov_pct": "57.87"
+        }
+      ]
+    },
+    "Base__Cut_020": {
+      "scenario_label": "情景 A：基准平稳（时尚微正+股利稳健+地产如期清盘13.48亿）",
+      "policy_label": "策略2：务实腰斩至0.20元/股（9.25亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "131.11",
+      "net_debt_change_yi": "-17.99",
+      "cum_steady_fcfe_yi": "32.26",
+      "cum_total_fcfe_yi": "45.74",
+      "cum_div_paid_yi": "27.75",
+      "cum_gap_after_div_yi": "17.99",
+      "corp_layer_annual_div_41_45pct_yi": "3.83",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "2.66",
+          "re_winddown_yi": "2.50",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "5.16",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "5.16",
+          "end_net_debt_yi": "143.94",
+          "implied_gross_debt_50cash_yi": "193.94",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "9.00",
+          "re_winddown_yi": "6.75",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "15.75",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "6.50",
+          "end_net_debt_yi": "137.44",
+          "implied_gross_debt_50cash_yi": "187.44",
+          "steady_div_cov_pct": "97.30",
+          "total_div_cov_pct": "170.27"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "9.90",
+          "re_winddown_yi": "4.23",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "14.13",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "4.88",
+          "end_net_debt_yi": "132.56",
+          "implied_gross_debt_50cash_yi": "182.56",
+          "steady_div_cov_pct": "107.03",
+          "total_div_cov_pct": "152.76"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "10.70",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "10.70",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "1.45",
+          "end_net_debt_yi": "131.11",
+          "implied_gross_debt_50cash_yi": "181.11",
+          "steady_div_cov_pct": "115.68",
+          "total_div_cov_pct": "115.68"
+        }
+      ]
+    },
+    "Downside__High_040": {
+      "scenario_label": "情景 B：下行承压（时尚萎缩+金融股利-12%+地产9.31亿+利率+50bp）",
+      "policy_label": "策略1：刚性维持0.40元/股（18.49亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "182.10",
+      "net_debt_change_yi": "33.00",
+      "cum_steady_fcfe_yi": "13.16",
+      "cum_total_fcfe_yi": "22.47",
+      "cum_div_paid_yi": "55.47",
+      "cum_gap_after_div_yi": "-33.00",
+      "corp_layer_annual_div_41_45pct_yi": "7.66",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "1.86",
+          "re_winddown_yi": "1.80",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "3.66",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "3.66",
+          "end_net_debt_yi": "145.44",
+          "implied_gross_debt_50cash_yi": "195.44",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "3.50",
+          "re_winddown_yi": "4.50",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "8.00",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-10.49",
+          "end_net_debt_yi": "155.93",
+          "implied_gross_debt_50cash_yi": "205.93",
+          "steady_div_cov_pct": "18.93",
+          "total_div_cov_pct": "43.27"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "3.60",
+          "re_winddown_yi": "3.01",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "6.61",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-11.88",
+          "end_net_debt_yi": "167.81",
+          "implied_gross_debt_50cash_yi": "217.81",
+          "steady_div_cov_pct": "19.47",
+          "total_div_cov_pct": "35.75"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "4.20",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "4.20",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-14.29",
+          "end_net_debt_yi": "182.10",
+          "implied_gross_debt_50cash_yi": "232.10",
+          "steady_div_cov_pct": "22.71",
+          "total_div_cov_pct": "22.71"
+        }
+      ]
+    },
+    "Downside__Cut_020": {
+      "scenario_label": "情景 B：下行承压（时尚萎缩+金融股利-12%+地产9.31亿+利率+50bp）",
+      "policy_label": "策略2：务实腰斩至0.20元/股（9.25亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "154.38",
+      "net_debt_change_yi": "5.28",
+      "cum_steady_fcfe_yi": "13.16",
+      "cum_total_fcfe_yi": "22.47",
+      "cum_div_paid_yi": "27.75",
+      "cum_gap_after_div_yi": "-5.28",
+      "corp_layer_annual_div_41_45pct_yi": "3.83",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "1.86",
+          "re_winddown_yi": "1.80",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "3.66",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "3.66",
+          "end_net_debt_yi": "145.44",
+          "implied_gross_debt_50cash_yi": "195.44",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "3.50",
+          "re_winddown_yi": "4.50",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "8.00",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-1.25",
+          "end_net_debt_yi": "146.69",
+          "implied_gross_debt_50cash_yi": "196.69",
+          "steady_div_cov_pct": "37.84",
+          "total_div_cov_pct": "86.49"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "3.60",
+          "re_winddown_yi": "3.01",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "6.61",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-2.64",
+          "end_net_debt_yi": "149.33",
+          "implied_gross_debt_50cash_yi": "199.33",
+          "steady_div_cov_pct": "38.92",
+          "total_div_cov_pct": "71.46"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "4.20",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "4.20",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-5.05",
+          "end_net_debt_yi": "154.38",
+          "implied_gross_debt_50cash_yi": "204.38",
+          "steady_div_cov_pct": "45.41",
+          "total_div_cov_pct": "45.41"
+        }
+      ]
+    },
+    "Extreme__High_040": {
+      "scenario_label": "情景 C：极端共振（时尚失血+金融股利-25%+地产滞后6.0亿+利率+100bp+冻结/资助损失）",
+      "policy_label": "策略1：刚性维持0.40元/股（18.49亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "203.54",
+      "net_debt_change_yi": "54.44",
+      "cum_steady_fcfe_yi": "-2.71",
+      "cum_total_fcfe_yi": "1.03",
+      "cum_div_paid_yi": "55.47",
+      "cum_gap_after_div_yi": "-54.44",
+      "corp_layer_annual_div_41_45pct_yi": "7.66",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "0.09",
+          "re_winddown_yi": "1.00",
+          "extra_shock_yi": "-0.76",
+          "total_fcfe_yi": "0.33",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "0.33",
+          "end_net_debt_yi": "148.77",
+          "implied_gross_debt_50cash_yi": "198.77",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "-1.00",
+          "re_winddown_yi": "3.00",
+          "extra_shock_yi": "-1.50",
+          "total_fcfe_yi": "0.50",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-17.99",
+          "end_net_debt_yi": "166.76",
+          "implied_gross_debt_50cash_yi": "216.76",
+          "steady_div_cov_pct": "-5.41",
+          "total_div_cov_pct": "2.70"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "-1.10",
+          "re_winddown_yi": "2.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "0.90",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-17.59",
+          "end_net_debt_yi": "184.35",
+          "implied_gross_debt_50cash_yi": "234.35",
+          "steady_div_cov_pct": "-5.95",
+          "total_div_cov_pct": "4.87"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "-0.70",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "-0.70",
+          "div_paid_yi": "18.49",
+          "net_cf_after_div_yi": "-19.19",
+          "end_net_debt_yi": "203.54",
+          "implied_gross_debt_50cash_yi": "253.54",
+          "steady_div_cov_pct": "-3.79",
+          "total_div_cov_pct": "-3.79"
+        }
+      ]
+    },
+    "Extreme__Cut_020": {
+      "scenario_label": "情景 C：极端共振（时尚失血+金融股利-25%+地产滞后6.0亿+利率+100bp+冻结/资助损失）",
+      "policy_label": "策略2：务实腰斩至0.20元/股（9.25亿/年）",
+      "start_net_debt_yi": "149.10",
+      "end_net_debt_2029_yi": "175.82",
+      "net_debt_change_yi": "26.72",
+      "cum_steady_fcfe_yi": "-2.71",
+      "cum_total_fcfe_yi": "1.03",
+      "cum_div_paid_yi": "27.75",
+      "cum_gap_after_div_yi": "-26.72",
+      "corp_layer_annual_div_41_45pct_yi": "3.83",
+      "periods": [
+        {
+          "period": "2026Q4_stub",
+          "steady_fcfe_ex_re_yi": "0.09",
+          "re_winddown_yi": "1.00",
+          "extra_shock_yi": "-0.76",
+          "total_fcfe_yi": "0.33",
+          "div_paid_yi": "0.00",
+          "net_cf_after_div_yi": "0.33",
+          "end_net_debt_yi": "148.77",
+          "implied_gross_debt_50cash_yi": "198.77",
+          "steady_div_cov_pct": "N/A",
+          "total_div_cov_pct": "N/A"
+        },
+        {
+          "period": "2027E",
+          "steady_fcfe_ex_re_yi": "-1.00",
+          "re_winddown_yi": "3.00",
+          "extra_shock_yi": "-1.50",
+          "total_fcfe_yi": "0.50",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-8.75",
+          "end_net_debt_yi": "157.52",
+          "implied_gross_debt_50cash_yi": "207.52",
+          "steady_div_cov_pct": "-10.81",
+          "total_div_cov_pct": "5.41"
+        },
+        {
+          "period": "2028E",
+          "steady_fcfe_ex_re_yi": "-1.10",
+          "re_winddown_yi": "2.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "0.90",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-8.35",
+          "end_net_debt_yi": "165.87",
+          "implied_gross_debt_50cash_yi": "215.87",
+          "steady_div_cov_pct": "-11.89",
+          "total_div_cov_pct": "9.73"
+        },
+        {
+          "period": "2029E",
+          "steady_fcfe_ex_re_yi": "-0.70",
+          "re_winddown_yi": "0.00",
+          "extra_shock_yi": "0.00",
+          "total_fcfe_yi": "-0.70",
+          "div_paid_yi": "9.25",
+          "net_cf_after_div_yi": "-9.95",
+          "end_net_debt_yi": "175.82",
+          "implied_gross_debt_50cash_yi": "225.82",
+          "steady_div_cov_pct": "-7.57",
+          "total_div_cov_pct": "-7.57"
+        }
+      ]
+    }
+  },
+  "module_4_joint_nav_stress": {
+    "joint_resonance_scenarios": [
+      {
+        "scenario": "基准（第6章锚·0%折价）",
+        "tier": "内在基准",
+        "fin_pool_post_yi": "366.44",
+        "hold_discount_pct": "0.00",
+        "hold_discount_yi": "-0.00",
+        "nav_total_yi": "364.68",
+        "nav_per_share_yuan": "7.89",
+        "implied_p_nav_at_916": "1.1613",
+        "nav_vs_916_pct": "-13.89"
+      },
+      {
+        "scenario": "温和下行（宁银-10%·FVOCI-15%·资产下修·0%折价）",
+        "tier": "纯资产下行",
+        "fin_pool_post_yi": "324.04",
+        "hold_discount_pct": "0.00",
+        "hold_discount_yi": "-0.00",
+        "nav_total_yi": "299.64",
+        "nav_per_share_yuan": "6.48",
+        "implied_p_nav_at_916": "1.4134",
+        "nav_vs_916_pct": "-29.25"
+      },
+      {
+        "scenario": "中度下行共振·内在底（第6章悲观+冻结/融资租赁·0%折价）",
+        "tier": "纯资产内在底",
+        "fin_pool_post_yi": "298.73",
+        "hold_discount_pct": "0.00",
+        "hold_discount_yi": "-0.00",
+        "nav_total_yi": "250.70",
+        "nav_per_share_yuan": "5.42",
+        "implied_p_nav_at_916": "1.6893",
+        "nav_vs_916_pct": "-40.80"
+      },
+      {
+        "scenario": "中度下行共振·双杀底（叠加10%控股折价）",
+        "tier": "含控股折价双杀",
+        "fin_pool_post_yi": "298.73",
+        "hold_discount_pct": "10.00",
+        "hold_discount_yi": "-29.87",
+        "nav_total_yi": "220.83",
+        "nav_per_share_yuan": "4.78",
+        "implied_p_nav_at_916": "1.9178",
+        "nav_vs_916_pct": "-47.86"
+      },
+      {
+        "scenario": "极端共振·内在底（宁银-25%·FVOCI-35%·0%折价）",
+        "tier": "纯资产极端底",
+        "fin_pool_post_yi": "263.07",
+        "hold_discount_pct": "0.00",
+        "hold_discount_yi": "-0.00",
+        "nav_total_yi": "213.05",
+        "nav_per_share_yuan": "4.61",
+        "implied_p_nav_at_916": "1.9878",
+        "nav_vs_916_pct": "-49.69"
+      },
+      {
+        "scenario": "极端共振·双杀底（叠加15%控股折价）",
+        "tier": "含控股折价双杀",
+        "fin_pool_post_yi": "263.07",
+        "hold_discount_pct": "15.00",
+        "hold_discount_yi": "-39.46",
+        "nav_total_yi": "173.59",
+        "nav_per_share_yuan": "3.75",
+        "implied_p_nav_at_916": "2.4397",
+        "nav_vs_916_pct": "-59.01"
+      },
+      {
+        "scenario": "极限清算共振·双杀底（宁银-30%·FVOCI-40%·20%折价）",
+        "tier": "极限清算双杀",
+        "fin_pool_post_yi": "244.50",
+        "hold_discount_pct": "20.00",
+        "hold_discount_yi": "-48.90",
+        "nav_total_yi": "136.44",
+        "nav_per_share_yuan": "2.95",
+        "implied_p_nav_at_916": "3.1040",
+        "nav_vs_916_pct": "-67.78"
+      }
+    ],
+    "matrix_a_equity_shock_vs_holding_disc": [
+      {
+        "scenario": "权益组合 +15% + 基准非金融",
+        "eq_shock_pct": "15.0",
+        "eq_pool_post_yi": "416.16",
+        "disc_0pct": {
+          "nav_yi": "413.28",
+          "nav_ps": "8.94",
+          "p_nav_at_916": "1.0247"
+        },
+        "disc_10pct": {
+          "nav_yi": "371.67",
+          "nav_ps": "8.04",
+          "p_nav_at_916": "1.1395"
+        },
+        "disc_15pct": {
+          "nav_yi": "350.86",
+          "nav_ps": "7.59",
+          "p_nav_at_916": "1.2071"
+        },
+        "disc_20pct": {
+          "nav_yi": "330.05",
+          "nav_ps": "7.14",
+          "p_nav_at_916": "1.2832"
+        }
+      },
+      {
+        "scenario": "权益组合 0%（第6章基准）",
+        "eq_shock_pct": "0.0",
+        "eq_pool_post_yi": "366.44",
+        "disc_0pct": {
+          "nav_yi": "364.68",
+          "nav_ps": "7.89",
+          "p_nav_at_916": "1.1613"
+        },
+        "disc_10pct": {
+          "nav_yi": "328.04",
+          "nav_ps": "7.10",
+          "p_nav_at_916": "1.2910"
+        },
+        "disc_15pct": {
+          "nav_yi": "309.71",
+          "nav_ps": "6.70",
+          "p_nav_at_916": "1.3674"
+        },
+        "disc_20pct": {
+          "nav_yi": "291.39",
+          "nav_ps": "6.30",
+          "p_nav_at_916": "1.4534"
+        }
+      },
+      {
+        "scenario": "权益组合 -15% + 基准非金融",
+        "eq_shock_pct": "-15.0",
+        "eq_pool_post_yi": "316.72",
+        "disc_0pct": {
+          "nav_yi": "316.08",
+          "nav_ps": "6.84",
+          "p_nav_at_916": "1.3399"
+        },
+        "disc_10pct": {
+          "nav_yi": "284.41",
+          "nav_ps": "6.15",
+          "p_nav_at_916": "1.4891"
+        },
+        "disc_15pct": {
+          "nav_yi": "268.57",
+          "nav_ps": "5.81",
+          "p_nav_at_916": "1.5769"
+        },
+        "disc_20pct": {
+          "nav_yi": "252.73",
+          "nav_ps": "5.47",
+          "p_nav_at_916": "1.6757"
+        }
+      },
+      {
+        "scenario": "权益组合 -15% + 资产全面悲观（Ch6综合悲观同口径）",
+        "eq_shock_pct": "-15.0",
+        "eq_pool_post_yi": "316.72",
+        "disc_0pct": {
+          "nav_yi": "261.39",
+          "nav_ps": "5.65",
+          "p_nav_at_916": "1.6202"
+        },
+        "disc_10pct": {
+          "nav_yi": "229.72",
+          "nav_ps": "4.97",
+          "p_nav_at_916": "1.8436"
+        },
+        "disc_15pct": {
+          "nav_yi": "213.88",
+          "nav_ps": "4.63",
+          "p_nav_at_916": "1.9801"
+        },
+        "disc_20pct": {
+          "nav_yi": "198.04",
+          "nav_ps": "4.28",
+          "p_nav_at_916": "2.1384"
+        }
+      },
+      {
+        "scenario": "权益组合 -25% + 资产悲观含冻结/诉讼冲击",
+        "eq_shock_pct": "-25.0",
+        "eq_pool_post_yi": "283.57",
+        "disc_0pct": {
+          "nav_yi": "225.93",
+          "nav_ps": "4.89",
+          "p_nav_at_916": "1.8745"
+        },
+        "disc_10pct": {
+          "nav_yi": "197.57",
+          "nav_ps": "4.27",
+          "p_nav_at_916": "2.1435"
+        },
+        "disc_15pct": {
+          "nav_yi": "183.39",
+          "nav_ps": "3.97",
+          "p_nav_at_916": "2.3093"
+        },
+        "disc_20pct": {
+          "nav_yi": "169.22",
+          "nav_ps": "3.66",
+          "p_nav_at_916": "2.5028"
+        }
+      },
+      {
+        "scenario": "权益组合 -35% + 极端共振",
+        "eq_shock_pct": "-35.0",
+        "eq_pool_post_yi": "250.42",
+        "disc_0pct": {
+          "nav_yi": "187.78",
+          "nav_ps": "4.06",
+          "p_nav_at_916": "2.2553"
+        },
+        "disc_10pct": {
+          "nav_yi": "162.74",
+          "nav_ps": "3.52",
+          "p_nav_at_916": "2.6024"
+        },
+        "disc_15pct": {
+          "nav_yi": "150.22",
+          "nav_ps": "3.25",
+          "p_nav_at_916": "2.8193"
+        },
+        "disc_20pct": {
+          "nav_yi": "137.70",
+          "nav_ps": "2.98",
+          "p_nav_at_916": "3.0756"
+        }
+      }
+    ],
+    "matrix_b_dps_vs_pnav_math_mapping": [
+      {
+        "dps_yuan": "0.20",
+        "pnav_0.75x": {
+          "implied_px_yuan": "5.92",
+          "implied_yield_pct": "3.38"
+        },
+        "pnav_0.85x": {
+          "implied_px_yuan": "6.71",
+          "implied_yield_pct": "2.98"
+        },
+        "pnav_1.00x": {
+          "implied_px_yuan": "7.89",
+          "implied_yield_pct": "2.53"
+        },
+        "pnav_1.16x": {
+          "implied_px_yuan": "9.15",
+          "implied_yield_pct": "2.19"
+        }
+      },
+      {
+        "dps_yuan": "0.30",
+        "pnav_0.75x": {
+          "implied_px_yuan": "5.92",
+          "implied_yield_pct": "5.07"
+        },
+        "pnav_0.85x": {
+          "implied_px_yuan": "6.71",
+          "implied_yield_pct": "4.47"
+        },
+        "pnav_1.00x": {
+          "implied_px_yuan": "7.89",
+          "implied_yield_pct": "3.80"
+        },
+        "pnav_1.16x": {
+          "implied_px_yuan": "9.15",
+          "implied_yield_pct": "3.28"
+        }
+      },
+      {
+        "dps_yuan": "0.40",
+        "pnav_0.75x": {
+          "implied_px_yuan": "5.92",
+          "implied_yield_pct": "6.76"
+        },
+        "pnav_0.85x": {
+          "implied_px_yuan": "6.71",
+          "implied_yield_pct": "5.96"
+        },
+        "pnav_1.00x": {
+          "implied_px_yuan": "7.89",
+          "implied_yield_pct": "5.07"
+        },
+        "pnav_1.16x": {
+          "implied_px_yuan": "9.15",
+          "implied_yield_pct": "4.37"
+        }
+      },
+      {
+        "dps_yuan": "0.44",
+        "pnav_0.75x": {
+          "implied_px_yuan": "5.92",
+          "implied_yield_pct": "7.44"
+        },
+        "pnav_0.85x": {
+          "implied_px_yuan": "6.71",
+          "implied_yield_pct": "6.56"
+        },
+        "pnav_1.00x": {
+          "implied_px_yuan": "7.89",
+          "implied_yield_pct": "5.58"
+        },
+        "pnav_1.16x": {
+          "implied_px_yuan": "9.15",
+          "implied_yield_pct": "4.81"
+        }
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "name": "Q1-Q4 sum 2023",
+      "lhs": "3433926376.96",
+      "rhs": "3433926376.96",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Q1-Q4 sum 2024",
+      "lhs": "2767465580.96",
+      "rhs": "2767465580.96",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Q1-Q4 sum 2025",
+      "lhs": "2447339231.76",
+      "rhs": "2447339231.76",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Ch6 base NAV match",
+      "lhs": "364.68",
+      "rhs": "364.68",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "26Q3 BVPS check",
+      "lhs": "9.313390075435622939076784791",
+      "rhs": "9.31",
+      "diff": "0.003390075435622939076784791",
+      "passed": true
+    },
+    {
+      "name": "Net debt 26Q3 exact",
+      "lhs": "149.10",
+      "rhs": "149.10",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base RE winddown sum = Ch4 base 13.48",
+      "lhs": "13.48",
+      "rhs": "13.48",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside RE winddown sum = Ch4 pess 9.31",
+      "lhs": "9.31",
+      "rhs": "9.31",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base 2027E steady FCFE = Ch5 9.00 yi",
+      "lhs": "9.00",
+      "rhs": "9.00",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__High_040_2026Q4_stub_identity",
+      "lhs": "143.94",
+      "rhs": "143.94",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__High_040_2027E_identity",
+      "lhs": "146.68",
+      "rhs": "146.68",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__High_040_2028E_identity",
+      "lhs": "151.04",
+      "rhs": "151.04",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__High_040_2029E_identity",
+      "lhs": "158.83",
+      "rhs": "158.83",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__High_040_cum_identity",
+      "lhs": "158.83",
+      "rhs": "158.83",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__Cut_020_2026Q4_stub_identity",
+      "lhs": "143.94",
+      "rhs": "143.94",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__Cut_020_2027E_identity",
+      "lhs": "137.44",
+      "rhs": "137.44",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__Cut_020_2028E_identity",
+      "lhs": "132.56",
+      "rhs": "132.56",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__Cut_020_2029E_identity",
+      "lhs": "131.11",
+      "rhs": "131.11",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Base__Cut_020_cum_identity",
+      "lhs": "131.11",
+      "rhs": "131.11",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__High_040_2026Q4_stub_identity",
+      "lhs": "145.44",
+      "rhs": "145.44",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__High_040_2027E_identity",
+      "lhs": "155.93",
+      "rhs": "155.93",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__High_040_2028E_identity",
+      "lhs": "167.81",
+      "rhs": "167.81",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__High_040_2029E_identity",
+      "lhs": "182.10",
+      "rhs": "182.10",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__High_040_cum_identity",
+      "lhs": "182.10",
+      "rhs": "182.10",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__Cut_020_2026Q4_stub_identity",
+      "lhs": "145.44",
+      "rhs": "145.44",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__Cut_020_2027E_identity",
+      "lhs": "146.69",
+      "rhs": "146.69",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__Cut_020_2028E_identity",
+      "lhs": "149.33",
+      "rhs": "149.33",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__Cut_020_2029E_identity",
+      "lhs": "154.38",
+      "rhs": "154.38",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Downside__Cut_020_cum_identity",
+      "lhs": "154.38",
+      "rhs": "154.38",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__High_040_2026Q4_stub_identity",
+      "lhs": "148.77",
+      "rhs": "148.77",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__High_040_2027E_identity",
+      "lhs": "166.76",
+      "rhs": "166.76",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__High_040_2028E_identity",
+      "lhs": "184.35",
+      "rhs": "184.35",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__High_040_2029E_identity",
+      "lhs": "203.54",
+      "rhs": "203.54",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__High_040_cum_identity",
+      "lhs": "203.54",
+      "rhs": "203.54",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__Cut_020_2026Q4_stub_identity",
+      "lhs": "148.77",
+      "rhs": "148.77",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__Cut_020_2027E_identity",
+      "lhs": "157.52",
+      "rhs": "157.52",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__Cut_020_2028E_identity",
+      "lhs": "165.87",
+      "rhs": "165.87",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__Cut_020_2029E_identity",
+      "lhs": "175.82",
+      "rhs": "175.82",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme__Cut_020_cum_identity",
+      "lhs": "175.82",
+      "rhs": "175.82",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Ch6 path_b base sum check",
+      "lhs": "364.68",
+      "rhs": "364.68",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Matrix A 0% shock 0% disc = Ch6 Base",
+      "lhs": "364.68",
+      "rhs": "364.68",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme 0% disc intrinsic floor = 213.05 yi / 4.61 yuan",
+      "lhs": "213.05",
+      "rhs": "213.05",
+      "diff": "0.00",
+      "passed": true
+    },
+    {
+      "name": "Extreme 0% disc intrinsic floor = 213.05 yi / 4.61 yuan",
+      "lhs": "213.05",
+      "rhs": "213.05",
+      "diff": "0.00",
+      "passed": true
+    }
+  ],
+  "module_3_joint_cashflow_stress_notes": {
+    "q4_stub_fin_div_breakdown_yi": "3.56 亿元 = 2026-11-05 已实收宁波银行中期分红 2.64 亿元 + 格力电器 2026-10-27 预案（11-26 股东会审议）中期派现约 0.92 亿元（9,245.60 万股 × 1.00 元）；极端情景保守仅计已实收 2.64 亿元",
+    "dps_040_exact_yi": "0.40 元 × 46.2344 亿股 = 18.4938 亿元（模型记 18.49 亿元）；法人控股层（41.45%）对应分红 7.67 亿元（按 18.49 亿 × 41.45% = 7.66 亿，按 Ch7 全额口径为 7.67 亿）",
+    "dps_020_exact_yi": "0.20 元 × 46.2344 亿股 = 9.2469 亿元（模型记 9.25 亿元）；法人控股层（41.45%）对应分红 3.83 亿元",
+    "anti_double_counting_rules": [
+      "1. 宁波银行权益法利润不计入现金流，仅计实收现金分红（2026 自然年实收 8.58 亿元基数）",
+      "2. Bonpoint 商誉减值与地产 NRV 跌价仅作用于账面净资产与重估 NAV，不重复扣减现金流",
+      "3. FVOCI 股价回撤仅压减 OCI/净资产与可处置变现底牌，不触发经营现金流出",
+      "4. 8.06 亿元限制性股票回购义务（库存股）不计入净有息债务",
+      "5. 租赁负债本息（5.60–6.00 亿元/年）已在 FCFE 端扣除，起始净负债沿用标准口径 149.10 亿元",
+      "6. 利率冲击反映 213.61 亿元有息债中 78.66% 短债/浮动暴露及净债务滚续增量成本"
+    ]
+  },
+  "module_2_risk_ledger": [
+    {
+      "id": "R1",
+      "plan_theme": "1. 时尚主业高毛利低净利与大店折旧",
+      "priority": "P1",
+      "exposure_yi": "140.93（时尚与自用大店资产池）",
+      "quant_impact": "9M26 时尚净利 1.46 亿（净利率 2.79%，26Q3 单季转亏 -9,979 万），自用大店影子租金重估后纯经营 EBT -0.19 至 -2.41 亿，三档 ROIC 0.85%–0.97%"
+    },
+    {
+      "id": "R2",
+      "plan_theme": "2. 海外并购整合与商誉减值",
+      "priority": "P1",
+      "exposure_yi": "6.27（26H1 Bonpoint 商誉）+ 5.65（无形资产增值）",
+      "quant_impact": "VIU 安全垫仅 +8.89%（+1.54 亿）；稳定利润率由 22.27% 下修至 18% 即触 -2.08 亿减值，全额商誉减值冲击 -6.27 亿（-0.14 元/股）"
+    },
+    {
+      "id": "R3",
+      "plan_theme": "7. 地产尾盘二次减值与0%税盾",
+      "priority": "P2",
+      "exposure_yi": "29.96（26H1 地产存货净值，原值 42.18 亿）",
+      "quant_impact": "三情景额外 NRV 对归母影响 -5.78 / -1.31 / 0.00 亿（21.48 亿未确认可抵扣差异致 0% 税盾），26Q3 地产单季净亏 -4,073 万"
+    },
+    {
+      "id": "R4",
+      "plan_theme": "7. 表外合联营地产、财务资助与融资租赁",
+      "priority": "P2",
+      "exposure_yi": "14.53（8家合联营账面）+ 2.05（鹏湾50%担保）+ 3.51（普济融资租赁）+ 3.06（关联应收）",
+      "quant_impact": "鹏湾净资产 -8.93 亿但体内挂账 -9.49 亿应付冲抵；若担保/融资租赁违约，净损失敞口约 1.75–4.00 亿"
+    },
+    {
+      "id": "R5",
+      "plan_theme": "7/4. 司法冻结暴增与未决诉讼或有承诺",
+      "priority": "P2",
+      "exposure_yi": "0.7643（7,643.06 万司法冻结）+ 3.47（按揭阶段担保）",
+      "quant_impact": "司法冻结半年暴增 55.5× 但未决诉讼附注仍称“不会构成重大负面影响”，存在信息披露滞后反差"
+    },
+    {
+      "id": "R6",
+      "plan_theme": "5. 宁波银行单一资产高度集中",
+      "priority": "P1",
+      "exposure_yi": "226.50（12-02 市值，占总市值 53.48%）/ 249.38（26H1 账面）",
+      "quant_impact": "26H1 账面浮亏 -22.88 亿；宁银股价每波动 ±10% 影响 NAV ±22.65 亿（±0.49 元/股），分红降 15% 年减收约 1.29 亿"
+    },
+    {
+      "id": "R7",
+      "plan_theme": "3. 投资策略摇摆与百亿权益回撤",
+      "priority": "P1",
+      "exposure_yi": "115.82（FVOCI）+ 11.62（ONFA）+ 2.28（TFA）",
+      "quant_impact": "9M26 反手投出 70.90 亿买股；上市 FVOCI ±15%/±25% 对应税前净资产波动 ±15.75 / ±26.25 亿（合并权益 ±1% 影响净利 1,689 万+OCI 5,274 万）"
+    },
+    {
+      "id": "R8",
+      "plan_theme": "4. 高短债滚续与利率上行风险",
+      "priority": "P1",
+      "exposure_yi": "213.61（有息债）/ 168.03（1年内到期，占比 78.66%）",
+      "quant_impact": "现金短债比 0.38×（净负债 149.10 亿），26H1 长转短净还长债 -14.66 亿/增短债 +16.23 亿；利率 +100bp 削减年净利 1.54 亿"
+    },
+    {
+      "id": "R9",
+      "plan_theme": "4. 稳态 FCFE 不足引发的派息透支/降息两难",
+      "priority": "P1",
+      "exposure_yi": "18.49（0.40 元派息）vs 9.00（2027E 稳态基准 FCFE）",
+      "quant_impact": "稳态覆盖仅 48.67%（年缺口 -9.49 亿）；基准强撑 0.40 元至 2029 末净负债升至 158.83 亿（下行 182.10 亿/极端 203.54 亿）"
+    },
+    {
+      "id": "R10",
+      "plan_theme": "4. 利息收入暴增 8.15× 不可持续回落",
+      "priority": "P3",
+      "exposure_yi": "2.76（9M26 利息收入，26Q2 单季达 1.95 亿）",
+      "quant_impact": "随现金从年初 117.73 亿腰斩至 64.51 亿，高息存款红利消退后净财务费用将从 9M26 的 0.96 亿反弹至 3.5–4.5 亿/年"
+    },
+    {
+      "id": "R11",
+      "plan_theme": "3/4. 极低有效税率不可外推与外汇裸奔敞口",
+      "priority": "P3",
+      "exposure_yi": "2.41%（9M26 税率）+ 7.46（DTL）+ 69.19（港元净资产）",
+      "quant_impact": "零外汇套期保值，人民币升贬 1% 影响净利 576.59 万；21.48 亿未确认可抵扣差异叠加分红占比波动使税负弹性放大"
+    },
+    {
+      "id": "R12",
+      "plan_theme": "6. 母体 165.77 亿担保依赖与信用捆绑",
+      "priority": "P1",
+      "exposure_yi": "165.77（控股系为上市体借款担保，占纯银行本金 80.54%）",
+      "quant_impact": "无费无反担保但上市体长信用贷款 0 元；母体信用若因体外并购受损，将直接威胁上市体 168 亿短债授信续作"
+    },
+    {
+      "id": "R13",
+      "plan_theme": "6. 体外 74 亿银泰并购外溢与弘颐关联灰区",
+      "priority": "P1",
+      "exposure_yi": "44.40（假设母体占60%出资）+ 1.02（弘颐26H1交易流量）",
+      "quant_impact": "50%–60% 并购贷+专项贷年偿债 5.48–6.54 亿占法人分红 71%–85%；弘颐流量距 2.12 亿董事会阈值仅余 1.10 亿，存在扣点公允与未来资产注入隐患"
+    },
+    {
+      "id": "R14",
+      "plan_theme": "6. 代际交班与股权激励考核失灵",
+      "priority": "P2",
+      "exposure_yi": "1.20 亿股激励（9,000 万股份支付）",
+      "quant_impact": "仅考合并净利不考时尚主业，9M26 已达 26.92 亿门槛的 114.46%，鼓励重资产扩店而不受业绩惩罚"
+    },
+    {
+      "id": "R15",
+      "plan_theme": "8. 昆仑信托减持与激励解锁筹码供给墙",
+      "priority": "P1",
+      "exposure_yi": "3.65 亿股（7.90%，33.47 亿）+ 0.60 亿股（2027-05 首期解锁）",
+      "quant_impact": "昆仑 10–11 月转竞价抛售；控股二轮增持余额仅剩 1,439.31 万股（~1.32 亿），买盘护城河趋近耗尽"
+    },
+    {
+      "id": "R16",
+      "plan_theme": "8. 红利 ETF 调出与 1.16× P/NAV 均值回归双杀",
+      "priority": "P1",
+      "exposure_yi": "1.58 亿股（3.42% 红利 ETF，~14.49 亿）+ 58.83 亿 NAV 溢价",
+      "quant_impact": "若派息压至 0.20 元致股息率跌破 ~2.2%，12 月例行调样面临被动调出；估值自 1.161× P/NAV 向 0.75×–0.85×（5.92–6.71 元）回归风险"
+    }
+  ],
+  "module_5_three_platform_comparison": {
+    "source_refs": {
+      "youngor": "雅戈尔第6章与第8章（2026-12-02 基准 9.16 元）",
+      "nanjing_gaoke": "南京高科第8章（2026-12-01 基准 7.14 元）",
+      "quzhou_dev": "衢州发展第8章（2026-11-18 基准 2.42 元 / 12-01 2.31 元）"
+    },
+    "comparison_table": [
+      {
+        "dimension": "核心参股银行 / 持仓市值 / 质押率",
+        "youngor": "宁波银行 10.00% / 226.50 亿 / 0% 质押",
+        "nanjing_gaoke": "南京银行 9.99% / 163.32 亿 / 0% 质押",
+        "quzhou_dev": "中信银行H股 4.40% / 182.7 亿(11月) / 45.92% 质押(湘财99.81%)"
+      },
+      {
+        "dimension": "合并净有息负债 / 非受限现金短债比",
+        "youngor": "149.10 亿 / 0.38×（78.66% 短债）",
+        "nanjing_gaoke": "85.99 亿 / 0.25×（含未用授信+批文 101.6 亿）",
+        "quzhou_dev": "313–315 亿（推算净债~262亿）/ 0.14×（本部仅0.09×）"
+      },
+      {
+        "dimension": "体外担保与控股股东信用方向",
+        "youngor": "母体零费为上市体担保 165.77 亿（反向输血）；上市体涉鹏湾 2.05 亿担保",
+        "nanjing_gaoke": "对外担保 0；非经营占用 0；控股新港 8.16% 股权涉法拍",
+        "quzhou_dev": "对新湖系担保 27.67 亿 + 反向互保 76.57 亿 + 21.03 亿欠税滞纳金"
+      },
+      {
+        "dimension": "压力测试 2027–2029 现金流缺口",
+        "youngor": "0.40 元刚性派息下 3 年累计缺口：基准 -9.73 亿 / 下行 -33.00 亿 / 极端 -54.44 亿",
+        "nanjing_gaoke": "极端+刚性派息仅 2027 峰值多借 +3.09 亿，3 年净降/微增 +2.30 亿（无违约缺口）",
+        "quzhou_dev": "24 个月压力硬缺口 -51.01 至 -77.86 亿（押尽未质押中信仍缺 -1.60 至 -28.45 亿）"
+      },
+      {
+        "dimension": "现价 vs 基准经济 NAV（P/NAV）",
+        "youngor": "9.16 vs 7.89 元 = 1.161×（溢价 +16.1%）",
+        "nanjing_gaoke": "7.14 vs 9.92 元 = 0.720×（折价 -28.0%）",
+        "quzhou_dev": "2.42 vs 修正 2.32 元 = 1.043×（12-01 2.31元 ≈ 1.00×）"
+      },
+      {
+        "dimension": "极端共振资产底（元/股）",
+        "youngor": "4.61 元（0%折价极端）/ 3.75 元（+15%折价双杀）",
+        "nanjing_gaoke": "6.81 元（S1+）/ 5.66 元（S2 银行75折）",
+        "quzhou_dev": "0.47 元（极端资产底）"
+      }
+    ]
+  }
+}
