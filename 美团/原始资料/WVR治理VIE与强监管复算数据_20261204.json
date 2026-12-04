@@ -1,0 +1,1228 @@
+{
+  "meta": {
+    "title": "美团（03690.HK / 83690.HK）第七章复算数据集：WVR 治理、VIE 架构、管理层与强监管博弈",
+    "as_of_date": "2026-12-04",
+    "price_fx_anchor_date": "2026-12-03",
+    "share_capital_anchor_date": "2026-10-31",
+    "precision": "decimal.Decimal",
+    "checks_summary": {
+      "total": 58,
+      "passed": 58,
+      "failed": 0,
+      "max_diff": "0.01"
+    }
+  },
+  "module_a_wvr_and_southbound_voting": {
+    "wvr_timeline": [
+      {
+        "date": "2023-12-31",
+        "source": "2023AR",
+        "class_a": 604519783,
+        "class_b": 5639855998,
+        "total_issued": 6244375781,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": 47789542,
+        "mu_rongjun_class_a": 88650000,
+        "mu_charmway_class_b": 26000000,
+        "class_a_equity_pct": 9.68,
+        "class_a_voting_pct": 51.73,
+        "wang_xing_voting_pct": 44.15,
+        "mu_rongjun_voting_pct": 7.59
+      },
+      {
+        "date": "2024-06-14",
+        "source": "2024AGM_Poll",
+        "class_a": 600271012,
+        "class_b": 5634785001,
+        "total_issued": 6235056013,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": null,
+        "mu_rongjun_class_a": 84401229,
+        "mu_charmway_class_b": null,
+        "class_a_equity_pct": 9.63,
+        "class_a_voting_pct": 51.58,
+        "wang_xing_voting_pct": 44.33,
+        "mu_rongjun_voting_pct": 7.25
+      },
+      {
+        "date": "2024-12-31",
+        "source": "2024AR",
+        "class_a": 579439171,
+        "class_b": 5466616883,
+        "total_issued": 6046056054,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": 47764042,
+        "mu_rongjun_class_a": 63569388,
+        "mu_charmway_class_b": 47580612,
+        "class_a_equity_pct": 9.58,
+        "class_a_voting_pct": 51.46,
+        "wang_xing_voting_pct": 45.81,
+        "mu_rongjun_voting_pct": 5.65
+      },
+      {
+        "date": "2025-12-31",
+        "source": "2025AR",
+        "class_a": 579439171,
+        "class_b": 5532225834,
+        "total_issued": 6111665005,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": 47740842,
+        "mu_rongjun_class_a": 63569388,
+        "mu_charmway_class_b": 47580612,
+        "class_a_equity_pct": 9.48,
+        "class_a_voting_pct": 51.16,
+        "wang_xing_voting_pct": 45.54,
+        "mu_rongjun_voting_pct": 5.61
+      },
+      {
+        "date": "2026-06-30",
+        "source": "2026IR",
+        "class_a": 579152986,
+        "class_b": 5595612976,
+        "total_issued": 6174765962,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": 47343842,
+        "mu_rongjun_class_a": 63283203,
+        "mu_charmway_class_b": 47866797,
+        "class_a_equity_pct": 9.38,
+        "class_a_voting_pct": 50.86,
+        "wang_xing_voting_pct": 45.3,
+        "mu_rongjun_voting_pct": 5.56
+      },
+      {
+        "date": "2026-10-31",
+        "source": "2026-10_Monthly_Return",
+        "class_a": 579152986,
+        "class_b": 5596358775,
+        "total_issued": 6175511761,
+        "wang_xing_class_a": 515869783,
+        "wangxing_foundation_class_b": null,
+        "mu_rongjun_class_a": 63283203,
+        "mu_charmway_class_b": null,
+        "class_a_equity_pct": 9.38,
+        "class_a_voting_pct": 50.86,
+        "wang_xing_voting_pct": 45.3,
+        "mu_rongjun_voting_pct": 5.56
+      }
+    ],
+    "conversions": {
+      "conv_2024_mu_class_a_to_b": 25080612,
+      "conv_2026_03_05_mu_class_a_to_b": 286185,
+      "wangxing_foundation_drop_25_to_26h1": 397000,
+      "wangxing_foundation_drop_23_to_26h1": 445700
+    },
+    "southbound_scissor_20261203": {
+      "ccass_sb_shares": 1245377217,
+      "sb_econ_pct_basic": 20.17,
+      "sb_pct_of_class_b": 22.25,
+      "sb_voting_pct_10_1": 10.94,
+      "sb_voting_pct_reserved_1_1": 20.17,
+      "scissor_ratio": 1.84,
+      "sb_mktcap_hkd_yi": 808.87,
+      "sb_mktcap_cny_yi": 687.75
+    }
+  },
+  "module_b_agm_poll_forensics": [
+    {
+      "year": 2024,
+      "no": "1",
+      "title": "Adopt 2023 Financial Statements",
+      "type": "10:1",
+      "a_for": 6002710120,
+      "a_against": 0,
+      "b_for": 3224621228,
+      "b_against": 12910630,
+      "b_total": 3237531858,
+      "b_turnout_pct": 57.91,
+      "b_against_pct": 0.4,
+      "b_for_pct": 99.6,
+      "total_votes": 9240241978,
+      "total_against_pct": 0.14,
+      "class_a_share_of_votes_cast_pct": 64.96
+    },
+    {
+      "year": 2024,
+      "no": "2",
+      "title": "Re-elect Wang Xing (ED)",
+      "type": "10:1",
+      "a_for": 6002710120,
+      "a_against": 0,
+      "b_for": 2448409262,
+      "b_against": 788692196,
+      "b_total": 3237101458,
+      "b_turnout_pct": 57.9,
+      "b_against_pct": 24.36,
+      "b_for_pct": 75.64,
+      "total_votes": 9239811578,
+      "total_against_pct": 8.54,
+      "class_a_share_of_votes_cast_pct": 64.97
+    },
+    {
+      "year": 2024,
+      "no": "3",
+      "title": "Re-elect Mu Rongjun (ED)",
+      "type": "10:1",
+      "a_for": 6002710120,
+      "a_against": 0,
+      "b_for": 2230204914,
+      "b_against": 986103855,
+      "b_total": 3216308769,
+      "b_turnout_pct": 57.53,
+      "b_against_pct": 30.66,
+      "b_for_pct": 69.34,
+      "total_votes": 9219018889,
+      "total_against_pct": 10.7,
+      "class_a_share_of_votes_cast_pct": 65.11
+    },
+    {
+      "year": 2024,
+      "no": "5",
+      "title": "10% General Issuance Mandate",
+      "type": "10:1",
+      "a_for": 6002710120,
+      "a_against": 0,
+      "b_for": 3001198522,
+      "b_against": 221748999,
+      "b_total": 3222947521,
+      "b_turnout_pct": 57.64,
+      "b_against_pct": 6.88,
+      "b_for_pct": 93.12,
+      "total_votes": 9225657641,
+      "total_against_pct": 2.4,
+      "class_a_share_of_votes_cast_pct": 65.07
+    },
+    {
+      "year": 2024,
+      "no": "6",
+      "title": "10% Share Repurchase Mandate",
+      "type": "10:1",
+      "a_for": 6002710120,
+      "a_against": 0,
+      "b_for": 3209261607,
+      "b_against": 13685914,
+      "b_total": 3222947521,
+      "b_turnout_pct": 57.64,
+      "b_against_pct": 0.42,
+      "b_for_pct": 99.58,
+      "total_votes": 9225657641,
+      "total_against_pct": 0.15,
+      "class_a_share_of_votes_cast_pct": 65.07
+    },
+    {
+      "year": 2024,
+      "no": "7",
+      "title": "Re-appoint PwC as Auditor",
+      "type": "1:1_Reserved",
+      "a_for": 600271012,
+      "a_against": 0,
+      "b_for": 3178478951,
+      "b_against": 58107908,
+      "b_total": 3236586859,
+      "b_turnout_pct": 57.89,
+      "b_against_pct": 1.8,
+      "b_for_pct": 98.2,
+      "total_votes": 3836857871,
+      "total_against_pct": 1.51,
+      "class_a_share_of_votes_cast_pct": 15.64
+    },
+    {
+      "year": 2024,
+      "no": "SR",
+      "title": "8th Amended M&A",
+      "type": "1:1_Reserved",
+      "a_for": 600271012,
+      "a_against": 0,
+      "b_for": 3210600656,
+      "b_against": 200566,
+      "b_total": 3210801222,
+      "b_turnout_pct": 57.43,
+      "b_against_pct": 0.01,
+      "b_for_pct": 99.99,
+      "total_votes": 3811072234,
+      "total_against_pct": 0.01,
+      "class_a_share_of_votes_cast_pct": 15.75
+    },
+    {
+      "year": 2025,
+      "no": "1",
+      "title": "Adopt 2024 Financial Statements",
+      "type": "10:1",
+      "a_for": 5794391710,
+      "a_against": 0,
+      "b_for": 2992748731,
+      "b_against": 33028833,
+      "b_total": 3025777564,
+      "b_turnout_pct": 54.74,
+      "b_against_pct": 1.09,
+      "b_for_pct": 98.91,
+      "total_votes": 8820169274,
+      "total_against_pct": 0.37,
+      "class_a_share_of_votes_cast_pct": 65.69
+    },
+    {
+      "year": 2025,
+      "no": "2",
+      "title": "Re-elect Leng Xuesong (INED)",
+      "type": "1:1_Reserved",
+      "a_for": 579439171,
+      "a_against": 0,
+      "b_for": 2543280564,
+      "b_against": 474275300,
+      "b_total": 3017555864,
+      "b_turnout_pct": 54.59,
+      "b_against_pct": 15.72,
+      "b_for_pct": 84.28,
+      "total_votes": 3596995035,
+      "total_against_pct": 13.19,
+      "class_a_share_of_votes_cast_pct": 16.11
+    },
+    {
+      "year": 2025,
+      "no": "3",
+      "title": "Re-elect Shum Heung Yeung Harry (INED)",
+      "type": "1:1_Reserved",
+      "a_for": 579439171,
+      "a_against": 0,
+      "b_for": 2930021053,
+      "b_against": 95095011,
+      "b_total": 3025116064,
+      "b_turnout_pct": 54.73,
+      "b_against_pct": 3.14,
+      "b_for_pct": 96.86,
+      "total_votes": 3604555235,
+      "total_against_pct": 2.64,
+      "class_a_share_of_votes_cast_pct": 16.08
+    },
+    {
+      "year": 2025,
+      "no": "5",
+      "title": "10% General Issuance Mandate",
+      "type": "10:1",
+      "a_for": 5794391710,
+      "a_against": 0,
+      "b_for": 2869484308,
+      "b_against": 143167333,
+      "b_total": 3012651641,
+      "b_turnout_pct": 54.5,
+      "b_against_pct": 4.75,
+      "b_for_pct": 95.25,
+      "total_votes": 8807043351,
+      "total_against_pct": 1.63,
+      "class_a_share_of_votes_cast_pct": 65.79
+    },
+    {
+      "year": 2025,
+      "no": "6",
+      "title": "10% Share Repurchase Mandate",
+      "type": "10:1",
+      "a_for": 5794391710,
+      "a_against": 0,
+      "b_for": 3006831972,
+      "b_against": 5819672,
+      "b_total": 3012651644,
+      "b_turnout_pct": 54.5,
+      "b_against_pct": 0.19,
+      "b_for_pct": 99.81,
+      "total_votes": 8807043354,
+      "total_against_pct": 0.07,
+      "class_a_share_of_votes_cast_pct": 65.79
+    },
+    {
+      "year": 2025,
+      "no": "7",
+      "title": "Re-appoint PwC as Auditor",
+      "type": "1:1_Reserved",
+      "a_for": 579439171,
+      "a_against": 0,
+      "b_for": 2963374176,
+      "b_against": 62419588,
+      "b_total": 3025793764,
+      "b_turnout_pct": 54.74,
+      "b_against_pct": 2.06,
+      "b_for_pct": 97.94,
+      "total_votes": 3605232935,
+      "total_against_pct": 1.73,
+      "class_a_share_of_votes_cast_pct": 16.07
+    },
+    {
+      "year": 2025,
+      "no": "SR",
+      "title": "9th Amended M&A",
+      "type": "1:1_Reserved",
+      "a_for": 579439171,
+      "a_against": 0,
+      "b_for": 3005789661,
+      "b_against": 6111983,
+      "b_total": 3011901644,
+      "b_turnout_pct": 54.49,
+      "b_against_pct": 0.2,
+      "b_for_pct": 99.8,
+      "total_votes": 3591340815,
+      "total_against_pct": 0.17,
+      "class_a_share_of_votes_cast_pct": 16.13
+    },
+    {
+      "year": 2026,
+      "no": "1",
+      "title": "Adopt 2025 Financial Statements",
+      "type": "10:1",
+      "a_for": 5791529860,
+      "a_against": 0,
+      "b_for": 2350153481,
+      "b_against": 13494415,
+      "b_total": 2363647896,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 0.57,
+      "b_for_pct": 99.43,
+      "total_votes": 8155177756,
+      "total_against_pct": 0.17,
+      "class_a_share_of_votes_cast_pct": 71.02
+    },
+    {
+      "year": 2026,
+      "no": "2",
+      "title": "Elect Yiu Kin Wah Stephen (INED)",
+      "type": "1:1_Reserved",
+      "a_for": 579152986,
+      "a_against": 0,
+      "b_for": 2310216416,
+      "b_against": 53431469,
+      "b_total": 2363647885,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 2.26,
+      "b_for_pct": 97.74,
+      "total_votes": 2942800871,
+      "total_against_pct": 1.82,
+      "class_a_share_of_votes_cast_pct": 19.68
+    },
+    {
+      "year": 2026,
+      "no": "3",
+      "title": "Re-elect Yang Marjorie Mun Tak (INED)",
+      "type": "1:1_Reserved",
+      "a_for": 579152986,
+      "a_against": 0,
+      "b_for": 1950007133,
+      "b_against": 413640761,
+      "b_total": 2363647894,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 17.5,
+      "b_for_pct": 82.5,
+      "total_votes": 2942800880,
+      "total_against_pct": 14.06,
+      "class_a_share_of_votes_cast_pct": 19.68
+    },
+    {
+      "year": 2026,
+      "no": "4",
+      "title": "Authorize Board to Fix Directors' Remuneration",
+      "type": "10:1",
+      "a_for": 5791529860,
+      "a_against": 0,
+      "b_for": 2349710740,
+      "b_against": 13937154,
+      "b_total": 2363647894,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 0.59,
+      "b_for_pct": 99.41,
+      "total_votes": 8155177754,
+      "total_against_pct": 0.17,
+      "class_a_share_of_votes_cast_pct": 71.02
+    },
+    {
+      "year": 2026,
+      "no": "5",
+      "title": "10% General Issuance Mandate",
+      "type": "10:1",
+      "a_for": 5791529860,
+      "a_against": 0,
+      "b_for": 2236298965,
+      "b_against": 127348929,
+      "b_total": 2363647894,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 5.39,
+      "b_for_pct": 94.61,
+      "total_votes": 8155177754,
+      "total_against_pct": 1.56,
+      "class_a_share_of_votes_cast_pct": 71.02
+    },
+    {
+      "year": 2026,
+      "no": "6",
+      "title": "10% Share Repurchase Mandate",
+      "type": "10:1",
+      "a_for": 5791529860,
+      "a_against": 0,
+      "b_for": 2359303661,
+      "b_against": 4344233,
+      "b_total": 2363647894,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 0.18,
+      "b_for_pct": 99.82,
+      "total_votes": 8155177754,
+      "total_against_pct": 0.05,
+      "class_a_share_of_votes_cast_pct": 71.02
+    },
+    {
+      "year": 2026,
+      "no": "7",
+      "title": "Re-appoint PwC as Auditor",
+      "type": "1:1_Reserved",
+      "a_for": 579152986,
+      "a_against": 0,
+      "b_for": 1551130519,
+      "b_against": 812517375,
+      "b_total": 2363647894,
+      "b_turnout_pct": 42.6,
+      "b_against_pct": 34.38,
+      "b_for_pct": 65.62,
+      "total_votes": 2942800880,
+      "total_against_pct": 27.61,
+      "class_a_share_of_votes_cast_pct": 19.68
+    }
+  ],
+  "module_c_vie_waterfall_and_rpt": {
+    "auditor_fees_k": [
+      {
+        "year": 2023,
+        "audit_k": 32197,
+        "non_audit_k": 2434,
+        "total_k": 34631,
+        "non_audit_pct": 7.03
+      },
+      {
+        "year": 2024,
+        "audit_k": 33956,
+        "non_audit_k": 7020,
+        "total_k": 40976,
+        "non_audit_pct": 17.13
+      },
+      {
+        "year": 2025,
+        "audit_k": 30458,
+        "non_audit_k": 3069,
+        "total_k": 33527,
+        "non_audit_pct": 9.15
+      }
+    ],
+    "liquidation_waterfall_26q3_and_pf_yi": {
+      "float_liab_yi": 873.92,
+      "other_operating_liab_yi": 342.14,
+      "prc_bank_borrowings_yi": 337.52,
+      "lease_liabilities_yi": 80.87,
+      "senior_subsidiary_total_yi": 1634.44,
+      "offshore_notes_q3_book_yi": 461.29,
+      "offshore_notes_2611_pf_principal_yi": 536.44,
+      "total_liab_q3_book_yi": 2095.73,
+      "total_claims_before_equity_pf_yi": 2170.88
+    },
+    "director_controlled_loan_rpt": {
+      "principal_rmb_yi": 2.3,
+      "pct_of_mktcap": 0.0674,
+      "pct_of_equity": 0.1404
+    }
+  },
+  "module_d_compensation_options_rsu_inflation": {
+    "top5_paid_individuals": [
+      {
+        "year": 2023,
+        "cash_k": 19228,
+        "sbc_k": 502347,
+        "total_k": 521575,
+        "sbc_pct": 96.31
+      },
+      {
+        "year": 2024,
+        "cash_k": 20753,
+        "sbc_k": 984500,
+        "total_k": 1005253,
+        "sbc_pct": 97.94
+      },
+      {
+        "year": 2025,
+        "cash_k": 21679,
+        "sbc_k": 929268,
+        "total_k": 950947,
+        "sbc_pct": 97.72
+      }
+    ],
+    "key_management_comp": [
+      {
+        "period": "2023FY",
+        "total_k": 463832,
+        "sbc_k": 376771,
+        "sbc_pct": 81.23
+      },
+      {
+        "period": "2024FY",
+        "total_k": 946840,
+        "sbc_k": 867919,
+        "sbc_pct": 91.66
+      },
+      {
+        "period": "2025FY",
+        "total_k": 811650,
+        "sbc_k": 760791,
+        "sbc_pct": 93.73
+      },
+      {
+        "period": "1H25",
+        "total_k": 361008,
+        "sbc_k": 345633,
+        "sbc_pct": 95.74
+      },
+      {
+        "period": "1H26",
+        "total_k": 345097,
+        "sbc_k": 315354,
+        "sbc_pct": 91.38
+      }
+    ],
+    "options_audit_20260630": {
+      "pre_ipo_outstanding": 11039005,
+      "post_ipo_tranches": [
+        {
+          "grant_date": "2019-07-05",
+          "strike_hkd": "69.10",
+          "shares": 380000
+        },
+        {
+          "grant_date": "2020-04-24",
+          "strike_hkd": "100.15",
+          "shares": 226000
+        },
+        {
+          "grant_date": "2020-07-20",
+          "strike_hkd": "195.98",
+          "shares": 609416
+        },
+        {
+          "grant_date": "2024-03-25",
+          "strike_hkd": "93.30",
+          "shares": 56113263
+        }
+      ],
+      "post_ipo_outstanding": 57328679,
+      "post_ipo_waep_hkd": 94.26,
+      "total_outstanding_630": 68367684,
+      "overall_waep_630_hkd": 84.74,
+      "underwater_ratio_630_pct": 83.85,
+      "underwater_ratio_1031_pct": 84.48,
+      "overall_waep_discount_pct": -23.35
+    },
+    "rsu_inflation_scenarios": [
+      {
+        "price_hkd": 150.0,
+        "fixed_budget_rmb_yi": 80.0,
+        "fixed_budget_hkd_yi": 94.09,
+        "annual_rsus_issued_m": 62.73,
+        "dilution_pct_basic": 1.02,
+        "dilution_pct_class_b": 1.12
+      },
+      {
+        "price_hkd": 123.73,
+        "fixed_budget_rmb_yi": 80.0,
+        "fixed_budget_hkd_yi": 94.09,
+        "annual_rsus_issued_m": 76.04,
+        "dilution_pct_basic": 1.23,
+        "dilution_pct_class_b": 1.36
+      },
+      {
+        "price_hkd": 85.02,
+        "fixed_budget_rmb_yi": 80.0,
+        "fixed_budget_hkd_yi": 94.09,
+        "annual_rsus_issued_m": 110.67,
+        "dilution_pct_basic": 1.79,
+        "dilution_pct_class_b": 1.98
+      },
+      {
+        "price_hkd": 64.95,
+        "fixed_budget_rmb_yi": 80.0,
+        "fixed_budget_hkd_yi": 94.09,
+        "annual_rsus_issued_m": 144.86,
+        "dilution_pct_basic": 2.35,
+        "dilution_pct_class_b": 2.59
+      },
+      {
+        "price_hkd": 50.0,
+        "fixed_budget_rmb_yi": 80.0,
+        "fixed_budget_hkd_yi": 94.09,
+        "annual_rsus_issued_m": 188.18,
+        "dilution_pct_basic": 3.05,
+        "dilution_pct_class_b": 3.36
+      }
+    ]
+  },
+  "module_e_regulatory_opm_stress_grid": [
+    {
+      "scenario": "宽松自律（20%参保 + 常态合规）",
+      "pension_uptake_pct": 20.0,
+      "pension_cost_yi": 16.2,
+      "extra_compliance_yi": 0.0,
+      "clc_opm_pct": 16.34,
+      "clc_op_yi": 490.2,
+      "vs_implied_1466_bps": 168
+    },
+    {
+      "scenario": "第2章基准稳态（40%参保 + 常规合规）",
+      "pension_uptake_pct": 40.0,
+      "pension_cost_yi": 32.4,
+      "extra_compliance_yi": 0.0,
+      "clc_opm_pct": 15.8,
+      "clc_op_yi": 474.0,
+      "vs_implied_1466_bps": 114
+    },
+    {
+      "scenario": "强监管温和推进（60%参保 + 食安/算法增量+15亿）",
+      "pension_uptake_pct": 60.0,
+      "pension_cost_yi": 48.6,
+      "extra_compliance_yi": 15.0,
+      "clc_opm_pct": 14.76,
+      "clc_op_yi": 442.8,
+      "vs_implied_1466_bps": 10
+    },
+    {
+      "scenario": "第6章股价隐含盈亏线（64.95 HKD 反推）",
+      "pension_uptake_pct": null,
+      "pension_cost_yi": null,
+      "extra_compliance_yi": null,
+      "clc_opm_pct": 14.66,
+      "clc_op_yi": 439.8,
+      "vs_implied_1466_bps": 0
+    },
+    {
+      "scenario": "高强监管高压（80%参保 + 食安/算法增量+30亿）",
+      "pension_uptake_pct": 80.0,
+      "pension_cost_yi": 64.8,
+      "extra_compliance_yi": 30.0,
+      "clc_opm_pct": 13.22,
+      "clc_op_yi": 396.6,
+      "vs_implied_1466_bps": -144
+    },
+    {
+      "scenario": "第2章悲观共振底线（强监管 + 二次补贴战）",
+      "pension_uptake_pct": 60.0,
+      "pension_cost_yi": 48.6,
+      "extra_compliance_yi": null,
+      "clc_opm_pct": 11.65,
+      "clc_op_yi": 349.5,
+      "vs_implied_1466_bps": -301
+    }
+  ],
+  "module_f_governance_discount_and_dilution": {
+    "current_price_hkd": 64.95,
+    "ch6_base_basic_hkd": 73.03,
+    "ch6_base_diluted_hkd": 70.82,
+    "discount_vs_basic_pct": -11.06,
+    "discount_vs_diluted_pct": -8.29,
+    "excess_assets_per_basic_hkd": 18.56,
+    "dilution_drag_table": [
+      {
+        "annual_net_dilution_pct": 0.0,
+        "cum_shares_factor_3y": 1.0,
+        "cum_shares_factor_5y": 1.0,
+        "per_share_sotp_3y_hkd": 73.03,
+        "per_share_sotp_5y_hkd": 73.03,
+        "drag_3y_pct": 0.0,
+        "drag_5y_pct": 0.0,
+        "excess_assets_per_share_5y_hkd": 18.56
+      },
+      {
+        "annual_net_dilution_pct": 1.05,
+        "cum_shares_factor_3y": 1.0318,
+        "cum_shares_factor_5y": 1.0536,
+        "per_share_sotp_3y_hkd": 70.78,
+        "per_share_sotp_5y_hkd": 69.31,
+        "drag_3y_pct": -3.08,
+        "drag_5y_pct": -5.09,
+        "excess_assets_per_share_5y_hkd": 17.62
+      },
+      {
+        "annual_net_dilution_pct": 1.5,
+        "cum_shares_factor_3y": 1.0457,
+        "cum_shares_factor_5y": 1.0773,
+        "per_share_sotp_3y_hkd": 69.84,
+        "per_share_sotp_5y_hkd": 67.79,
+        "drag_3y_pct": -4.37,
+        "drag_5y_pct": -7.17,
+        "excess_assets_per_share_5y_hkd": 17.23
+      },
+      {
+        "annual_net_dilution_pct": 2.0,
+        "cum_shares_factor_3y": 1.0612,
+        "cum_shares_factor_5y": 1.1041,
+        "per_share_sotp_3y_hkd": 68.82,
+        "per_share_sotp_5y_hkd": 66.15,
+        "drag_3y_pct": -5.77,
+        "drag_5y_pct": -9.43,
+        "excess_assets_per_share_5y_hkd": 16.81
+      }
+    ]
+  },
+  "reconciliation_checks": [
+    {
+      "name": "0.1_basic_shares_A_plus_B",
+      "lhs": "6175511761",
+      "rhs": "6175511761",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "0.2_diluted_shares_sum",
+      "lhs": "6368593828",
+      "rhs": "6368593828",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2023-12-31",
+      "lhs": "6244375781",
+      "rhs": "6244375781",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2023-12-31",
+      "lhs": "604519783",
+      "rhs": "604519783",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2024-06-14",
+      "lhs": "6235056013",
+      "rhs": "6235056013",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2024-06-14",
+      "lhs": "600271012",
+      "rhs": "600271012",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2024-12-31",
+      "lhs": "6046056054",
+      "rhs": "6046056054",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2024-12-31",
+      "lhs": "579439171",
+      "rhs": "579439171",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2025-12-31",
+      "lhs": "6111665005",
+      "rhs": "6111665005",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2025-12-31",
+      "lhs": "579439171",
+      "rhs": "579439171",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2026-06-30",
+      "lhs": "6174765962",
+      "rhs": "6174765962",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2026-06-30",
+      "lhs": "579152986",
+      "rhs": "579152986",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.1_total_2026-10-31",
+      "lhs": "6175511761",
+      "rhs": "6175511761",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.2_wvr_a_sum_2026-10-31",
+      "lhs": "579152986",
+      "rhs": "579152986",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.3_conv_2024_mu",
+      "lhs": "25080612",
+      "rhs": "25080612",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.4_conv_2026_03_mu",
+      "lhs": "286185",
+      "rhs": "286185",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.5_charmway_const_24",
+      "lhs": "111150000",
+      "rhs": "111150000",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.6_charmway_const_26",
+      "lhs": "111150000",
+      "rhs": "111150000",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.7_8A15_cap_2024",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.8_wxf_drop_25_26h1",
+      "lhs": "397000",
+      "rhs": "397000",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "1.9_sb_econ_pct",
+      "lhs": "20.16638078264037168918930669",
+      "rhs": "20.17",
+      "diff": "0.00361921735962831081069331",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "1.10_sb_class_b_pct",
+      "lhs": "22.25334841939257191386912109",
+      "rhs": "22.25",
+      "diff": "0.00334841939257191386912109",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "1.11_sb_voting_pct",
+      "lhs": "10.93597994251899355705281710",
+      "rhs": "10.94",
+      "diff": "0.00402005748100644294718290",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "1.12_sb_scissor_ratio",
+      "lhs": "1.844039664359081446497143187",
+      "rhs": "1.84",
+      "diff": "0.004039664359081446497143187",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.1_2026_AGM_A_share_of_10_1_votes",
+      "lhs": "71.02",
+      "rhs": "71.02",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.2_2026_AGM_B_turnout",
+      "lhs": "42.6",
+      "rhs": "42.60",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.3_2026_AGM_PwC_B_against_pct",
+      "lhs": "34.38",
+      "rhs": "34.38",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.4_2026_AGM_PwC_total_against_pct",
+      "lhs": "27.61",
+      "rhs": "27.61",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.5_2025_AGM_PwC_B_against_pct",
+      "lhs": "2.06",
+      "rhs": "2.06",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.6_2024_AGM_PwC_B_against_pct",
+      "lhs": "1.8",
+      "rhs": "1.80",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.7_2026_AGM_Yang_B_against_pct",
+      "lhs": "17.5",
+      "rhs": "17.50",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.8_2025_AGM_Leng_B_against_pct",
+      "lhs": "15.72",
+      "rhs": "15.72",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "2.9_2024_AGM_Mu_B_against_pct",
+      "lhs": "30.66",
+      "rhs": "30.66",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "3.1_auditor_2025_total_k",
+      "lhs": "33527",
+      "rhs": "33527",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "3.2_float_liab_yi",
+      "lhs": "873.92057",
+      "rhs": "873.92",
+      "diff": "0.00057",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "3.3_q3_total_liab_sum",
+      "lhs": "2095.73353",
+      "rhs": "2095.73353",
+      "diff": "0.00000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "3.4_senior_sub_liab_q3",
+      "lhs": "1634.44432",
+      "rhs": "1634.44",
+      "diff": "0.00432",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "3.5_loan_pct_mktcap_under_01",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.1_top5_sum_2023",
+      "lhs": "521575",
+      "rhs": "521575",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.1_top5_sum_2024",
+      "lhs": "1005253",
+      "rhs": "1005253",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.1_top5_sum_2025",
+      "lhs": "950947",
+      "rhs": "950947",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.2_top5_2025_sbc_pct",
+      "lhs": "97.72",
+      "rhs": "97.72",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "4.3_post_ipo_opt_630",
+      "lhs": "57328679",
+      "rhs": "57328679",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.4_total_opt_630_vs_note29",
+      "lhs": "68367684",
+      "rhs": "68367684",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.5_post_ipo_underwater_100pct",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "4.6_underwater_ratio_1031",
+      "lhs": "84.48261942405462519670214903",
+      "rhs": "84.48",
+      "diff": "0.00261942405462519670214903",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "4.7_rsu_2026_cnt_yoy_pct",
+      "lhs": "109.0015187642314247753168379",
+      "rhs": "109.00",
+      "diff": "0.0015187642314247753168379",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "4.8_rsu_inflation_at_6495",
+      "lhs": "144.86",
+      "rhs": "144.86",
+      "diff": "0.00",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "4.9_rsu_dilution_at_6495",
+      "lhs": "2.35",
+      "rhs": "2.35",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "5.1_pension_40pct",
+      "lhs": "32.4",
+      "rhs": "32.40",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "5.2_pension_60pct",
+      "lhs": "48.6",
+      "rhs": "48.60",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "5.3_opm_60pct_plus_15",
+      "lhs": "14.76",
+      "rhs": "14.76",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "5.4_opm_80pct_plus_30",
+      "lhs": "13.22",
+      "rhs": "13.22",
+      "diff": "0.00",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "6.1_discount_vs_basic",
+      "lhs": "-11.06394632342872792003286321",
+      "rhs": "-11.06",
+      "diff": "0.00394632342872792003286321",
+      "tol": "0.03",
+      "passed": true
+    },
+    {
+      "name": "6.2_discount_vs_diluted",
+      "lhs": "-8.288619034171138096582886190",
+      "rhs": "-8.29",
+      "diff": "0.001380965828861903417113810",
+      "tol": "0.03",
+      "passed": true
+    },
+    {
+      "name": "6.3_excess_per_basic_hkd",
+      "lhs": "18.55947752225213154942462193",
+      "rhs": "18.56",
+      "diff": "0.00052247774786845057537807",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "6.4_5yr_drag_at_150pct",
+      "lhs": "-7.17",
+      "rhs": "-7.18",
+      "diff": "0.01",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "6.5_5yr_sotp_at_150pct",
+      "lhs": "67.79",
+      "rhs": "67.79",
+      "diff": "0.00",
+      "tol": "0.03",
+      "passed": true
+    }
+  ]
+}
