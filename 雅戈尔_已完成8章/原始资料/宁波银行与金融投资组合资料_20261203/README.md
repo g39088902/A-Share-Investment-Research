@@ -4,9 +4,9 @@ updated: 2026-12-03
 type: index
 tags: [research, 雅戈尔, 600177, 宁波银行, 格力电器, 中信股份, 原始资料]
 related:
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/README.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_宁波银行与金融投资组合研究_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/宁波银行与金融投资组合复算数据_20261203.json
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_宁波银行与金融投资组合研究_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/宁波银行与金融投资组合复算数据_20261203.json
 ---
 
 # 第 3 章专项原始资料清单（30 份官方 PDF 原件）

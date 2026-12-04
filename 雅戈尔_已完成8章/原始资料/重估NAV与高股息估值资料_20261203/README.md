@@ -4,9 +4,9 @@ updated: 2026-12-03
 type: index
 tags: [research, 雅戈尔, 600177, 原始资料, 重估NAV, 股东回报, 回购, 股权激励, 公司章程]
 related:
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/README.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_重估NAV与高股息估值_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/重估NAV与高股息估值复算数据_20261203.json
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_重估NAV与高股息估值_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/重估NAV与高股息估值复算数据_20261203.json
 ---
 
 # 雅戈尔（600177）第 6 章专项原始资料清单

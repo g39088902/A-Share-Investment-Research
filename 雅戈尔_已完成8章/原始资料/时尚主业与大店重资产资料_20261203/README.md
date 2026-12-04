@@ -4,9 +4,9 @@ updated: 2026-12-03
 type: index
 tags: [research, index, 雅戈尔, 600177, 原始资料]
 related:
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_时尚主业与大店重资产研究_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/时尚主业与大店重资产复算数据_20261203.json
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_时尚主业与大店重资产研究_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/时尚主业与大店重资产复算数据_20261203.json
 ---
 
 # 第 2 章：时尚主业转型、多品牌矩阵与“大店重资产”盈利检验原始资料清单（2026-12-03）

@@ -4,9 +4,9 @@ updated: 2026-12-03
 type: index
 tags: [research, index, 雅戈尔, 600177, 原始资料]
 related:
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_业务结构与资产地图_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/业务与资产地图复算数据_20261203.json
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_业务结构与资产地图_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/业务与资产地图复算数据_20261203.json
 ---
 
 # 第 1 章：业务结构与资产地图原始资料清单（2026-12-03）
