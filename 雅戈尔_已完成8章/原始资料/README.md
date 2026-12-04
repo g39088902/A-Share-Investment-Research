@@ -4,22 +4,22 @@ updated: 2026-12-04
 type: index
 tags: [research, 雅戈尔, 600177, 原始资料]
 related:
-  - research/A-Share-Investment-Research/雅戈尔/README.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_投研计划_20261202.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_业务结构与资产地图_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_时尚主业与大店重资产研究_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_宁波银行与金融投资组合研究_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_地产退出与自持物业研究_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_财务质量与债务流动性_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/雅戈尔_重估NAV与高股息估值_20261203.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/业务与资产地图资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/时尚主业与大店重资产资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/宁波银行与金融投资组合资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/地产退出与自持物业资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/财务质量与债务流动性资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/重估NAV与高股息估值资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/代际交班与公司治理资料_20261203/README.md
-  - research/A-Share-Investment-Research/雅戈尔/原始资料/风险清单资料_20261204/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_投研计划_20261202.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_业务结构与资产地图_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_时尚主业与大店重资产研究_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_宁波银行与金融投资组合研究_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_地产退出与自持物业研究_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_财务质量与债务流动性_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/雅戈尔_重估NAV与高股息估值_20261203.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/业务与资产地图资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/时尚主业与大店重资产资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/宁波银行与金融投资组合资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/地产退出与自持物业资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/财务质量与债务流动性资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/重估NAV与高股息估值资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/代际交班与公司治理资料_20261203/README.md
+  - research/A-Share-Investment-Research/雅戈尔_已完成8章/原始资料/风险清单资料_20261204/README.md
 ---
 
 # 雅戈尔（600177）原始资料清单
