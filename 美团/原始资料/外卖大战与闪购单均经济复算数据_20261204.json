@@ -1,0 +1,1042 @@
+{
+  "meta": {
+    "company": "美团 (03690.HK / 83690.HK)",
+    "chapter": "第2章：核心本地商业（一）——外卖大战复盘、即时配送与美团闪购单均经济模型",
+    "date": "2026-12-04",
+    "currency_unit": "CNY thousands (unless marked _m / _yi / _per_order)",
+    "total_checks_passed": 63,
+    "max_residual": "1E-27"
+  },
+  "module_a_clc_series": {
+    "annual": {
+      "2023FY": {
+        "rev_k": 206906932,
+        "delivery_k": 82190980,
+        "merchant_k": 114897627,
+        "commission_k": 74630737,
+        "online_mkt_k": 40266890,
+        "other_k": 9818325,
+        "cost_opex_k": -168208085,
+        "op_k": 38698847,
+        "opm_pct": 18.7,
+        "delivery_share_pct": 39.72,
+        "merchant_share_pct": 55.53,
+        "other_share_pct": 4.75
+      },
+      "2024FY": {
+        "rev_k": 250247496,
+        "delivery_k": 98065260,
+        "merchant_k": 141124686,
+        "commission_k": 92288620,
+        "online_mkt_k": 48836066,
+        "other_k": 11057550,
+        "cost_opex_k": -197832334,
+        "op_k": 52415162,
+        "opm_pct": 20.95,
+        "delivery_share_pct": 39.19,
+        "merchant_share_pct": 56.39,
+        "other_share_pct": 4.42
+      },
+      "2025FY": {
+        "rev_k": 260826094,
+        "delivery_k": 96067515,
+        "merchant_k": 150695861,
+        "commission_k": 99233887,
+        "online_mkt_k": 51461974,
+        "other_k": 14062718,
+        "cost_opex_k": -267730177,
+        "op_k": -6904083,
+        "opm_pct": -2.65,
+        "delivery_share_pct": 36.83,
+        "merchant_share_pct": 57.78,
+        "other_share_pct": 5.39
+      }
+    },
+    "quarterly": {
+      "2024Q1": {
+        "format": "old",
+        "rev_k": 54625707,
+        "delivery_k": 21065057,
+        "merchant_k": 30341455,
+        "product_k": null,
+        "other_k": 3219195,
+        "op_k": 9698847,
+        "opm_pct": 17.76
+      },
+      "2024Q2": {
+        "format": "old",
+        "rev_k": 60681858,
+        "delivery_k": 23021272,
+        "merchant_k": 34371102,
+        "product_k": null,
+        "other_k": 3289484,
+        "op_k": 15233585,
+        "opm_pct": 25.1
+      },
+      "2024Q3": {
+        "format": "old",
+        "rev_k": 69373099,
+        "delivery_k": 27784111,
+        "merchant_k": 39503776,
+        "product_k": null,
+        "other_k": 2085212,
+        "op_k": 14582403,
+        "opm_pct": 21.02
+      },
+      "2024Q4": {
+        "format": "old",
+        "rev_k": 65566832,
+        "delivery_k": 26194820,
+        "merchant_k": 36908353,
+        "product_k": null,
+        "other_k": 2463659,
+        "op_k": 12900327,
+        "opm_pct": 19.68
+      },
+      "2025Q1": {
+        "format": "new_restated",
+        "rev_k": 63973733,
+        "delivery_k": 25751440,
+        "merchant_k": 35534155,
+        "product_k": 1522216,
+        "other_k": 1165922,
+        "op_k": 13491480,
+        "opm_pct": 21.09,
+        "cost_k": -35497252,
+        "gp_k": 28476481,
+        "opex_k": -14985001,
+        "gm_pct": 44.51,
+        "opex_ratio_pct": 23.42,
+        "product_share_pct": 2.38
+      },
+      "2025Q2": {
+        "format": "new_restated",
+        "rev_k": 64997020,
+        "delivery_k": 23682754,
+        "merchant_k": 38120795,
+        "product_k": 2008882,
+        "other_k": 1184589,
+        "op_k": 3721130,
+        "opm_pct": 5.73,
+        "cost_k": -39323708,
+        "gp_k": 25673312,
+        "opex_k": -21952182,
+        "gm_pct": 39.5,
+        "opex_ratio_pct": 33.77,
+        "product_share_pct": 3.09
+      },
+      "2025Q3": {
+        "format": "new_restated",
+        "rev_k": 67020708,
+        "delivery_k": 23038435,
+        "merchant_k": 40125800,
+        "product_k": 2424463,
+        "other_k": 1432010,
+        "op_k": -14071010,
+        "opm_pct": -21.0,
+        "cost_k": -47497379,
+        "gp_k": 19523329,
+        "opex_k": -33594339,
+        "gm_pct": 29.13,
+        "opex_ratio_pct": 50.13,
+        "product_share_pct": 3.62
+      },
+      "2025Q4": {
+        "format": "old_consistent_with_fy",
+        "rev_k": 64834633,
+        "delivery_k": 23594886,
+        "merchant_k": 36915111,
+        "product_k": null,
+        "other_k": 4324636,
+        "op_k": -10045683,
+        "opm_pct": -15.49
+      },
+      "2026Q1": {
+        "format": "new",
+        "rev_k": 64063286,
+        "delivery_k": 24081149,
+        "merchant_k": 35608836,
+        "product_k": 2983409,
+        "other_k": 1389892,
+        "op_k": -2029942,
+        "opm_pct": -3.17,
+        "cost_k": -43287369,
+        "gp_k": 20775917,
+        "opex_k": -22805859,
+        "gm_pct": 32.43,
+        "opex_ratio_pct": 35.6,
+        "product_share_pct": 4.66
+      },
+      "2026Q2": {
+        "format": "new",
+        "rev_k": 71530555,
+        "delivery_k": 26781224,
+        "merchant_k": 39630201,
+        "product_k": 3592964,
+        "other_k": 1526166,
+        "op_k": 5668275,
+        "opm_pct": 7.92,
+        "cost_k": -42761245,
+        "gp_k": 28769310,
+        "opex_k": -23101035,
+        "gm_pct": 40.22,
+        "opex_ratio_pct": 32.3,
+        "product_share_pct": 5.02
+      },
+      "2026Q3": {
+        "format": "new",
+        "rev_k": 78282468,
+        "delivery_k": 28874193,
+        "merchant_k": 43407462,
+        "product_k": 4261206,
+        "other_k": 1739607,
+        "op_k": 5704330,
+        "opm_pct": 7.29,
+        "cost_k": -47773760,
+        "gp_k": 30508708,
+        "opex_k": -24804378,
+        "gm_pct": 38.97,
+        "opex_ratio_pct": 31.69,
+        "product_share_pct": 5.44
+      }
+    },
+    "opm_bridges": {
+      "26Q2_to_26Q3": {
+        "opm_26Q2_pct": 7.92,
+        "opm_26Q3_pct": 7.29,
+        "opm_change_pct": -0.64,
+        "gm_change_pct": -1.25,
+        "opex_ratio_change_pct": -0.61,
+        "opex_contribution_pct": 0.61,
+        "bridge_check_residual": 0.0
+      },
+      "25Q1_to_26Q3": {
+        "opm_25Q1_pct": 21.09,
+        "opm_26Q3_pct": 7.29,
+        "opm_change_pct": -13.8,
+        "gm_change_pct": -5.54,
+        "opex_ratio_change_pct": 8.26,
+        "opex_contribution_pct": -8.26,
+        "bridge_check_residual": 0.0
+      }
+    }
+  },
+  "module_b_logistics_and_war_matrix": {
+    "note_6_7_logistics_scissor": {
+      "2023FY": {
+        "deliv_rev_k": 82190980,
+        "logistics_exp_k": 106209101,
+        "trans_cost_k": 38906399,
+        "promo_sm_k": 36474673,
+        "emp_ben_k": 43094011,
+        "outsourcing_k": 14667368,
+        "net_fulfillment_gap_k": -24018121,
+        "delivery_rev_to_logistics_pct": 77.39,
+        "logistics_to_delivery_rev_pct": 129.22
+      },
+      "2024FY": {
+        "deliv_rev_k": 98065260,
+        "logistics_exp_k": 124150285,
+        "trans_cost_k": 50714987,
+        "promo_sm_k": 39117851,
+        "emp_ben_k": 45219277,
+        "outsourcing_k": 13352504,
+        "net_fulfillment_gap_k": -26085025,
+        "delivery_rev_to_logistics_pct": 78.99,
+        "logistics_to_delivery_rev_pct": 126.6
+      },
+      "2025FY": {
+        "deliv_rev_k": 96067515,
+        "logistics_exp_k": 155082987,
+        "trans_cost_k": 69230775,
+        "promo_sm_k": 74458940,
+        "emp_ben_k": 47244984,
+        "outsourcing_k": 12739081,
+        "net_fulfillment_gap_k": -59015472,
+        "delivery_rev_to_logistics_pct": 61.95,
+        "logistics_to_delivery_rev_pct": 161.43
+      },
+      "2025H1": {
+        "deliv_rev_k": 49434194,
+        "logistics_exp_k": 69837205,
+        "trans_cost_k": 30774887,
+        "promo_sm_k": 24090936,
+        "emp_ben_k": 22771806,
+        "outsourcing_k": 6656215,
+        "net_fulfillment_gap_k": -20403011,
+        "delivery_rev_to_logistics_pct": 70.78,
+        "logistics_to_delivery_rev_pct": 141.27
+      },
+      "2026H1": {
+        "deliv_rev_k": 52836351,
+        "logistics_exp_k": 78345427,
+        "trans_cost_k": 43325850,
+        "promo_sm_k": 32053531,
+        "emp_ben_k": 24529052,
+        "outsourcing_k": 5605127,
+        "net_fulfillment_gap_k": -25509076,
+        "delivery_rev_to_logistics_pct": 67.44,
+        "logistics_to_delivery_rev_pct": 148.28
+      },
+      "2025H2_implied": {
+        "deliv_rev_k": 46633321,
+        "logistics_exp_k": 85245782,
+        "trans_cost_k": 38455888,
+        "promo_sm_k": 50368004,
+        "emp_ben_k": 24473178,
+        "outsourcing_k": 6082866,
+        "net_fulfillment_gap_k": -38612461,
+        "delivery_rev_to_logistics_pct": 54.7,
+        "logistics_to_delivery_rev_pct": 182.8
+      }
+    },
+    "jd_new_businesses_m": {
+      "2024Q1": {
+        "rev_m": 4870,
+        "op_m": -670
+      },
+      "2024Q2": {
+        "rev_m": 4636,
+        "op_m": -695
+      },
+      "2024Q3": {
+        "rev_m": 4970,
+        "op_m": -615
+      },
+      "2024Q4": {
+        "rev_m": 4681,
+        "op_m": -885
+      },
+      "2024FY": {
+        "rev_m": 19157,
+        "op_m": -2865
+      },
+      "2025Q1": {
+        "rev_m": 5753,
+        "op_m": -1327
+      },
+      "2025Q2": {
+        "rev_m": 13852,
+        "op_m": -14777
+      },
+      "2025Q3": {
+        "rev_m": 15592,
+        "op_m": -15736
+      },
+      "2025Q4": {
+        "rev_m": 14085,
+        "op_m": -14801
+      },
+      "2025FY": {
+        "rev_m": 49282,
+        "op_m": -46641
+      },
+      "2026Q1": {
+        "rev_m": 6279,
+        "op_m": -10352
+      },
+      "2026Q2": {
+        "rev_m": 7260,
+        "op_m": -9854
+      },
+      "2026Q3": {
+        "rev_m": 7831,
+        "op_m": -9642
+      },
+      "9M2026": {
+        "rev_m": 21370,
+        "op_m": -29848
+      },
+      "9M2025": {
+        "rev_m": 35197,
+        "op_m": -31840
+      }
+    },
+    "baba_old_china_ec_m": {
+      "2025Q2_cal": {
+        "quick_comm_rev_m": 14784,
+        "quick_comm_rev_24_m": 13196,
+        "ebita_m": 38389,
+        "ebita_24_m": 48753,
+        "yoy_delta_m": -10364
+      },
+      "2025Q3_cal": {
+        "quick_comm_rev_m": 22906,
+        "quick_comm_rev_24_m": 14321,
+        "ebita_m": 10497,
+        "ebita_24_m": 44327,
+        "yoy_delta_m": -33830
+      },
+      "2025Q4_cal": {
+        "quick_comm_rev_m": 20842,
+        "quick_comm_rev_24_m": 13356,
+        "ebita_m": 34613,
+        "ebita_24_m": 60401,
+        "yoy_delta_m": -25788
+      },
+      "2026Q1_cal": {
+        "quick_comm_rev_m": 19988,
+        "quick_comm_rev_24_m": 12715,
+        "ebita_m": 24010,
+        "ebita_24_m": 39742,
+        "yoy_delta_m": -15732
+      },
+      "FY2026_apr25_mar26": {
+        "quick_comm_rev_m": 78520,
+        "quick_comm_rev_25_m": 53588,
+        "ebita_m": 107509,
+        "ebita_25_m": 193223,
+        "yoy_delta_m": -85714
+      }
+    },
+    "baba_new_ec_group_m": {
+      "2026Q2_cal": {
+        "china_qc_rev_m": 53295,
+        "china_qc_rev_25_m": 36725,
+        "ebita_m": 39749,
+        "ebita_25_m": 39988,
+        "yoy_delta_m": -239
+      },
+      "2026Q3_cal": {
+        "china_qc_rev_m": 58757,
+        "china_qc_rev_25_m": 48126,
+        "ebita_m": 38851,
+        "ebita_25_m": 11336,
+        "yoy_delta_m": 27515
+      },
+      "6M_ended_2026_09": {
+        "china_qc_rev_m": 112052,
+        "china_qc_rev_25_m": 84851,
+        "ebita_m": 78600,
+        "ebita_25_m": 51324,
+        "yoy_delta_m": 27276
+      }
+    },
+    "peak_4q_war_shock_25q2_26q1_m": {
+      "meituan_clc_op_yoy_delta_m": -78633.3,
+      "jd_new_biz_op_yoy_delta_m": -52144.0,
+      "baba_china_ec_ebita_yoy_delta_m": -85714.0,
+      "combined_three_party_yoy_profit_swing_m": -216491.3
+    }
+  },
+  "module_c_unit_economics": {
+    "statutory_2023_2024q3": {
+      "2023FY": {
+        "orders_m": 21893.2,
+        "daily_avg_orders_m": 59.98,
+        "clc_delivery_rev_per_order": 3.75,
+        "clc_commission_per_order": 3.41,
+        "clc_online_mkt_per_order": 1.84,
+        "clc_rev_per_order": 9.45,
+        "clc_op_per_order": 1.77,
+        "group_logistics_exp_ceiling_per_order": 4.85,
+        "delivery_minus_group_logistics_per_order": -1.1
+      },
+      "2024Q1": {
+        "orders_m": 5464.5,
+        "daily_avg_orders_m": 60.05,
+        "clc_delivery_rev_per_order": 3.85,
+        "clc_commission_per_order": 3.67,
+        "clc_online_mkt_per_order": 1.89,
+        "clc_rev_per_order": 10.0,
+        "clc_op_per_order": 1.77
+      },
+      "2024Q2": {
+        "orders_m": 6167.1,
+        "daily_avg_orders_m": 67.77,
+        "clc_delivery_rev_per_order": 3.73,
+        "clc_commission_per_order": 3.58,
+        "clc_online_mkt_per_order": 1.99,
+        "clc_rev_per_order": 9.84,
+        "clc_op_per_order": 2.47
+      },
+      "2024Q3": {
+        "orders_m": 7077.7,
+        "daily_avg_orders_m": 76.93,
+        "clc_delivery_rev_per_order": 3.93,
+        "clc_commission_per_order": 3.68,
+        "clc_online_mkt_per_order": 1.9,
+        "clc_rev_per_order": 9.8,
+        "clc_op_per_order": 2.06
+      },
+      "9M2024": {
+        "orders_m": 18709.3,
+        "daily_avg_orders_m": 68.28,
+        "clc_delivery_rev_per_order": 3.84,
+        "clc_rev_per_order": 9.87,
+        "clc_op_per_order": 2.11
+      }
+    },
+    "conditional_2026q3_sensitivity": [
+      {
+        "assumed_daily_orders_m": 75,
+        "assumed_quarterly_orders_m": 6900,
+        "implied_annual_orders_b": 27.38,
+        "implied_delivery_rev_per_order": 4.18,
+        "implied_clc_op_per_order": 0.83
+      },
+      {
+        "assumed_daily_orders_m": 80,
+        "assumed_quarterly_orders_m": 7360,
+        "implied_annual_orders_b": 29.2,
+        "implied_delivery_rev_per_order": 3.92,
+        "implied_clc_op_per_order": 0.78
+      },
+      {
+        "assumed_daily_orders_m": 85,
+        "assumed_quarterly_orders_m": 7820,
+        "implied_annual_orders_b": 31.03,
+        "implied_delivery_rev_per_order": 3.69,
+        "implied_clc_op_per_order": 0.73
+      },
+      {
+        "assumed_daily_orders_m": 90,
+        "assumed_quarterly_orders_m": 8280,
+        "implied_annual_orders_b": 32.85,
+        "implied_delivery_rev_per_order": 3.49,
+        "implied_clc_op_per_order": 0.69
+      },
+      {
+        "assumed_daily_orders_m": 95,
+        "assumed_quarterly_orders_m": 8740,
+        "implied_annual_orders_b": 34.68,
+        "implied_delivery_rev_per_order": 3.3,
+        "implied_clc_op_per_order": 0.65
+      }
+    ]
+  },
+  "module_d_rigid_cost_increments": {
+    "occupational_injury_0_06_rmb": [
+      {
+        "assumed_annual_orders_b": 28,
+        "rate_rmb_per_order": 0.06,
+        "gross_annual_cost_yi": 16.8,
+        "gross_opm_drag_bps_on_3000yi": 56,
+        "incremental_vs_2024_7prov_yi": 11.26,
+        "incremental_opm_drag_bps": 38
+      },
+      {
+        "assumed_annual_orders_b": 30,
+        "rate_rmb_per_order": 0.06,
+        "gross_annual_cost_yi": 18.0,
+        "gross_opm_drag_bps_on_3000yi": 60,
+        "incremental_vs_2024_7prov_yi": 12.06,
+        "incremental_opm_drag_bps": 40
+      },
+      {
+        "assumed_annual_orders_b": 32,
+        "rate_rmb_per_order": 0.06,
+        "gross_annual_cost_yi": 19.2,
+        "gross_opm_drag_bps_on_3000yi": 64,
+        "incremental_vs_2024_7prov_yi": 12.86,
+        "incremental_opm_drag_bps": 43
+      },
+      {
+        "assumed_annual_orders_b": 34,
+        "rate_rmb_per_order": 0.06,
+        "gross_annual_cost_yi": 20.4,
+        "gross_opm_drag_bps_on_3000yi": 68,
+        "incremental_vs_2024_7prov_yi": 13.67,
+        "incremental_opm_drag_bps": 46
+      }
+    ],
+    "pension_50pct_subsidy": [
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 20.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 8.4,
+        "per_order_cost_at_30b_rmb": 0.028,
+        "opm_drag_bps_on_3000yi": 28
+      },
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 20.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 10.8,
+        "per_order_cost_at_30b_rmb": 0.036,
+        "opm_drag_bps_on_3000yi": 36
+      },
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 40.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 16.8,
+        "per_order_cost_at_30b_rmb": 0.056,
+        "opm_drag_bps_on_3000yi": 56
+      },
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 40.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 21.6,
+        "per_order_cost_at_30b_rmb": 0.072,
+        "opm_drag_bps_on_3000yi": 72
+      },
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 60.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 25.2,
+        "per_order_cost_at_30b_rmb": 0.084,
+        "opm_drag_bps_on_3000yi": 84
+      },
+      {
+        "eligible_riders_m": 1.0,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 60.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 32.4,
+        "per_order_cost_at_30b_rmb": 0.108,
+        "opm_drag_bps_on_3000yi": 108
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 30.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 12.6,
+        "per_order_cost_at_30b_rmb": 0.042,
+        "opm_drag_bps_on_3000yi": 42
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 30.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 16.2,
+        "per_order_cost_at_30b_rmb": 0.054,
+        "opm_drag_bps_on_3000yi": 54
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 60.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 25.2,
+        "per_order_cost_at_30b_rmb": 0.084,
+        "opm_drag_bps_on_3000yi": 84
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 60.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 32.4,
+        "per_order_cost_at_30b_rmb": 0.108,
+        "opm_drag_bps_on_3000yi": 108
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 90.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 37.8,
+        "per_order_cost_at_30b_rmb": 0.126,
+        "opm_drag_bps_on_3000yi": 126
+      },
+      {
+        "eligible_riders_m": 1.5,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 90.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 48.6,
+        "per_order_cost_at_30b_rmb": 0.162,
+        "opm_drag_bps_on_3000yi": 162
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 40.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 16.8,
+        "per_order_cost_at_30b_rmb": 0.056,
+        "opm_drag_bps_on_3000yi": 56
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 20,
+        "enrolled_riders_w": 40.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 21.6,
+        "per_order_cost_at_30b_rmb": 0.072,
+        "opm_drag_bps_on_3000yi": 72
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 80.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 33.6,
+        "per_order_cost_at_30b_rmb": 0.112,
+        "opm_drag_bps_on_3000yi": 112
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 40,
+        "enrolled_riders_w": 80.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 43.2,
+        "per_order_cost_at_30b_rmb": 0.144,
+        "opm_drag_bps_on_3000yi": 144
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 120.0,
+        "monthly_subsidy_rmb": 350,
+        "annual_cost_yi": 50.4,
+        "per_order_cost_at_30b_rmb": 0.168,
+        "opm_drag_bps_on_3000yi": 168
+      },
+      {
+        "eligible_riders_m": 2.0,
+        "uptake_rate_pct": 60,
+        "enrolled_riders_w": 120.0,
+        "monthly_subsidy_rmb": 450,
+        "annual_cost_yi": 64.8,
+        "per_order_cost_at_30b_rmb": 0.216,
+        "opm_drag_bps_on_3000yi": 216
+      }
+    ],
+    "food_safety_fine_2026q1_k": 745700,
+    "jd_food_safety_fine_2026_04_17_m": 635
+  },
+  "module_e_instashopping_1p_dilution": {
+    "clc_1p_share_and_gm_bridge": [
+      {
+        "assumed_1p_gm_pct": 15,
+        "w_1p_25Q1_pct": 2.38,
+        "w_1p_26Q3_pct": 5.44,
+        "implied_ex_1p_platform_gm_25Q1_pct": 45.23,
+        "implied_ex_1p_platform_gm_26Q3_pct": 40.35,
+        "ex_1p_gm_gap_pct": -4.88,
+        "mix_dilution_effect_pct": -0.93,
+        "platform_rate_effect_pct": -4.61,
+        "total_clc_gm_change_pct": -5.54
+      },
+      {
+        "assumed_1p_gm_pct": 20,
+        "w_1p_25Q1_pct": 2.38,
+        "w_1p_26Q3_pct": 5.44,
+        "implied_ex_1p_platform_gm_25Q1_pct": 45.11,
+        "implied_ex_1p_platform_gm_26Q3_pct": 40.06,
+        "ex_1p_gm_gap_pct": -5.05,
+        "mix_dilution_effect_pct": -0.77,
+        "platform_rate_effect_pct": -4.77,
+        "total_clc_gm_change_pct": -5.54
+      },
+      {
+        "assumed_1p_gm_pct": 25,
+        "w_1p_25Q1_pct": 2.38,
+        "w_1p_26Q3_pct": 5.44,
+        "implied_ex_1p_platform_gm_25Q1_pct": 44.99,
+        "implied_ex_1p_platform_gm_26Q3_pct": 39.78,
+        "ex_1p_gm_gap_pct": -5.21,
+        "mix_dilution_effect_pct": -0.61,
+        "platform_rate_effect_pct": -4.93,
+        "total_clc_gm_change_pct": -5.54
+      }
+    ]
+  },
+  "module_f_steady_state_clc_opm": {
+    "pessimistic": {
+      "label": "悲观情景：二次补贴摩擦 + 高社保参保 + 低客单与1P稀释延续",
+      "from_24_base_opm_pct": 20.95,
+      "adj_competition_subsidy_pct": "-5.50",
+      "adj_rider_social_security_pct": "-2.20",
+      "adj_food_safety_merchant_support_pct": "-0.90",
+      "adj_1p_instashopping_mix_pct": "-1.10",
+      "adj_3p_instashopping_and_ai_efficiency_pct": "+0.40",
+      "steady_state_clc_opm_pct": 11.65,
+      "vs_26Q3_opm_expansion_pct": 4.36,
+      "implied_clc_op_at_3000yi_yi": 349.5,
+      "implied_clc_op_at_3200yi_yi": 372.8
+    },
+    "base": {
+      "label": "基准情景：反内卷理性稳态 + 中位社保落地 + 闪购3P与AI降本对冲",
+      "from_24_base_opm_pct": 20.95,
+      "adj_competition_subsidy_pct": "-3.50",
+      "adj_rider_social_security_pct": "-1.40",
+      "adj_food_safety_merchant_support_pct": "-0.70",
+      "adj_1p_instashopping_mix_pct": "-0.85",
+      "adj_3p_instashopping_and_ai_efficiency_pct": "+1.30",
+      "steady_state_clc_opm_pct": 15.8,
+      "vs_26Q3_opm_expansion_pct": 8.51,
+      "implied_clc_op_at_3000yi_yi": 474.0,
+      "implied_clc_op_at_3200yi_yi": 505.6
+    },
+    "optimistic": {
+      "label": "乐观情景：竞对实质收缩 + 客单与广告变现修复 + 履约效率大幅对冲社保",
+      "from_24_base_opm_pct": 20.95,
+      "adj_competition_subsidy_pct": "-1.80",
+      "adj_rider_social_security_pct": "-0.95",
+      "adj_food_safety_merchant_support_pct": "-0.50",
+      "adj_1p_instashopping_mix_pct": "-0.70",
+      "adj_3p_instashopping_and_ai_efficiency_pct": "+2.20",
+      "steady_state_clc_opm_pct": 19.2,
+      "vs_26Q3_opm_expansion_pct": 11.91,
+      "implied_clc_op_at_3000yi_yi": 576.0,
+      "implied_clc_op_at_3200yi_yi": 614.4
+    }
+  },
+  "reconciliation_checks": [
+    {
+      "check": "2023FY_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2023FY_clc_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2024FY_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2024FY_clc_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025FY_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025FY_clc_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "clc_24_25_op_drop",
+      "residual": "0"
+    },
+    {
+      "check": "2024Q1_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2024Q2_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2024Q3_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2024Q4_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q1_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q1_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q1_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q2_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q2_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q2_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q3_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q3_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q3_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "2025Q4_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q1_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q1_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q1_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q2_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q2_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q2_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q3_clc_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q3_clc_gp",
+      "residual": "0"
+    },
+    {
+      "check": "2026Q3_clc_op",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_rev_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_delivery_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_merchant_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_product_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_other_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_cost_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_gp_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_opex_k",
+      "residual": "0"
+    },
+    {
+      "check": "25H1_vs_26IR_op_k",
+      "residual": "0"
+    },
+    {
+      "check": "26q2_opm_identity",
+      "residual": "-1E-27"
+    },
+    {
+      "check": "26q3_opm_identity",
+      "residual": "-1E-27"
+    },
+    {
+      "check": "25q1_opm_identity",
+      "residual": "0E-26"
+    },
+    {
+      "check": "bridge_26q2_26q3",
+      "residual": "0.0"
+    },
+    {
+      "check": "bridge_25q1_26q3",
+      "residual": "0.0"
+    },
+    {
+      "check": "25H1_promo_restatement_bridge",
+      "residual": "0"
+    },
+    {
+      "check": "jd_24fy_sum",
+      "residual": "0"
+    },
+    {
+      "check": "jd_24fy_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "jd_25fy_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "jd_25fy_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "jd_9m26_rev_sum",
+      "residual": "0"
+    },
+    {
+      "check": "jd_9m26_op_sum",
+      "residual": "0"
+    },
+    {
+      "check": "baba_fy26_qc_rev",
+      "residual": "0"
+    },
+    {
+      "check": "baba_fy26_ebita",
+      "residual": "0"
+    },
+    {
+      "check": "baba_fy26_ebita_25",
+      "residual": "0"
+    },
+    {
+      "check": "baba_6m26_qc_rev",
+      "residual": "0"
+    },
+    {
+      "check": "baba_6m26_ebita",
+      "residual": "0"
+    },
+    {
+      "check": "2023_orders_sum",
+      "residual": "0.0"
+    },
+    {
+      "check": "clc_gm_decomp_15",
+      "residual": "-7E-29"
+    },
+    {
+      "check": "clc_gm_decomp_20",
+      "residual": "-8E-29"
+    },
+    {
+      "check": "clc_gm_decomp_25",
+      "residual": "2E-29"
+    },
+    {
+      "check": "steady_pessimistic_check",
+      "residual": "0.00"
+    },
+    {
+      "check": "steady_base_check",
+      "residual": "0.00"
+    },
+    {
+      "check": "steady_optimistic_check",
+      "residual": "0.00"
+    }
+  ]
+}
