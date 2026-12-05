@@ -4,9 +4,9 @@ updated: 2026-12-04
 type: index
 tags: [research, index, 美团, 03690.HK, 到店酒旅, 携程, 同程, AI研发, 原始资料]
 related:
-  - research/A-Share-Investment-Research/美团/美团_到店酒旅护城河生态协同与AI投入ROI_20261204.md
-  - research/A-Share-Investment-Research/美团/原始资料/README.md
-  - research/A-Share-Investment-Research/美团/原始资料/到店酒旅与AI研发复算数据_20261204.json
+  - research/A-Share-Investment-Research/美团_已完成8章/美团_到店酒旅护城河生态协同与AI投入ROI_20261204.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/到店酒旅与AI研发复算数据_20261204.json
 ---
 
 # 第 3 章：到店酒旅护城河、生态协同与 AI 投入 ROI 原始资料清单（2026-12-04）

@@ -4,9 +4,9 @@ updated: 2026-12-04
 type: index
 tags: [research, index, 美团, 03690.HK, 83690.HK, 原始资料]
 related:
-  - research/A-Share-Investment-Research/美团/美团_多市场架构业务地图与报表口径重构_20261204.md
-  - research/A-Share-Investment-Research/美团/原始资料/README.md
-  - research/A-Share-Investment-Research/美团/原始资料/多市场架构与业务地图复算数据_20261204.json
+  - research/A-Share-Investment-Research/美团_已完成8章/美团_多市场架构业务地图与报表口径重构_20261204.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/多市场架构与业务地图复算数据_20261204.json
 ---
 
 # 第 1 章：多市场架构、业务地图与报表口径重构原始资料清单（2026-12-04）

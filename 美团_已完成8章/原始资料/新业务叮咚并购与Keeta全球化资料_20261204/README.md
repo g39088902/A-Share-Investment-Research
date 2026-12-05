@@ -4,9 +4,9 @@ updated: 2026-12-04
 type: index
 tags: [research, index, 美团, 03690.HK, 叮咚买菜, DDL, Keeta, 小象超市, 原始资料]
 related:
-  - research/A-Share-Investment-Research/美团/美团_新业务叮咚买菜并购与Keeta全球化_20261204.md
-  - research/A-Share-Investment-Research/美团/原始资料/README.md
-  - research/A-Share-Investment-Research/美团/原始资料/新业务叮咚并购与Keeta全球化复算数据_20261204.json
+  - research/A-Share-Investment-Research/美团_已完成8章/美团_新业务叮咚买菜并购与Keeta全球化_20261204.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/新业务叮咚并购与Keeta全球化复算数据_20261204.json
 ---
 
 # 第 4 章：新业务、叮咚买菜并购与 Keeta 全球化原始资料清单（2026-12-04）

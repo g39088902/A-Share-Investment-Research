@@ -4,9 +4,9 @@ updated: 2026-12-04
 type: index
 tags: [research, index, 美团, 03690.HK, 外卖大战, 闪购, 京东, 阿里巴巴, 原始资料]
 related:
-  - research/A-Share-Investment-Research/美团/美团_外卖大战复盘即时配送与闪购单均经济_20261204.md
-  - research/A-Share-Investment-Research/美团/原始资料/README.md
-  - research/A-Share-Investment-Research/美团/原始资料/外卖大战与闪购单均经济复算数据_20261204.json
+  - research/A-Share-Investment-Research/美团_已完成8章/美团_外卖大战复盘即时配送与闪购单均经济_20261204.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/README.md
+  - research/A-Share-Investment-Research/美团_已完成8章/原始资料/外卖大战与闪购单均经济复算数据_20261204.json
 ---
 
 # 第 2 章：外卖大战复盘、即时配送与美团闪购单均经济原始资料清单（2026-12-04）
