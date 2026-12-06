@@ -1,0 +1,2757 @@
+{
+  "meta": {
+    "company": "腾讯控股 (00700.HK / 80700.HK)",
+    "chapter": "第 5 章：财务质量、算力预付款迷雾、净现金转净债与 ~760 亿离岸债穿透",
+    "date": "2026-12-06",
+    "market_anchor_date": "2026-12-04",
+    "fx_anchor_date": "2026-12-05",
+    "fx_hkdcny": "0.8503",
+    "fx_usdcny": "6.6640",
+    "fx_usdhkd": "7.8372",
+    "currency_unit": "RMB Million (unless specified)",
+    "total_checks": 193,
+    "total_checks_passed": 193,
+    "failed_checks": 0,
+    "max_residual": "0"
+  },
+  "valuation_and_ex_sbc_anchor": {
+    "mktcap_hkd_m": "3039882.64",
+    "mktcap_rmb_m": "2584812.21",
+    "ev_rmb_m": "2598514.21",
+    "pe_ttm_ifrs": "10.95",
+    "pe_ttm_non_ifrs": "9.66",
+    "pe_ttm_ex_sbc_non_ifrs": "10.91",
+    "ttm_ex_sbc_non_ifrs_op": 261416,
+    "ttm_ex_sbc_non_ifrs_np_parent": 236848,
+    "ttm_pure_core_ex_sbc_np_approx": "209201",
+    "non_ifrs_etr_ex_assoc_26q3_pct": "14.34"
+  },
+  "earnings_quality_series": {
+    "2022FY": {
+      "rev": 554552,
+      "op": 110827,
+      "non_ifrs_op": 143203,
+      "inv_gains": 116287,
+      "int_inc": 8592,
+      "fin_cost": -9352,
+      "assoc_ifrs": -16129,
+      "pbt": 210225,
+      "tax": -21516,
+      "np_total": 188709,
+      "np_parent": 188243,
+      "non_ifrs_np_total": 119193,
+      "non_ifrs_np_parent": 115649,
+      "sbc_op": 26248,
+      "sbc_eq_settled": 24949,
+      "sbc_assoc": 7063,
+      "sbc_parent": 32651,
+      "assoc_non_ifrs": null,
+      "int_exp": 9985,
+      "sbc_cash_put": 1299,
+      "sbc_nci": 660,
+      "ex_sbc_non_ifrs_op": 116955,
+      "ex_sbc_non_ifrs_op_margin_pct": "21.09",
+      "non_ifrs_op_margin_pct": "25.82",
+      "ifrs_op_margin_pct": "19.98",
+      "ex_sbc_non_ifrs_np_parent": 82998,
+      "pbt_ex_assoc": 226354,
+      "etr_headline_pct": "10.23",
+      "etr_ex_assoc_pct": "9.51",
+      "sbc_pct_of_non_ifrs_np": "28.23"
+    },
+    "2023FY": {
+      "rev": 609015,
+      "op": 160074,
+      "non_ifrs_op": 191886,
+      "inv_gains": -6090,
+      "int_inc": 13808,
+      "fin_cost": -12268,
+      "assoc_ifrs": 5800,
+      "pbt": 161324,
+      "tax": -43276,
+      "np_total": 118048,
+      "np_parent": 115216,
+      "non_ifrs_np_total": 161734,
+      "non_ifrs_np_parent": 157688,
+      "sbc_op": 22782,
+      "sbc_eq_settled": 21073,
+      "sbc_assoc": 4984,
+      "sbc_parent": 27100,
+      "assoc_non_ifrs": null,
+      "int_exp": 11885,
+      "sbc_cash_put": 1709,
+      "sbc_nci": 666,
+      "ex_sbc_non_ifrs_op": 169104,
+      "ex_sbc_non_ifrs_op_margin_pct": "27.77",
+      "non_ifrs_op_margin_pct": "31.51",
+      "ifrs_op_margin_pct": "26.28",
+      "ex_sbc_non_ifrs_np_parent": 130588,
+      "pbt_ex_assoc": 155524,
+      "etr_headline_pct": "26.83",
+      "etr_ex_assoc_pct": "27.83",
+      "sbc_pct_of_non_ifrs_np": "17.19"
+    },
+    "2024FY": {
+      "rev": 660257,
+      "op": 208099,
+      "non_ifrs_op": 237811,
+      "inv_gains": 4187,
+      "int_inc": 16004,
+      "fin_cost": -11981,
+      "assoc_ifrs": 25176,
+      "pbt": 241485,
+      "tax": -45018,
+      "np_total": 196467,
+      "np_parent": 194073,
+      "non_ifrs_np_total": 227194,
+      "non_ifrs_np_parent": 222703,
+      "sbc_op": 23424,
+      "sbc_eq_settled": 20702,
+      "sbc_assoc": 4423,
+      "sbc_parent": 27230,
+      "assoc_non_ifrs": 31635,
+      "int_exp": 12447,
+      "sbc_cash_put": 2722,
+      "sbc_nci": 617,
+      "ex_sbc_non_ifrs_op": 214387,
+      "ex_sbc_non_ifrs_op_margin_pct": "32.47",
+      "non_ifrs_op_margin_pct": "36.02",
+      "ifrs_op_margin_pct": "31.52",
+      "ex_sbc_non_ifrs_np_parent": 195473,
+      "pbt_ex_assoc": 216309,
+      "etr_headline_pct": "18.64",
+      "etr_ex_assoc_pct": "20.81",
+      "sbc_pct_of_non_ifrs_np": "12.23"
+    },
+    "2025FY": {
+      "rev": 751766,
+      "op": 241562,
+      "non_ifrs_op": 280656,
+      "inv_gains": 10168,
+      "int_inc": 16909,
+      "fin_cost": -15130,
+      "assoc_ifrs": 23740,
+      "pbt": 277249,
+      "tax": -47448,
+      "np_total": 229801,
+      "np_parent": 224842,
+      "non_ifrs_np_total": 266965,
+      "non_ifrs_np_parent": 259626,
+      "sbc_op": 31859,
+      "sbc_eq_settled": 25660,
+      "sbc_assoc": 3553,
+      "sbc_parent": 34711,
+      "assoc_non_ifrs": 33457,
+      "int_exp": 13456,
+      "sbc_cash_put": 6199,
+      "sbc_nci": 701,
+      "ex_sbc_non_ifrs_op": 248797,
+      "ex_sbc_non_ifrs_op_margin_pct": "33.10",
+      "non_ifrs_op_margin_pct": "37.33",
+      "ifrs_op_margin_pct": "32.13",
+      "ex_sbc_non_ifrs_np_parent": 224915,
+      "pbt_ex_assoc": 253509,
+      "etr_headline_pct": "17.11",
+      "etr_ex_assoc_pct": "18.72",
+      "sbc_pct_of_non_ifrs_np": "13.37"
+    },
+    "2025Q1": {
+      "rev": 180022,
+      "op": 57566,
+      "non_ifrs_op": 69320,
+      "inv_gains": 1407,
+      "int_inc": 3748,
+      "fin_cost": -3860,
+      "assoc_ifrs": 4581,
+      "pbt": 63442,
+      "tax": -13717,
+      "np_total": 49725,
+      "np_parent": 47821,
+      "non_ifrs_np_total": 62692,
+      "non_ifrs_np_parent": 61329,
+      "sbc_op": 10100,
+      "sbc_eq_settled": 7742,
+      "sbc_assoc": 968,
+      "sbc_parent": 10833,
+      "assoc_non_ifrs": 7640,
+      "int_exp": 3386,
+      "sbc_cash_put": 2358,
+      "sbc_nci": 235,
+      "ex_sbc_non_ifrs_op": 59220,
+      "ex_sbc_non_ifrs_op_margin_pct": "32.90",
+      "non_ifrs_op_margin_pct": "38.51",
+      "ifrs_op_margin_pct": "31.98",
+      "ex_sbc_non_ifrs_np_parent": 50496,
+      "pbt_ex_assoc": 58861,
+      "etr_headline_pct": "21.62",
+      "etr_ex_assoc_pct": "23.30",
+      "sbc_pct_of_non_ifrs_np": "17.66"
+    },
+    "2025Q2": {
+      "rev": 184504,
+      "op": 60104,
+      "non_ifrs_op": 69248,
+      "inv_gains": 2638,
+      "int_inc": 4121,
+      "fin_cost": -3941,
+      "assoc_ifrs": 4473,
+      "pbt": 67395,
+      "tax": -11351,
+      "np_total": 56044,
+      "np_parent": 55628,
+      "non_ifrs_np_total": 64766,
+      "non_ifrs_np_parent": 63052,
+      "sbc_op": 7361,
+      "sbc_eq_settled": 5655,
+      "sbc_assoc": 903,
+      "sbc_parent": 8071,
+      "assoc_non_ifrs": 6348,
+      "int_exp": 3541,
+      "sbc_cash_put": 1706,
+      "sbc_nci": 193,
+      "ex_sbc_non_ifrs_op": 61887,
+      "ex_sbc_non_ifrs_op_margin_pct": "33.54",
+      "non_ifrs_op_margin_pct": "37.53",
+      "ifrs_op_margin_pct": "32.58",
+      "ex_sbc_non_ifrs_np_parent": 54981,
+      "pbt_ex_assoc": 62922,
+      "etr_headline_pct": "16.84",
+      "etr_ex_assoc_pct": "18.04",
+      "sbc_pct_of_non_ifrs_np": "12.80"
+    },
+    "2025Q3": {
+      "rev": 192869,
+      "op": 63554,
+      "non_ifrs_op": 72570,
+      "inv_gains": 2820,
+      "int_inc": 4256,
+      "fin_cost": -3756,
+      "assoc_ifrs": 7854,
+      "pbt": 74728,
+      "tax": -9785,
+      "np_total": 64943,
+      "np_parent": 63133,
+      "non_ifrs_np_total": 72796,
+      "non_ifrs_np_parent": 70551,
+      "sbc_op": 7188,
+      "sbc_eq_settled": 6341,
+      "sbc_assoc": 909,
+      "sbc_parent": 7905,
+      "assoc_non_ifrs": 10322,
+      "int_exp": 3206,
+      "sbc_cash_put": 847,
+      "sbc_nci": 192,
+      "ex_sbc_non_ifrs_op": 65382,
+      "ex_sbc_non_ifrs_op_margin_pct": "33.90",
+      "non_ifrs_op_margin_pct": "37.63",
+      "ifrs_op_margin_pct": "32.95",
+      "ex_sbc_non_ifrs_np_parent": 62646,
+      "pbt_ex_assoc": 66874,
+      "etr_headline_pct": "13.09",
+      "etr_ex_assoc_pct": "14.63",
+      "sbc_pct_of_non_ifrs_np": "11.20"
+    },
+    "2025Q4": {
+      "rev": 194371,
+      "op": 60338,
+      "non_ifrs_op": 69518,
+      "inv_gains": 3303,
+      "int_inc": 4784,
+      "fin_cost": -3573,
+      "assoc_ifrs": 6832,
+      "pbt": 71684,
+      "tax": -12595,
+      "np_total": 59089,
+      "np_parent": 58260,
+      "non_ifrs_np_total": 66711,
+      "non_ifrs_np_parent": 64694,
+      "sbc_op": 7210,
+      "sbc_eq_settled": 5922,
+      "sbc_assoc": 773,
+      "sbc_parent": 7902,
+      "assoc_non_ifrs": 9147,
+      "int_exp": 3323,
+      "sbc_cash_put": 1288,
+      "sbc_nci": 81,
+      "ex_sbc_non_ifrs_op": 62308,
+      "ex_sbc_non_ifrs_op_margin_pct": "32.06",
+      "non_ifrs_op_margin_pct": "35.77",
+      "ifrs_op_margin_pct": "31.04",
+      "ex_sbc_non_ifrs_np_parent": 56792,
+      "pbt_ex_assoc": 64852,
+      "etr_headline_pct": "17.57",
+      "etr_ex_assoc_pct": "19.42",
+      "sbc_pct_of_non_ifrs_np": "12.21"
+    },
+    "2026Q1": {
+      "rev": 196458,
+      "op": 67375,
+      "non_ifrs_op": 75627,
+      "inv_gains": 1928,
+      "int_inc": 4025,
+      "fin_cost": -2979,
+      "assoc_ifrs": 3620,
+      "pbt": 73969,
+      "tax": -14577,
+      "np_total": 59392,
+      "np_parent": 58093,
+      "non_ifrs_np_total": 69773,
+      "non_ifrs_np_parent": 67905,
+      "sbc_op": 6534,
+      "sbc_eq_settled": 5450,
+      "sbc_assoc": 810,
+      "sbc_parent": 7193,
+      "assoc_non_ifrs": 7123,
+      "int_exp": 3134,
+      "sbc_cash_put": 1084,
+      "sbc_nci": 151,
+      "ex_sbc_non_ifrs_op": 69093,
+      "ex_sbc_non_ifrs_op_margin_pct": "35.17",
+      "non_ifrs_op_margin_pct": "38.50",
+      "ifrs_op_margin_pct": "34.29",
+      "ex_sbc_non_ifrs_np_parent": 60712,
+      "pbt_ex_assoc": 70349,
+      "etr_headline_pct": "19.71",
+      "etr_ex_assoc_pct": "20.72",
+      "sbc_pct_of_non_ifrs_np": "10.59"
+    },
+    "2026Q2": {
+      "rev": 204785,
+      "op": 67276,
+      "non_ifrs_op": 75636,
+      "inv_gains": 11184,
+      "int_inc": 4202,
+      "fin_cost": -2979,
+      "assoc_ifrs": -9993,
+      "pbt": 69690,
+      "tax": -11713,
+      "np_total": 57977,
+      "np_parent": 56022,
+      "non_ifrs_np_total": 70591,
+      "non_ifrs_np_parent": 68415,
+      "sbc_op": 6579,
+      "sbc_eq_settled": 5596,
+      "sbc_assoc": 1327,
+      "sbc_parent": 7756,
+      "assoc_non_ifrs": 6359,
+      "int_exp": 3212,
+      "sbc_cash_put": 983,
+      "sbc_nci": 150,
+      "ex_sbc_non_ifrs_op": 69057,
+      "ex_sbc_non_ifrs_op_margin_pct": "33.72",
+      "non_ifrs_op_margin_pct": "36.93",
+      "ifrs_op_margin_pct": "32.85",
+      "ex_sbc_non_ifrs_np_parent": 60659,
+      "pbt_ex_assoc": 79683,
+      "etr_headline_pct": "16.81",
+      "etr_ex_assoc_pct": "14.70",
+      "sbc_pct_of_non_ifrs_np": "11.34"
+    },
+    "2026Q3": {
+      "rev": 207336,
+      "op": 59147,
+      "non_ifrs_op": 68073,
+      "inv_gains": 10057,
+      "int_inc": 3992,
+      "fin_cost": -3487,
+      "assoc_ifrs": 4482,
+      "pbt": 74191,
+      "tax": -9052,
+      "np_total": 65139,
+      "np_parent": 63612,
+      "non_ifrs_np_total": 68448,
+      "non_ifrs_np_parent": 66519,
+      "sbc_op": 7115,
+      "sbc_eq_settled": 5454,
+      "sbc_assoc": 898,
+      "sbc_parent": 7834,
+      "assoc_non_ifrs": 8826,
+      "int_exp": 3672,
+      "sbc_cash_put": 1661,
+      "sbc_nci": 179,
+      "ex_sbc_non_ifrs_op": 60958,
+      "ex_sbc_non_ifrs_op_margin_pct": "29.40",
+      "non_ifrs_op_margin_pct": "32.83",
+      "ifrs_op_margin_pct": "28.53",
+      "ex_sbc_non_ifrs_np_parent": 58685,
+      "pbt_ex_assoc": 69709,
+      "etr_headline_pct": "12.20",
+      "etr_ex_assoc_pct": "12.99",
+      "sbc_pct_of_non_ifrs_np": "11.78"
+    },
+    "9M25": {
+      "rev": 557395,
+      "op": 181224,
+      "non_ifrs_op": 211138,
+      "inv_gains": 6865,
+      "int_inc": 12125,
+      "fin_cost": -11557,
+      "assoc_ifrs": 16908,
+      "pbt": 205565,
+      "tax": -34853,
+      "np_total": 170712,
+      "np_parent": 166582,
+      "non_ifrs_np_total": 200254,
+      "non_ifrs_np_parent": 194932,
+      "sbc_op": 24649,
+      "sbc_eq_settled": 19738,
+      "sbc_assoc": 2780,
+      "sbc_parent": 26809,
+      "assoc_non_ifrs": 24310,
+      "int_exp": 10133,
+      "sbc_cash_put": 4911,
+      "sbc_nci": 620,
+      "ex_sbc_non_ifrs_op": 186489,
+      "ex_sbc_non_ifrs_op_margin_pct": "33.46",
+      "non_ifrs_op_margin_pct": "37.88",
+      "ifrs_op_margin_pct": "32.51",
+      "ex_sbc_non_ifrs_np_parent": 168123,
+      "pbt_ex_assoc": 188657,
+      "etr_headline_pct": "16.95",
+      "etr_ex_assoc_pct": "18.47",
+      "sbc_pct_of_non_ifrs_np": "13.75"
+    },
+    "9M26": {
+      "rev": 608579,
+      "op": 193798,
+      "non_ifrs_op": 219336,
+      "inv_gains": 23169,
+      "int_inc": 12219,
+      "fin_cost": -9445,
+      "assoc_ifrs": -1891,
+      "pbt": 217850,
+      "tax": -35342,
+      "np_total": 182508,
+      "np_parent": 177727,
+      "non_ifrs_np_total": 208812,
+      "non_ifrs_np_parent": 202839,
+      "sbc_op": 20228,
+      "sbc_eq_settled": 16500,
+      "sbc_assoc": 3035,
+      "sbc_parent": 22783,
+      "assoc_non_ifrs": 22308,
+      "int_exp": 10018,
+      "sbc_cash_put": 3728,
+      "sbc_nci": 480,
+      "ex_sbc_non_ifrs_op": 199108,
+      "ex_sbc_non_ifrs_op_margin_pct": "32.72",
+      "non_ifrs_op_margin_pct": "36.04",
+      "ifrs_op_margin_pct": "31.84",
+      "ex_sbc_non_ifrs_np_parent": 180056,
+      "pbt_ex_assoc": 219741,
+      "etr_headline_pct": "16.22",
+      "etr_ex_assoc_pct": "16.08",
+      "sbc_pct_of_non_ifrs_np": "11.23"
+    },
+    "TTM": {
+      "rev": 802950,
+      "op": 254136,
+      "non_ifrs_op": 288854,
+      "inv_gains": 26472,
+      "int_inc": 17003,
+      "fin_cost": -13018,
+      "assoc_ifrs": 4941,
+      "pbt": 289534,
+      "tax": -47937,
+      "np_total": 241597,
+      "np_parent": 235987,
+      "non_ifrs_np_total": 275523,
+      "non_ifrs_np_parent": 267533,
+      "sbc_op": 27438,
+      "sbc_eq_settled": 22422,
+      "sbc_assoc": 3808,
+      "sbc_parent": 30685,
+      "assoc_non_ifrs": 31455,
+      "int_exp": 13341,
+      "sbc_cash_put": 5016,
+      "sbc_nci": 561,
+      "ex_sbc_non_ifrs_op": 261416,
+      "ex_sbc_non_ifrs_op_margin_pct": "32.56",
+      "non_ifrs_op_margin_pct": "35.97",
+      "ifrs_op_margin_pct": "31.65",
+      "ex_sbc_non_ifrs_np_parent": 236848,
+      "pbt_ex_assoc": 284593,
+      "etr_headline_pct": "16.56",
+      "etr_ex_assoc_pct": "16.84",
+      "sbc_pct_of_non_ifrs_np": "11.47"
+    }
+  },
+  "fcf_quarters_b": {
+    "2022Q1": {
+      "ocf": "33.8",
+      "capex_pay": "8.2",
+      "media": "8.9",
+      "lease": "1.5",
+      "fcf": "15.2"
+    },
+    "2022Q2": {
+      "ocf": "35.7",
+      "capex_pay": "5.6",
+      "media": "5.8",
+      "lease": "1.8",
+      "fcf": "22.5"
+    },
+    "2022Q3": {
+      "ocf": "41.0",
+      "capex_pay": "5.0",
+      "media": "6.4",
+      "lease": "2.0",
+      "fcf": "27.6"
+    },
+    "2022Q4": {
+      "ocf": "35.6",
+      "capex_pay": "5.6",
+      "media": "5.3",
+      "lease": "1.6",
+      "fcf": "23.1"
+    },
+    "2023Q1": {
+      "ocf": "62.3",
+      "capex_pay": "4.6",
+      "media": "4.4",
+      "lease": "1.5",
+      "fcf": "51.8"
+    },
+    "2023Q2": {
+      "ocf": "40.7",
+      "capex_pay": "3.0",
+      "media": "6.3",
+      "lease": "1.5",
+      "fcf": "29.9"
+    },
+    "2023Q3": {
+      "ocf": "65.0",
+      "capex_pay": "5.8",
+      "media": "6.3",
+      "lease": "1.8",
+      "fcf": "51.1"
+    },
+    "2023Q4": {
+      "ocf": "54.0",
+      "capex_pay": "9.3",
+      "media": "7.7",
+      "lease": "2.8",
+      "fcf": "34.2"
+    },
+    "2024Q1": {
+      "ocf": "72.3",
+      "capex_pay": "15.2",
+      "media": "3.7",
+      "lease": "1.5",
+      "fcf": "51.9"
+    },
+    "2024Q2": {
+      "ocf": "54.1",
+      "capex_pay": "5.9",
+      "media": "6.2",
+      "lease": "1.6",
+      "fcf": "40.4"
+    },
+    "2024Q3": {
+      "ocf": "78.1",
+      "capex_pay": "12.0",
+      "media": "5.6",
+      "lease": "2.0",
+      "fcf": "58.5"
+    },
+    "2024Q4": {
+      "ocf": "54.0",
+      "capex_pay": "39.0",
+      "media": "8.5",
+      "lease": "2.0",
+      "fcf": "4.5"
+    },
+    "2025Q1": {
+      "ocf": "76.9",
+      "capex_pay": "23.0",
+      "media": "5.3",
+      "lease": "1.5",
+      "fcf": "47.1"
+    },
+    "2025Q2": {
+      "ocf": "74.4",
+      "capex_pay": "22.9",
+      "media": "6.3",
+      "lease": "2.2",
+      "fcf": "43.0"
+    },
+    "2025Q3": {
+      "ocf": "85.3",
+      "capex_pay": "20.0",
+      "media": "4.9",
+      "lease": "1.9",
+      "fcf": "58.5"
+    },
+    "2025Q4": {
+      "ocf": "66.5",
+      "capex_pay": "22.4",
+      "media": "8.1",
+      "lease": "2.0",
+      "fcf": "34.0"
+    },
+    "2026Q1": {
+      "ocf": "101.4",
+      "capex_pay": "37.0",
+      "media": "5.9",
+      "lease": "1.8",
+      "fcf": "56.7"
+    },
+    "2026Q2": {
+      "ocf": "52.7",
+      "capex_pay": "59.3",
+      "media": "5.0",
+      "lease": "2.2",
+      "fcf": "-13.8"
+    },
+    "2026Q3": {
+      "ocf": "2.6",
+      "capex_pay": "65.1",
+      "media": "4.6",
+      "lease": "2.0",
+      "fcf": "-69.1"
+    }
+  },
+  "fcf_aggregates_b": {
+    "2022FY": {
+      "ocf": "146.1",
+      "capex_pay": "24.4",
+      "media": "26.4",
+      "lease": "6.9",
+      "fcf": "88.4"
+    },
+    "2023FY": {
+      "ocf": "222.0",
+      "capex_pay": "22.7",
+      "media": "24.7",
+      "lease": "7.6",
+      "fcf": "167.0"
+    },
+    "2024FY": {
+      "ocf": "258.5",
+      "capex_pay": "72.1",
+      "media": "24.0",
+      "lease": "7.1",
+      "fcf": "155.3"
+    },
+    "2025FY": {
+      "ocf": "303.1",
+      "capex_pay": "88.3",
+      "media": "24.6",
+      "lease": "7.6",
+      "fcf": "182.6"
+    },
+    "9M25": {
+      "ocf": "236.6",
+      "capex_pay": "65.9",
+      "media": "16.5",
+      "lease": "5.6",
+      "fcf": "148.6"
+    },
+    "9M26": {
+      "ocf": "156.7",
+      "capex_pay": "161.4",
+      "media": "15.5",
+      "lease": "6.0",
+      "fcf": "-26.2"
+    },
+    "TTM": {
+      "ocf": "223.2",
+      "capex_pay": "183.8",
+      "media": "23.6",
+      "lease": "8.0",
+      "fcf": "7.8"
+    }
+  },
+  "compute_prepayments_in_ocf_b": {
+    "2026Q2": "51.4",
+    "2026Q3": "86.0",
+    "9M26": "137.4",
+    "26Q3_total_capex_plus_compute_prep": "151.1"
+  },
+  "oci_series": {
+    "2022FY": {
+      "oci_total": -129145,
+      "tci_parent": 60699,
+      "fvoci_non_recl": -148686,
+      "fx_total": -794
+    },
+    "2023FY": {
+      "oci_total": -10866,
+      "tci_parent": 102130,
+      "fvoci_non_recl": 11142,
+      "fx_total": 12251
+    },
+    "2024FY": {
+      "oci_total": 87875,
+      "tci_parent": 279009,
+      "fvoci_non_recl": 94249,
+      "fx_total": -2635
+    },
+    "2025FY": {
+      "oci_total": 45550,
+      "tci_parent": 267794,
+      "fvoci_non_recl": 53734,
+      "fx_total": -8102
+    },
+    "9M25": {
+      "oci_total": 113086,
+      "tci_parent": 275113,
+      "fvoci_non_recl": 111521,
+      "fx_total": 1358
+    },
+    "9M26": {
+      "oci_total": -63684,
+      "tci_parent": 115589,
+      "fvoci_non_recl": -19608,
+      "fx_total": -41121
+    }
+  },
+  "balance_sheet_spikes": {
+    "ap_25FY": {
+      "0_30": 110812,
+      "31_60": 8447,
+      "61_90": 326,
+      "gt_90": 1542,
+      "total": 121127
+    },
+    "ap_26H1": {
+      "0_30": 162217,
+      "31_60": 11718,
+      "61_90": 378,
+      "gt_90": 1266,
+      "total": 175579
+    },
+    "ap_26Q3": {
+      "0_30": 170661,
+      "31_60": 27068,
+      "61_90": 292,
+      "gt_90": 1155,
+      "total": 199176
+    },
+    "prepayments_nc_26Q3": 162901,
+    "prepayments_c_26Q3": 160469,
+    "prepayments_tot_26Q3": 323370,
+    "commitments_26H1_total": 372876
+  },
+  "debt_and_bonds_analysis": {
+    "bonds_ledger": [
+      {
+        "id": "2015-02_USD900M",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 900,
+        "coupon_pct": "3.800",
+        "issue_date": "2015-02-11",
+        "maturity_date": "2025-02-11",
+        "offer_price_pct": "99.658",
+        "status_26Q3": "matured_2025",
+        "status_1021": "matured_2025"
+      },
+      {
+        "id": "2020-09_TME_USD300M",
+        "issuer": "TME",
+        "ccy": "USD",
+        "principal_m": 300,
+        "coupon_pct": "1.375",
+        "issue_date": "2020-09-03",
+        "maturity_date": "2025-09-03",
+        "offer_price_pct": "99.784",
+        "status_26Q3": "matured_2025",
+        "status_1021": "matured_2025"
+      },
+      {
+        "id": "2020-06_USD1000M",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1000,
+        "coupon_pct": "1.810",
+        "issue_date": "2020-06-03",
+        "maturity_date": "2026-01-26",
+        "offer_price_pct": "99.985",
+        "status_26Q3": "matured_26Q1",
+        "status_1021": "matured_26Q1"
+      },
+      {
+        "id": "2019-04_USD500M",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "3.575",
+        "issue_date": "2019-04-11",
+        "maturity_date": "2026-04-11",
+        "offer_price_pct": "99.969",
+        "status_26Q3": "matured_26Q2",
+        "status_1021": "matured_26Q2"
+      },
+      {
+        "id": "2028_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 2500,
+        "coupon_pct": "3.595",
+        "issue_date": "2018-01-19",
+        "maturity_date": "2028-01-19",
+        "offer_price_pct": "99.975",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2029_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 3000,
+        "coupon_pct": "3.975",
+        "issue_date": "2019-04-11",
+        "maturity_date": "2029-04-11",
+        "offer_price_pct": "99.967",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2030_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 2250,
+        "coupon_pct": "2.390",
+        "issue_date": "2020-06-03",
+        "maturity_date": "2030-06-03",
+        "offer_price_pct": "99.973",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "TME_2030_Notes",
+        "issuer": "TME",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "2.000",
+        "issue_date": "2020-09-03",
+        "maturity_date": "2030-09-03",
+        "offer_price_pct": "99.595",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Sep2030_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 2000,
+        "coupon_pct": "2.100",
+        "issue_date": "2025-09-23",
+        "maturity_date": "2030-09-23",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2031_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "2.880",
+        "issue_date": "2021-04-22",
+        "maturity_date": "2031-04-22",
+        "offer_price_pct": "99.991",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2035_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 100,
+        "coupon_pct": "4.700",
+        "issue_date": "2015-07-15",
+        "maturity_date": "2035-07-15",
+        "offer_price_pct": "99.359",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Sep2035_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 6000,
+        "coupon_pct": "2.500",
+        "issue_date": "2025-09-23",
+        "maturity_date": "2035-09-23",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2038_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1000,
+        "coupon_pct": "3.925",
+        "issue_date": "2018-01-19",
+        "maturity_date": "2038-01-19",
+        "offer_price_pct": "99.959",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2041_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 900,
+        "coupon_pct": "3.680",
+        "issue_date": "2021-04-22",
+        "maturity_date": "2041-04-22",
+        "offer_price_pct": "99.972",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2049_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "4.525",
+        "issue_date": "2019-04-11",
+        "maturity_date": "2049-04-11",
+        "offer_price_pct": "99.967",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2050_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 2000,
+        "coupon_pct": "3.240",
+        "issue_date": "2020-06-03",
+        "maturity_date": "2050-06-03",
+        "offer_price_pct": "99.943",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2051_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1750,
+        "coupon_pct": "3.840",
+        "issue_date": "2021-04-22",
+        "maturity_date": "2051-04-22",
+        "offer_price_pct": "99.965",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Sep2055_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 1000,
+        "coupon_pct": "3.100",
+        "issue_date": "2025-09-23",
+        "maturity_date": "2055-09-23",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2060_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 750,
+        "coupon_pct": "3.290",
+        "issue_date": "2020-06-03",
+        "maturity_date": "2060-06-03",
+        "offer_price_pct": "99.934",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "2061_Notes",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1000,
+        "coupon_pct": "3.940",
+        "issue_date": "2021-04-22",
+        "maturity_date": "2061-04-22",
+        "offer_price_pct": "99.960",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Jun2036_USD",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1750,
+        "coupon_pct": "5.000",
+        "issue_date": "2026-06-16",
+        "maturity_date": "2036-06-16",
+        "offer_price_pct": "99.689",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Jun2046_USD",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 700,
+        "coupon_pct": "5.600",
+        "issue_date": "2026-06-16",
+        "maturity_date": "2046-06-16",
+        "offer_price_pct": "99.571",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Jun2036_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 11000,
+        "coupon_pct": "2.500",
+        "issue_date": "2026-06-16",
+        "maturity_date": "2036-06-16",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Jun2056_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 4000,
+        "coupon_pct": "3.100",
+        "issue_date": "2026-06-16",
+        "maturity_date": "2056-06-16",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "TME_Sep2031_USD",
+        "issuer": "TME",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "5.050",
+        "issue_date": "2026-09-10",
+        "maturity_date": "2031-09-10",
+        "offer_price_pct": "99.804",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "TME_Sep2036_USD",
+        "issuer": "TME",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "5.650",
+        "issue_date": "2026-09-10",
+        "maturity_date": "2036-09-10",
+        "offer_price_pct": "99.638",
+        "status_26Q3": "active",
+        "status_1021": "active"
+      },
+      {
+        "id": "Oct2036_USD",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 1300,
+        "coupon_pct": "6.100",
+        "issue_date": "2026-10-21",
+        "maturity_date": "2036-10-21",
+        "offer_price_pct": "99.859",
+        "status_26Q3": "subsequent",
+        "status_1021": "active"
+      },
+      {
+        "id": "Oct2046_USD",
+        "issuer": "Tencent",
+        "ccy": "USD",
+        "principal_m": 500,
+        "coupon_pct": "6.750",
+        "issue_date": "2026-10-21",
+        "maturity_date": "2046-10-21",
+        "offer_price_pct": "99.880",
+        "status_26Q3": "subsequent",
+        "status_1021": "active"
+      },
+      {
+        "id": "Oct2036_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 20000,
+        "coupon_pct": "2.400",
+        "issue_date": "2026-10-21",
+        "maturity_date": "2036-10-21",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "subsequent",
+        "status_1021": "active"
+      },
+      {
+        "id": "Oct2056_CNY",
+        "issuer": "Tencent",
+        "ccy": "CNY",
+        "principal_m": 6000,
+        "coupon_pct": "3.000",
+        "issue_date": "2026-10-21",
+        "maturity_date": "2056-10-21",
+        "offer_price_pct": "100.000",
+        "status_26Q3": "subsequent",
+        "status_1021": "active"
+      }
+    ],
+    "maturity_wall_rmb_m_by_year": {
+      "2028": "16660.00",
+      "2029": "19992.00",
+      "2030": "20326.00",
+      "2031": "6664.00",
+      "2035": "6666.40",
+      "2036": "54657.20",
+      "2038": "6664.00",
+      "2041": "5997.60",
+      "2046": "7996.80",
+      "2049": "3332.00",
+      "2050": "13328.00",
+      "2051": "11662.00",
+      "2055": "1000.00",
+      "2056": "10000.00",
+      "2060": "4998.00",
+      "2061": "6664.00"
+    },
+    "usd_wac_26Q3_pct": "3.7786",
+    "cny_wac_26Q3_pct": "2.5917",
+    "usd_wac_pf_pct": "3.9833",
+    "cny_wac_pf_pct": "2.5640",
+    "blended_bond_wac_pf_pct": "3.6223",
+    "tot_bond_pf_rmb_m": "196608.00",
+    "tot_bond_int_pf_rmb_m": "7121.80",
+    "issuance_5m_ex_tme_rmb_m": "69322.00",
+    "issuance_5m_incl_tme_rmb_m": "75986.00",
+    "pf_1021_cash_m": "563545.56",
+    "pf_1021_gross_debt_net_proceeds_basis_m": "577247.56",
+    "pf_1021_net_debt_face_basis_m": "-13878.64",
+    "pricing_decomposition_jun_vs_oct": {
+      "ytm_jun_10y": "5.04",
+      "ytm_oct_10y": "6.12",
+      "ust_jun_10y": "4.55",
+      "ust_oct_10y": "5.19",
+      "spread_jun_10y_bp": "49.00",
+      "spread_oct_10y_bp": "93.00",
+      "ytm_jun_20y": "5.64",
+      "ytm_oct_20y": "6.76",
+      "ust_jun_20y": "5.04",
+      "ust_oct_20y": "5.57",
+      "spread_jun_20y_bp": "60.00",
+      "spread_oct_20y_bp": "119.00"
+    },
+    "ccirs_oct_usd_nom_int_rmb_m": "753.37",
+    "ccirs_oct_est_rmb_int_m": "311.88",
+    "ccirs_est_annual_saving_rmb_m": "441.49",
+    "offshore_12m_bank_debt_m": "32716",
+    "offshore_15_5m_cliff_m": "49376.0000",
+    "wht_unremitted_25_m": "202789",
+    "wht_5pct_friction_m": "10139.45",
+    "wht_10pct_friction_m": "20278.90"
+  },
+  "dual_track_2027_model": {
+    "conservative": {
+      "ch3_pre_ai_fcf": 193398,
+      "ai_capex": 230000,
+      "net_interest_cash": -6500,
+      "dividends_parent": 42000,
+      "dividends_nci": 2200,
+      "offshore_op_remit_net": 28000,
+      "portfolio_net_divest": 10000,
+      "wht_remit_cost": 2000,
+      "bond_2028_reserve": 16660,
+      "consol_post_ai_fcf_ex_int": -36602,
+      "consol_post_int_fcf": -43102,
+      "consol_buyback_headroom_unlevered": -77302,
+      "offshore_interest_2027": 9400,
+      "cayman_inflow": 38000,
+      "cayman_outflow_rolled": 68060,
+      "cayman_buyback_headroom_rolled": -30060,
+      "cayman_buyback_headroom_no_roll": -62776
+    },
+    "base": {
+      "ch3_pre_ai_fcf": 237719,
+      "ai_capex": 180000,
+      "net_interest_cash": -5500,
+      "dividends_parent": 42000,
+      "dividends_nci": 2000,
+      "offshore_op_remit_net": 42000,
+      "portfolio_net_divest": 20000,
+      "wht_remit_cost": 3000,
+      "bond_2028_reserve": 16660,
+      "consol_post_ai_fcf_ex_int": 57719,
+      "consol_post_int_fcf": 52219,
+      "consol_buyback_headroom_unlevered": 28219,
+      "offshore_interest_2027": 9400,
+      "cayman_inflow": 62000,
+      "cayman_outflow_rolled": 68060,
+      "cayman_buyback_headroom_rolled": -6060,
+      "cayman_buyback_headroom_no_roll": -38776
+    },
+    "optimistic": {
+      "ch3_pre_ai_fcf": 285642,
+      "ai_capex": 140000,
+      "net_interest_cash": -4500,
+      "dividends_parent": 42000,
+      "dividends_nci": 2000,
+      "offshore_op_remit_net": 65000,
+      "portfolio_net_divest": 30000,
+      "wht_remit_cost": 4500,
+      "bond_2028_reserve": 16660,
+      "consol_post_ai_fcf_ex_int": 145642,
+      "consol_post_int_fcf": 141142,
+      "consol_buyback_headroom_unlevered": 127142,
+      "offshore_interest_2027": 9400,
+      "cayman_inflow": 95000,
+      "cayman_outflow_rolled": 68060,
+      "cayman_buyback_headroom_rolled": 26940,
+      "cayman_buyback_headroom_no_roll": -5776
+    }
+  },
+  "checks": [
+    {
+      "name": "cross_ch1_fx_hkdcny",
+      "actual": "0.8503",
+      "expected": "0.8503",
+      "residual": "0.0000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_fx_usdcny",
+      "actual": "6.6640",
+      "expected": "6.6640",
+      "residual": "0.0000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_ev_rmb_m",
+      "actual": "2598514",
+      "expected": "2598514",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_net_debt_26q3",
+      "actual": "-13702",
+      "expected": "-13702",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch4_treasury_uncounted",
+      "actual": "33996",
+      "expected": "33996",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch4_ttm_assoc_non_ifrs",
+      "actual": "31455",
+      "expected": "31455",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch3_commitments_26H1",
+      "actual": "372876",
+      "expected": "372876",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch3_pre_ai_fcf_base",
+      "actual": "237718.53",
+      "expected": "237718.53",
+      "residual": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_rev",
+      "actual": "751766",
+      "expected": "751766",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_op",
+      "actual": "241562",
+      "expected": "241562",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_non_ifrs_op",
+      "actual": "280656",
+      "expected": "280656",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_inv_gains",
+      "actual": "10168",
+      "expected": "10168",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_int_inc",
+      "actual": "16909",
+      "expected": "16909",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_fin_cost",
+      "actual": "-15130",
+      "expected": "-15130",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_assoc_ifrs",
+      "actual": "23740",
+      "expected": "23740",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_pbt",
+      "actual": "277249",
+      "expected": "277249",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_tax",
+      "actual": "-47448",
+      "expected": "-47448",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_np_total",
+      "actual": "229801",
+      "expected": "229801",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_np_parent",
+      "actual": "224842",
+      "expected": "224842",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_non_ifrs_np_total",
+      "actual": "266965",
+      "expected": "266965",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_non_ifrs_np_parent",
+      "actual": "259626",
+      "expected": "259626",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_sbc_op",
+      "actual": "31859",
+      "expected": "31859",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_sbc_eq_settled",
+      "actual": "25660",
+      "expected": "25660",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_sbc_assoc",
+      "actual": "3553",
+      "expected": "3553",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_sbc_parent",
+      "actual": "34711",
+      "expected": "34711",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_assoc_non_ifrs",
+      "actual": "33457",
+      "expected": "33457",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_sum_int_exp",
+      "actual": "13456",
+      "expected": "13456",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_pbt",
+      "actual": "217850",
+      "expected": "217850",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_tax",
+      "actual": "-35342",
+      "expected": "-35342",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_sbc_op",
+      "actual": "20228",
+      "expected": "20228",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_sbc_eq_settled",
+      "actual": "16500",
+      "expected": "16500",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_sbc_assoc",
+      "actual": "3035",
+      "expected": "3035",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_sbc_parent",
+      "actual": "22783",
+      "expected": "22783",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_assoc_non_ifrs",
+      "actual": "22308",
+      "expected": "22308",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "TTM_rev",
+      "actual": "802950",
+      "expected": "802950",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "TTM_np_parent",
+      "actual": "235987",
+      "expected": "235987",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "TTM_non_ifrs_np_parent",
+      "actual": "267533",
+      "expected": "267533",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022FY_pbt_bridge",
+      "actual": "210225",
+      "expected": "210225",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022FY_np_bridge",
+      "actual": "188709",
+      "expected": "188709",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023FY_pbt_bridge",
+      "actual": "161324",
+      "expected": "161324",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023FY_np_bridge",
+      "actual": "118048",
+      "expected": "118048",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024FY_pbt_bridge",
+      "actual": "241485",
+      "expected": "241485",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024FY_np_bridge",
+      "actual": "196467",
+      "expected": "196467",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_pbt_bridge",
+      "actual": "277249",
+      "expected": "277249",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025FY_np_bridge",
+      "actual": "229801",
+      "expected": "229801",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q1_pbt_bridge",
+      "actual": "63442",
+      "expected": "63442",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q1_np_bridge",
+      "actual": "49725",
+      "expected": "49725",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q2_pbt_bridge",
+      "actual": "67395",
+      "expected": "67395",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q2_np_bridge",
+      "actual": "56044",
+      "expected": "56044",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q3_pbt_bridge",
+      "actual": "74728",
+      "expected": "74728",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q3_np_bridge",
+      "actual": "64943",
+      "expected": "64943",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q4_pbt_bridge",
+      "actual": "71684",
+      "expected": "71684",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025Q4_np_bridge",
+      "actual": "59089",
+      "expected": "59089",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q1_pbt_bridge",
+      "actual": "73969",
+      "expected": "73969",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q1_np_bridge",
+      "actual": "59392",
+      "expected": "59392",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q2_pbt_bridge",
+      "actual": "69690",
+      "expected": "69690",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q2_np_bridge",
+      "actual": "57977",
+      "expected": "57977",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q3_pbt_bridge",
+      "actual": "74191",
+      "expected": "74191",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026Q3_np_bridge",
+      "actual": "65139",
+      "expected": "65139",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M25_pbt_bridge",
+      "actual": "205565",
+      "expected": "205565",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M25_np_bridge",
+      "actual": "170712",
+      "expected": "170712",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_pbt_bridge",
+      "actual": "217850",
+      "expected": "217850",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_np_bridge",
+      "actual": "182508",
+      "expected": "182508",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "TTM_pbt_bridge",
+      "actual": "289534",
+      "expected": "289534",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "TTM_np_bridge",
+      "actual": "241597",
+      "expected": "241597",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ttm_pe_ifrs",
+      "actual": "10.95",
+      "expected": "10.95",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ttm_pe_non_ifrs",
+      "actual": "9.66",
+      "expected": "9.66",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ttm_pe_ex_sbc_non_ifrs",
+      "actual": "10.91",
+      "expected": "10.91",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ttm_sbc_cash_put",
+      "actual": "5016",
+      "expected": "5016",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_sbc_cash_put",
+      "actual": "1661",
+      "expected": "1661",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_non_ifrs_tax",
+      "actual": "9984",
+      "expected": "9984",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_non_ifrs_etr_ex_assoc",
+      "actual": "14.34",
+      "expected": "14.34",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2022Q1",
+      "actual": "15.2",
+      "expected": "15.2",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2022Q2",
+      "actual": "22.5",
+      "expected": "22.5",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2022Q3",
+      "actual": "27.6",
+      "expected": "27.6",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2022Q4",
+      "actual": "23.1",
+      "expected": "23.1",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2023Q1",
+      "actual": "51.8",
+      "expected": "51.8",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2023Q2",
+      "actual": "29.9",
+      "expected": "29.9",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2023Q3",
+      "actual": "51.1",
+      "expected": "51.1",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2023Q4",
+      "actual": "34.2",
+      "expected": "34.2",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2024Q1",
+      "actual": "51.9",
+      "expected": "51.9",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2024Q2",
+      "actual": "40.4",
+      "expected": "40.4",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2024Q3",
+      "actual": "58.5",
+      "expected": "58.5",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2024Q4",
+      "actual": "4.5",
+      "expected": "4.5",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2025Q1",
+      "actual": "47.1",
+      "expected": "47.1",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2025Q2",
+      "actual": "43.0",
+      "expected": "43.0",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2025Q3",
+      "actual": "58.5",
+      "expected": "58.5",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2025Q4",
+      "actual": "34.0",
+      "expected": "34.0",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2026Q1",
+      "actual": "56.7",
+      "expected": "56.7",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2026Q2",
+      "actual": "-13.8",
+      "expected": "-13.8",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fcf_identity_2026Q3",
+      "actual": "-69.1",
+      "expected": "-69.1",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_2022FY",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_2023FY",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_2024FY",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_2025FY",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_9M25",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ocf_vs_audited_within_01b_9M26",
+      "actual": "1",
+      "expected": "1",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "compute_prep_26q2_b",
+      "actual": "51.4",
+      "expected": "51.4",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "compute_prep_26q3_b",
+      "actual": "86.0",
+      "expected": "86.0",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "compute_prep_9m26_b",
+      "actual": "137.4",
+      "expected": "137.4",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_total_capex_plus_compute_prep_b",
+      "actual": "151.1",
+      "expected": "151.1",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_oci_parent",
+      "actual": "-62138",
+      "expected": "-62138",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_fx_oci_total",
+      "actual": "-41121",
+      "expected": "-41121",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_fvoci_oci_total",
+      "actual": "-20036",
+      "expected": "-20036",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_2025_reclass_cap_service_comp",
+      "actual": "14055",
+      "expected": "14055",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_2025_reclass_others_rem",
+      "actual": "6402",
+      "expected": "6402",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_nc_26H1_sum",
+      "actual": "91203",
+      "expected": "91203",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_c_26H1_sum",
+      "actual": "137449",
+      "expected": "137449",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_total_26Q3",
+      "actual": "323370",
+      "expected": "323370",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prep_nc_9m26_growth_x",
+      "actual": "6.64",
+      "expected": "6.64",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_sum_25FY",
+      "actual": "121127",
+      "expected": "121127",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_sum_26H1",
+      "actual": "175579",
+      "expected": "175579",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_sum_26Q3",
+      "actual": "199176",
+      "expected": "199176",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_26H1_0_30_pct",
+      "actual": "92.39",
+      "expected": "92.39",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_26Q3_0_30_pct",
+      "actual": "85.68",
+      "expected": "85.68",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_26Q3_31_60_pct",
+      "actual": "13.59",
+      "expected": "13.59",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_26Q3_0_60_pct",
+      "actual": "99.27",
+      "expected": "99.27",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ap_9m26_growth_pct",
+      "actual": "64.44",
+      "expected": "64.44",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "comm_25FY_total",
+      "actual": "75945",
+      "expected": "75945",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "comm_26H1_total",
+      "actual": "372876",
+      "expected": "372876",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "comm_26H1_vs_25FY_x",
+      "actual": "4.91",
+      "expected": "4.91",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "comm_other_cap_assets_x",
+      "actual": "22.16",
+      "expected": "22.16",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "comm_other_comm_x",
+      "actual": "5.08",
+      "expected": "5.08",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_2024FY",
+      "actual": "19450",
+      "expected": "19450",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_2025FY",
+      "actual": "18250",
+      "expected": "18250",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_cny_2025FY",
+      "actual": "9000",
+      "expected": "9000",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_2026Q1",
+      "actual": "17250",
+      "expected": "17250",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_2026Q2",
+      "actual": "19200",
+      "expected": "19200",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_cny_2026Q2",
+      "actual": "24000",
+      "expected": "24000",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_2026Q3",
+      "actual": "20200",
+      "expected": "20200",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_cny_2026Q3",
+      "actual": "24000",
+      "expected": "24000",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_usd_1021_pf",
+      "actual": "22000",
+      "expected": "22000",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "notes_principal_cny_1021_pf",
+      "actual": "50000",
+      "expected": "50000",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "5m_issuance_incl_tme_b",
+      "actual": "75.99",
+      "expected": "75.99",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "pf_1021_net_debt_face_basis",
+      "actual": "-13878.64",
+      "expected": "-13878.64",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "jun_10y_ytm",
+      "actual": "5.04",
+      "expected": "5.04",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "oct_10y_ytm",
+      "actual": "6.12",
+      "expected": "6.12",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "jun_20y_ytm",
+      "actual": "5.64",
+      "expected": "5.64",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "oct_20y_ytm",
+      "actual": "6.76",
+      "expected": "6.76",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "10y_ust_jump_bp",
+      "actual": "64.00",
+      "expected": "64",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "10y_spread_jump_bp",
+      "actual": "44.00",
+      "expected": "44",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_borrowings_nc_sum",
+      "actual": "291379",
+      "expected": "291379",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_borrowings_c_sum",
+      "actual": "88722",
+      "expected": "88722",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_borrowings_tot",
+      "actual": "380101",
+      "expected": "380101",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_rmb_borrowings_share_pct",
+      "actual": "77.59",
+      "expected": "77.59",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_offshore_12m_bank_m",
+      "actual": "32716",
+      "expected": "32716",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_offshore_15m_cliff_m",
+      "actual": "49376.0000",
+      "expected": "49376",
+      "residual": "0.0000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "wht_unremitted_yoy_pct",
+      "actual": "54.35",
+      "expected": "54.35",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "wht_potential_5pct",
+      "actual": "10139.45",
+      "expected": "10139.45",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "wht_potential_10pct",
+      "actual": "20278.90",
+      "expected": "20278.90",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_notes_share_pct",
+      "actual": "97.44",
+      "expected": "97.44",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_cash_share_broad_pct",
+      "actual": "0.76",
+      "expected": "0.76",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_conservative_consol_bridge",
+      "actual": "-77302",
+      "expected": "-77302",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_conservative_cayman_bridge",
+      "actual": "-62776",
+      "expected": "-62776",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_base_consol_bridge",
+      "actual": "28219",
+      "expected": "28219",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_base_cayman_bridge",
+      "actual": "-38776",
+      "expected": "-38776",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_optimistic_consol_bridge",
+      "actual": "127142",
+      "expected": "127142",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "model_2027_optimistic_cayman_bridge",
+      "actual": "-5776",
+      "expected": "-5776",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_net_debt_identity",
+      "actual": "-13702",
+      "expected": "-13702",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q2_net_cash_identity",
+      "actual": "58191",
+      "expected": "58191",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q1_net_cash_identity",
+      "actual": "146860",
+      "expected": "146860",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25FY_net_cash_identity",
+      "actual": "107145",
+      "expected": "107145",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_net_cash_swing",
+      "actual": "-160562",
+      "expected": "-160562",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_ocf_yoy_drop",
+      "actual": "-79864",
+      "expected": "-79864",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_lease_total_26Q3",
+      "actual": "20210",
+      "expected": "20210",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_net_debt_incl_lease",
+      "actual": "-33912",
+      "expected": "-33912",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_adj_net_cash_incl_treasury_buffer",
+      "actual": "20294",
+      "expected": "20294",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_accrual_vs_cash_capex_diff",
+      "actual": "16333",
+      "expected": "16333",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_capex_accrual_sum",
+      "actual": "166153",
+      "expected": "166153",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "9M26_capex_cash_sum",
+      "actual": "161400",
+      "expected": "161400",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "maturity_wall_sum_vs_tot_pf",
+      "actual": "196608.0000",
+      "expected": "196608.0000",
+      "residual": "0.0000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "dtl_wht_2025_movement",
+      "actual": "7638",
+      "expected": "7638",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "dtl_wht_2024_movement",
+      "actual": "8956",
+      "expected": "8956",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "dtl_total_2025_movement",
+      "actual": "-29971",
+      "expected": "-29971",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "dtl_total_1h26_movement",
+      "actual": "-32117",
+      "expected": "-32117",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fx_net_usd_monetary_2025",
+      "actual": "58370",
+      "expected": "58370",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "fx_net_usd_monetary_2024",
+      "actual": "29289",
+      "expected": "29289",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_total_assets_2025",
+      "actual": "330962",
+      "expected": "330962",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_total_liab_2025",
+      "actual": "163089",
+      "expected": "163089",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_total_equity_2025",
+      "actual": "167873",
+      "expected": "167873",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cayman_re_2025_movement",
+      "actual": "121721",
+      "expected": "121721",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_offshore_cash_ratio_note30_32_2025",
+      "actual": "328102",
+      "expected": "328102",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_onshore_rmb_cash_td_2025",
+      "actual": "120042",
+      "expected": "120042",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025_cash_td_sum_check",
+      "actual": "448144",
+      "expected": "448144",
+      "residual": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_ttm_fcf_b",
+      "actual": "7.8",
+      "expected": "7.8",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_9m26_fcf_b",
+      "actual": "-26.2",
+      "expected": "-26.2",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25FY_total_fcf_b",
+      "actual": "182.6",
+      "expected": "182.6",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "24FY_total_fcf_b",
+      "actual": "155.3",
+      "expected": "155.3",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "23FY_total_fcf_b",
+      "actual": "167.0",
+      "expected": "167.0",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "22FY_total_fcf_b",
+      "actual": "88.4",
+      "expected": "88.4",
+      "residual": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_notes_net_proceeds_jun_cny_plus_usd_b",
+      "actual": "31.13",
+      "expected": "31.13",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_notes_net_proceeds_oct_cny_plus_usd_b",
+      "actual": "37.82",
+      "expected": "37.82",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26Q3_ccirs_notional_growth_x",
+      "actual": "3.96",
+      "expected": "3.96",
+      "residual": "0.00",
+      "tol": "0",
+      "passed": true
+    }
+  ]
+}

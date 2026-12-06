@@ -1,0 +1,1517 @@
+{
+  "meta": {
+    "company": "腾讯控股 (00700.HK / 80700.HK)",
+    "chapter": "第8章：统一风险清单、联合压力测试与双向反证检查",
+    "as_of_date": "2026-12-06",
+    "valuation_anchor_date": "2026-12-04 (FX 2026-12-05)",
+    "total_checks": 66,
+    "passed": 66,
+    "failed": 0,
+    "max_residual": "0.07"
+  },
+  "module_a_footnote_and_market_risk": {
+    "undiscounted_liabilities_2025_m": {
+      "notes_payable": {
+        "lt_1y": 14991,
+        "1_2y": 4321,
+        "2_5y": 69926,
+        "gt_5y": 106334,
+        "total": 195572
+      },
+      "long_term_payables": {
+        "lt_1y": 0,
+        "1_2y": 2076,
+        "2_5y": 551,
+        "gt_5y": 169,
+        "total": 2796
+      },
+      "borrowings": {
+        "lt_1y": 49849,
+        "1_2y": 26038,
+        "2_5y": 193268,
+        "gt_5y": 6412,
+        "total": 275567
+      },
+      "lease_liabilities": {
+        "lt_1y": 5879,
+        "1_2y": 4465,
+        "2_5y": 8101,
+        "gt_5y": 1789,
+        "total": 20234
+      },
+      "other_fin_liab_nonderiv": {
+        "lt_1y": 4010,
+        "1_2y": 1134,
+        "2_5y": 2274,
+        "gt_5y": 187,
+        "total": 7605
+      },
+      "ap_and_other_payables": {
+        "lt_1y": 174288,
+        "1_2y": 0,
+        "2_5y": 0,
+        "gt_5y": 0,
+        "total": 174288
+      },
+      "derivatives": {
+        "lt_1y": 2,
+        "1_2y": 0,
+        "2_5y": 421,
+        "gt_5y": 0,
+        "total": 423
+      }
+    },
+    "undiscounted_totals_2025_m": {
+      "lt_1y": "249019",
+      "1_2y": "38034",
+      "2_5y": "274541",
+      "gt_5y": "114891",
+      "total": "676485",
+      "lt_1y_pct": "36.81"
+    },
+    "interest_rate_risk": {
+      "float_borrowings_25_m": "150224",
+      "float_share_25_pct": "59.85",
+      "irs_notional_25_m": "8411",
+      "irs_cover_25_pct": "5.60",
+      "float_borrowings_26h1_m": "159370",
+      "float_share_26h1_pct": "53.31",
+      "irs_notional_26h1_m": "5385",
+      "irs_cover_26h1_pct": "3.38",
+      "ccirs_notional_26h1_m": "22030",
+      "unhedged_float_26h1_m": "153985",
+      "gross_100bp_debt_shock_m": "1539.85",
+      "cash_50bp_sens_25_m": "2241"
+    },
+    "price_and_level3_risk": {
+      "fvpl_5pct_25_m": "11558",
+      "fvoci_5pct_25_m": "17782",
+      "level3_25_m": "221990",
+      "level3_26h1_m": "269137",
+      "level3_6m_growth_pct": "21.24",
+      "level3_fvpl_share_26h1_pct": "86.31"
+    },
+    "goodwill_and_commitments": {
+      "gw_25_vas_m": "151992",
+      "gw_25_mkt_m": "453",
+      "gw_25_fbs_m": "1344",
+      "gw_25_tot_m": "153789",
+      "gw_25_impairment_m": "1813",
+      "gw_ximalaya_26h1_m": "9200",
+      "gw_26h1_proforma_tot_m": "162989",
+      "gw_26h1_proforma_vas_m": "161192",
+      "gw_over_26q3_eq_pct": "13.45",
+      "commitments_25_tot_m": "75945",
+      "commitments_26h1_tot_m": "372876",
+      "commitments_jump_mult": "4.91",
+      "rpt_prepay_25_m": "660",
+      "rpt_prepay_26h1_m": "10224"
+    },
+    "stock_connect_cross_holiday": {
+      "total_trading_days_2025_2026": 475,
+      "total_closed_windows": 9,
+      "total_closed_days": 20,
+      "max_intra_amp_pct": "6.85",
+      "worst_intra_dd_pct": "-3.39",
+      "worst_reopen_close_pct": "-4.55",
+      "windows": [
+        {
+          "window": "2025 春节",
+          "closed_days": 3,
+          "range": "2025-01-28..2025-02-04",
+          "pre_date": "2025-01-27",
+          "pre_close_hkd": "395.60",
+          "intra_min_dd_pct": "-0.35",
+          "intra_max_up_pct": "6.47",
+          "intra_amp_pct": "6.85",
+          "reopen_date": "2025-02-05",
+          "reopen_open_gap_pct": "6.57",
+          "reopen_close_chg_pct": "5.61"
+        },
+        {
+          "window": "2025 五一",
+          "closed_days": 1,
+          "range": "2025-05-02..2025-05-02",
+          "pre_date": "2025-04-30",
+          "pre_close_hkd": "477.20",
+          "intra_min_dd_pct": "0.04",
+          "intra_max_up_pct": "2.64",
+          "intra_amp_pct": "2.60",
+          "reopen_date": "2025-05-06",
+          "reopen_open_gap_pct": "3.02",
+          "reopen_close_chg_pct": "3.81"
+        },
+        {
+          "window": "2025 端午",
+          "closed_days": 1,
+          "range": "2025-06-02..2025-06-02",
+          "pre_date": "2025-05-30",
+          "pre_close_hkd": "498.20",
+          "intra_min_dd_pct": "-1.73",
+          "intra_max_up_pct": "0.20",
+          "intra_amp_pct": "1.96",
+          "reopen_date": "2025-06-03",
+          "reopen_open_gap_pct": "1.16",
+          "reopen_close_chg_pct": "1.36"
+        },
+        {
+          "window": "2025 国庆",
+          "closed_days": 4,
+          "range": "2025-10-02..2025-10-08",
+          "pre_date": "2025-09-30",
+          "pre_close_hkd": "663.00",
+          "intra_min_dd_pct": "0.38",
+          "intra_max_up_pct": "3.02",
+          "intra_amp_pct": "2.63",
+          "reopen_date": "2025-10-09",
+          "reopen_open_gap_pct": "1.81",
+          "reopen_close_chg_pct": "1.89"
+        },
+        {
+          "window": "2026 元旦",
+          "closed_days": 1,
+          "range": "2026-01-02..2026-01-02",
+          "pre_date": "2025-12-31",
+          "pre_close_hkd": "599.00",
+          "intra_min_dd_pct": "0.25",
+          "intra_max_up_pct": "4.26",
+          "intra_amp_pct": "4.00",
+          "reopen_date": "2026-01-05",
+          "reopen_open_gap_pct": "4.17",
+          "reopen_close_chg_pct": "4.26"
+        },
+        {
+          "window": "2026 春节",
+          "closed_days": 3,
+          "range": "2026-02-16..2026-02-23",
+          "pre_date": "2026-02-13",
+          "pre_close_hkd": "532.00",
+          "intra_min_dd_pct": "-2.63",
+          "intra_max_up_pct": "2.07",
+          "intra_amp_pct": "4.83",
+          "reopen_date": "2026-02-24",
+          "reopen_open_gap_pct": "0.47",
+          "reopen_close_chg_pct": "-2.26"
+        },
+        {
+          "window": "2026 五一",
+          "closed_days": 2,
+          "range": "2026-05-04..2026-05-05",
+          "pre_date": "2026-04-30",
+          "pre_close_hkd": "467.80",
+          "intra_min_dd_pct": "-0.47",
+          "intra_max_up_pct": "2.35",
+          "intra_amp_pct": "2.84",
+          "reopen_date": "2026-05-06",
+          "reopen_open_gap_pct": "0.60",
+          "reopen_close_chg_pct": "-1.03"
+        },
+        {
+          "window": "2026 中秋",
+          "closed_days": 1,
+          "range": "2026-09-25..2026-09-25",
+          "pre_date": "2026-09-24",
+          "pre_close_hkd": "438.40",
+          "intra_min_dd_pct": "-1.64",
+          "intra_max_up_pct": "-0.27",
+          "intra_amp_pct": "1.39",
+          "reopen_date": "2026-09-28",
+          "reopen_open_gap_pct": "0.68",
+          "reopen_close_chg_pct": "0.32"
+        },
+        {
+          "window": "2026 国庆",
+          "closed_days": 4,
+          "range": "2026-10-02..2026-10-07",
+          "pre_date": "2026-09-30",
+          "pre_close_hkd": "431.00",
+          "intra_min_dd_pct": "-3.39",
+          "intra_max_up_pct": "-0.42",
+          "intra_amp_pct": "3.07",
+          "reopen_date": "2026-10-08",
+          "reopen_open_gap_pct": "-2.09",
+          "reopen_close_chg_pct": "-4.55"
+        }
+      ],
+      "hkdcny_20250102_to_20261204_chg_pct": "-9.50",
+      "hkdcny_peak_to_trough_pct": "-10.59",
+      "southbound_mv_hkd_yi": "3713.47",
+      "hk_20d_adt_hkd_yi": "102.28",
+      "southbound_full_adt_mult": "36.31",
+      "southbound_10pct_at_20pct_part_days": "18.15"
+    }
+  },
+  "module_b_dual_track_2026Q4_2029E_stress": {
+    "A_基准温和收敛": {
+      "desc": "AI Capex 2027E 回落至 1,800 亿并逐年收敛，主业按 Ch3 基准稳步释放现金流，2027 起重启适度回购，汇率锚 6.6640",
+      "fx_usdcny": "6.6640",
+      "periods": {
+        "2026Q4_stub": {
+          "pre_ai_fcf_m": "60000.00",
+          "ai_capex_m": "54000.00",
+          "post_ai_fcf_ex_int_m": "6000.00",
+          "post_ai_fcf_post_int_m": "4600.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "0.00",
+          "buyback_m": "853.70",
+          "consol_end_net_cash_m": "-5632.34",
+          "consol_end_net_cash_yi": "-56.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "54770.00",
+          "cayman_end_cash_zero_buyback_yi": "547.70",
+          "cayman_end_cash_with_plan_buyback_m": "53916.30",
+          "cayman_end_cash_with_plan_buyback_yi": "539.16"
+        },
+        "2027E": {
+          "pre_ai_fcf_m": "237719.00",
+          "ai_capex_m": "180000.00",
+          "post_ai_fcf_ex_int_m": "57719.00",
+          "post_ai_fcf_post_int_m": "52219.00",
+          "inv_net_m": "20000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "30000.00",
+          "consol_end_net_cash_m": "-7413.34",
+          "consol_end_net_cash_yi": "-74.13",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "65370.00",
+          "cayman_end_cash_zero_buyback_yi": "653.70",
+          "cayman_end_cash_with_plan_buyback_m": "34516.30",
+          "cayman_end_cash_with_plan_buyback_yi": "345.16"
+        },
+        "2028E": {
+          "pre_ai_fcf_m": "252000.00",
+          "ai_capex_m": "150000.00",
+          "post_ai_fcf_ex_int_m": "102000.00",
+          "post_ai_fcf_post_int_m": "97500.00",
+          "inv_net_m": "20000.00",
+          "div_parent_m": "44000.00",
+          "buyback_m": "50000.00",
+          "consol_end_net_cash_m": "13886.66",
+          "consol_end_net_cash_yi": "138.87",
+          "offshore_bond_due_m": "16660.00",
+          "cayman_end_cash_zero_buyback_m": "67810.00",
+          "cayman_end_cash_zero_buyback_yi": "678.10",
+          "cayman_end_cash_with_plan_buyback_m": "-13043.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-130.44"
+        },
+        "2029E": {
+          "pre_ai_fcf_m": "267000.00",
+          "ai_capex_m": "140000.00",
+          "post_ai_fcf_ex_int_m": "127000.00",
+          "post_ai_fcf_post_int_m": "123500.00",
+          "inv_net_m": "20000.00",
+          "div_parent_m": "46000.00",
+          "buyback_m": "60000.00",
+          "consol_end_net_cash_m": "49186.66",
+          "consol_end_net_cash_yi": "491.87",
+          "offshore_bond_due_m": "19992.00",
+          "cayman_end_cash_zero_buyback_m": "73718.00",
+          "cayman_end_cash_zero_buyback_yi": "737.18",
+          "cayman_end_cash_with_plan_buyback_m": "-67135.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-671.36"
+        }
+      },
+      "summary": {
+        "cum_post_ai_fcf_post_int_yi": "2778.19",
+        "cum_div_parent_yi": "1320.00",
+        "cum_buyback_yi": "1408.54",
+        "consol_min_net_cash_yi": "-138.79",
+        "consol_end_net_cash_2029_yi": "491.87",
+        "cayman_2029_zero_buyback_yi": "737.18",
+        "cayman_2029_with_plan_buyback_yi": "-671.36",
+        "cayman_2029_if_327b_bank_unrolled_yi": "-998.52",
+        "wht_5_10_cost_on_zero_bb_deficit_yi": "0.00 ~ 0.00",
+        "deficit_plan_bb_yi": "671.36"
+      }
+    },
+    "B_下行承压": {
+      "desc": "AI 折旧压顶+Capex 2,300->1,800 亿高位粘性，主业降档至 Ch3 保守（1,934 亿），27–28 零回购+人民币升值至 6.25",
+      "fx_usdcny": "6.25",
+      "periods": {
+        "2026Q4_stub": {
+          "pre_ai_fcf_m": "54000.00",
+          "ai_capex_m": "60000.00",
+          "post_ai_fcf_ex_int_m": "-6000.00",
+          "post_ai_fcf_post_int_m": "-7500.00",
+          "inv_net_m": "2500.00",
+          "div_parent_m": "0.00",
+          "buyback_m": "853.70",
+          "consol_end_net_cash_m": "-20232.34",
+          "consol_end_net_cash_yi": "-202.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "50270.00",
+          "cayman_end_cash_zero_buyback_yi": "502.70",
+          "cayman_end_cash_with_plan_buyback_m": "49416.30",
+          "cayman_end_cash_with_plan_buyback_yi": "494.16"
+        },
+        "2027E": {
+          "pre_ai_fcf_m": "193398.00",
+          "ai_capex_m": "230000.00",
+          "post_ai_fcf_ex_int_m": "-36602.00",
+          "post_ai_fcf_post_int_m": "-43102.00",
+          "inv_net_m": "10000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-97534.34",
+          "consol_end_net_cash_yi": "-975.34",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "37270.00",
+          "cayman_end_cash_zero_buyback_yi": "372.70",
+          "cayman_end_cash_with_plan_buyback_m": "36416.30",
+          "cayman_end_cash_with_plan_buyback_yi": "364.16"
+        },
+        "2028E": {
+          "pre_ai_fcf_m": "198000.00",
+          "ai_capex_m": "200000.00",
+          "post_ai_fcf_ex_int_m": "-2000.00",
+          "post_ai_fcf_post_int_m": "-9500.00",
+          "inv_net_m": "10000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-141234.34",
+          "consol_end_net_cash_yi": "-1412.34",
+          "offshore_bond_due_m": "15625.00",
+          "cayman_end_cash_zero_buyback_m": "13045.00",
+          "cayman_end_cash_zero_buyback_yi": "130.45",
+          "cayman_end_cash_with_plan_buyback_m": "12191.30",
+          "cayman_end_cash_with_plan_buyback_yi": "121.91"
+        },
+        "2029E": {
+          "pre_ai_fcf_m": "205000.00",
+          "ai_capex_m": "180000.00",
+          "post_ai_fcf_ex_int_m": "25000.00",
+          "post_ai_fcf_post_int_m": "17000.00",
+          "inv_net_m": "10000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "15000.00",
+          "consol_end_net_cash_m": "-173434.34",
+          "consol_end_net_cash_yi": "-1734.34",
+          "offshore_bond_due_m": "18750.00",
+          "cayman_end_cash_zero_buyback_m": "-9705.00",
+          "cayman_end_cash_zero_buyback_yi": "-97.05",
+          "cayman_end_cash_with_plan_buyback_m": "-25558.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-255.59"
+        }
+      },
+      "summary": {
+        "cum_post_ai_fcf_post_int_yi": "-431.02",
+        "cum_div_parent_yi": "1260.00",
+        "cum_buyback_yi": "158.54",
+        "consol_min_net_cash_yi": "-1734.34",
+        "consol_end_net_cash_2029_yi": "-1734.34",
+        "cayman_2029_zero_buyback_yi": "-97.05",
+        "cayman_2029_with_plan_buyback_yi": "-255.59",
+        "cayman_2029_if_327b_bank_unrolled_yi": "-562.42",
+        "wht_5_10_cost_on_zero_bb_deficit_yi": "5.11 ~ 10.78",
+        "deficit_plan_bb_yi": "255.59"
+      }
+    },
+    "C1_极端共振_刚性派息": {
+      "desc": "AI 烧钱黑洞（Capex 2,500->2,000 亿）+ BIS 算力受阻推高运维成本压低 FCF 至 1,700–1,780 亿，全程 0 回购但刚性维持 420 亿派息 + RMB 6.25",
+      "fx_usdcny": "6.25",
+      "periods": {
+        "2026Q4_stub": {
+          "pre_ai_fcf_m": "50000.00",
+          "ai_capex_m": "65000.00",
+          "post_ai_fcf_ex_int_m": "-15000.00",
+          "post_ai_fcf_post_int_m": "-16600.00",
+          "inv_net_m": "1000.00",
+          "div_parent_m": "0.00",
+          "buyback_m": "853.70",
+          "consol_end_net_cash_m": "-30832.34",
+          "consol_end_net_cash_yi": "-308.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "47770.00",
+          "cayman_end_cash_zero_buyback_yi": "477.70",
+          "cayman_end_cash_with_plan_buyback_m": "46916.30",
+          "cayman_end_cash_with_plan_buyback_yi": "469.16"
+        },
+        "2027E": {
+          "pre_ai_fcf_m": "175000.00",
+          "ai_capex_m": "250000.00",
+          "post_ai_fcf_ex_int_m": "-75000.00",
+          "post_ai_fcf_post_int_m": "-83500.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-153532.34",
+          "consol_end_net_cash_yi": "-1535.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "23570.00",
+          "cayman_end_cash_zero_buyback_yi": "235.70",
+          "cayman_end_cash_with_plan_buyback_m": "22716.30",
+          "cayman_end_cash_with_plan_buyback_yi": "227.16"
+        },
+        "2028E": {
+          "pre_ai_fcf_m": "170000.00",
+          "ai_capex_m": "220000.00",
+          "post_ai_fcf_ex_int_m": "-50000.00",
+          "post_ai_fcf_post_int_m": "-61000.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-253732.34",
+          "consol_end_net_cash_yi": "-2537.32",
+          "offshore_bond_due_m": "15625.00",
+          "cayman_end_cash_zero_buyback_m": "-14055.00",
+          "cayman_end_cash_zero_buyback_yi": "-140.55",
+          "cayman_end_cash_with_plan_buyback_m": "-14908.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-149.09"
+        },
+        "2029E": {
+          "pre_ai_fcf_m": "178000.00",
+          "ai_capex_m": "200000.00",
+          "post_ai_fcf_ex_int_m": "-22000.00",
+          "post_ai_fcf_post_int_m": "-34500.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "42000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-327432.34",
+          "consol_end_net_cash_yi": "-3274.32",
+          "offshore_bond_due_m": "18750.00",
+          "cayman_end_cash_zero_buyback_m": "-52405.00",
+          "cayman_end_cash_zero_buyback_yi": "-524.05",
+          "cayman_end_cash_with_plan_buyback_m": "-53258.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-532.59"
+        }
+      },
+      "summary": {
+        "cum_post_ai_fcf_post_int_yi": "-1956.00",
+        "cum_div_parent_yi": "1260.00",
+        "cum_buyback_yi": "8.54",
+        "consol_min_net_cash_yi": "-3274.32",
+        "consol_end_net_cash_2029_yi": "-3274.32",
+        "cayman_2029_zero_buyback_yi": "-524.05",
+        "cayman_2029_with_plan_buyback_yi": "-532.59",
+        "cayman_2029_if_327b_bank_unrolled_yi": "-839.42",
+        "wht_5_10_cost_on_zero_bb_deficit_yi": "27.58 ~ 58.23",
+        "deficit_plan_bb_yi": "532.59"
+      }
+    },
+    "C2_极端共振_削减股息护债": {
+      "desc": "同 C1 业务冲击，但管理层自 2027 起主动将派息砍半至 250 亿/年以守住 A1/A+/A 评级安全垫",
+      "fx_usdcny": "6.25",
+      "periods": {
+        "2026Q4_stub": {
+          "pre_ai_fcf_m": "50000.00",
+          "ai_capex_m": "65000.00",
+          "post_ai_fcf_ex_int_m": "-15000.00",
+          "post_ai_fcf_post_int_m": "-16600.00",
+          "inv_net_m": "1000.00",
+          "div_parent_m": "0.00",
+          "buyback_m": "853.70",
+          "consol_end_net_cash_m": "-30832.34",
+          "consol_end_net_cash_yi": "-308.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "47770.00",
+          "cayman_end_cash_zero_buyback_yi": "477.70",
+          "cayman_end_cash_with_plan_buyback_m": "46916.30",
+          "cayman_end_cash_with_plan_buyback_yi": "469.16"
+        },
+        "2027E": {
+          "pre_ai_fcf_m": "175000.00",
+          "ai_capex_m": "250000.00",
+          "post_ai_fcf_ex_int_m": "-75000.00",
+          "post_ai_fcf_post_int_m": "-83500.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "25000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-136332.34",
+          "consol_end_net_cash_yi": "-1363.32",
+          "offshore_bond_due_m": "0.00",
+          "cayman_end_cash_zero_buyback_m": "40570.00",
+          "cayman_end_cash_zero_buyback_yi": "405.70",
+          "cayman_end_cash_with_plan_buyback_m": "39716.30",
+          "cayman_end_cash_with_plan_buyback_yi": "397.16"
+        },
+        "2028E": {
+          "pre_ai_fcf_m": "170000.00",
+          "ai_capex_m": "220000.00",
+          "post_ai_fcf_ex_int_m": "-50000.00",
+          "post_ai_fcf_post_int_m": "-60500.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "25000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-218832.34",
+          "consol_end_net_cash_yi": "-2188.32",
+          "offshore_bond_due_m": "15625.00",
+          "cayman_end_cash_zero_buyback_m": "19945.00",
+          "cayman_end_cash_zero_buyback_yi": "199.45",
+          "cayman_end_cash_with_plan_buyback_m": "19091.30",
+          "cayman_end_cash_with_plan_buyback_yi": "190.91"
+        },
+        "2029E": {
+          "pre_ai_fcf_m": "178000.00",
+          "ai_capex_m": "200000.00",
+          "post_ai_fcf_ex_int_m": "-22000.00",
+          "post_ai_fcf_post_int_m": "-33500.00",
+          "inv_net_m": "5000.00",
+          "div_parent_m": "25000.00",
+          "buyback_m": "0.00",
+          "consol_end_net_cash_m": "-274332.34",
+          "consol_end_net_cash_yi": "-2743.32",
+          "offshore_bond_due_m": "18750.00",
+          "cayman_end_cash_zero_buyback_m": "-1405.00",
+          "cayman_end_cash_zero_buyback_yi": "-14.05",
+          "cayman_end_cash_with_plan_buyback_m": "-2258.70",
+          "cayman_end_cash_with_plan_buyback_yi": "-22.59"
+        }
+      },
+      "summary": {
+        "cum_post_ai_fcf_post_int_yi": "-1941.00",
+        "cum_div_parent_yi": "750.00",
+        "cum_buyback_yi": "8.54",
+        "consol_min_net_cash_yi": "-2743.32",
+        "consol_end_net_cash_2029_yi": "-2743.32",
+        "cayman_2029_zero_buyback_yi": "-14.05",
+        "cayman_2029_with_plan_buyback_yi": "-22.59",
+        "cayman_2029_if_327b_bank_unrolled_yi": "-329.42",
+        "wht_5_10_cost_on_zero_bb_deficit_yi": "0.74 ~ 1.56",
+        "deficit_plan_bb_yi": "22.59"
+      }
+    }
+  },
+  "module_c_dual_currency_sotp_floors": {
+    "ladder": [
+      {
+        "name": "Ch6 乐观（Path A）",
+        "core_ev_yi": "42479.48",
+        "inv_pool_yi": "7657.36",
+        "net_cash_yi": "-137.02",
+        "eq_rmb_yi": "49999.82",
+        "eq_hkd_yi": "58802.31",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "550.02",
+        "per_hkd_base": "646.85",
+        "dilution_5y_pct": "0",
+        "per_rmb_diluted": "550.02",
+        "per_hkd_diluted": "646.85",
+        "vs_spot_rmb_pct": "93.44",
+        "vs_spot_hkd_pct": "93.44",
+        "vs_spot_dil_rmb_pct": "93.44"
+      },
+      {
+        "name": "Ch6 基准（Path A）",
+        "core_ev_yi": "29013.03",
+        "inv_pool_yi": "6562.99",
+        "net_cash_yi": "-137.02",
+        "eq_rmb_yi": "35439.00",
+        "eq_hkd_yi": "41678.05",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "389.84",
+        "per_hkd_base": "458.48",
+        "dilution_5y_pct": "0",
+        "per_rmb_diluted": "389.84",
+        "per_hkd_diluted": "458.48",
+        "vs_spot_rmb_pct": "37.10",
+        "vs_spot_hkd_pct": "37.10",
+        "vs_spot_dil_rmb_pct": "37.10"
+      },
+      {
+        "name": "Ch6 保守（Path A）",
+        "core_ev_yi": "18239.14",
+        "inv_pool_yi": "5269.37",
+        "net_cash_yi": "-137.02",
+        "eq_rmb_yi": "23371.49",
+        "eq_hkd_yi": "27486.05",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "257.10",
+        "per_hkd_base": "302.36",
+        "dilution_5y_pct": "0",
+        "per_rmb_diluted": "257.10",
+        "per_hkd_diluted": "302.36",
+        "vs_spot_rmb_pct": "-9.58",
+        "vs_spot_hkd_pct": "-9.58",
+        "vs_spot_dil_rmb_pct": "-9.58"
+      },
+      {
+        "name": "Ch8 情景 B（@6.6640）",
+        "core_ev_yi": "16739.14",
+        "inv_pool_yi": "5578.54",
+        "net_cash_yi": "-339.12",
+        "eq_rmb_yi": "21978.56",
+        "eq_hkd_yi": "25847.89",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "241.77",
+        "per_hkd_base": "284.34",
+        "dilution_5y_pct": "5.94",
+        "per_rmb_diluted": "228.22",
+        "per_hkd_diluted": "268.40",
+        "vs_spot_rmb_pct": "-14.97",
+        "vs_spot_hkd_pct": "-14.97",
+        "vs_spot_dil_rmb_pct": "-19.74"
+      },
+      {
+        "name": "Ch8 情景 B（@6.25 + 5Y稀释5.94%）",
+        "core_ev_yi": "16739.14",
+        "inv_pool_yi": "5578.54",
+        "net_cash_yi": "-339.12",
+        "eq_rmb_yi": "21978.56",
+        "eq_hkd_yi": "27560.06",
+        "fx_usdcny": "6.25",
+        "fx_hkdcny": "0.7975",
+        "per_rmb_base": "241.77",
+        "per_hkd_base": "303.17",
+        "dilution_5y_pct": "5.94",
+        "per_rmb_diluted": "228.22",
+        "per_hkd_diluted": "286.17",
+        "vs_spot_rmb_pct": "-14.97",
+        "vs_spot_hkd_pct": "-9.34",
+        "vs_spot_dil_rmb_pct": "-19.74"
+      },
+      {
+        "name": "Ch8 情景 C（@6.6640）",
+        "core_ev_yi": "14025.00",
+        "inv_pool_yi": "3688.56",
+        "net_cash_yi": "-543.68",
+        "eq_rmb_yi": "17169.88",
+        "eq_hkd_yi": "20192.64",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "188.88",
+        "per_hkd_base": "222.13",
+        "dilution_5y_pct": "8.01",
+        "per_rmb_diluted": "174.87",
+        "per_hkd_diluted": "205.65",
+        "vs_spot_rmb_pct": "-33.57",
+        "vs_spot_hkd_pct": "-33.57",
+        "vs_spot_dil_rmb_pct": "-38.50"
+      },
+      {
+        "name": "Ch8 情景 C（@6.25 + 5Y稀释8.01%）",
+        "core_ev_yi": "14025.00",
+        "inv_pool_yi": "3688.56",
+        "net_cash_yi": "-543.68",
+        "eq_rmb_yi": "17169.88",
+        "eq_hkd_yi": "21530.21",
+        "fx_usdcny": "6.25",
+        "fx_hkdcny": "0.7975",
+        "per_rmb_base": "188.88",
+        "per_hkd_base": "236.84",
+        "dilution_5y_pct": "8.01",
+        "per_rmb_diluted": "174.87",
+        "per_hkd_diluted": "219.28",
+        "vs_spot_rmb_pct": "-33.57",
+        "vs_spot_hkd_pct": "-29.17",
+        "vs_spot_dil_rmb_pct": "-38.50"
+      },
+      {
+        "name": "极限衰退底（6.0x主业+投组Bear-30%）",
+        "core_ev_yi": "9900.00",
+        "inv_pool_yi": "3688.56",
+        "net_cash_yi": "-543.68",
+        "eq_rmb_yi": "13044.88",
+        "eq_hkd_yi": "15341.44",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "143.50",
+        "per_hkd_base": "168.76",
+        "dilution_5y_pct": "8.01",
+        "per_rmb_diluted": "132.86",
+        "per_hkd_diluted": "156.25",
+        "vs_spot_rmb_pct": "-49.53",
+        "vs_spot_hkd_pct": "-49.53",
+        "vs_spot_dil_rmb_pct": "-53.28"
+      },
+      {
+        "name": "纯资产清算底（主业归零+投组Bear-30%）",
+        "core_ev_yi": "0.00",
+        "inv_pool_yi": "3688.56",
+        "net_cash_yi": "-543.68",
+        "eq_rmb_yi": "3144.88",
+        "eq_hkd_yi": "3698.54",
+        "fx_usdcny": "6.6640",
+        "fx_hkdcny": "0.8503",
+        "per_rmb_base": "34.60",
+        "per_hkd_base": "40.69",
+        "dilution_5y_pct": "8.01",
+        "per_rmb_diluted": "32.03",
+        "per_hkd_diluted": "37.67",
+        "vs_spot_rmb_pct": "-87.83",
+        "vs_spot_hkd_pct": "-87.83",
+        "vs_spot_dil_rmb_pct": "-88.74"
+      }
+    ]
+  },
+  "module_d_2d_sensitivity_matrices": {
+    "matrix_a_fx_dual_channel": {
+      "assumption": "锚定 Ch6 Path B 核心乘数 13.0x + 基准投组 6,562.99 亿 - 净负债 137.02 亿",
+      "rows": [
+        {
+          "core_np_yi": "2350",
+          "label": "AI 商业化增厚 (+258 亿)",
+          "per_rmb": "406.75",
+          "hkd_by_usdcny": {
+            "7.0000": "455.40",
+            "6.6640": "478.36",
+            "6.2500": "510.05",
+            "6.0000": "531.30"
+          }
+        },
+        {
+          "core_np_yi": "2092.01",
+          "label": "当前纯主业 Ex-SBC 基准 (TTM)",
+          "per_rmb": "369.86",
+          "hkd_by_usdcny": {
+            "7.0000": "414.09",
+            "6.6640": "434.97",
+            "6.2500": "463.78",
+            "6.0000": "483.11"
+          }
+        },
+        {
+          "core_np_yi": "1800",
+          "label": "AI 折旧温和侵蚀 (-292 亿)",
+          "per_rmb": "328.10",
+          "hkd_by_usdcny": {
+            "7.0000": "367.34",
+            "6.6640": "385.86",
+            "6.2500": "411.42",
+            "6.0000": "428.56"
+          }
+        },
+        {
+          "core_np_yi": "1500",
+          "label": "AI 折旧重度侵蚀 (-592 亿)",
+          "per_rmb": "285.20",
+          "hkd_by_usdcny": {
+            "7.0000": "319.31",
+            "6.6640": "335.41",
+            "6.2500": "357.62",
+            "6.0000": "372.52"
+          }
+        },
+        {
+          "core_np_yi": "1250",
+          "label": "极端盈利下修 (-842 亿)",
+          "per_rmb": "249.45",
+          "hkd_by_usdcny": {
+            "7.0000": "279.28",
+            "6.6640": "293.36",
+            "6.2500": "312.79",
+            "6.0000": "325.83"
+          }
+        }
+      ],
+      "channel2_sticky_hkd334_40": {
+        "7.0000": {
+          "fx_hkdcny": "0.8932",
+          "rmb_value": "298.68",
+          "chg_vs_anchor_pct": "5.04"
+        },
+        "6.6640": {
+          "fx_hkdcny": "0.8503",
+          "rmb_value": "284.34",
+          "chg_vs_anchor_pct": "0.00"
+        },
+        "6.2500": {
+          "fx_hkdcny": "0.7975",
+          "rmb_value": "266.68",
+          "chg_vs_anchor_pct": "-6.21"
+        },
+        "6.0000": {
+          "fx_hkdcny": "0.7656",
+          "rmb_value": "256.01",
+          "chg_vs_anchor_pct": "-9.96"
+        }
+      }
+    },
+    "matrix_b_dilution_vs_pe": {
+      "assumption": "纯主业 Ex-SBC 净利 2,092.01 亿 + 基准投组 6,562.99 亿 - 净负债 137.02 亿，汇率锚 6.6640",
+      "rows": [
+        {
+          "annual_dilution_pct": "-2.00",
+          "label": "重启大额回购 (5Y 缩股至 0.9039x)",
+          "share_mult_5y": "0.9039",
+          "cells": {
+            "7.5": {
+              "per_rmb": "269.15",
+              "per_hkd": "316.54",
+              "vs_spot_pct": "-5.34"
+            },
+            "9.28": {
+              "per_rmb": "314.46",
+              "per_hkd": "369.82",
+              "vs_spot_pct": "10.59"
+            },
+            "11.0": {
+              "per_rmb": "358.25",
+              "per_hkd": "421.32",
+              "vs_spot_pct": "25.99"
+            },
+            "13.0": {
+              "per_rmb": "409.17",
+              "per_hkd": "481.21",
+              "vs_spot_pct": "43.90"
+            }
+          }
+        },
+        {
+          "annual_dilution_pct": "0.00",
+          "label": "回购恰好对冲 SBC (5Y 1.0000x)",
+          "share_mult_5y": "1.0000",
+          "cells": {
+            "7.5": {
+              "per_rmb": "243.29",
+              "per_hkd": "286.12",
+              "vs_spot_pct": "-14.44"
+            },
+            "9.28": {
+              "per_rmb": "284.25",
+              "per_hkd": "334.29",
+              "vs_spot_pct": "-0.03"
+            },
+            "11.0": {
+              "per_rmb": "323.83",
+              "per_hkd": "380.84",
+              "vs_spot_pct": "13.89"
+            },
+            "13.0": {
+              "per_rmb": "369.86",
+              "per_hkd": "434.98",
+              "vs_spot_pct": "30.08"
+            }
+          }
+        },
+        {
+          "annual_dilution_pct": "1.16",
+          "label": "HK$334 零回购稀释 (5Y 1.0594x)",
+          "share_mult_5y": "1.0594",
+          "cells": {
+            "7.5": {
+              "per_rmb": "229.65",
+              "per_hkd": "270.08",
+              "vs_spot_pct": "-19.23"
+            },
+            "9.28": {
+              "per_rmb": "268.32",
+              "per_hkd": "315.56",
+              "vs_spot_pct": "-5.63"
+            },
+            "11.0": {
+              "per_rmb": "305.69",
+              "per_hkd": "359.51",
+              "vs_spot_pct": "7.51"
+            },
+            "13.0": {
+              "per_rmb": "349.13",
+              "per_hkd": "410.60",
+              "vs_spot_pct": "22.79"
+            }
+          }
+        },
+        {
+          "annual_dilution_pct": "1.55",
+          "label": "HK$250 零回购稀释 (5Y 1.0801x)",
+          "share_mult_5y": "1.0799",
+          "cells": {
+            "7.5": {
+              "per_rmb": "225.28",
+              "per_hkd": "264.94",
+              "vs_spot_pct": "-20.77"
+            },
+            "9.28": {
+              "per_rmb": "263.21",
+              "per_hkd": "309.55",
+              "vs_spot_pct": "-7.43"
+            },
+            "11.0": {
+              "per_rmb": "299.86",
+              "per_hkd": "352.65",
+              "vs_spot_pct": "5.46"
+            },
+            "13.0": {
+              "per_rmb": "342.48",
+              "per_hkd": "402.78",
+              "vs_spot_pct": "20.45"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "module_e_portfolio_prepayment_goodwill_bvps_stress": [
+    {
+      "case": "基准现状（26Q3 冻结核算）",
+      "inv_loss_yi": "0.00",
+      "prep_loss_yi": "0.00",
+      "gw_loss_yi": "0.00",
+      "total_eq_hit_yi": "0.00",
+      "eq_hit_pct": "0.00",
+      "adj_eq_parent_yi": "12115.81",
+      "adj_bvps_rmb": "133.28",
+      "adj_bvps_hkd": "156.74",
+      "implied_pb_at_spot": "2.13"
+    },
+    {
+      "case": "轻度共振（投组-15% + 喜马拉雅92亿全额减值）",
+      "inv_loss_yi": "1141.25",
+      "prep_loss_yi": "0.00",
+      "gw_loss_yi": "92.00",
+      "total_eq_hit_yi": "1233.25",
+      "eq_hit_pct": "10.18",
+      "adj_eq_parent_yi": "10882.56",
+      "adj_bvps_rmb": "119.71",
+      "adj_bvps_hkd": "140.79",
+      "implied_pb_at_spot": "2.38"
+    },
+    {
+      "case": "中度共振（投组-30% + 预付款15%减值 + 商誉减值200亿）",
+      "inv_loss_yi": "2282.50",
+      "prep_loss_yi": "244.35",
+      "gw_loss_yi": "200.00",
+      "total_eq_hit_yi": "2726.85",
+      "eq_hit_pct": "22.51",
+      "adj_eq_parent_yi": "9388.96",
+      "adj_bvps_rmb": "103.28",
+      "adj_bvps_hkd": "121.46",
+      "implied_pb_at_spot": "2.75"
+    },
+    {
+      "case": "极端共振（投组-40% + 预付款30%减值 + 商誉减值400亿）",
+      "inv_loss_yi": "3043.34",
+      "prep_loss_yi": "488.70",
+      "gw_loss_yi": "400.00",
+      "total_eq_hit_yi": "3932.04",
+      "eq_hit_pct": "32.45",
+      "adj_eq_parent_yi": "8183.77",
+      "adj_bvps_rmb": "90.02",
+      "adj_bvps_hkd": "105.87",
+      "implied_pb_at_spot": "3.16"
+    }
+  ],
+  "checks": [
+    {
+      "name": "A01_undisc_lt1y",
+      "actual": "249019",
+      "expected": "249019",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A02_undisc_1_2y",
+      "actual": "38034",
+      "expected": "38034",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A03_undisc_2_5y",
+      "actual": "274541",
+      "expected": "274541",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A04_undisc_gt5y",
+      "actual": "114891",
+      "expected": "114891",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A05_undisc_total",
+      "actual": "676485",
+      "expected": "676485",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A06_undisc_lt1y_ratio_pct",
+      "actual": "36.81",
+      "expected": "36.81",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A07_float_share_26h1_pct",
+      "actual": "53.31",
+      "expected": "53.31",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A08_irs_cover_26h1_pct",
+      "actual": "3.38",
+      "expected": "3.38",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A09_l3_growth_26h1_pct",
+      "actual": "21.24",
+      "expected": "21.24",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A10_l3_fvpl_share_26h1_pct",
+      "actual": "86.31",
+      "expected": "86.31",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A11_gw_25_tot",
+      "actual": "153789",
+      "expected": "153789",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A12_gw_over_eq_pct",
+      "actual": "13.45",
+      "expected": "13.45",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A13_comm_26h1_tot",
+      "actual": "372876",
+      "expected": "372876",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A14_comm_mult",
+      "actual": "4.91",
+      "expected": "4.91",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A15_holiday_windows_total_days",
+      "actual": "20",
+      "expected": "20",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "A16_holiday_max_amp_pct",
+      "actual": "6.85",
+      "expected": "6.85",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "A17_sb_full_adt_mult",
+      "actual": "36.31",
+      "expected": "36.31",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "A18_sb_10pct_absorb_days",
+      "actual": "18.15",
+      "expected": "18.15",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "B01_A_end_net_cash_yi",
+      "actual": "491.87",
+      "expected": "491.87",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "B02_C1_end_net_cash_yi",
+      "actual": "-3274.32",
+      "expected": "-3274.32",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "C01_Ch6_base_hkd",
+      "actual": "458.48",
+      "expected": "458.48",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "C02_Ch6_bear_hkd",
+      "actual": "302.36",
+      "expected": "302.36",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "D01_matrix_a_base_hkd",
+      "actual": "434.97",
+      "expected": "434.97",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "D02_matrix_b_spot_928_0dil",
+      "actual": "334.29",
+      "expected": "334.36",
+      "diff": "0.07",
+      "tol": "0.20",
+      "status": "PASS"
+    },
+    {
+      "name": "E01_base_bvps_rmb",
+      "actual": "133.28",
+      "expected": "133.28",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "E02_base_pb",
+      "actual": "2.13",
+      "expected": "2.13",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F01_ch1_mktcap_hkd_yi",
+      "actual": "30398.83",
+      "expected": "30398.83",
+      "diff": "0.00",
+      "tol": "0.05",
+      "status": "PASS"
+    },
+    {
+      "name": "F02_ch1_mktcap_rmb_yi",
+      "actual": "25848.12",
+      "expected": "25848.13",
+      "diff": "0.01",
+      "tol": "0.05",
+      "status": "PASS"
+    },
+    {
+      "name": "F03_ch1_noncurrent_prepay_26q3",
+      "actual": "162901",
+      "expected": "162901",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F04_ch1_net_debt_26q3",
+      "actual": "-13702",
+      "expected": "-13702",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F05_ch1_vie_rev_pct_25",
+      "actual": "57.20",
+      "expected": "57.20",
+      "diff": "0.00",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F06_ch2_vas_pretax_fcf_base_m",
+      "actual": "163917",
+      "expected": "163917",
+      "diff": "0",
+      "tol": "1",
+      "status": "PASS"
+    },
+    {
+      "name": "F07_ch3_pre_ai_fcf_base_m",
+      "actual": "237718.53",
+      "expected": "237718.53",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F08_ch3_pre_ai_fcf_cons_m",
+      "actual": "193398.00",
+      "expected": "193398.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F09_ch3_depr_2028_4y_m",
+      "actual": "116200.00",
+      "expected": "116200.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F10_ch4_mtm_total_yi",
+      "actual": "8950.99",
+      "expected": "8950.99",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F11_ch4_inv_base_yi",
+      "actual": "6562.99",
+      "expected": "6562.99",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F12_ch4_inv_cons_yi",
+      "actual": "5269.37",
+      "expected": "5269.37",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F13_ch5_tot_bond_pf_m",
+      "actual": "196608.00",
+      "expected": "196608.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F14_ch5_wac_pf_pct",
+      "actual": "3.6223",
+      "expected": "3.6223",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "status": "PASS"
+    },
+    {
+      "name": "F15_ch5_offshore_cliff_m",
+      "actual": "49376.0000",
+      "expected": "49376.0000",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F16_ch6_path_a_base_yi",
+      "actual": "35439.00",
+      "expected": "35439.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F17_ch6_path_b_base_yi",
+      "actual": "33622.10",
+      "expected": "33622.10",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F18_ch6_reverse_core_pe",
+      "actual": "9.28",
+      "expected": "9.28",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F19_ch7_prosus_pct_26h1",
+      "actual": "22.60",
+      "expected": "22.60",
+      "diff": "0.00",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F20_ch7_dil_spot_5y_pct",
+      "actual": "5.94",
+      "expected": "5.94",
+      "diff": "0.00",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F21_ch7_dil_250_5y_pct",
+      "actual": "8.01",
+      "expected": "8.01",
+      "diff": "0.00",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F22_fx_usd_bond_28_reval",
+      "actual": "15625.00",
+      "expected": "15625.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F23_fx_usd_bond_29_reval",
+      "actual": "18750.00",
+      "expected": "18750.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F24_oct_buyback_rmb_m",
+      "actual": "853.70",
+      "expected": "853.70",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F25_sotp_b_rmb625_vs_spot",
+      "actual": "228.22",
+      "expected": "228.21",
+      "diff": "0.01",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F26_sotp_c_rmb625_vs_spot",
+      "actual": "174.87",
+      "expected": "174.87",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F27_sotp_pure_asset_floor_hkd",
+      "actual": "37.67",
+      "expected": "37.67",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F28_ch2_tme_goodwill_add",
+      "actual": "9200",
+      "expected": "9200",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F29_bvps_extreme_hit_pct",
+      "actual": "32.45",
+      "expected": "32.45",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F30_channel2_625_chg",
+      "actual": "-6.21",
+      "expected": "-6.21",
+      "diff": "0.00",
+      "tol": "0.05",
+      "status": "PASS"
+    },
+    {
+      "name": "F31_channel2_600_chg",
+      "actual": "-9.96",
+      "expected": "-9.96",
+      "diff": "0.00",
+      "tol": "0.05",
+      "status": "PASS"
+    },
+    {
+      "name": "F32_matrix_b_min_hkd",
+      "actual": "264.94",
+      "expected": "264.94",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F33_matrix_b_max_hkd",
+      "actual": "481.21",
+      "expected": "481.21",
+      "diff": "0.00",
+      "tol": "0.02",
+      "status": "PASS"
+    },
+    {
+      "name": "F34_cayman_start_m",
+      "actual": "41570",
+      "expected": "41570",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F35_stress_A_2027_post_ai_fcf",
+      "actual": "52219.00",
+      "expected": "52219.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F36_stress_B_2027_post_ai_fcf",
+      "actual": "-43102.00",
+      "expected": "-43102.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F37_stress_C1_2027_post_ai_fcf",
+      "actual": "-83500.00",
+      "expected": "-83500.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F38_stress_C2_2029_cayman_diff_vs_C1",
+      "actual": "510.00",
+      "expected": "510.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "F39_stress_A_2029_cayman_ok",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "F40_stress_A_zero_bb_positive",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0",
+      "status": "PASS"
+    }
+  ]
+}
