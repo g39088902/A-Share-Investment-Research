@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "company": "腾讯控股 (00700.HK / 80700.HK)",
+    "chapter": "第 7 章：同股同权治理、Prosus 持续减持、VIE 法律边界与地缘/行业强监管博弈",
+    "date": "2026-12-06",
+    "market_anchor_date": "2026-12-04",
+    "fx_anchor_date": "2026-12-05",
+    "fx_rates": {
+      "HKD_CNY": "0.8503",
+      "USD_CNY": "6.6640",
+      "USD_HKD": "7.8372"
+    },
+    "total_checks": 35,
+    "total_checks_passed": 35,
+    "failed_checks": 0,
+    "max_residual": "0.00"
+  },
+  "module_a_chip_and_prosus_supply": {
+    "shares_total_20261130": 9090558139,
+    "ma_huateng_shares": 804859700,
+    "ma_huateng_pct_20261130": "8.85",
+    "prosus_history": {
+      "2023_12_31_shares": 2366821000,
+      "2023_12_31_pct": "24.96",
+      "2024_12_31_shares": 2214863800,
+      "2024_12_31_pct": "24.01",
+      "2025_12_31_shares": 2079512000,
+      "2025_12_31_pct": "22.80",
+      "2026_03_31_prosus_fy26_pct": "22.66",
+      "2026_06_30_shares": 2055231800,
+      "2026_06_30_pct": "22.60",
+      "2026_09_30_prosus_1h27_pct": "22.5"
+    },
+    "prosus_sales_vs_tencent_buybacks": {
+      "2024FY": {
+        "prosus_sold": 151957200,
+        "tx_buyback": 307238500,
+        "absorb_ratio": "2.02",
+        "net_absorb": 155281300
+      },
+      "2025FY": {
+        "prosus_sold": 135351800,
+        "tx_buyback": 153415000,
+        "absorb_ratio": "1.13",
+        "net_absorb": 18063200
+      },
+      "2026H1": {
+        "prosus_sold": 24280200,
+        "tx_buyback": 50031100,
+        "absorb_ratio": "2.06",
+        "net_absorb": 25750900
+      },
+      "1H_FY27_Apr_Sep_2026_prosus_disclosed": {
+        "prosus_sold": 21957000,
+        "proceeds_usd_m": 1300,
+        "gain_usd_m": 817,
+        "noncore_disposals_usd_m": 1176
+      },
+      "Oct1_Nov20_2026_prosus_subsequent": {
+        "prosus_sold": 5910600,
+        "proceeds_usd_m": 299
+      },
+      "2026_Oct16_Dec04_tx_buyback": 0
+    },
+    "prosus_own_buyback_monthly_2026_usd_m": {
+      "2026-08": "343.01",
+      "2026-09": "325.50",
+      "2026-10": "461.28",
+      "2026-11": "478.42"
+    },
+    "zero_buyback_daily_supply_stress": {
+      "hk_20d_adv_hkd_m": "10228",
+      "hk_20d_adv_shares_at_spot": "30586124",
+      "prosus_daily_low_26h1_pace": "199018",
+      "prosus_daily_1h27_to_nov20": "177501",
+      "prosus_daily_mid_25_pace": "552456",
+      "prosus_daily_high_24_pace": "620233",
+      "prosus_mid_pct_of_adv": "1.81",
+      "prosus_high_pct_of_adv": "2.03",
+      "sbc_daily_est_shares": "204082",
+      "southbound_12m_net_shares": 100147054,
+      "southbound_daily_net_shares": "408763"
+    }
+  },
+  "module_b_agm_and_board_governance": {
+    "agm_metrics": {
+      "2024": {
+        "eligible_shares": 9419491969,
+        "trustee_abstain": 0,
+        "res1_total_voted": 6765354772,
+        "turnout_gross_pct": "71.82",
+        "turnout_ex_trust_pct": "71.82",
+        "res3a_against_pct": "14.879",
+        "res3b_against_pct": "0.364",
+        "pwc_against_pct": "2.480",
+        "issue_against_pct": "34.522",
+        "repurchase_against_pct": "0.140"
+      },
+      "2025": {
+        "eligible_shares": 9189018666,
+        "trustee_abstain": 85873332,
+        "res1_total_voted": 6367439915,
+        "turnout_gross_pct": "69.29",
+        "turnout_ex_trust_pct": "69.95",
+        "res3a_against_pct": "16.940",
+        "res3b_against_pct": "3.559",
+        "pwc_against_pct": "3.724",
+        "issue_against_pct": "30.869",
+        "repurchase_against_pct": "0.176"
+      },
+      "2026": {
+        "eligible_shares": 9117991636,
+        "trustee_abstain": 85023524,
+        "res1_total_voted": 6188125189,
+        "turnout_gross_pct": "67.87",
+        "turnout_ex_trust_pct": "68.51",
+        "res3a_against_pct": "12.563",
+        "res3b_against_pct": "18.108",
+        "pwc_against_pct": "18.778",
+        "issue_against_pct": "35.616",
+        "repurchase_against_pct": "0.135"
+      }
+    },
+    "2026_agm_public_float_implied_dissent_pct": {
+      "assumed_major_block_shares": 2860091500,
+      "res5_issue_mandate_pub_dissent_pct": "66.32",
+      "res4_pwc_pub_dissent_pct": "34.92",
+      "res3b_stone_pub_dissent_pct": "33.73",
+      "res3a_bekker_pub_dissent_pct": "23.40"
+    },
+    "auditor_fees_rmb_m": {
+      "2024": {
+        "audit": 161,
+        "non_audit": 53,
+        "total": 214,
+        "non_audit_pct": "24.77"
+      },
+      "2025": {
+        "audit": 172,
+        "non_audit": 58,
+        "total": 230,
+        "non_audit_pct": "25.22"
+      }
+    }
+  },
+  "module_c_vie_waterfall_and_rpt": {
+    "vie_2025_rev_b": 430,
+    "vie_2025_rev_pct": "57.20",
+    "vie_2025_nav_b": 27,
+    "vie_2025_nav_pct": "2.18",
+    "vie_rev_ratio_vs_meituan": "11.22",
+    "waterfall_26q3_rmb_m": {
+      "subsidiary_operating_and_tax_and_lease_liab": 509344,
+      "bank_borrowings_consol": 380101,
+      "notes_payable_26q3": 159328,
+      "notes_payable_10_21_pf_ch5": "196608.00",
+      "total_liabilities_26q3": 1048773,
+      "equity_parent_26q3": 1211581,
+      "nci_26q3": 86363
+    },
+    "rpt_2025_rev_m": 56687,
+    "rpt_2025_rev_pct": "7.54",
+    "rpt_2025_cost_m": 13461,
+    "rpt_1h26_rev_m": 28781,
+    "rpt_1h26_cost_m": 6737,
+    "loans_to_investees_2025_m": 8713
+  },
+  "module_d_compensation_and_rsu_dilution": {
+    "directors_2025_rmb_k": {
+      "ma_huateng_cash": 48532,
+      "ma_huateng_sbc": 0,
+      "ined_5_fees": 5057,
+      "ined_5_sbc": 28812,
+      "ined_5_tot": 33869,
+      "ined_sbc_share_pct": "85.07",
+      "ian_stone_tot": 9733,
+      "ian_stone_sbc_share_pct": "87.94",
+      "prosus_2_ned_tot": 0
+    },
+    "top5_highest_paid_rmb_k": {
+      "2024_tot": 4546268,
+      "2024_sbc": 2886602,
+      "2024_sbc_pct": "63.49",
+      "2025_tot": 7593193,
+      "2025_sbc": 6738843,
+      "2025_sbc_pct": "88.75",
+      "2025_note": "Includes ~RMB 4B one-off SBC from restructuring an existing commercial arrangement at an overseas subsidiary"
+    },
+    "rsu_low_price_dilution_stress_at_30b_sbc_zero_buyback": {
+      "bull_hk550": {
+        "price_hkd": "550.00",
+        "annual_sbc_hkd_m": "35281.67",
+        "annual_shares_m": "64.15",
+        "annual_dilution_pct": "0.71",
+        "cum_5y_share_expansion_pct": "3.58",
+        "cum_5y_per_share_value_drag_pct": "3.45"
+      },
+      "spot_hk334_40": {
+        "price_hkd": "334.40",
+        "annual_sbc_hkd_m": "35281.67",
+        "annual_shares_m": "105.51",
+        "annual_dilution_pct": "1.16",
+        "cum_5y_share_expansion_pct": "5.94",
+        "cum_5y_per_share_value_drag_pct": "5.61"
+      },
+      "stress_hk250": {
+        "price_hkd": "250.00",
+        "annual_sbc_hkd_m": "35281.67",
+        "annual_shares_m": "141.13",
+        "annual_dilution_pct": "1.55",
+        "cum_5y_share_expansion_pct": "8.01",
+        "cum_5y_per_share_value_drag_pct": "7.41"
+      }
+    }
+  },
+  "module_e_regulatory_exposures": {
+    "bis_prepayments_nc_26q3_m": 162901,
+    "bis_prepayments_tot_26q3_m": 323370,
+    "bis_commitments_26h1_m": 372876,
+    "intl_games_25fy_b": "77.4",
+    "intl_games_9m26_b": "56.3",
+    "intl_games_9m26_pct_rev": "9.25",
+    "dom_games_9m26_b": "140.3",
+    "dom_games_9m26_pct_rev": "23.05",
+    "fbs_9m26_b": "183.826",
+    "fbs_9m26_pct_rev": "30.21",
+    "webank_2025_30pct_np_m": "3303.6",
+    "tenpay_reg_cap_rmb_b": "22.3"
+  },
+  "checks": [
+    {
+      "name": "cross_ch6_mktcap_hkd_m",
+      "actual": "3039882.64",
+      "expected": "3039882.64",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "cross_ch6_mktcap_rmb_m",
+      "actual": "2584812.21",
+      "expected": "2584812.21",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_shares_total",
+      "actual": "9090558139",
+      "expected": "9090558139",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch6_tx_bb_26ytd",
+      "actual": "68276700",
+      "expected": "68276700",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prosus_sold_24_exact",
+      "actual": "151957200",
+      "expected": "151957200",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prosus_sold_25_exact",
+      "actual": "135351800",
+      "expected": "135351800",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prosus_sold_26h1_exact",
+      "actual": "24280200",
+      "expected": "24280200",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prosus_sold_apr_to_nov20_exact",
+      "actual": "27867600",
+      "expected": "27867600",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "net_absorb_24",
+      "actual": "155281300",
+      "expected": "155281300",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "net_absorb_25",
+      "actual": "18063200",
+      "expected": "18063200",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "net_absorb_26h1",
+      "actual": "25750900",
+      "expected": "25750900",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "prx_1h27_noncore_sum",
+      "actual": "1176",
+      "expected": "1176",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch6_sb_12m_net",
+      "actual": "100147054",
+      "expected": "100147054",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_sb_end",
+      "actual": "1110487748",
+      "expected": "1110487748",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "agm24_issue_against",
+      "actual": "34.522",
+      "expected": "34.522",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm25_issue_against",
+      "actual": "30.869",
+      "expected": "30.869",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm26_issue_against",
+      "actual": "35.616",
+      "expected": "35.616",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm24_pwc_against",
+      "actual": "2.480",
+      "expected": "2.480",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm25_pwc_against",
+      "actual": "3.724",
+      "expected": "3.724",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm26_pwc_against",
+      "actual": "18.778",
+      "expected": "18.778",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm26_stone_against",
+      "actual": "18.108",
+      "expected": "18.108",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "agm26_bekker_against",
+      "actual": "12.563",
+      "expected": "12.563",
+      "diff": "0.000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "aud_25_tot",
+      "actual": "230",
+      "expected": "230",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "aud_25_nonaudit_breakdown",
+      "actual": "58",
+      "expected": "58",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_vie_25_rev_pct",
+      "actual": "57.20",
+      "expected": "57.20",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_vie_25_nav_pct",
+      "actual": "2.18",
+      "expected": "2.18",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "q3_liab_waterfall_sum",
+      "actual": "1048773",
+      "expected": "1048773",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch5_tot_bond_pf",
+      "actual": "196608.00",
+      "expected": "196608.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_parent_notes_25",
+      "actual": "133249",
+      "expected": "133249",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch1_parent_cash_25",
+      "actual": "3751",
+      "expected": "3751",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "dir_25_total_check",
+      "actual": "82401",
+      "expected": "82401",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch5_ttm_sbc_parent",
+      "actual": "30685",
+      "expected": "30685",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch5_prepay_nc",
+      "actual": "162901",
+      "expected": "162901",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch5_commit_26h1",
+      "actual": "372876",
+      "expected": "372876",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cross_ch3_webank_np",
+      "actual": "11012",
+      "expected": "11012",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    }
+  ]
+}
