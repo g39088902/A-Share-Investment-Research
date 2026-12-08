@@ -1,0 +1,4362 @@
+{
+  "meta": {
+    "company": "宁波银行股份有限公司",
+    "code": "002142.SZ",
+    "chapter": "第2章：资产质量剧烈劈叉深穿透（对公外贸敞口 vs 零售2.00%与宁银消金核销）",
+    "generated_date": "2026-12-08",
+    "valuation_anchor_date": "2026-12-04",
+    "currency_unit": "人民币百万元（明确标注亿元/元/bp/%的除外）",
+    "precision_note": "全程使用 Python decimal.Decimal 以定期报告原生百万元精度复算，消除浮点误差。",
+    "total_checks": 278,
+    "failed_checks": 0
+  },
+  "anchor": {
+    "close_date": "2026-12-04",
+    "close_price_yuan": "35.11",
+    "total_shares": 6603590792,
+    "mkt_cap_yi": "2318.52",
+    "equity_26q3_common_mn": "245136",
+    "bvps_26q3_yuan": "37.1216",
+    "pb_26q3_static": "0.9458",
+    "pb_discount_yi": "132.84",
+    "cet1_group_26q3_mn": "242177",
+    "rwa_group_26q3_mn": "2532657",
+    "cet1_ratio_group_26q3_pct": "9.56",
+    "cet1_parent_26q3_mn": "205078",
+    "rwa_parent_26q3_mn": "2304409",
+    "cet1_ratio_parent_26q3_pct": "8.90",
+    "dsib_redline_cet1_pct": "7.75",
+    "ttm_ppop_ex_nonop_mn": "53798",
+    "ttm_ppop_incl_nonop_mn": "53648",
+    "ttm_etr_pct": "9.38",
+    "ttm_mi_share_of_pat_pct": "0.95",
+    "at1_steady_div_mn": "1048",
+    "avg_iea_26h1_mn": "3457428",
+    "avg_loans_ttm_anchor_mn": "1881770"
+  },
+  "module_a_three_books_and_formation": {
+    "five_tier_2021_2026q3": {
+      "2021": {
+        "normal": 851990,
+        "sml": 4100,
+        "sub": 2414,
+        "doubt": 2628,
+        "loss": 1577,
+        "npl": 6619,
+        "total": 862709,
+        "npl_pct": "0.77",
+        "sml_pct": "0.48",
+        "sml_plus_npl_pct": "1.24",
+        "loss_share_npl_pct": "23.83",
+        "prov_mda_end": 34783,
+        "cov_calc_pct": "525.50",
+        "cov_rep_pct": "525.52",
+        "lpr_calc_pct": "4.03",
+        "lpr_rep_pct": "4.03",
+        "overdue": 6520,
+        "overdue_pct": "0.76",
+        "overdue_90p": 4684,
+        "ov90p_to_npl_pct": "70.77",
+        "ov90p_pct": "0.54",
+        "restructured": 596,
+        "restructured_pct": "0.07",
+        "ov_1_90": 1836
+      },
+      "2022": {
+        "normal": 1032112,
+        "sml": 6044,
+        "sub": 2546,
+        "doubt": 3553,
+        "loss": 1747,
+        "npl": 7846,
+        "total": 1046002,
+        "npl_pct": "0.75",
+        "sml_pct": "0.58",
+        "sml_plus_npl_pct": "1.33",
+        "loss_share_npl_pct": "22.27",
+        "prov_mda_end": 39616,
+        "cov_calc_pct": "504.92",
+        "cov_rep_pct": "504.90",
+        "lpr_calc_pct": "3.79",
+        "lpr_rep_pct": "3.79",
+        "overdue": 8437,
+        "overdue_pct": "0.81",
+        "overdue_90p": 5321,
+        "ov90p_to_npl_pct": "67.82",
+        "ov90p_pct": "0.51",
+        "restructured": 1355,
+        "restructured_pct": "0.13",
+        "ov_1_90": 3116
+      },
+      "2023": {
+        "normal": 1235113,
+        "sml": 8106,
+        "sub": 1256,
+        "doubt": 4227,
+        "loss": 4016,
+        "npl": 9499,
+        "total": 1252718,
+        "npl_pct": "0.76",
+        "sml_pct": "0.65",
+        "sml_plus_npl_pct": "1.41",
+        "loss_share_npl_pct": "42.28",
+        "prov_mda_end": 43797,
+        "cov_calc_pct": "461.07",
+        "cov_rep_pct": "461.04",
+        "lpr_calc_pct": "3.50",
+        "lpr_rep_pct": "3.50",
+        "overdue": 11684,
+        "overdue_pct": "0.93",
+        "overdue_90p": 6986,
+        "ov90p_to_npl_pct": "73.54",
+        "ov90p_pct": "0.56",
+        "restructured": 1197,
+        "restructured_pct": "0.10",
+        "ov_1_90": 4698
+      },
+      "2024": {
+        "normal": 1449593,
+        "sml": 15203,
+        "sub": 1983,
+        "doubt": 6142,
+        "loss": 3142,
+        "npl": 11267,
+        "total": 1476063,
+        "npl_pct": "0.76",
+        "sml_pct": "1.03",
+        "sml_plus_npl_pct": "1.79",
+        "loss_share_npl_pct": "27.89",
+        "prov_mda_end": 43870,
+        "cov_calc_pct": "389.37",
+        "cov_rep_pct": "389.35",
+        "lpr_calc_pct": "2.97",
+        "lpr_rep_pct": "2.97",
+        "overdue": 14001,
+        "overdue_pct": "0.95",
+        "overdue_90p": 8753,
+        "ov90p_to_npl_pct": "77.69",
+        "ov90p_pct": "0.59",
+        "restructured": 2278,
+        "restructured_pct": "0.15",
+        "ov_1_90": 5248
+      },
+      "2025Q1": {
+        "normal": 1611343,
+        "sml": 16367,
+        "sub": 2181,
+        "doubt": 7311,
+        "loss": 2967,
+        "npl": 12459,
+        "total": 1640169,
+        "npl_pct": "0.76",
+        "sml_pct": "1.00",
+        "sml_plus_npl_pct": "1.76",
+        "loss_share_npl_pct": "23.81",
+        "prov_mda_end": 46169,
+        "cov_calc_pct": "370.57",
+        "cov_rep_pct": "370.57",
+        "lpr_calc_pct": "2.81",
+        "lpr_rep_pct": "2.81"
+      },
+      "2025H1": {
+        "normal": 1643423,
+        "sml": 17102,
+        "sub": 1779,
+        "doubt": 7347,
+        "loss": 3562,
+        "npl": 12688,
+        "total": 1673213,
+        "npl_pct": "0.76",
+        "sml_pct": "1.02",
+        "sml_plus_npl_pct": "1.78",
+        "loss_share_npl_pct": "28.07",
+        "prov_mda_end": 47477,
+        "cov_calc_pct": "374.19",
+        "cov_rep_pct": "374.16",
+        "lpr_calc_pct": "2.84",
+        "lpr_rep_pct": "2.84",
+        "overdue": 14822,
+        "overdue_pct": "0.89",
+        "overdue_90p": 10116,
+        "ov90p_to_npl_pct": "79.73",
+        "ov90p_pct": "0.60",
+        "restructured": 3944,
+        "restructured_pct": "0.24",
+        "ov_1_90": 4706
+      },
+      "2025Q3": {
+        "normal": 1685264,
+        "sml": 18564,
+        "sub": 1371,
+        "doubt": 7258,
+        "loss": 4366,
+        "npl": 12995,
+        "total": 1716823,
+        "npl_pct": "0.76",
+        "sml_pct": "1.08",
+        "sml_plus_npl_pct": "1.84",
+        "loss_share_npl_pct": "33.60",
+        "prov_mda_end": 48850,
+        "cov_calc_pct": "375.91",
+        "cov_rep_pct": "375.92",
+        "lpr_calc_pct": "2.85",
+        "lpr_rep_pct": "2.85"
+      },
+      "2025": {
+        "normal": 1700446,
+        "sml": 19721,
+        "sub": 1502,
+        "doubt": 6524,
+        "loss": 5121,
+        "npl": 13147,
+        "total": 1733314,
+        "npl_pct": "0.76",
+        "sml_pct": "1.14",
+        "sml_plus_npl_pct": "1.90",
+        "loss_share_npl_pct": "38.95",
+        "prov_mda_end": 49060,
+        "cov_calc_pct": "373.16",
+        "cov_rep_pct": "373.16",
+        "lpr_calc_pct": "2.83",
+        "lpr_rep_pct": "2.83",
+        "overdue": 14973,
+        "overdue_pct": "0.86",
+        "overdue_90p": 10133,
+        "ov90p_to_npl_pct": "77.07",
+        "ov90p_pct": "0.58",
+        "restructured": 5736,
+        "restructured_pct": "0.33",
+        "ov_1_90": 4840
+      },
+      "2026Q1": {
+        "normal": 1862630,
+        "sml": 20021,
+        "sub": 1864,
+        "doubt": 7102,
+        "loss": 5428,
+        "npl": 14394,
+        "total": 1897045,
+        "npl_pct": "0.76",
+        "sml_pct": "1.06",
+        "sml_plus_npl_pct": "1.81",
+        "loss_share_npl_pct": "37.71",
+        "prov_mda_end": 53167,
+        "cov_calc_pct": "369.37",
+        "cov_rep_pct": "369.39",
+        "lpr_calc_pct": "2.80",
+        "lpr_rep_pct": "2.80"
+      },
+      "2026H1": {
+        "normal": 1914932,
+        "sml": 20232,
+        "sub": 1966,
+        "doubt": 7393,
+        "loss": 5435,
+        "npl": 14794,
+        "total": 1949958,
+        "npl_pct": "0.76",
+        "sml_pct": "1.04",
+        "sml_plus_npl_pct": "1.80",
+        "loss_share_npl_pct": "36.74",
+        "prov_mda_end": 55235,
+        "cov_calc_pct": "373.36",
+        "cov_rep_pct": "373.35",
+        "lpr_calc_pct": "2.83",
+        "lpr_rep_pct": "2.83",
+        "overdue": 16799,
+        "overdue_pct": "0.86",
+        "overdue_90p": 11931,
+        "ov90p_to_npl_pct": "80.65",
+        "ov90p_pct": "0.61",
+        "restructured": 7120,
+        "restructured_pct": "0.37",
+        "ov_1_90": 4868
+      },
+      "2026Q3": {
+        "normal": 1934149,
+        "sml": 21504,
+        "sub": 1972,
+        "doubt": 7198,
+        "loss": 5867,
+        "npl": 15037,
+        "total": 1970690,
+        "npl_pct": "0.76",
+        "sml_pct": "1.09",
+        "sml_plus_npl_pct": "1.85",
+        "loss_share_npl_pct": "39.02",
+        "prov_mda_end": 56181,
+        "cov_calc_pct": "373.62",
+        "cov_rep_pct": "373.63",
+        "lpr_calc_pct": "2.85",
+        "lpr_rep_pct": "2.85"
+      }
+    },
+    "writeoff_and_formation": {
+      "2021": {
+        "delta_npl": 1163,
+        "wo": 3727,
+        "other_out": 0,
+        "wo_plus_out": 3727,
+        "rec": 1268,
+        "net_wo": 2459,
+        "gross_form_wo": 4890,
+        "net_form_wo": 3622,
+        "gross_form_all": 4890,
+        "net_form_all": 3622,
+        "ann_gross_rate_open_wo_pct": "0.71",
+        "ann_net_rate_open_wo_pct": "0.53",
+        "ann_gross_rate_open_all_pct": "0.71",
+        "ann_net_rate_open_all_pct": "0.53",
+        "ann_net_rate_avg_all_pct": "0.47",
+        "ann_wo_rate_open_pct": "0.54",
+        "rec_to_wo_pct": "34.02",
+        "credit_cost_loans_avg_ann_pct": "1.25"
+      },
+      "2022": {
+        "delta_npl": 1227,
+        "wo": 7211,
+        "other_out": 204,
+        "wo_plus_out": 7415,
+        "rec": 1383,
+        "net_wo": 5828,
+        "gross_form_wo": 8438,
+        "net_form_wo": 7055,
+        "gross_form_all": 8642,
+        "net_form_all": 7259,
+        "ann_gross_rate_open_wo_pct": "0.98",
+        "ann_net_rate_open_wo_pct": "0.82",
+        "ann_gross_rate_open_all_pct": "1.00",
+        "ann_net_rate_open_all_pct": "0.84",
+        "ann_net_rate_avg_all_pct": "0.76",
+        "ann_wo_rate_open_pct": "0.86",
+        "rec_to_wo_pct": "19.18",
+        "credit_cost_loans_avg_ann_pct": "1.12"
+      },
+      "2023": {
+        "delta_npl": 1653,
+        "wo": 8336,
+        "other_out": 4,
+        "wo_plus_out": 8340,
+        "rec": 1984,
+        "net_wo": 6352,
+        "gross_form_wo": 9989,
+        "net_form_wo": 8005,
+        "gross_form_all": 9993,
+        "net_form_all": 8009,
+        "ann_gross_rate_open_wo_pct": "0.95",
+        "ann_net_rate_open_wo_pct": "0.77",
+        "ann_gross_rate_open_all_pct": "0.96",
+        "ann_net_rate_open_all_pct": "0.77",
+        "ann_net_rate_avg_all_pct": "0.70",
+        "ann_wo_rate_open_pct": "0.80",
+        "rec_to_wo_pct": "23.80",
+        "credit_cost_loans_avg_ann_pct": "0.93"
+      },
+      "2024": {
+        "delta_npl": 1768,
+        "wo": 13969,
+        "other_out": 187,
+        "wo_plus_out": 14156,
+        "rec": 2731,
+        "net_wo": 11238,
+        "gross_form_wo": 15737,
+        "net_form_wo": 13006,
+        "gross_form_all": 15924,
+        "net_form_all": 13193,
+        "ann_gross_rate_open_wo_pct": "1.26",
+        "ann_net_rate_open_wo_pct": "1.04",
+        "ann_gross_rate_open_all_pct": "1.27",
+        "ann_net_rate_open_all_pct": "1.05",
+        "ann_net_rate_avg_all_pct": "0.97",
+        "ann_wo_rate_open_pct": "1.13",
+        "rec_to_wo_pct": "19.55",
+        "credit_cost_loans_avg_ann_pct": "0.85"
+      },
+      "2025Q1": {
+        "delta_npl": 1192,
+        "wo": 3028,
+        "other_out": 17,
+        "wo_plus_out": 3045,
+        "rec": 672,
+        "net_wo": 2356,
+        "gross_form_wo": 4220,
+        "net_form_wo": 3548,
+        "gross_form_all": 4237,
+        "net_form_all": 3565,
+        "ann_gross_rate_open_wo_pct": "1.16",
+        "ann_net_rate_open_wo_pct": "0.97",
+        "ann_gross_rate_open_all_pct": "1.16",
+        "ann_net_rate_open_all_pct": "0.98",
+        "ann_net_rate_avg_all_pct": "0.93",
+        "ann_wo_rate_open_pct": "0.84",
+        "rec_to_wo_pct": "22.19",
+        "credit_cost_loans_avg_ann_pct": "1.22"
+      },
+      "2025H1": {
+        "delta_npl": 1421,
+        "wo": 5971,
+        "other_out": 343,
+        "wo_plus_out": 6314,
+        "rec": 1385,
+        "net_wo": 4586,
+        "gross_form_wo": 7392,
+        "net_form_wo": 6007,
+        "gross_form_all": 7735,
+        "net_form_all": 6350,
+        "ann_gross_rate_open_wo_pct": "1.01",
+        "ann_net_rate_open_wo_pct": "0.82",
+        "ann_gross_rate_open_all_pct": "1.06",
+        "ann_net_rate_open_all_pct": "0.87",
+        "ann_net_rate_avg_all_pct": "0.81",
+        "ann_wo_rate_open_pct": "0.86",
+        "rec_to_wo_pct": "23.20",
+        "credit_cost_loans_avg_ann_pct": "1.10"
+      },
+      "2025Q3_cum": {
+        "delta_npl": 1728,
+        "wo": 8609,
+        "other_out": 667,
+        "wo_plus_out": 9276,
+        "rec": 2061,
+        "net_wo": 6548,
+        "gross_form_wo": 10337,
+        "net_form_wo": 8276,
+        "gross_form_all": 11004,
+        "net_form_all": 8943,
+        "ann_gross_rate_open_wo_pct": "0.94",
+        "ann_net_rate_open_wo_pct": "0.75",
+        "ann_gross_rate_open_all_pct": "1.00",
+        "ann_net_rate_open_all_pct": "0.81",
+        "ann_net_rate_avg_all_pct": "0.75",
+        "ann_wo_rate_open_pct": "0.84",
+        "rec_to_wo_pct": "23.94",
+        "credit_cost_loans_avg_ann_pct": "1.03"
+      },
+      "2025": {
+        "delta_npl": 1880,
+        "wo": 12089,
+        "other_out": 685,
+        "wo_plus_out": 12774,
+        "rec": 2775,
+        "net_wo": 9314,
+        "gross_form_wo": 13969,
+        "net_form_wo": 11194,
+        "gross_form_all": 14654,
+        "net_form_all": 11879,
+        "ann_gross_rate_open_wo_pct": "0.95",
+        "ann_net_rate_open_wo_pct": "0.76",
+        "ann_gross_rate_open_all_pct": "0.99",
+        "ann_net_rate_open_all_pct": "0.80",
+        "ann_net_rate_avg_all_pct": "0.74",
+        "ann_wo_rate_open_pct": "0.87",
+        "rec_to_wo_pct": "22.95",
+        "credit_cost_loans_avg_ann_pct": "0.95"
+      },
+      "2026Q1": {
+        "delta_npl": 1247,
+        "wo": 2135,
+        "other_out": 217,
+        "wo_plus_out": 2352,
+        "rec": 589,
+        "net_wo": 1546,
+        "gross_form_wo": 3382,
+        "net_form_wo": 2793,
+        "gross_form_all": 3599,
+        "net_form_all": 3010,
+        "ann_gross_rate_open_wo_pct": "0.79",
+        "ann_net_rate_open_wo_pct": "0.65",
+        "ann_gross_rate_open_all_pct": "0.84",
+        "ann_net_rate_open_all_pct": "0.70",
+        "ann_net_rate_avg_all_pct": "0.67",
+        "ann_wo_rate_open_pct": "0.55",
+        "rec_to_wo_pct": "27.59",
+        "credit_cost_loans_avg_ann_pct": "1.32"
+      },
+      "2026H1": {
+        "delta_npl": 1647,
+        "wo": 5645,
+        "other_out": 217,
+        "wo_plus_out": 5862,
+        "rec": 1229,
+        "net_wo": 4416,
+        "gross_form_wo": 7292,
+        "net_form_wo": 6063,
+        "gross_form_all": 7509,
+        "net_form_all": 6280,
+        "ann_gross_rate_open_wo_pct": "0.85",
+        "ann_net_rate_open_wo_pct": "0.71",
+        "ann_gross_rate_open_all_pct": "0.87",
+        "ann_net_rate_open_all_pct": "0.73",
+        "ann_net_rate_avg_all_pct": "0.69",
+        "ann_wo_rate_open_pct": "0.68",
+        "rec_to_wo_pct": "21.77",
+        "credit_cost_loans_avg_ann_pct": "1.19"
+      },
+      "2026Q3_cum": {
+        "delta_npl": 1890,
+        "wo": 8995,
+        "other_out": 436,
+        "wo_plus_out": 9431,
+        "rec": 1842,
+        "net_wo": 7153,
+        "gross_form_wo": 10885,
+        "net_form_wo": 9043,
+        "gross_form_all": 11321,
+        "net_form_all": 9479,
+        "ann_gross_rate_open_wo_pct": "0.84",
+        "ann_net_rate_open_wo_pct": "0.70",
+        "ann_gross_rate_open_all_pct": "0.87",
+        "ann_net_rate_open_all_pct": "0.73",
+        "ann_net_rate_avg_all_pct": "0.68",
+        "ann_wo_rate_open_pct": "0.73",
+        "rec_to_wo_pct": "20.48",
+        "credit_cost_loans_avg_ann_pct": "1.07"
+      }
+    },
+    "quarterly_formation_25q1_26q3": {
+      "25Q1_q": {
+        "delta_npl": 1192,
+        "prov_chg": 4701,
+        "wo": 3028,
+        "other_out": 17,
+        "rec": 672,
+        "net_form_all": 3565,
+        "ann_net_rate_open_pct": "0.98",
+        "ann_wo_rate_open_pct": "0.84",
+        "ann_loan_cc_avg_pct": "1.22"
+      },
+      "25Q2_q": {
+        "delta_npl": 229,
+        "prov_chg": 3887,
+        "wo": 2943,
+        "other_out": 326,
+        "rec": 713,
+        "net_form_all": 2785,
+        "ann_net_rate_open_pct": "0.68",
+        "ann_wo_rate_open_pct": "0.80",
+        "ann_loan_cc_avg_pct": "0.94"
+      },
+      "25Q3_q": {
+        "delta_npl": 307,
+        "prov_chg": 3673,
+        "wo": 2638,
+        "other_out": 324,
+        "rec": 676,
+        "net_form_all": 2593,
+        "ann_net_rate_open_pct": "0.61",
+        "ann_wo_rate_open_pct": "0.70",
+        "ann_loan_cc_avg_pct": "0.86"
+      },
+      "25Q4_q": {
+        "delta_npl": 152,
+        "prov_chg": 3027,
+        "wo": 3480,
+        "other_out": 18,
+        "rec": 714,
+        "net_form_all": 2936,
+        "ann_net_rate_open_pct": "0.68",
+        "ann_wo_rate_open_pct": "0.81",
+        "ann_loan_cc_avg_pct": "0.70"
+      },
+      "26Q1_q": {
+        "delta_npl": 1247,
+        "prov_chg": 5896,
+        "wo": 2135,
+        "other_out": 217,
+        "rec": 589,
+        "net_form_all": 3010,
+        "ann_net_rate_open_pct": "0.70",
+        "ann_wo_rate_open_pct": "0.55",
+        "ann_loan_cc_avg_pct": "1.32"
+      },
+      "26Q2_q": {
+        "delta_npl": 400,
+        "prov_chg": 4955,
+        "wo": 3510,
+        "other_out": 0,
+        "rec": 640,
+        "net_form_all": 3270,
+        "ann_net_rate_open_pct": "0.69",
+        "ann_wo_rate_open_pct": "0.74",
+        "ann_loan_cc_avg_pct": "1.03"
+      },
+      "26Q3_q": {
+        "delta_npl": 243,
+        "prov_chg": 3911,
+        "wo": 3350,
+        "other_out": 219,
+        "rec": 613,
+        "net_form_all": 3199,
+        "ann_net_rate_open_pct": "0.65",
+        "ann_wo_rate_open_pct": "0.73",
+        "ann_loan_cc_avg_pct": "0.79"
+      }
+    },
+    "cum_2021_2025": {
+      "writeoff_only": 45332,
+      "writeoff_plus_other_out": 46412,
+      "recovery": 10141,
+      "wo_multiple_of_2021_npl": "7.01"
+    },
+    "ttm_26q3": {
+      "loan_prov_charge": 17789,
+      "wo_plus_other_out": 12929,
+      "recovery": 2556,
+      "delta_npl": 2042,
+      "net_formation": 12415,
+      "net_formation_rate_on_25q3_pct": "0.72"
+    }
+  },
+  "module_b_ifrs9_impairment_and_collateral": {
+    "ifrs9_loans_2021_2026h1": {
+      "2021": {
+        "g_s1": 838605,
+        "g_s2": 20909,
+        "g_s3": 6646,
+        "g_tot_incl_int": 866160,
+        "g_s2_pct": "2.41",
+        "g_s3_pct": "0.77",
+        "g_s1_cov_pct": "2.77",
+        "g_s2_cov_pct": "21.48",
+        "g_s3_cov_pct": "89.87",
+        "g_s2_to_sml_x": "5.10",
+        "g_s3_minus_npl": 27,
+        "g_chg_s1": 4529,
+        "g_chg_s2": 1362,
+        "g_chg_s3": 3371,
+        "g_2to1_prov": 924,
+        "coll_fv": 7324,
+        "coll_fv_to_s3_pct": "110.20",
+        "p_s1": 766766,
+        "p_s2": 20893,
+        "p_s3": 6596,
+        "p_s2_cov_pct": "21.47",
+        "p_s3_cov_pct": "90.01"
+      },
+      "2022": {
+        "g_s1": 1022260,
+        "g_s2": 18608,
+        "g_s3": 8673,
+        "g_tot_incl_int": 1049541,
+        "g_s2_pct": "1.77",
+        "g_s3_pct": "0.83",
+        "g_s1_cov_pct": "2.68",
+        "g_s2_cov_pct": "21.31",
+        "g_s3_cov_pct": "83.17",
+        "g_s2_to_sml_x": "3.08",
+        "g_s3_minus_npl": 827,
+        "g_chg_s1": 3494,
+        "g_chg_s2": 104,
+        "g_chg_s3": 7236,
+        "g_2to1_prov": 944,
+        "coll_fv": 10692,
+        "coll_fv_to_s3_pct": "123.28",
+        "p_s1": 924395,
+        "p_s2": 18416,
+        "p_s3": 8412,
+        "p_s2_cov_pct": "21.12",
+        "p_s3_cov_pct": "83.58"
+      },
+      "2023": {
+        "g_s1": 1220477,
+        "g_s2": 26772,
+        "g_s3": 9543,
+        "g_tot_incl_int": 1256792,
+        "g_s2_pct": "2.13",
+        "g_s3_pct": "0.76",
+        "g_s1_cov_pct": "2.40",
+        "g_s2_cov_pct": "25.36",
+        "g_s3_cov_pct": "71.15",
+        "g_s2_to_sml_x": "3.30",
+        "g_s3_minus_npl": 44,
+        "g_chg_s1": 2172,
+        "g_chg_s2": 2803,
+        "g_chg_s3": 5740,
+        "g_2to1_prov": 650,
+        "coll_fv": 12389,
+        "coll_fv_to_s3_pct": "129.82",
+        "p_s1": 1067211,
+        "p_s2": 25877,
+        "p_s3": 8644,
+        "p_s2_cov_pct": "24.27",
+        "p_s3_cov_pct": "70.79"
+      },
+      "2024": {
+        "g_s1": 1428002,
+        "g_s2": 41192,
+        "g_s3": 11280,
+        "g_tot_incl_int": 1480474,
+        "g_s2_pct": "2.78",
+        "g_s3_pct": "0.76",
+        "g_s1_cov_pct": "1.91",
+        "g_s2_cov_pct": "19.44",
+        "g_s3_cov_pct": "68.82",
+        "g_s2_to_sml_x": "2.71",
+        "g_s3_minus_npl": 13,
+        "g_chg_s1": -2979,
+        "g_chg_s2": 2797,
+        "g_chg_s3": 11883,
+        "g_2to1_prov": 1932,
+        "coll_fv": 5366,
+        "coll_fv_to_s3_pct": "47.57",
+        "p_s1": 1240732,
+        "p_s2": 39005,
+        "p_s3": 10026,
+        "p_s2_cov_pct": "18.60",
+        "p_s3_cov_pct": "67.02"
+      },
+      "2025H1": {
+        "g_s1": 1612007,
+        "g_s2": 52735,
+        "g_s3": 12747,
+        "g_tot_incl_int": 1677489,
+        "g_s2_pct": "3.14",
+        "g_s3_pct": "0.76",
+        "g_s1_cov_pct": "1.82",
+        "g_s2_cov_pct": "15.49",
+        "g_s3_cov_pct": "70.62",
+        "g_s2_to_sml_x": "3.08",
+        "g_s3_minus_npl": 59,
+        "g_chg_s1": 202,
+        "g_chg_s2": 2703,
+        "g_chg_s3": 5515,
+        "g_2to1_prov": 2384,
+        "coll_fv": 5612,
+        "coll_fv_to_s3_pct": "44.03",
+        "p_s1": 1403123,
+        "p_s2": 49985,
+        "p_s3": 11223,
+        "p_s2_cov_pct": "14.38",
+        "p_s3_cov_pct": "69.13"
+      },
+      "2025": {
+        "g_s1": 1681602,
+        "g_s2": 43432,
+        "g_s3": 13184,
+        "g_tot_incl_int": 1738218,
+        "g_s2_pct": "2.50",
+        "g_s3_pct": "0.76",
+        "g_s1_cov_pct": "1.83",
+        "g_s2_cov_pct": "18.44",
+        "g_s3_cov_pct": "70.16",
+        "g_s2_to_sml_x": "2.20",
+        "g_s3_minus_npl": 37,
+        "g_chg_s1": 2162,
+        "g_chg_s2": 1892,
+        "g_chg_s3": 10930,
+        "g_2to1_prov": 2176,
+        "coll_fv": 8269,
+        "coll_fv_to_s3_pct": "62.72",
+        "p_s1": 1465435,
+        "p_s2": 41060,
+        "p_s3": 11738,
+        "p_s2_cov_pct": "17.54",
+        "p_s3_cov_pct": "68.64"
+      },
+      "2026H1": {
+        "g_s1": 1884157,
+        "g_s2": 56192,
+        "g_s3": 14869,
+        "g_tot_incl_int": 1955218,
+        "g_s2_pct": "2.87",
+        "g_s3_pct": "0.76",
+        "g_s1_cov_pct": "1.90",
+        "g_s2_cov_pct": "13.75",
+        "g_s3_cov_pct": "70.64",
+        "g_s2_to_sml_x": "2.78",
+        "g_s3_minus_npl": 75,
+        "g_chg_s1": 3796,
+        "g_chg_s2": 1814,
+        "g_chg_s3": 5045,
+        "g_2to1_prov": 1794,
+        "coll_fv": 12573,
+        "coll_fv_to_s3_pct": "84.56",
+        "p_s1": 1646522,
+        "p_s2": 53694,
+        "p_s3": 13250,
+        "p_s2_cov_pct": "12.98",
+        "p_s3_cov_pct": "68.97"
+      }
+    },
+    "impairment_is_breakdown": {
+      "2021": {
+        "loans_ac": 9262,
+        "loans_fvoci": 419,
+        "ib_placements": -8,
+        "lending": 85,
+        "repo": 2,
+        "inv_ac": 1277,
+        "inv_fvoci": 173,
+        "int_ac": 0,
+        "int_fvoci": 0,
+        "other_asset": -57,
+        "off_bal": 1201,
+        "total_credit": 12354
+      },
+      "2022": {
+        "loans_ac": 10834,
+        "loans_fvoci": -174,
+        "ib_placements": -22,
+        "lending": -64,
+        "repo": 9,
+        "inv_ac": -1710,
+        "inv_fvoci": 595,
+        "int_ac": 0,
+        "int_fvoci": 0,
+        "other_asset": 309,
+        "off_bal": 654,
+        "total_credit": 10431
+      },
+      "2023": {
+        "loans_ac": 10715,
+        "loans_fvoci": 27,
+        "ib_placements": 19,
+        "lending": 8,
+        "repo": -11,
+        "inv_ac": -530,
+        "inv_fvoci": 267,
+        "int_ac": 0,
+        "int_fvoci": 4,
+        "other_asset": -162,
+        "off_bal": -1397,
+        "total_credit": 8940
+      },
+      "2024": {
+        "loans_ac": 11701,
+        "loans_fvoci": -143,
+        "ib_placements": 2,
+        "lending": 0,
+        "repo": 13,
+        "inv_ac": -838,
+        "inv_fvoci": -154,
+        "int_ac": -40,
+        "int_fvoci": 0,
+        "other_asset": 335,
+        "off_bal": -197,
+        "total_credit": 10679
+      },
+      "2025H1": {
+        "loans_ac": 8420,
+        "loans_fvoci": 168,
+        "ib_placements": 7,
+        "lending": -16,
+        "repo": 22,
+        "inv_ac": -393,
+        "inv_fvoci": -44,
+        "int_ac": -18,
+        "int_fvoci": -4,
+        "other_asset": 71,
+        "off_bal": 1139,
+        "total_credit": 9352
+      },
+      "2025": {
+        "loans_ac": 14984,
+        "loans_fvoci": 304,
+        "ib_placements": 29,
+        "lending": 28,
+        "repo": 8,
+        "inv_ac": -561,
+        "inv_fvoci": 152,
+        "int_ac": -10,
+        "int_fvoci": -1,
+        "other_asset": -85,
+        "off_bal": 431,
+        "total_credit": 15279
+      },
+      "2026H1": {
+        "loans_ac": 10655,
+        "loans_fvoci": 196,
+        "ib_placements": -22,
+        "lending": -33,
+        "repo": -7,
+        "inv_ac": -119,
+        "inv_fvoci": 536,
+        "int_ac": -10,
+        "int_fvoci": 4,
+        "other_asset": -7,
+        "off_bal": 384,
+        "total_credit": 11577
+      }
+    },
+    "off_balance_commitments_and_ecl": {
+      "2021": {
+        "lc": 39199,
+        "ba": 219167,
+        "lg": 43828,
+        "irrev": 84675,
+        "tot": 386869,
+        "ecl_bal": 2298
+      },
+      "2022": {
+        "lc": 95898,
+        "ba": 287457,
+        "lg": 45902,
+        "irrev": 85800,
+        "tot": 515057,
+        "ecl_bal": 2952,
+        "s1_bal": 2743,
+        "s2_bal": 123,
+        "s3_bal": 86,
+        "c_s1": 511979,
+        "c_s2": 2984,
+        "c_s3": 94
+      },
+      "2023": {
+        "lc": 107652,
+        "ba": 291149,
+        "lg": 44706,
+        "irrev": 61668,
+        "tot": 505175,
+        "ecl_bal": 1555,
+        "s1_bal": 1516,
+        "s2_bal": 38,
+        "s3_bal": 1,
+        "c_s1": 502808,
+        "c_s2": 2360,
+        "c_s3": 7
+      },
+      "2024": {
+        "lc": 177284,
+        "ba": 295235,
+        "lg": 41932,
+        "irrev": 68816,
+        "tot": 583267,
+        "ecl_bal": 1358,
+        "s1_bal": 1207,
+        "s2_bal": 75,
+        "s3_bal": 76,
+        "c_s1": 579534,
+        "c_s2": 3684,
+        "c_s3": 49
+      },
+      "2025H1": {
+        "lc": 197002,
+        "ba": 323202,
+        "lg": 35786,
+        "irrev": 62462,
+        "tot": 618452,
+        "ecl_bal": 2497,
+        "s1_bal": 2195,
+        "s2_bal": 188,
+        "s3_bal": 114
+      },
+      "2025": {
+        "lc": 205523,
+        "ba": 304978,
+        "lg": 31010,
+        "irrev": 55720,
+        "tot": 597231,
+        "ecl_bal": 1789,
+        "s1_bal": 1642,
+        "s2_bal": 35,
+        "s3_bal": 112,
+        "c_s1": 594622,
+        "c_s2": 2583,
+        "c_s3": 26
+      },
+      "2026H1": {
+        "lc": 222150,
+        "ba": 348951,
+        "lg": 27622,
+        "irrev": 60224,
+        "tot": 658947,
+        "ecl_bal": 2173,
+        "s1_bal": 1931,
+        "s2_bal": 96,
+        "s3_bal": 146,
+        "c_s1": 651189,
+        "c_s2": 7753,
+        "c_s3": 5
+      }
+    },
+    "dta_to_cet1_26q3": {
+      "group_dta": 3924,
+      "group_cet1": 242177,
+      "group_pct": "1.62",
+      "parent_dta": 2379,
+      "parent_cet1": 205078,
+      "parent_pct": "1.16"
+    }
+  },
+  "module_c_corporate_trade_and_nonstandard": {
+    "corp_18_industries_26h1": {
+      "农林牧渔": [
+        10247,
+        3
+      ],
+      "采矿业": [
+        3755,
+        1
+      ],
+      "制造业": [
+        241529,
+        1272
+      ],
+      "电力燃气及水": [
+        37915,
+        17
+      ],
+      "建筑业": [
+        122769,
+        408
+      ],
+      "交通运输仓储邮政": [
+        43625,
+        87
+      ],
+      "信息传输软件IT": [
+        17973,
+        199
+      ],
+      "批发和零售业": [
+        205984,
+        1111
+      ],
+      "住宿和餐饮业": [
+        4984,
+        30
+      ],
+      "金融业": [
+        17095,
+        0
+      ],
+      "房地产业": [
+        168505,
+        417
+      ],
+      "租赁和商务服务业": [
+        398234,
+        260
+      ],
+      "科研技术地质": [
+        37873,
+        174
+      ],
+      "水利环境公用": [
+        87981,
+        2
+      ],
+      "居民服务及其他": [
+        2576,
+        22
+      ],
+      "教育": [
+        2329,
+        6
+      ],
+      "卫生社保福利": [
+        2445,
+        35
+      ],
+      "文化体育娱乐": [
+        7135,
+        15
+      ]
+    },
+    "corp_key_industries_hist": {
+      "2021": {
+        "corp_tot": 529581,
+        "corp_npl": 2496,
+        "mfg": [
+          137351,
+          606
+        ],
+        "whs": [
+          83154,
+          702
+        ],
+        "re": [
+          36618,
+          341
+        ],
+        "lease": [
+          146779,
+          133
+        ],
+        "const": [
+          33016,
+          167
+        ],
+        "water": [
+          30920,
+          139
+        ]
+      },
+      "2022": {
+        "corp_tot": 654772,
+        "corp_npl": 2415,
+        "mfg": [
+          165188,
+          636
+        ],
+        "whs": [
+          103138,
+          665
+        ],
+        "re": [
+          84231,
+          347
+        ],
+        "lease": [
+          143418,
+          184
+        ],
+        "const": [
+          37840,
+          152
+        ],
+        "water": [
+          43101,
+          139
+        ]
+      },
+      "2023": {
+        "corp_tot": 745521,
+        "corp_npl": 1904,
+        "mfg": [
+          165369,
+          651
+        ],
+        "whs": [
+          112240,
+          531
+        ],
+        "re": [
+          115518,
+          119
+        ],
+        "lease": [
+          169133,
+          121
+        ],
+        "const": [
+          45304,
+          92
+        ],
+        "water": [
+          52429,
+          141
+        ]
+      },
+      "2024": {
+        "corp_tot": 918328,
+        "corp_npl": 1879,
+        "mfg": [
+          175176,
+          545
+        ],
+        "whs": [
+          140719,
+          563
+        ],
+        "re": [
+          141980,
+          186
+        ],
+        "lease": [
+          229112,
+          158
+        ],
+        "const": [
+          63640,
+          101
+        ],
+        "water": [
+          61332,
+          2
+        ]
+      },
+      "2025H1": {
+        "corp_tot": 1137903,
+        "corp_npl": 2714,
+        "mfg": [
+          194195,
+          1211
+        ],
+        "whs": [
+          161116,
+          585
+        ],
+        "re": [
+          154893,
+          186
+        ],
+        "lease": [
+          305731,
+          162
+        ],
+        "const": [
+          88887,
+          168
+        ],
+        "water": [
+          77685,
+          1
+        ]
+      },
+      "2025": {
+        "corp_tot": 1198816,
+        "corp_npl": 2790,
+        "mfg": [
+          202877,
+          982
+        ],
+        "whs": [
+          170666,
+          546
+        ],
+        "re": [
+          154465,
+          265
+        ],
+        "lease": [
+          341843,
+          232
+        ],
+        "const": [
+          101705,
+          346
+        ],
+        "water": [
+          79730,
+          4
+        ]
+      },
+      "2026H1": {
+        "corp_tot": 1412954,
+        "corp_npl": 4059,
+        "mfg": [
+          241529,
+          1272
+        ],
+        "whs": [
+          205984,
+          1111
+        ],
+        "re": [
+          168505,
+          417
+        ],
+        "lease": [
+          398234,
+          260
+        ],
+        "const": [
+          122769,
+          408
+        ],
+        "water": [
+          87981,
+          2
+        ]
+      }
+    },
+    "trade_sensitive_pool_26h1": {
+      "mfg_plus_whs_mn": 447513,
+      "share_of_total_loans_pct": "22.95",
+      "npl_mn": 2383,
+      "npl_pct": "0.53",
+      "stress_scenarios": {
+        "1.00": {
+          "new_trade_npl": 4475,
+          "inc_npl": 2092,
+          "group_npl_after_pct": "0.87",
+          "group_cov_static_pct": "327.11"
+        },
+        "1.50": {
+          "new_trade_npl": 6713,
+          "inc_npl": 4330,
+          "group_npl_after_pct": "0.98",
+          "group_cov_static_pct": "288.83"
+        },
+        "2.50": {
+          "new_trade_npl": 11188,
+          "inc_npl": 8805,
+          "group_npl_after_pct": "1.21",
+          "group_cov_static_pct": "234.06"
+        }
+      }
+    },
+    "region_breakdown_2021_2026h1": {
+      "2021": {
+        "nb_l": 377486,
+        "nb_n": 3530,
+        "nb_npl_pct": "0.94",
+        "nb_share_npl_pct": "53.33",
+        "zj_ex_nb_l": 196294,
+        "zj_ex_nb_n": 786,
+        "zj_ex_nb_npl_pct": "0.40",
+        "js_npl_pct": "0.65",
+        "sh_npl_pct": "1.09",
+        "bj_npl_pct": "1.03",
+        "gd_npl_pct": "1.00"
+      },
+      "2022": {
+        "nb_l": 369977,
+        "nb_n": 3868,
+        "nb_npl_pct": "1.05",
+        "nb_share_npl_pct": "49.30",
+        "zj_ex_nb_l": 302919,
+        "zj_ex_nb_n": 1012,
+        "zj_ex_nb_npl_pct": "0.33",
+        "js_npl_pct": "0.69",
+        "sh_npl_pct": "0.99",
+        "bj_npl_pct": "0.98",
+        "gd_npl_pct": "0.76"
+      },
+      "2023": {
+        "nb_l": 432125,
+        "nb_n": 4903,
+        "nb_npl_pct": "1.13",
+        "nb_share_npl_pct": "51.62",
+        "zj_ex_nb_l": 374588,
+        "zj_ex_nb_n": 1139,
+        "zj_ex_nb_npl_pct": "0.30",
+        "js_npl_pct": "0.78",
+        "sh_npl_pct": "0.98",
+        "bj_npl_pct": "0.77",
+        "gd_npl_pct": "0.59"
+      },
+      "2024": {
+        "nb_l": 488200,
+        "nb_n": 6068,
+        "nb_npl_pct": "1.24",
+        "nb_share_npl_pct": "53.86",
+        "zj_ex_nb_l": 461864,
+        "zj_ex_nb_n": 1218,
+        "zj_ex_nb_npl_pct": "0.26",
+        "js_npl_pct": "0.79",
+        "sh_npl_pct": "0.97",
+        "bj_npl_pct": "0.59",
+        "gd_npl_pct": "0.59"
+      },
+      "2025": {
+        "nb_l": 520001,
+        "nb_n": 6897,
+        "nb_npl_pct": "1.33",
+        "nb_share_npl_pct": "52.46",
+        "zj_ex_nb_l": 577440,
+        "zj_ex_nb_n": 1621,
+        "zj_ex_nb_npl_pct": "0.28",
+        "js_npl_pct": "0.73",
+        "sh_npl_pct": "0.92",
+        "bj_npl_pct": "0.70",
+        "gd_npl_pct": "0.57"
+      },
+      "2026H1": {
+        "nb_l": 548492,
+        "nb_n": 7278,
+        "nb_npl_pct": "1.33",
+        "nb_share_npl_pct": "49.20",
+        "zj_ex_nb_l": 672387,
+        "zj_ex_nb_n": 1879,
+        "zj_ex_nb_npl_pct": "0.28",
+        "js_npl_pct": "0.74",
+        "sh_npl_pct": "0.94",
+        "bj_npl_pct": "0.93",
+        "gd_npl_pct": "0.67"
+      }
+    },
+    "collateral_dist_2021_2026h1": {
+      "2021": {
+        "credit": [
+          303969,
+          3418
+        ],
+        "guar": [
+          234276,
+          973
+        ],
+        "mort": [
+          248749,
+          2141
+        ],
+        "pledge": [
+          75715,
+          87
+        ]
+      },
+      "2022": {
+        "credit": [
+          380989,
+          3849
+        ],
+        "guar": [
+          280550,
+          743
+        ],
+        "mort": [
+          287987,
+          3172
+        ],
+        "pledge": [
+          96476,
+          82
+        ]
+      },
+      "2023": {
+        "credit": [
+          501850,
+          5593
+        ],
+        "guar": [
+          342976,
+          815
+        ],
+        "mort": [
+          319222,
+          3091
+        ],
+        "pledge": [
+          88670,
+          0
+        ]
+      },
+      "2024": {
+        "credit": [
+          581822,
+          6951
+        ],
+        "guar": [
+          434781,
+          547
+        ],
+        "mort": [
+          349972,
+          3769
+        ],
+        "pledge": [
+          109488,
+          0
+        ]
+      },
+      "2025H1": {
+        "credit": [
+          635858,
+          8067
+        ],
+        "guar": [
+          538829,
+          691
+        ],
+        "mort": [
+          345554,
+          3930
+        ],
+        "pledge": [
+          152972,
+          0
+        ]
+      },
+      "2025": {
+        "credit": [
+          678387,
+          7688
+        ],
+        "guar": [
+          569593,
+          665
+        ],
+        "mort": [
+          350054,
+          4711
+        ],
+        "pledge": [
+          135280,
+          83
+        ]
+      },
+      "2026H1": {
+        "credit": [
+          771012,
+          8124
+        ],
+        "guar": [
+          676764,
+          736
+        ],
+        "mort": [
+          353528,
+          5879
+        ],
+        "pledge": [
+          148654,
+          55
+        ]
+      }
+    },
+    "nonstandard_investments_2021_2026h1": {
+      "2021": {
+        "ac_nonstd": 115259,
+        "ac_nonstd_ta_pct": "5.72",
+        "ac_prov_to_nonstd_pct": "3.34",
+        "ac_p3_prov": 196,
+        "fvoci_nonstd": 32435,
+        "fvtpl_nonstd": 38934,
+        "broad_nonstd_total": 186628,
+        "broad_nonstd_ta_pct": "9.26",
+        "l3_fvtpl": 18
+      },
+      "2022": {
+        "ac_nonstd": 109725,
+        "ac_nonstd_ta_pct": "4.64",
+        "ac_prov_to_nonstd_pct": "2.01",
+        "ac_p3_prov": 254,
+        "fvoci_nonstd": 25090,
+        "fvtpl_nonstd": 43586,
+        "broad_nonstd_total": 178401,
+        "broad_nonstd_ta_pct": "7.54",
+        "l3_fvtpl": 26661
+      },
+      "2023": {
+        "ac_nonstd": 101062,
+        "ac_nonstd_ta_pct": "3.73",
+        "ac_prov_to_nonstd_pct": "1.86",
+        "ac_p3_prov": 0,
+        "fvoci_nonstd": 13972,
+        "fvtpl_nonstd": 14637,
+        "broad_nonstd_total": 129671,
+        "broad_nonstd_ta_pct": "4.78",
+        "l3_fvtpl": 8449
+      },
+      "2024": {
+        "ac_nonstd": 66083,
+        "ac_nonstd_ta_pct": "2.11",
+        "ac_prov_to_nonstd_pct": "1.57",
+        "ac_p3_prov": 0,
+        "fvoci_nonstd": 14687,
+        "fvtpl_nonstd": 24551,
+        "broad_nonstd_total": 105321,
+        "broad_nonstd_ta_pct": "3.37",
+        "l3_fvtpl": 3353
+      },
+      "2025H1": {
+        "ac_nonstd": 50545,
+        "ac_nonstd_ta_pct": "1.46",
+        "ac_prov_to_nonstd_pct": "1.28",
+        "ac_p3_prov": 0,
+        "fvoci_nonstd": 23267,
+        "fvtpl_nonstd": 18093,
+        "broad_nonstd_total": 91905,
+        "broad_nonstd_ta_pct": "2.65",
+        "l3_fvtpl": null
+      },
+      "2025": {
+        "ac_nonstd": 35188,
+        "ac_nonstd_ta_pct": "0.97",
+        "ac_prov_to_nonstd_pct": "1.34",
+        "ac_p3_prov": 0,
+        "fvoci_nonstd": 19156,
+        "fvtpl_nonstd": 9214,
+        "broad_nonstd_total": 63558,
+        "broad_nonstd_ta_pct": "1.75",
+        "l3_fvtpl": 1004
+      },
+      "2026H1": {
+        "ac_nonstd": 19130,
+        "ac_nonstd_ta_pct": "0.48",
+        "ac_prov_to_nonstd_pct": "1.86",
+        "ac_p3_prov": 0,
+        "fvoci_nonstd": 7827,
+        "fvtpl_nonstd": 4968,
+        "broad_nonstd_total": 31925,
+        "broad_nonstd_ta_pct": "0.81",
+        "l3_fvtpl": 4283
+      }
+    }
+  },
+  "module_d_retail_divergence_and_subsidiaries": {
+    "retail_3_lines_2021_2026h1": {
+      "2021": {
+        "cons": [
+          219847,
+          null
+        ],
+        "biz": [
+          75968,
+          null
+        ],
+        "mort": [
+          37313,
+          null
+        ],
+        "tot": [
+          333128,
+          4123
+        ]
+      },
+      "2022": {
+        "cons": [
+          243348,
+          null
+        ],
+        "biz": [
+          83599,
+          null
+        ],
+        "mort": [
+          64283,
+          null
+        ],
+        "tot": [
+          391230,
+          5431
+        ]
+      },
+      "2023": {
+        "cons": [
+          320958,
+          null
+        ],
+        "biz": [
+          98948,
+          null
+        ],
+        "mort": [
+          87291,
+          null
+        ],
+        "tot": [
+          507197,
+          7595
+        ]
+      },
+      "2024": {
+        "cons": [
+          357500,
+          5748
+        ],
+        "biz": [
+          101841,
+          3024
+        ],
+        "mort": [
+          98394,
+          616
+        ],
+        "tot": [
+          557735,
+          9388
+        ]
+      },
+      "2025H1": {
+        "cons": [
+          345243,
+          6328
+        ],
+        "biz": [
+          88912,
+          2931
+        ],
+        "mort": [
+          101155,
+          715
+        ],
+        "tot": [
+          535310,
+          9974
+        ]
+      },
+      "2025": {
+        "cons": [
+          341455,
+          6316
+        ],
+        "biz": [
+          90659,
+          3127
+        ],
+        "mort": [
+          102384,
+          914
+        ],
+        "tot": [
+          534498,
+          10357
+        ]
+      },
+      "2026H1": {
+        "cons": [
+          346037,
+          6148
+        ],
+        "biz": [
+          87896,
+          3348
+        ],
+        "mort": [
+          103071,
+          1239
+        ],
+        "tot": [
+          537004,
+          10735
+        ]
+      }
+    },
+    "group_minus_parent_diff": {
+      "2021": {
+        "sub_loans_tot": 71111,
+        "sub_loans_share_pct": "8.24",
+        "sub_corp_lease": 71111,
+        "sub_ret_cf": 0,
+        "sub_cons": 0,
+        "sub_biz": 0,
+        "sub_s3_gross": 50,
+        "sub_s3_share_pct": "0.75",
+        "sub_ov": 77,
+        "sub_ov_rate_pct": "0.11",
+        "sub_ov_cred": 8,
+        "sub_ov_guar": 69,
+        "sub_ov_coll": 0,
+        "parent_ov": 6443,
+        "parent_ov_rate_pct": "0.81",
+        "sub_ac_chg": 779,
+        "sub_ac_chg_share_pct": "8.41",
+        "sub_wo": 18,
+        "sub_wo_share_pct": "0.48",
+        "parent_wo": 3709,
+        "parent_wo_share_pct": "99.52",
+        "sub_rec": 0,
+        "sub_rec_share_pct": "0.00",
+        "parent_s3_to_loans_pct": "0.83"
+      },
+      "2022": {
+        "sub_loans_tot": 97262,
+        "sub_loans_share_pct": "9.30",
+        "sub_corp_lease": 90074,
+        "sub_ret_cf": 7188,
+        "sub_cons": 7184,
+        "sub_biz": 4,
+        "sub_s3_gross": 261,
+        "sub_s3_share_pct": "3.01",
+        "sub_ov": 463,
+        "sub_ov_rate_pct": "0.48",
+        "sub_ov_cred": 193,
+        "sub_ov_guar": 266,
+        "sub_ov_coll": 4,
+        "parent_ov": 8078,
+        "parent_ov_rate_pct": "0.85",
+        "sub_ac_chg": 1212,
+        "sub_ac_chg_share_pct": "11.19",
+        "sub_wo": 498,
+        "sub_wo_share_pct": "6.91",
+        "parent_wo": 6713,
+        "parent_wo_share_pct": "93.09",
+        "sub_rec": 81,
+        "sub_rec_share_pct": "5.86",
+        "parent_s3_to_loans_pct": "0.89"
+      },
+      "2023": {
+        "sub_loans_tot": 153193,
+        "sub_loans_share_pct": "12.23",
+        "sub_corp_lease": 111098,
+        "sub_ret_cf": 42095,
+        "sub_cons": 42084,
+        "sub_biz": 11,
+        "sub_s3_gross": 899,
+        "sub_s3_share_pct": "9.42",
+        "sub_ov": 1329,
+        "sub_ov_rate_pct": "0.87",
+        "sub_ov_cred": 684,
+        "sub_ov_guar": 634,
+        "sub_ov_coll": 11,
+        "parent_ov": 10355,
+        "parent_ov_rate_pct": "0.94",
+        "sub_ac_chg": 1518,
+        "sub_ac_chg_share_pct": "14.17",
+        "sub_wo": 329,
+        "sub_wo_share_pct": "3.95",
+        "parent_wo": 8007,
+        "parent_wo_share_pct": "96.05",
+        "sub_rec": 168,
+        "sub_rec_share_pct": "8.47",
+        "parent_s3_to_loans_pct": "0.79"
+      },
+      "2024": {
+        "sub_loans_tot": 188794,
+        "sub_loans_share_pct": "12.79",
+        "sub_corp_lease": 129730,
+        "sub_ret_cf": 59064,
+        "sub_cons": 59036,
+        "sub_biz": 28,
+        "sub_s3_gross": 1254,
+        "sub_s3_share_pct": "11.12",
+        "sub_ov": 2021,
+        "sub_ov_rate_pct": "1.07",
+        "sub_ov_cred": 1148,
+        "sub_ov_guar": 822,
+        "sub_ov_coll": 51,
+        "parent_ov": 11980,
+        "parent_ov_rate_pct": "0.93",
+        "sub_ac_chg": 2833,
+        "sub_ac_chg_share_pct": "24.21",
+        "sub_wo": 1874,
+        "sub_wo_share_pct": "13.42",
+        "parent_wo": 12095,
+        "parent_wo_share_pct": "86.58",
+        "sub_rec": 220,
+        "sub_rec_share_pct": "8.06",
+        "parent_s3_to_loans_pct": "0.78"
+      },
+      "2025H1": {
+        "sub_loans_tot": 211184,
+        "sub_loans_share_pct": "12.62",
+        "sub_corp_lease": 142321,
+        "sub_ret_cf": 68863,
+        "sub_cons": 68719,
+        "sub_biz": 144,
+        "sub_s3_gross": 1524,
+        "sub_s3_share_pct": "11.96",
+        "sub_ov": 2302,
+        "sub_ov_rate_pct": "1.09",
+        "sub_ov_cred": 1409,
+        "sub_ov_guar": 816,
+        "sub_ov_coll": 77,
+        "parent_ov": 12520,
+        "parent_ov_rate_pct": "0.86",
+        "sub_ac_chg": 1675,
+        "sub_ac_chg_share_pct": "19.89",
+        "sub_wo": 984,
+        "sub_wo_share_pct": "16.48",
+        "parent_wo": 4987,
+        "parent_wo_share_pct": "83.52",
+        "sub_rec": 148,
+        "sub_rec_share_pct": "10.69",
+        "parent_s3_to_loans_pct": "0.77"
+      },
+      "2025": {
+        "sub_loans_tot": 217481,
+        "sub_loans_share_pct": "12.55",
+        "sub_corp_lease": 150513,
+        "sub_ret_cf": 66968,
+        "sub_cons": 66615,
+        "sub_biz": 352,
+        "sub_s3_gross": 1446,
+        "sub_s3_share_pct": "10.97",
+        "sub_ov": 2011,
+        "sub_ov_rate_pct": "0.92",
+        "sub_ov_cred": 1126,
+        "sub_ov_guar": 718,
+        "sub_ov_coll": 167,
+        "parent_ov": 12962,
+        "parent_ov_rate_pct": "0.86",
+        "sub_ac_chg": 3543,
+        "sub_ac_chg_share_pct": "23.65",
+        "sub_wo": 2676,
+        "sub_wo_share_pct": "22.14",
+        "parent_wo": 9413,
+        "parent_wo_share_pct": "77.86",
+        "sub_rec": 429,
+        "sub_rec_share_pct": "15.46",
+        "parent_s3_to_loans_pct": "0.77"
+      },
+      "2026H1": {
+        "sub_loans_tot": 238853,
+        "sub_loans_share_pct": "12.25",
+        "sub_corp_lease": 166429,
+        "sub_ret_cf": 72423,
+        "sub_cons": 71380,
+        "sub_biz": 1043,
+        "sub_s3_gross": 1619,
+        "sub_s3_share_pct": "10.89",
+        "sub_ov": 2352,
+        "sub_ov_rate_pct": "0.98",
+        "sub_ov_cred": 1392,
+        "sub_ov_guar": 760,
+        "sub_ov_coll": 200,
+        "parent_ov": 14447,
+        "parent_ov_rate_pct": "0.84",
+        "sub_ac_chg": 2006,
+        "sub_ac_chg_share_pct": "18.83",
+        "sub_wo": 1165,
+        "sub_wo_share_pct": "20.64",
+        "parent_wo": 4480,
+        "parent_wo_share_pct": "79.36",
+        "sub_rec": 205,
+        "sub_rec_share_pct": "16.68",
+        "parent_s3_to_loans_pct": "0.77"
+      }
+    }
+  },
+  "module_e_peer_benchmark_and_dual_track_stress": {
+    "peer_9banks_26q3_26h1": [
+      {
+        "bank": "宁波银行",
+        "npl_26q3": "0.76",
+        "sml_26q3": "1.09",
+        "sml_plus_npl_26q3": "1.85",
+        "cov_26q3": "373.63",
+        "ov90_npl_26h1": "80.65",
+        "corp_re_npl_26h1": "0.25",
+        "retail_note_26h1": "零售2.00%(个经3.81%/按揭1.20%)",
+        "ac_nonstd_yi": "191.30",
+        "ac_nonstd_ta_pct": "0.48",
+        "ac_prov_nonstd_pct": "1.86*(AC_S3=0)"
+      },
+      {
+        "bank": "江苏银行",
+        "npl_26q3": "0.81",
+        "sml_26q3": "1.20",
+        "sml_plus_npl_26q3": "2.01",
+        "cov_26q3": "316.70",
+        "ov90_npl_26h1": "87.53",
+        "corp_re_npl_26h1": "4.18",
+        "retail_note_26h1": "零售1.03%(个经3.06%)",
+        "ac_nonstd_yi": "101.13",
+        "ac_nonstd_ta_pct": "0.18",
+        "ac_prov_nonstd_pct": "68.89"
+      },
+      {
+        "bank": "南京银行",
+        "npl_26q3": "0.83",
+        "sml_26q3": "0.98",
+        "sml_plus_npl_26q3": "1.81",
+        "cov_26q3": "321.15",
+        "ov90_npl_26h1": "90.04",
+        "corp_re_npl_26h1": "2.36",
+        "retail_note_26h1": "母个贷1.42%(按揭0.47%)",
+        "ac_nonstd_yi": "38.67",
+        "ac_nonstd_ta_pct": "0.12",
+        "ac_prov_nonstd_pct": "61.13"
+      },
+      {
+        "bank": "招商银行",
+        "npl_26q3": "0.94",
+        "sml_26q3": "1.59",
+        "sml_plus_npl_26q3": "2.53",
+        "cov_26q3": "389.39",
+        "ov90_npl_26h1": "81.30*",
+        "corp_re_npl_26h1": "4.47",
+        "retail_note_26h1": "卡1.90%/按揭0.48%/小微1.39%",
+        "ac_nonstd_yi": "909.50",
+        "ac_nonstd_ta_pct": "0.66",
+        "ac_prov_nonstd_pct": "34.53"
+      },
+      {
+        "bank": "平安银行",
+        "npl_26q3": "1.05",
+        "sml_26q3": "2.07",
+        "sml_plus_npl_26q3": "3.12",
+        "cov_26q3": "214.75",
+        "ov90_npl_26h1": "83.10*",
+        "corp_re_npl_26h1": "2.15",
+        "retail_note_26h1": "卡2.23%(Q3:2.15%)",
+        "ac_nonstd_yi": "1537.43",
+        "ac_nonstd_ta_pct": "2.55",
+        "ac_prov_nonstd_pct": "5.31"
+      },
+      {
+        "bank": "兴业银行",
+        "npl_26q3": "1.08",
+        "sml_26q3": "1.77",
+        "sml_plus_npl_26q3": "2.85",
+        "cov_26q3": "222.68",
+        "ov90_npl_26h1": "89.10",
+        "corp_re_npl_26h1": "1.36",
+        "retail_note_26h1": "卡3.79%",
+        "ac_nonstd_yi": "4905.89",
+        "ac_nonstd_ta_pct": "4.28",
+        "ac_prov_nonstd_pct": "7.75"
+      },
+      {
+        "bank": "中信银行",
+        "npl_26q3": "1.15",
+        "sml_26q3": "1.74",
+        "sml_plus_npl_26q3": "2.89",
+        "cov_26q3": "201.94",
+        "ov90_npl_26h1": "88.58",
+        "corp_re_npl_26h1": "3.29",
+        "retail_note_26h1": "卡2.57%",
+        "ac_nonstd_yi": "2036.66",
+        "ac_nonstd_ta_pct": "1.96",
+        "ac_prov_nonstd_pct": "12.72"
+      },
+      {
+        "bank": "浦发银行",
+        "npl_26q3": "1.24",
+        "sml_26q3": "1.97†",
+        "sml_plus_npl_26q3": "3.22†",
+        "cov_26q3": "195.66",
+        "ov90_npl_26h1": "88.36",
+        "corp_re_npl_26h1": "3.32",
+        "retail_note_26h1": "卡2.01%",
+        "ac_nonstd_yi": "2967.12",
+        "ac_nonstd_ta_pct": "2.85",
+        "ac_prov_nonstd_pct": "6.99"
+      },
+      {
+        "bank": "上海银行",
+        "npl_26q3": "1.99",
+        "sml_26q3": "1.85",
+        "sml_plus_npl_26q3": "3.84",
+        "cov_26q3": "163.76",
+        "ov90_npl_26h1": "74.38",
+        "corp_re_npl_26h1": "3.80",
+        "retail_note_26h1": "卡2.51%",
+        "ac_nonstd_yi": "455.16",
+        "ac_nonstd_ta_pct": "1.33",
+        "ac_prov_nonstd_pct": "25.98"
+      }
+    ],
+    "excess_provision_26q3": {
+      "prov_26q3_mn": "56181",
+      "npl_26q3_mn": "15037",
+      "excess_above_150_mn": "33625.50",
+      "excess_above_250_mn": "18588.50",
+      "excess_above_300_mn": "11070.00",
+      "excess_150_to_pb_discount_x": "2.53",
+      "excess_250_to_pb_discount_x": "1.40"
+    },
+    "keep_provision_track_breakeven": {
+      "0bp_1.71%": {
+        "12.0": {
+          "max_imp_mn": "19707.91",
+          "breakeven_cc_pct": "1.05"
+        },
+        "10.0": {
+          "max_imp_mn": "25170.00",
+          "breakeven_cc_pct": "1.34"
+        },
+        "8.0": {
+          "max_imp_mn": "30632.09",
+          "breakeven_cc_pct": "1.63"
+        }
+      },
+      "-10bp_1.61%": {
+        "12.0": {
+          "max_imp_mn": "16250.49",
+          "breakeven_cc_pct": "0.86"
+        },
+        "10.0": {
+          "max_imp_mn": "21712.57",
+          "breakeven_cc_pct": "1.15"
+        },
+        "8.0": {
+          "max_imp_mn": "27174.66",
+          "breakeven_cc_pct": "1.44"
+        }
+      },
+      "-15bp_1.56%": {
+        "12.0": {
+          "max_imp_mn": "14521.77",
+          "breakeven_cc_pct": "0.77"
+        },
+        "10.0": {
+          "max_imp_mn": "19983.86",
+          "breakeven_cc_pct": "1.06"
+        },
+        "8.0": {
+          "max_imp_mn": "25445.94",
+          "breakeven_cc_pct": "1.35"
+        }
+      }
+    },
+    "release_provision_track": {
+      "to_300_release_mn": "11070.00",
+      "to_250_release_mn": "18588.50",
+      "extra_30bp_annual_mn": "5645.31",
+      "extra_50bp_annual_mn": "9408.85",
+      "years_300_at_30bp": "1.96",
+      "years_300_at_50bp": "1.18",
+      "years_250_at_30bp": "3.29",
+      "years_250_at_50bp": "1.98"
+    },
+    "stress_test_3_scenarios_26q3": {
+      "Base_26Q3": {
+        "pool_a": "0",
+        "pool_b": "0",
+        "pool_c": "0",
+        "pre_tax_loss_mn": "0",
+        "after_tax_25_mn": "0.00",
+        "after_tax_etr_mn": "0.00",
+        "equity_impact_pct": "0.00",
+        "bvps_after_yuan": "37.1216",
+        "pb_at_35_11": "0.9458",
+        "group_cet1_after_pct": "9.56",
+        "group_buffer_bp": "181",
+        "parent_cet1_after_90pct_pct": "8.90",
+        "parent_cet1_after_100pct_pct": "8.90",
+        "parent_buffer_100pct_bp": "115",
+        "cov_if_stock_absorbed_pct": "373.62"
+      },
+      "S1_Mild": {
+        "pool_a": "3372",
+        "pool_b": "1800",
+        "pool_c": "1500",
+        "pre_tax_loss_mn": "6672",
+        "after_tax_25_mn": "5004.00",
+        "after_tax_etr_mn": "6046.17",
+        "equity_impact_pct": "2.04",
+        "bvps_after_yuan": "36.3639",
+        "pb_at_35_11": "0.9655",
+        "group_cet1_after_pct": "9.36",
+        "group_buffer_bp": "161",
+        "parent_cet1_after_90pct_pct": "8.70",
+        "parent_cet1_after_100pct_pct": "8.68",
+        "parent_buffer_100pct_bp": "93",
+        "cov_if_stock_absorbed_pct": "329.25"
+      },
+      "S2_Bear": {
+        "pool_a": "7867",
+        "pool_b": "4200",
+        "pool_c": "3800",
+        "pre_tax_loss_mn": "15867",
+        "after_tax_25_mn": "11900.25",
+        "after_tax_etr_mn": "14378.68",
+        "equity_impact_pct": "4.85",
+        "bvps_after_yuan": "35.3195",
+        "pb_at_35_11": "0.9941",
+        "group_cet1_after_pct": "9.09",
+        "group_buffer_bp": "134",
+        "parent_cet1_after_90pct_pct": "8.43",
+        "parent_cet1_after_100pct_pct": "8.38",
+        "parent_buffer_100pct_bp": "63",
+        "cov_if_stock_absorbed_pct": "268.10"
+      },
+      "S3_Extreme": {
+        "pool_a": "14048",
+        "pool_b": "8000",
+        "pool_c": "8500",
+        "pre_tax_loss_mn": "30548",
+        "after_tax_25_mn": "22911.00",
+        "after_tax_etr_mn": "27682.60",
+        "equity_impact_pct": "9.35",
+        "bvps_after_yuan": "33.6521",
+        "pb_at_35_11": "1.0433",
+        "group_cet1_after_pct": "8.66",
+        "group_buffer_bp": "91",
+        "parent_cet1_after_90pct_pct": "8.00",
+        "parent_cet1_after_100pct_pct": "7.91",
+        "parent_buffer_100pct_bp": "16",
+        "cov_if_stock_absorbed_pct": "170.47"
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "anchor_mkt_cap",
+      "actual": "2318.52",
+      "expected": "2318.52",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_bvps",
+      "actual": "37.1216",
+      "expected": "37.1216",
+      "diff": "0.0000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_pb",
+      "actual": "0.9458",
+      "expected": "0.9458",
+      "diff": "0.0000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_group_cet1",
+      "actual": "9.56",
+      "expected": "9.56",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_parent_cet1",
+      "actual": "8.90",
+      "expected": "8.90",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2021",
+      "actual": "6619",
+      "expected": "6619",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2021",
+      "actual": "862709",
+      "expected": "862709",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2021",
+      "actual": "0.77",
+      "expected": "0.77",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2021",
+      "actual": "525.50",
+      "expected": "525.52",
+      "diff": "0.02",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2021",
+      "actual": "4.03",
+      "expected": "4.03",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2021",
+      "actual": "34783",
+      "expected": "34783",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2021",
+      "actual": "6520",
+      "expected": "6520",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2022",
+      "actual": "7846",
+      "expected": "7846",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2022",
+      "actual": "1046002",
+      "expected": "1046002",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2022",
+      "actual": "0.75",
+      "expected": "0.75",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2022",
+      "actual": "504.92",
+      "expected": "504.90",
+      "diff": "0.02",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2022",
+      "actual": "3.79",
+      "expected": "3.79",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2022",
+      "actual": "39616",
+      "expected": "39616",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2022",
+      "actual": "8437",
+      "expected": "8437",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2023",
+      "actual": "9499",
+      "expected": "9499",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2023",
+      "actual": "1252718",
+      "expected": "1252718",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2023",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2023",
+      "actual": "461.07",
+      "expected": "461.04",
+      "diff": "0.03",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2023",
+      "actual": "3.50",
+      "expected": "3.50",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2023",
+      "actual": "43797",
+      "expected": "43797",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2023",
+      "actual": "11684",
+      "expected": "11684",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2024",
+      "actual": "11267",
+      "expected": "11267",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2024",
+      "actual": "1476063",
+      "expected": "1476063",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2024",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2024",
+      "actual": "389.37",
+      "expected": "389.35",
+      "diff": "0.02",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2024",
+      "actual": "2.97",
+      "expected": "2.97",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2024",
+      "actual": "43870",
+      "expected": "43870",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2024",
+      "actual": "14001",
+      "expected": "14001",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2025Q1",
+      "actual": "12459",
+      "expected": "12459",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2025Q1",
+      "actual": "1640169",
+      "expected": "1640169",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2025Q1",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2025Q1",
+      "actual": "370.57",
+      "expected": "370.57",
+      "diff": "0.00",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2025Q1",
+      "actual": "2.81",
+      "expected": "2.81",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2025H1",
+      "actual": "12688",
+      "expected": "12688",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2025H1",
+      "actual": "1673213",
+      "expected": "1673213",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2025H1",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2025H1",
+      "actual": "374.19",
+      "expected": "374.16",
+      "diff": "0.03",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2025H1",
+      "actual": "2.84",
+      "expected": "2.84",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2025H1",
+      "actual": "47477",
+      "expected": "47477",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2025H1",
+      "actual": "14822",
+      "expected": "14822",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2025Q3",
+      "actual": "12995",
+      "expected": "12995",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2025Q3",
+      "actual": "1716823",
+      "expected": "1716823",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2025Q3",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2025Q3",
+      "actual": "375.91",
+      "expected": "375.92",
+      "diff": "0.01",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2025Q3",
+      "actual": "2.85",
+      "expected": "2.85",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2025",
+      "actual": "13147",
+      "expected": "13147",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2025",
+      "actual": "1733314",
+      "expected": "1733314",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2025",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2025",
+      "actual": "373.16",
+      "expected": "373.16",
+      "diff": "0.00",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2025",
+      "actual": "2.83",
+      "expected": "2.83",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2025",
+      "actual": "49060",
+      "expected": "49060",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2025",
+      "actual": "14973",
+      "expected": "14973",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2026Q1",
+      "actual": "14394",
+      "expected": "14394",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2026Q1",
+      "actual": "1897045",
+      "expected": "1897045",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2026Q1",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2026Q1",
+      "actual": "369.37",
+      "expected": "369.39",
+      "diff": "0.02",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2026Q1",
+      "actual": "2.80",
+      "expected": "2.80",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2026H1",
+      "actual": "14794",
+      "expected": "14794",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2026H1",
+      "actual": "1949958",
+      "expected": "1949958",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2026H1",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2026H1",
+      "actual": "373.36",
+      "expected": "373.35",
+      "diff": "0.01",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2026H1",
+      "actual": "2.83",
+      "expected": "2.83",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_ac_fvoci_eq_2026H1",
+      "actual": "55235",
+      "expected": "55235",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "overdue_sum_2026H1",
+      "actual": "16799",
+      "expected": "16799",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_sum_2026Q3",
+      "actual": "15037",
+      "expected": "15037",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_tot_sum_2026Q3",
+      "actual": "1970690",
+      "expected": "1970690",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "5tier_npl_pct_2026Q3",
+      "actual": "0.76",
+      "expected": "0.76",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "5tier_cov_2026Q3",
+      "actual": "373.62",
+      "expected": "373.63",
+      "diff": "0.01",
+      "tol": "0.04",
+      "pass": true
+    },
+    {
+      "name": "5tier_lpr_2026Q3",
+      "actual": "2.85",
+      "expected": "2.85",
+      "diff": "0.00",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2021",
+      "actual": "34783",
+      "expected": "34783",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2022",
+      "actual": "39456",
+      "expected": "39456",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2023",
+      "actual": "43797",
+      "expected": "43797",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2024",
+      "actual": "43870",
+      "expected": "43870",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2025Q1",
+      "actual": "46169",
+      "expected": "46169",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2025H1",
+      "actual": "47477",
+      "expected": "47477",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2025Q3_cum",
+      "actual": "48850",
+      "expected": "48850",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2025",
+      "actual": "49060",
+      "expected": "49060",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2026Q1",
+      "actual": "53167",
+      "expected": "53167",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2026H1",
+      "actual": "55235",
+      "expected": "55235",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "prov_roll_2026Q3_cum",
+      "actual": "56181",
+      "expected": "56181",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "cum_wo_21_25",
+      "actual": "45332",
+      "expected": "45332",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "cum_wo_all_21_25",
+      "actual": "46412",
+      "expected": "46412",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "cum_rec_21_25",
+      "actual": "10141",
+      "expected": "10141",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ttm_loan_chg",
+      "actual": "17789",
+      "expected": "17789",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ttm_net_form",
+      "actual": "12415",
+      "expected": "12415",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2021",
+      "actual": "866160",
+      "expected": "866160",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2021",
+      "actual": "794255",
+      "expected": "794255",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2021",
+      "actual": "33717",
+      "expected": "33717",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2021",
+      "actual": "31189",
+      "expected": "31189",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2022",
+      "actual": "1049541",
+      "expected": "1049541",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2022",
+      "actual": "951223",
+      "expected": "951223",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2022",
+      "actual": "38564",
+      "expected": "38564",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2022",
+      "actual": "34964",
+      "expected": "34964",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2023",
+      "actual": "1256792",
+      "expected": "1256792",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2023",
+      "actual": "1101732",
+      "expected": "1101732",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2023",
+      "actual": "42878",
+      "expected": "42878",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2023",
+      "actual": "37921",
+      "expected": "37921",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2024",
+      "actual": "1480474",
+      "expected": "1480474",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2024",
+      "actual": "1289763",
+      "expected": "1289763",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2024",
+      "actual": "43094",
+      "expected": "43094",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2024",
+      "actual": "36970",
+      "expected": "36970",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2025H1",
+      "actual": "1677489",
+      "expected": "1677489",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2025H1",
+      "actual": "1464331",
+      "expected": "1464331",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2025H1",
+      "actual": "46533",
+      "expected": "46533",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2025H1",
+      "actual": "39577",
+      "expected": "39577",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2025",
+      "actual": "1738218",
+      "expected": "1738218",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2025",
+      "actual": "1518233",
+      "expected": "1518233",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2025",
+      "actual": "47980",
+      "expected": "47980",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2025",
+      "actual": "40568",
+      "expected": "40568",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_sum_2026H1",
+      "actual": "1955218",
+      "expected": "1955218",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_sum_2026H1",
+      "actual": "1713466",
+      "expected": "1713466",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_g_p_sum_2026H1",
+      "actual": "53959",
+      "expected": "53959",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ifrs9_p_p_sum_2026H1",
+      "actual": "45504",
+      "expected": "45504",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2021",
+      "actual": "12354",
+      "expected": "12354",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2022",
+      "actual": "10431",
+      "expected": "10431",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2023",
+      "actual": "8940",
+      "expected": "8940",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2024",
+      "actual": "10679",
+      "expected": "10679",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2025H1",
+      "actual": "9352",
+      "expected": "9352",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2025",
+      "actual": "15279",
+      "expected": "15279",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "imp_is_sum_2026H1",
+      "actual": "11577",
+      "expected": "11577",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2021",
+      "actual": "386869",
+      "expected": "386869",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2022",
+      "actual": "515057",
+      "expected": "515057",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2022",
+      "actual": "2952",
+      "expected": "2952",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_stage_sum_2022",
+      "actual": "515057",
+      "expected": "515057",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2023",
+      "actual": "505175",
+      "expected": "505175",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2023",
+      "actual": "1555",
+      "expected": "1555",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_stage_sum_2023",
+      "actual": "505175",
+      "expected": "505175",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2024",
+      "actual": "583267",
+      "expected": "583267",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2024",
+      "actual": "1358",
+      "expected": "1358",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_stage_sum_2024",
+      "actual": "583267",
+      "expected": "583267",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2025H1",
+      "actual": "618452",
+      "expected": "618452",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2025H1",
+      "actual": "2497",
+      "expected": "2497",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2025",
+      "actual": "597231",
+      "expected": "597231",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2025",
+      "actual": "1789",
+      "expected": "1789",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_stage_sum_2025",
+      "actual": "597231",
+      "expected": "597231",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_sum_2026H1",
+      "actual": "658947",
+      "expected": "658947",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_ecl_sum_2026H1",
+      "actual": "2173",
+      "expected": "2173",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "offbal_stage_sum_2026H1",
+      "actual": "658947",
+      "expected": "658947",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "dta_group_26q3_pct_cet1",
+      "actual": "1.62",
+      "expected": "1.62",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "dta_parent_26q3_pct_cet1",
+      "actual": "1.16",
+      "expected": "1.16",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_tot_26h1",
+      "actual": "1412954",
+      "expected": "1412954",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_npl_26h1",
+      "actual": "4059",
+      "expected": "4059",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_npl_pct_26h1",
+      "actual": "0.29",
+      "expected": "0.29",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2021",
+      "actual": "862709",
+      "expected": "862709",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2022",
+      "actual": "1046002",
+      "expected": "1046002",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2023",
+      "actual": "1252718",
+      "expected": "1252718",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2024",
+      "actual": "1476063",
+      "expected": "1476063",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2025H1",
+      "actual": "1673213",
+      "expected": "1673213",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2025",
+      "actual": "1733314",
+      "expected": "1733314",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "corp_plus_ret_tot_2026H1",
+      "actual": "1949958",
+      "expected": "1949958",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "trade_pool_26h1",
+      "actual": "447513",
+      "expected": "447513",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "trade_npl_pct_26h1",
+      "actual": "0.53",
+      "expected": "0.53",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2021",
+      "actual": "862709",
+      "expected": "862709",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2021",
+      "actual": "6619",
+      "expected": "6619",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2022",
+      "actual": "1046002",
+      "expected": "1046002",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2022",
+      "actual": "7846",
+      "expected": "7846",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2023",
+      "actual": "1252718",
+      "expected": "1252718",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2023",
+      "actual": "9499",
+      "expected": "9499",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2024",
+      "actual": "1476063",
+      "expected": "1476063",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2024",
+      "actual": "11267",
+      "expected": "11267",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2025",
+      "actual": "1733314",
+      "expected": "1733314",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2025",
+      "actual": "13147",
+      "expected": "13147",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_l_2026H1",
+      "actual": "1949958",
+      "expected": "1949958",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "reg_tot_n_2026H1",
+      "actual": "14794",
+      "expected": "14794",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2021",
+      "actual": "862709",
+      "expected": "862709",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2021",
+      "actual": "6619",
+      "expected": "6619",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2022",
+      "actual": "1046002",
+      "expected": "1046002",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2022",
+      "actual": "7846",
+      "expected": "7846",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2023",
+      "actual": "1252718",
+      "expected": "1252718",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2023",
+      "actual": "9499",
+      "expected": "9499",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2024",
+      "actual": "1476063",
+      "expected": "1476063",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2024",
+      "actual": "11267",
+      "expected": "11267",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2025H1",
+      "actual": "1673213",
+      "expected": "1673213",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2025H1",
+      "actual": "12688",
+      "expected": "12688",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2025",
+      "actual": "1733314",
+      "expected": "1733314",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2025",
+      "actual": "13147",
+      "expected": "13147",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_l_2026H1",
+      "actual": "1949958",
+      "expected": "1949958",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "coll_tot_n_2026H1",
+      "actual": "14794",
+      "expected": "14794",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2021",
+      "actual": "3846",
+      "expected": "3846",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2022",
+      "actual": "2208",
+      "expected": "2208",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2023",
+      "actual": "1869",
+      "expected": "1869",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2024",
+      "actual": "1031",
+      "expected": "1031",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2025H1",
+      "actual": "638",
+      "expected": "638",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2025",
+      "actual": "470",
+      "expected": "470",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_prov_stage_sum_2026H1",
+      "actual": "351",
+      "expected": "351",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_nonstd_26h1",
+      "actual": "19130",
+      "expected": "19130",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_nonstd_26h1_ta",
+      "actual": "0.48",
+      "expected": "0.48",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ac_nonstd_26h1_yoy_drop",
+      "actual": "-45.63",
+      "expected": "-45.63",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2021",
+      "actual": "333128",
+      "expected": "333128",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2022",
+      "actual": "391230",
+      "expected": "391230",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2023",
+      "actual": "507197",
+      "expected": "507197",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2024",
+      "actual": "557735",
+      "expected": "557735",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_npl_sum_2024",
+      "actual": "9388",
+      "expected": "9388",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2025H1",
+      "actual": "535310",
+      "expected": "535310",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_npl_sum_2025H1",
+      "actual": "9974",
+      "expected": "9974",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2025",
+      "actual": "534498",
+      "expected": "534498",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_npl_sum_2025",
+      "actual": "10357",
+      "expected": "10357",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_bal_sum_2026H1",
+      "actual": "537004",
+      "expected": "537004",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_npl_sum_2026H1",
+      "actual": "10735",
+      "expected": "10735",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_loan_share",
+      "actual": "27.54",
+      "expected": "27.54",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_npl_share",
+      "actual": "72.56",
+      "expected": "72.56",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_npl_pct",
+      "actual": "2.00",
+      "expected": "2.00",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_cons_npl_pct",
+      "actual": "1.78",
+      "expected": "1.78",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_biz_npl_pct",
+      "actual": "3.81",
+      "expected": "3.81",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "ret_26h1_mort_npl_pct",
+      "actual": "1.20",
+      "expected": "1.20",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2021",
+      "actual": "862709",
+      "expected": "862709",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2021",
+      "actual": "791598",
+      "expected": "791598",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2021",
+      "actual": "6520",
+      "expected": "6520",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2021",
+      "actual": "6443",
+      "expected": "6443",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2022",
+      "actual": "1046002",
+      "expected": "1046002",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2022",
+      "actual": "948740",
+      "expected": "948740",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2022",
+      "actual": "8541",
+      "expected": "8541",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2022",
+      "actual": "8078",
+      "expected": "8078",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2023",
+      "actual": "1252718",
+      "expected": "1252718",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2023",
+      "actual": "1099525",
+      "expected": "1099525",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2023",
+      "actual": "11684",
+      "expected": "11684",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2023",
+      "actual": "10355",
+      "expected": "10355",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2024",
+      "actual": "1476063",
+      "expected": "1476063",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2024",
+      "actual": "1287269",
+      "expected": "1287269",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2024",
+      "actual": "14001",
+      "expected": "14001",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2024",
+      "actual": "11980",
+      "expected": "11980",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2025H1",
+      "actual": "1673213",
+      "expected": "1673213",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2025H1",
+      "actual": "1462029",
+      "expected": "1462029",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2025H1",
+      "actual": "14822",
+      "expected": "14822",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2025H1",
+      "actual": "12520",
+      "expected": "12520",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2025",
+      "actual": "1733314",
+      "expected": "1733314",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2025",
+      "actual": "1515833",
+      "expected": "1515833",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2025",
+      "actual": "14973",
+      "expected": "14973",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2025",
+      "actual": "12962",
+      "expected": "12962",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_tot_prod_2026H1",
+      "actual": "1949958",
+      "expected": "1949958",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_tot_prod_2026H1",
+      "actual": "1711105",
+      "expected": "1711105",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "g_ov_prod_2026H1",
+      "actual": "16799",
+      "expected": "16799",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "p_ov_prod_2026H1",
+      "actual": "14447",
+      "expected": "14447",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_25_cons_matches_cf",
+      "actual": "66615",
+      "expected": "66615",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_corp",
+      "actual": "166429",
+      "expected": "166429",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_ret",
+      "actual": "72423",
+      "expected": "72423",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_cons",
+      "actual": "71380",
+      "expected": "71380",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_biz",
+      "actual": "1043",
+      "expected": "1043",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_ac_chg_share",
+      "actual": "18.83",
+      "expected": "18.83",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_all_chg_share",
+      "actual": "18.49",
+      "expected": "18.49",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "sub_26h1_wo_share",
+      "actual": "20.64",
+      "expected": "20.64",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "26h1_sub_s3_tot",
+      "actual": "1619",
+      "expected": "1619",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "26h1_sub_ov_rate",
+      "actual": "0.98",
+      "expected": "0.98",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "26h1_parent_ov_rate",
+      "actual": "0.84",
+      "expected": "0.84",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "excess_150",
+      "actual": "33625.50",
+      "expected": "33625.50",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "excess_250",
+      "actual": "18588.50",
+      "expected": "18588.50",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "excess_300",
+      "actual": "11070.00",
+      "expected": "11070.00",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "excess_150_vs_pb_disc",
+      "actual": "2.53",
+      "expected": "2.53",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "excess_250_vs_pb_disc",
+      "actual": "1.40",
+      "expected": "1.40",
+      "diff": "0.00",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "breakeven_10roe_nim_m10",
+      "actual": "1.15",
+      "expected": "1.15",
+      "diff": "0.00",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "s3_parent_cet1_floor",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "s3_bvps_above_35_11",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2021",
+      "actual": "31189",
+      "expected": "31189",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2022",
+      "actual": "34964",
+      "expected": "34964",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2023",
+      "actual": "37921",
+      "expected": "37921",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2024",
+      "actual": "36970",
+      "expected": "36970",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2025H1",
+      "actual": "39577",
+      "expected": "39577",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2025",
+      "actual": "40568",
+      "expected": "40568",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "parent_ac_roll_2026H1",
+      "actual": "45504",
+      "expected": "45504",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2021",
+      "actual": "33717",
+      "expected": "33717",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2022",
+      "actual": "38724",
+      "expected": "38724",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2023",
+      "actual": "42878",
+      "expected": "42878",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2024",
+      "actual": "43094",
+      "expected": "43094",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2025H1",
+      "actual": "46533",
+      "expected": "46533",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2025",
+      "actual": "47980",
+      "expected": "47980",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "group_ac_roll_2026H1",
+      "actual": "53959",
+      "expected": "53959",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2021",
+      "actual": "1066",
+      "expected": "1066",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2022",
+      "actual": "892",
+      "expected": "892",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2023",
+      "actual": "919",
+      "expected": "919",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2024",
+      "actual": "776",
+      "expected": "776",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2025H1",
+      "actual": "944",
+      "expected": "944",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2025",
+      "actual": "1080",
+      "expected": "1080",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "fvoci_loan_roll_2026H1",
+      "actual": "1276",
+      "expected": "1276",
+      "diff": "0",
+      "tol": "0",
+      "pass": true
+    }
+  ]
+}
