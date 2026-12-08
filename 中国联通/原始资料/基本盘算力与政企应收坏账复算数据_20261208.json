@@ -1,0 +1,1547 @@
+{
+  "meta": {
+    "company": "中国联通 (600050.SH / 00762.HK)",
+    "chapter": "第2章：基本盘（联网通信）vs 第二曲线（算网数智/智算 Capex）与政企应收账款坏账穿透",
+    "snapshot_anchor": "2026-12-08 14:43 (1 HKD = 0.8513 CNY)",
+    "market_prices_snapshot": {
+      "600050.SH_cny": "4.35",
+      "00762.HK_hkd": "5.215",
+      "00762.HK_cny": "4.4395",
+      "600941.SH_cny": "105.35",
+      "00941.HK_hkd": "77.60",
+      "601728.SH_cny": "6.92",
+      "00728.HK_hkd": "4.33"
+    },
+    "arithmetic_engine": "decimal.Decimal (prec=28)",
+    "checks_total": 75,
+    "checks_passed": 75,
+    "checks_failed": 0
+  },
+  "module_1_core_vs_second_curve": {
+    "cas_rev_metrics": {
+      "2021": {
+        "total_rev_yi": "3278.54",
+        "service_rev_yi": "2961.53",
+        "bb_mobile_data_yi": "1559.18",
+        "bb_mobile_data_share_pct": "52.65",
+        "data_internet_app_yi": "608.33",
+        "data_internet_app_share_pct": "20.54",
+        "voice_yi": "220.39",
+        "product_sales_yi": "317.01",
+        "product_gp_yi": "10.19",
+        "product_gm_pct": "3.21",
+        "total_gm_pct": "24.55",
+        "da_share_of_serv_pct": "27.52"
+      },
+      "2022": {
+        "total_rev_yi": "3549.44",
+        "service_rev_yi": "3193.48",
+        "bb_mobile_data_yi": "1559.18",
+        "bb_mobile_data_share_pct": "48.82",
+        "data_internet_app_yi": "777.80",
+        "data_internet_app_share_pct": "24.36",
+        "voice_yi": "213.03",
+        "product_sales_yi": "355.95",
+        "product_gp_yi": "8.76",
+        "product_gm_pct": "2.46",
+        "total_gm_pct": "24.25",
+        "da_share_of_serv_pct": "25.78"
+      },
+      "2023": {
+        "total_rev_yi": "3725.97",
+        "service_rev_yi": "3351.70",
+        "bb_mobile_data_yi": "1547.48",
+        "bb_mobile_data_share_pct": "46.17",
+        "data_internet_app_yi": "896.45",
+        "data_internet_app_share_pct": "26.75",
+        "voice_yi": "212.07",
+        "product_sales_yi": "374.27",
+        "product_gp_yi": "10.24",
+        "product_gm_pct": "2.74",
+        "total_gm_pct": "24.52",
+        "da_share_of_serv_pct": "23.86"
+      },
+      "2024": {
+        "total_rev_yi": "3895.89",
+        "service_rev_yi": "3459.76",
+        "bb_mobile_data_yi": "1541.89",
+        "bb_mobile_data_share_pct": "44.57",
+        "data_internet_app_yi": "993.58",
+        "data_internet_app_share_pct": "28.72",
+        "voice_yi": "204.00",
+        "product_sales_yi": "436.14",
+        "product_gp_yi": "11.48",
+        "product_gm_pct": "2.63",
+        "total_gm_pct": "23.42",
+        "da_share_of_serv_pct": "22.48"
+      },
+      "2025": {
+        "total_rev_yi": "3922.23",
+        "service_rev_yi": "3477.38",
+        "bb_mobile_data_yi": "1532.21",
+        "bb_mobile_data_share_pct": "44.06",
+        "data_internet_app_yi": "1035.59",
+        "data_internet_app_share_pct": "29.78",
+        "voice_yi": "195.57",
+        "product_sales_yi": "444.84",
+        "product_gp_yi": "15.48",
+        "product_gm_pct": "3.48",
+        "total_gm_pct": "23.54",
+        "da_share_of_serv_pct": "21.51"
+      },
+      "25H1": {
+        "total_rev_yi": "2002.02",
+        "service_rev_yi": "1783.56",
+        "bb_mobile_data_yi": "770.52",
+        "bb_mobile_data_share_pct": "43.20",
+        "data_internet_app_yi": "550.25",
+        "data_internet_app_share_pct": "30.85",
+        "voice_yi": "98.43",
+        "product_sales_yi": "218.46",
+        "product_gp_yi": "7.36",
+        "product_gm_pct": "3.37",
+        "total_gm_pct": "27.06",
+        "da_share_of_serv_pct": "20.93"
+      },
+      "26H1": {
+        "total_rev_yi": "2013.64",
+        "service_rev_yi": "1779.56",
+        "bb_mobile_data_yi": "739.31",
+        "bb_mobile_data_share_pct": "41.54",
+        "data_internet_app_yi": "588.31",
+        "data_internet_app_share_pct": "33.06",
+        "voice_yi": "97.55",
+        "product_sales_yi": "234.08",
+        "product_gp_yi": "7.91",
+        "product_gm_pct": "3.38",
+        "total_gm_pct": "23.82",
+        "da_share_of_serv_pct": "20.72"
+      }
+    },
+    "cas_rev_yoy": {
+      "2022_vs_2021": {
+        "total_rev_yoy_pct": "8.26",
+        "service_rev_yoy_pct": "7.83",
+        "bb_mobile_data_yoy_pct": "-0.00",
+        "data_internet_app_yoy_pct": "27.86",
+        "voice_yoy_pct": "-3.34",
+        "product_sales_yoy_pct": "12.28"
+      },
+      "2023_vs_2022": {
+        "total_rev_yoy_pct": "4.97",
+        "service_rev_yoy_pct": "4.95",
+        "bb_mobile_data_yoy_pct": "-0.75",
+        "data_internet_app_yoy_pct": "15.26",
+        "voice_yoy_pct": "-0.45",
+        "product_sales_yoy_pct": "5.14"
+      },
+      "2024_vs_2023": {
+        "total_rev_yoy_pct": "4.56",
+        "service_rev_yoy_pct": "3.22",
+        "bb_mobile_data_yoy_pct": "-0.36",
+        "data_internet_app_yoy_pct": "10.83",
+        "voice_yoy_pct": "-3.80",
+        "product_sales_yoy_pct": "16.53"
+      },
+      "2025_vs_2024": {
+        "total_rev_yoy_pct": "0.68",
+        "service_rev_yoy_pct": "0.51",
+        "bb_mobile_data_yoy_pct": "-0.63",
+        "data_internet_app_yoy_pct": "4.23",
+        "voice_yoy_pct": "-4.13",
+        "product_sales_yoy_pct": "2.00"
+      },
+      "26H1_vs_25H1": {
+        "total_rev_yoy_pct": "0.58",
+        "service_rev_yoy_pct": "-0.22",
+        "bb_mobile_data_yoy_pct": "-4.05",
+        "data_internet_app_yoy_pct": "6.92",
+        "voice_yoy_pct": "-0.89",
+        "product_sales_yoy_pct": "7.15"
+      }
+    },
+    "hkfrs_9m26_metrics": {
+      "9m26_serv_rev_m": "260893",
+      "9m25_serv_rev_m": "261637",
+      "9m26_serv_rev_yoy_pct": "-0.28",
+      "9m26_prod_sales_m": "33754",
+      "9m26_prod_gp_m": "1105",
+      "9m26_prod_gm_pct": "3.27",
+      "9m26_prod_yoy_pct": "7.68",
+      "9m26_net_op_supp_yoy_pct": "3.68",
+      "9m26_da_yoy_pct": "-1.11",
+      "9m26_staff_yoy_pct": "19.16"
+    },
+    "capex_and_compute_mix": {
+      "2022_yi": {
+        "capex": "742.0",
+        "compute": "124.0",
+        "compute_share_pct": "16.71",
+        "capex_to_serv_pct": "23.23"
+      },
+      "2023_yi": {
+        "capex": "738.7",
+        "capex_to_serv_pct": "22.04"
+      },
+      "2024_yi": {
+        "capex": "613.7",
+        "compute_yoy_pct": "+19",
+        "capex_to_serv_pct": "17.74"
+      },
+      "2025_yi": {
+        "capex": "541.5",
+        "capex_to_serv_pct": "15.57"
+      },
+      "25H1_yi": {
+        "capex": "202.0",
+        "compute_max_est_yi": "49.50",
+        "capex_to_serv_pct": "11.33"
+      },
+      "26H1_yi": {
+        "capex": "240.8",
+        "capex_yoy_pct": "19.21",
+        "compute_share_pct": "37",
+        "compute_est_yi": "89.10",
+        "compute_yoy_pct": ">80",
+        "capex_to_serv_pct": "13.53"
+      },
+      "2026E_guidance_yi": {
+        "capex_approx": "500",
+        "compute_share_pct": ">35"
+      }
+    },
+    "definition_shift_timeline": [
+      {
+        "period": "2023AR",
+        "strategic_buckets": "两大主业（联网通信2446亿 / 算网数智752亿）",
+        "cloud_compute_definition": "联通云510亿（+41.6%，不含IDC，含云资源/平台/服务/集成/互联/安全）"
+      },
+      {
+        "period": "2024AR",
+        "strategic_buckets": "两大主业（联网通信76% +1.5% / 算网数智24% +9.6%）",
+        "cloud_compute_definition": "联通云686亿（+17.1%，附注5首次并入云IDC口径）；IDC 259亿（+7.4%）"
+      },
+      {
+        "period": "2025AR",
+        "strategic_buckets": "四大核心赛道（连接/算力/服务/安全）",
+        "cloud_compute_definition": "停披联通云绝对额仅报+5.2%；新增算力业务收入=计算服务+IDC（占服务收入>15%，+1.1pp）；IDC 281亿（+8.5%）"
+      },
+      {
+        "period": "2026Q1/H1/Q3",
+        "strategic_buckets": "四大核心赛道",
+        "cloud_compute_definition": "算力业务再扩口=智算中心+智能计算+数智应用+云智服务（26Q1 154亿 +8.3%；26H1 419亿 +13%；9M26 +12.2%，其中智算中心+10.4%）"
+      }
+    ]
+  },
+  "module_2_ar_aging_ecl_seasonality": {
+    "ar_aging_summary": {
+      "2021": {
+        "gross_yi": "295.74",
+        "allow_yi": "102.22",
+        "net_yi": "193.52",
+        "allow_ratio_pct": "34.56",
+        "lt_1y_yi": "230.03",
+        "gt_1y_yi": "65.70",
+        "gt_1y_share_pct": "22.22",
+        "gt_2y_yi": "38.91",
+        "gt_2y_share_pct": "13.16",
+        "gt_3y_yi": "24.85",
+        "gt_3y_share_pct": "8.40",
+        "y1_2_yi": "26.80",
+        "y2_3_yi": "14.05"
+      },
+      "2022": {
+        "gross_yi": "424.47",
+        "allow_yi": "144.76",
+        "net_yi": "279.71",
+        "allow_ratio_pct": "34.10",
+        "lt_1y_yi": "321.69",
+        "gt_1y_yi": "102.78",
+        "gt_1y_share_pct": "24.21",
+        "gt_2y_yi": "52.03",
+        "gt_2y_share_pct": "12.26",
+        "gt_3y_yi": "31.88",
+        "gt_3y_share_pct": "7.51",
+        "y1_2_yi": "50.75",
+        "y2_3_yi": "20.15"
+      },
+      "2023": {
+        "gross_yi": "586.86",
+        "allow_yi": "187.02",
+        "net_yi": "399.83",
+        "allow_ratio_pct": "31.87",
+        "lt_1y_yi": "430.67",
+        "gt_1y_yi": "156.18",
+        "gt_1y_share_pct": "26.61",
+        "gt_2y_yi": "66.22",
+        "gt_2y_share_pct": "11.28",
+        "gt_3y_yi": "38.25",
+        "gt_3y_share_pct": "6.52",
+        "y1_2_yi": "89.96",
+        "y2_3_yi": "27.97"
+      },
+      "2024": {
+        "gross_yi": "816.98",
+        "allow_yi": "240.96",
+        "net_yi": "576.02",
+        "allow_ratio_pct": "29.49",
+        "lt_1y_yi": "568.51",
+        "gt_1y_yi": "248.47",
+        "gt_1y_share_pct": "30.41",
+        "gt_2y_yi": "104.90",
+        "gt_2y_share_pct": "12.84",
+        "gt_3y_yi": "50.85",
+        "gt_3y_share_pct": "6.22",
+        "y1_2_yi": "143.57",
+        "y2_3_yi": "54.04"
+      },
+      "2025": {
+        "gross_yi": "927.23",
+        "allow_yi": "279.66",
+        "net_yi": "647.57",
+        "allow_ratio_pct": "30.16",
+        "lt_1y_yi": "591.37",
+        "gt_1y_yi": "335.86",
+        "gt_1y_share_pct": "36.22",
+        "gt_2y_yi": "157.40",
+        "gt_2y_share_pct": "16.98",
+        "gt_3y_yi": "77.07",
+        "gt_3y_share_pct": "8.31",
+        "y1_2_yi": "178.46",
+        "y2_3_yi": "80.33"
+      },
+      "26H1": {
+        "gross_yi": "1142.04",
+        "allow_yi": "347.02",
+        "net_yi": "795.03",
+        "allow_ratio_pct": "30.39",
+        "lt_1y_yi": "711.01",
+        "gt_1y_yi": "431.03",
+        "gt_1y_share_pct": "37.74",
+        "gt_2y_yi": "213.15",
+        "gt_2y_share_pct": "18.66",
+        "gt_3y_yi": "104.15",
+        "gt_3y_share_pct": "9.12",
+        "y1_2_yi": "217.88",
+        "y2_3_yi": "109.00"
+      }
+    },
+    "ar_extra_points_yi": {
+      "25H1_gross": "1036.13",
+      "25H1_allow": "321.09",
+      "25H1_net": "715.04",
+      "26Q1_net": "775.26",
+      "26Q3_net": "789.38"
+    },
+    "allow_rollforward": {
+      "2021": {
+        "open_yi": "97.16",
+        "prov_yi": "25.64",
+        "recov_yi": "0.00",
+        "writeoff_yi": "20.58",
+        "close_yi": "102.22",
+        "writeoff_to_gt3y_pct": "82.79"
+      },
+      "2022": {
+        "open_yi": "102.22",
+        "prov_yi": "55.19",
+        "recov_yi": "0.00",
+        "writeoff_yi": "12.65",
+        "close_yi": "144.76",
+        "writeoff_to_gt3y_pct": "39.70"
+      },
+      "2023": {
+        "open_yi": "144.76",
+        "prov_yi": "58.26",
+        "recov_yi": "0.00",
+        "writeoff_yi": "16.00",
+        "close_yi": "187.02",
+        "writeoff_to_gt3y_pct": "41.82"
+      },
+      "2024": {
+        "open_yi": "187.02",
+        "prov_yi": "68.77",
+        "recov_yi": "0.80",
+        "writeoff_yi": "15.63",
+        "close_yi": "240.96",
+        "writeoff_to_gt3y_pct": "30.74"
+      },
+      "2025": {
+        "open_yi": "240.96",
+        "prov_yi": "53.58",
+        "recov_yi": "0.96",
+        "writeoff_yi": "15.84",
+        "close_yi": "279.66",
+        "writeoff_to_gt3y_pct": "20.56"
+      },
+      "25H1": {
+        "open_yi": "240.96",
+        "prov_yi": "79.77",
+        "recov_yi": "0.49",
+        "writeoff_yi": "0.13",
+        "close_yi": "321.09",
+        "writeoff_to_gt3y_pct": null
+      },
+      "26H1": {
+        "open_yi": "279.66",
+        "prov_yi": "67.07",
+        "recov_yi": "0.36",
+        "writeoff_yi": "0.07",
+        "close_yi": "347.02",
+        "writeoff_to_gt3y_pct": "0.07"
+      }
+    },
+    "gov_ent_ecl_5yr": {
+      "2021": {
+        "bal_yi": "211.39",
+        "allow_yi": "69.39",
+        "share_of_total_ar_gross_pct": "71.48",
+        "blended_ecl_pct": "32.82",
+        "gt1y_bal_yi": "51.66",
+        "gt1y_allow_yi": "44.28",
+        "gt1y_net_yi": "7.38",
+        "gt1y_blended_ecl_pct": "85.71",
+        "exact_bucket_rates_pct": {
+          "not_due": "3.79",
+          "od_lt1y": "27.74",
+          "od_1_2y": "71.21",
+          "od_2_3y": "88.35",
+          "od_gt3y": "100.00"
+        },
+        "disclosed_bucket_rates_pct": {
+          "not_due": "4.00",
+          "od_lt1y": "28.00",
+          "od_1_2y": "71.00",
+          "od_2_3y": "88.00",
+          "od_gt3y": "100.00"
+        }
+      },
+      "2022": {
+        "bal_yi": "330.23",
+        "allow_yi": "106.55",
+        "share_of_total_ar_gross_pct": "77.80",
+        "blended_ecl_pct": "32.26",
+        "gt1y_bal_yi": "85.09",
+        "gt1y_allow_yi": "69.98",
+        "gt1y_net_yi": "15.11",
+        "gt1y_blended_ecl_pct": "82.25",
+        "exact_bucket_rates_pct": {
+          "not_due": "2.80",
+          "od_lt1y": "20.62",
+          "od_1_2y": "65.25",
+          "od_2_3y": "100.00",
+          "od_gt3y": "100.00"
+        },
+        "disclosed_bucket_rates_pct": {
+          "not_due": "3.00",
+          "od_lt1y": "21.00",
+          "od_1_2y": "65.00",
+          "od_2_3y": "100.00",
+          "od_gt3y": "100.00"
+        }
+      },
+      "2023": {
+        "bal_yi": "494.54",
+        "allow_yi": "146.79",
+        "share_of_total_ar_gross_pct": "84.27",
+        "blended_ecl_pct": "29.68",
+        "gt1y_bal_yi": "136.11",
+        "gt1y_allow_yi": "98.98",
+        "gt1y_net_yi": "37.13",
+        "gt1y_blended_ecl_pct": "72.72",
+        "exact_bucket_rates_pct": {
+          "not_due": "2.17",
+          "od_lt1y": "17.44",
+          "od_1_2y": "57.60",
+          "od_2_3y": "89.04",
+          "od_gt3y": "100.00"
+        },
+        "disclosed_bucket_rates_pct": {
+          "not_due": "2.00",
+          "od_lt1y": "17.00",
+          "od_1_2y": "58.00",
+          "od_2_3y": "89.00",
+          "od_gt3y": "100.00"
+        }
+      },
+      "2024": {
+        "bal_yi": "702.50",
+        "allow_yi": "197.66",
+        "share_of_total_ar_gross_pct": "85.99",
+        "blended_ecl_pct": "28.14",
+        "gt1y_bal_yi": "224.86",
+        "gt1y_allow_yi": "145.91",
+        "gt1y_net_yi": "78.95",
+        "gt1y_blended_ecl_pct": "64.89",
+        "exact_bucket_rates_pct": {
+          "not_due": "2.25",
+          "od_lt1y": "14.26",
+          "od_1_2y": "48.95",
+          "od_2_3y": "79.54",
+          "od_gt3y": "98.76"
+        },
+        "disclosed_bucket_rates_pct": {
+          "not_due": "2.00",
+          "od_lt1y": "14.00",
+          "od_1_2y": "49.00",
+          "od_2_3y": "80.00",
+          "od_gt3y": "99.00"
+        }
+      },
+      "2025": {
+        "bal_yi": "801.48",
+        "allow_yi": "233.84",
+        "share_of_total_ar_gross_pct": "86.44",
+        "blended_ecl_pct": "29.18",
+        "gt1y_bal_yi": "304.80",
+        "gt1y_allow_yi": "183.66",
+        "gt1y_net_yi": "121.14",
+        "gt1y_blended_ecl_pct": "60.26",
+        "exact_bucket_rates_pct": {
+          "not_due": "2.48",
+          "od_lt1y": "12.97",
+          "od_1_2y": "44.29",
+          "od_2_3y": "66.32",
+          "od_gt3y": "93.45"
+        },
+        "disclosed_bucket_rates_pct": {
+          "not_due": "2.00",
+          "od_lt1y": "13.00",
+          "od_1_2y": "44.00",
+          "od_2_3y": "66.00",
+          "od_gt3y": "93.00"
+        }
+      }
+    },
+    "ecl_counterfactuals": {
+      "actual_2025_gov_allow_yi": "233.84",
+      "at_2024_exact_rates_allow_yi": "259.18",
+      "delta_vs_2024_exact_yi": "25.34",
+      "delta_vs_2024_exact_pct_of_fy25_ebt": "10.02",
+      "at_2024_headline_rates_allow_yi": "258.47",
+      "delta_vs_2024_headline_yi": "24.63",
+      "at_2021_exact_rates_allow_yi": "353.94",
+      "delta_vs_2021_exact_yi": "120.11",
+      "actual_2025_gt1y_gov_allow_yi": "183.66",
+      "gt1y_at_ct_2025_exact_allow_yi": "252.75",
+      "delta_gt1y_vs_ct_exact_yi": "69.08",
+      "delta_gt1y_vs_ct_headline_yi": "68.42",
+      "delta_gt1y_vs_ct_exact_pct_of_fy25_ebt": "27.30"
+    },
+    "quarterly_ci_seasonality": {
+      "Unicom_yi": {
+        "FY24": "69.72",
+        "9M24": "104.73",
+        "24Q4_reversal": "-35.01",
+        "25Q1": "46.89",
+        "25Q2": "33.94",
+        "25Q3": "28.47",
+        "9M25": "109.30",
+        "25Q4_reversal": "-56.53",
+        "FY25": "52.77",
+        "26Q1": "41.57",
+        "26Q2": "26.30",
+        "26H1": "67.86",
+        "26Q3": "22.22",
+        "9M26": "90.08",
+        "9M26_vs_9M25_yi": "-19.22",
+        "9M26_vs_9M25_pct": "-17.58",
+        "25Q4_rev_pct_of_9M25": "51.72"
+      },
+      "CMCC_yi": {
+        "FY24": "145.09",
+        "25Q1": "66.60",
+        "25Q2": "63.35",
+        "25Q3": "54.85",
+        "9M25": "184.80",
+        "25Q4_reversal": "-98.57",
+        "FY25": "86.23",
+        "26Q1": "61.11",
+        "26Q2": "51.48",
+        "26H1": "112.59",
+        "26Q3": "51.30",
+        "9M26": "163.89",
+        "9M26_vs_9M25_yi": "-20.91",
+        "9M26_vs_9M25_pct": "-11.31",
+        "25Q4_rev_pct_of_9M25": "53.34"
+      },
+      "CT_yi": {
+        "FY24": "37.58",
+        "25Q1": "26.65",
+        "25Q2": "27.33",
+        "25Q3": "21.04",
+        "9M25": "75.02",
+        "25Q4_reversal": "-18.03",
+        "FY25": "56.99",
+        "26Q1": "37.37",
+        "26Q2": "25.54",
+        "26H1": "62.91",
+        "26Q3": "19.73",
+        "9M26": "82.65",
+        "9M26_vs_9M25_yi": "7.63",
+        "9M26_vs_9M25_pct": "10.17",
+        "25Q4_rev_pct_of_9M25": "24.03"
+      }
+    }
+  },
+  "module_3_working_capital_and_peer_matrix": {
+    "unicom_working_capital_2021_26q3": {
+      "2021": {
+        "ar_net_yi": "193.52",
+        "ca_curr_yi": "4.67",
+        "ar_plus_ca_yi": "198.19",
+        "ap_plus_np_yi": "1297.64",
+        "cl_plus_adv_yi": "458.38",
+        "liab_side_total_yi": "1756.01",
+        "net_working_cap_cushion_yi": "1557.82",
+        "ar_to_liab_side_pct": "11.29"
+      },
+      "2022": {
+        "ar_net_yi": "279.71",
+        "ca_curr_yi": "3.25",
+        "ar_plus_ca_yi": "282.96",
+        "ap_plus_np_yi": "1493.40",
+        "cl_plus_adv_yi": "451.25",
+        "liab_side_total_yi": "1944.65",
+        "net_working_cap_cushion_yi": "1661.69",
+        "ar_to_liab_side_pct": "14.55"
+      },
+      "2023": {
+        "ar_net_yi": "399.83",
+        "ca_curr_yi": "3.02",
+        "ar_plus_ca_yi": "402.85",
+        "ap_plus_np_yi": "1676.14",
+        "cl_plus_adv_yi": "465.03",
+        "liab_side_total_yi": "2141.17",
+        "net_working_cap_cushion_yi": "1738.32",
+        "ar_to_liab_side_pct": "18.81"
+      },
+      "2024": {
+        "ar_net_yi": "576.02",
+        "ca_curr_yi": "2.83",
+        "ar_plus_ca_yi": "578.85",
+        "ap_plus_np_yi": "1755.21",
+        "cl_plus_adv_yi": "469.91",
+        "liab_side_total_yi": "2225.12",
+        "net_working_cap_cushion_yi": "1646.27",
+        "ar_to_liab_side_pct": "26.01"
+      },
+      "2025": {
+        "ar_net_yi": "647.57",
+        "ca_curr_yi": "6.50",
+        "ar_plus_ca_yi": "654.07",
+        "ap_plus_np_yi": "1723.89",
+        "cl_plus_adv_yi": "473.85",
+        "liab_side_total_yi": "2197.74",
+        "net_working_cap_cushion_yi": "1543.67",
+        "ar_to_liab_side_pct": "29.76"
+      },
+      "26Q1": {
+        "ar_net_yi": "775.26",
+        "ca_curr_yi": "7.57",
+        "ar_plus_ca_yi": "782.83",
+        "ap_plus_np_yi": "1733.14",
+        "cl_plus_adv_yi": "424.50",
+        "liab_side_total_yi": "2157.64",
+        "net_working_cap_cushion_yi": "1374.81",
+        "ar_to_liab_side_pct": "36.28"
+      },
+      "26H1": {
+        "ar_net_yi": "795.03",
+        "ca_curr_yi": "7.33",
+        "ar_plus_ca_yi": "802.36",
+        "ap_plus_np_yi": "1765.73",
+        "cl_plus_adv_yi": "426.29",
+        "liab_side_total_yi": "2192.02",
+        "net_working_cap_cushion_yi": "1389.66",
+        "ar_to_liab_side_pct": "36.60"
+      },
+      "26Q3": {
+        "ar_net_yi": "789.38",
+        "ca_curr_yi": "7.50",
+        "ar_plus_ca_yi": "796.89",
+        "ap_plus_np_yi": "1779.48",
+        "cl_plus_adv_yi": "426.04",
+        "liab_side_total_yi": "2205.52",
+        "net_working_cap_cushion_yi": "1408.63",
+        "ar_to_liab_side_pct": "36.13"
+      }
+    },
+    "unicom_dso_days": {
+      "FY21_end": "21.54",
+      "FY25_avg": "56.93",
+      "9M26_avg": "66.57"
+    },
+    "three_peer_comparison": {
+      "FY25": {
+        "Unicom": {
+          "rev_yi": "3922.23",
+          "ar_gross_yi": "927.23",
+          "ar_net_yi": "647.57",
+          "allow_ratio_pct": "30.16",
+          "gt1y_share_pct": "36.22",
+          "ar_net_to_rev_pct": "16.51",
+          "dso_avg_days": "56.93",
+          "ci_yi": "52.77",
+          "ci_to_ebt_pct": "20.86",
+          "wc_cushion_yi": "1543.67",
+          "ar_ca_to_liab_pct": "29.76"
+        },
+        "CMCC": {
+          "rev_yi": "10501.87",
+          "ar_gross_yi": "1412.66",
+          "ar_net_yi": "997.62",
+          "allow_ratio_pct": "29.38",
+          "gt1y_share_pct": "34.44",
+          "ar_net_to_rev_pct": "9.50",
+          "dso_avg_days": "30.50",
+          "ci_yi": "86.23",
+          "ci_to_ebt_pct": "4.91",
+          "wc_cushion_yi": "3641.82",
+          "ar_ca_to_liab_pct": "24.77"
+        },
+        "CT": {
+          "rev_yi": "5239.25",
+          "ar_gross_yi": "648.88",
+          "ar_net_yi": "501.65",
+          "allow_ratio_pct": "22.69",
+          "gt1y_share_pct": "25.71",
+          "ar_net_to_rev_pct": "9.57",
+          "dso_avg_days": "31.28",
+          "ci_yi": "56.99",
+          "ci_to_ebt_pct": "13.35",
+          "wc_cushion_yi": "1627.06",
+          "ar_ca_to_liab_pct": "25.02"
+        }
+      },
+      "26H1": {
+        "Unicom": {
+          "ar_gross_yi": "1142.04",
+          "ar_net_yi": "795.03",
+          "ar_gross_hoh_pct": "23.17",
+          "allow_ratio_pct": "30.39",
+          "gt1y_share_pct": "37.74",
+          "ci_yi": "67.86",
+          "ci_to_ebt_pct": "60.46"
+        },
+        "CMCC": {
+          "ar_gross_yi": "1750.77",
+          "ar_net_yi": "1222.39",
+          "ar_gross_hoh_pct": "23.93",
+          "allow_ratio_pct": "30.18",
+          "gt1y_share_pct": "35.40",
+          "ci_yi": "112.59",
+          "ci_to_ebt_pct": "11.36"
+        },
+        "CT": {
+          "ar_gross_yi": "914.76",
+          "ar_net_yi": "706.85",
+          "ar_gross_hoh_pct": "40.98",
+          "allow_ratio_pct": "22.73",
+          "gt1y_share_pct": "24.91",
+          "ci_yi": "62.91",
+          "ci_to_ebt_pct": "24.42"
+        }
+      },
+      "9M26": {
+        "Unicom": {
+          "rev_yi": "2946.47",
+          "ebt_yi": "161.02",
+          "ci_yi": "90.08",
+          "ci_to_ebt_pct": "55.94",
+          "ar_net_yi": "789.38",
+          "ar_net_ytd_pct": "21.90",
+          "wc_cushion_yi": "1408.63",
+          "ar_ca_to_liab_pct": "36.13",
+          "ocf_yi": "596.86"
+        },
+        "CMCC": {
+          "rev_yi": "7802.95",
+          "ebt_yi": "1334.71",
+          "ci_yi": "163.89",
+          "ci_to_ebt_pct": "12.28",
+          "ar_net_yi": "1220.43",
+          "ar_net_ytd_pct": "22.33",
+          "wc_cushion_yi": "3141.72",
+          "ar_ca_to_liab_pct": "31.39",
+          "ocf_yi": "1852.90"
+        },
+        "CT": {
+          "rev_yi": "3801.00",
+          "ebt_yi": "343.68",
+          "ci_yi": "82.65",
+          "ci_to_ebt_pct": "24.05",
+          "ar_net_yi": "710.30",
+          "ar_net_ytd_pct": "41.59",
+          "wc_cushion_yi": "1403.51",
+          "ar_ca_to_liab_pct": "34.91",
+          "ocf_yi": "977.17"
+        }
+      }
+    },
+    "peer_cloud_ai_capex_facts": {
+      "CMCC": {
+        "FY25_capex_yi": "1509",
+        "2026E_capex_yi": "1366",
+        "26H1_fcf_yi": "538.69",
+        "26H1_compute_serv_yi": "529 (+14.0%)",
+        "26H1_ai_serv_yi": "493 (+0.9%)",
+        "FY25_compute_serv_yi": "898 (+11.1%)",
+        "FY25_ai_serv_yi": "908 (+5.3%)"
+      },
+      "CT": {
+        "FY25_capex_yi": "804 (算力202=25.1%)",
+        "26H1_capex_yi": "324",
+        "26H1_fcf_yi": "289 (+121.3%)",
+        "26H1_ctyun_yi": "618 (+7.8%)",
+        "26H1_ai_rev_yi": "311 (+7.1%)",
+        "9M26_ai_rev_yi": "462",
+        "FY25_ctyun_yi": "1207",
+        "FY25_ai_rev_yi": "123"
+      },
+      "Unicom": {
+        "FY25_capex_yi": "541.5",
+        "2026E_capex_yi": "~500 (算力>35%)",
+        "26H1_capex_yi": "240.8 (+19.2%, 算力37%/+80%+)",
+        "26H1_compute_4item_yi": "419 (+13%)",
+        "9M26_compute_yoy": "+12.2% (智算中心+10.4%)",
+        "FY25_idc_yi": "281 (+8.5%)"
+      }
+    }
+  },
+  "module_4_stress_tests_and_2027e_reanchor": {
+    "ch1_baseline_anchor": {
+      "ebt_2027e_yi": "232.76",
+      "np_2027e_yi": "191.22",
+      "a_parent_np_2027e_yi": "83.95",
+      "h_dps_cny": "0.3836",
+      "a_dps_cny": "0.1485",
+      "fy25_ci_base_yi": "52.77"
+    },
+    "stress_test_1_steady_state_ci": [
+      {
+        "scenario": "optimistic_debt_resolution",
+        "assumed_annual_ci_yi": "45.00",
+        "delta_ebt_vs_ch1_yi": "7.77",
+        "ebt_2027e_yi": "240.53",
+        "np_2027e_yi": "197.61",
+        "a_parent_np_2027e_yi": "86.76",
+        "h_dps_cny": "0.3964",
+        "a_dps_cny": "0.1534",
+        "a_yield_pct": "3.53",
+        "h_gross_yield_pct": "8.93",
+        "h_sc_net_yield_pct": "7.14"
+      },
+      {
+        "scenario": "ch1_baseline_fy25_ci",
+        "assumed_annual_ci_yi": "52.77",
+        "delta_ebt_vs_ch1_yi": "0.00",
+        "ebt_2027e_yi": "232.76",
+        "np_2027e_yi": "191.22",
+        "a_parent_np_2027e_yi": "83.95",
+        "h_dps_cny": "0.3836",
+        "a_dps_cny": "0.1485",
+        "a_yield_pct": "3.41",
+        "h_gross_yield_pct": "8.64",
+        "h_sc_net_yield_pct": "6.91"
+      },
+      {
+        "scenario": "mild_normalization",
+        "assumed_annual_ci_yi": "65.00",
+        "delta_ebt_vs_ch1_yi": "-12.23",
+        "ebt_2027e_yi": "220.53",
+        "np_2027e_yi": "181.18",
+        "a_parent_np_2027e_yi": "79.54",
+        "h_dps_cny": "0.3634",
+        "a_dps_cny": "0.1407",
+        "a_yield_pct": "3.23",
+        "h_gross_yield_pct": "8.19",
+        "h_sc_net_yield_pct": "6.55"
+      },
+      {
+        "scenario": "strict_ecl_normalization",
+        "assumed_annual_ci_yi": "85.00",
+        "delta_ebt_vs_ch1_yi": "-32.23",
+        "ebt_2027e_yi": "200.53",
+        "np_2027e_yi": "164.75",
+        "a_parent_np_2027e_yi": "72.33",
+        "h_dps_cny": "0.3305",
+        "a_dps_cny": "0.1279",
+        "a_yield_pct": "2.94",
+        "h_gross_yield_pct": "7.44",
+        "h_sc_net_yield_pct": "5.96"
+      },
+      {
+        "scenario": "severe_9m_annualized_stress",
+        "assumed_annual_ci_yi": "105.00",
+        "delta_ebt_vs_ch1_yi": "-52.23",
+        "ebt_2027e_yi": "180.53",
+        "np_2027e_yi": "148.31",
+        "a_parent_np_2027e_yi": "65.12",
+        "h_dps_cny": "0.2975",
+        "a_dps_cny": "0.1151",
+        "a_yield_pct": "2.65",
+        "h_gross_yield_pct": "6.70",
+        "h_sc_net_yield_pct": "5.36"
+      }
+    ],
+    "stress_test_2_ecl_catchup_pb": [
+      {
+        "case": "catchup_to_unicom_2024_ecl",
+        "pre_tax_cons_hit_yi": "25.34",
+        "post_tax_cons_hit_yi": "20.82",
+        "a_parent_hit_yi": "9.14",
+        "new_26q3_parent_eq_yi": "1721.23",
+        "parent_eq_drawdown_pct": "0.53",
+        "orig_bvps": "5.5346",
+        "new_bvps": "5.5054",
+        "orig_pb_x": "0.79",
+        "new_pb_x": "0.79"
+      },
+      {
+        "case": "catchup_gt1y_to_ct_2025_ecl",
+        "pre_tax_cons_hit_yi": "69.08",
+        "post_tax_cons_hit_yi": "56.76",
+        "a_parent_hit_yi": "24.92",
+        "new_26q3_parent_eq_yi": "1705.45",
+        "parent_eq_drawdown_pct": "1.44",
+        "orig_bvps": "5.5346",
+        "new_bvps": "5.4549",
+        "orig_pb_x": "0.79",
+        "new_pb_x": "0.80"
+      },
+      {
+        "case": "catchup_to_unicom_2021_ecl",
+        "pre_tax_cons_hit_yi": "120.11",
+        "post_tax_cons_hit_yi": "98.67",
+        "a_parent_hit_yi": "43.32",
+        "new_26q3_parent_eq_yi": "1687.05",
+        "parent_eq_drawdown_pct": "2.50",
+        "orig_bvps": "5.5346",
+        "new_bvps": "5.3961",
+        "orig_pb_x": "0.79",
+        "new_pb_x": "0.81"
+      }
+    ],
+    "stress_test_3_debt_resolution_release": [
+      {
+        "collection_ratio_pct": "20",
+        "cash_ocf_inflow_yi": "60.96",
+        "pre_tax_ebt_reversal_yi": "36.73",
+        "pct_of_fy25_ebt": "14.52",
+        "post_tax_cons_np_boost_yi": "30.18",
+        "a_parent_np_boost_yi": "13.25"
+      },
+      {
+        "collection_ratio_pct": "30",
+        "cash_ocf_inflow_yi": "91.44",
+        "pre_tax_ebt_reversal_yi": "55.10",
+        "pct_of_fy25_ebt": "21.78",
+        "post_tax_cons_np_boost_yi": "45.27",
+        "a_parent_np_boost_yi": "19.87"
+      }
+    ]
+  },
+  "verification_checks": [
+    {
+      "name": "cas_rev_2021_service_sum",
+      "lhs": "296153150971",
+      "rhs": "296153150971",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2021_total_sum",
+      "lhs": "327854494119",
+      "rhs": "327854494119",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2021_contract_sum",
+      "lhs": "327854494119",
+      "rhs": "327854494119",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2022_service_sum",
+      "lhs": "319348434190",
+      "rhs": "319348434190",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2022_total_sum",
+      "lhs": "354943879228",
+      "rhs": "354943879228",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2022_contract_sum",
+      "lhs": "354943879228",
+      "rhs": "354943879228",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2023_service_sum",
+      "lhs": "335170095575",
+      "rhs": "335170095575",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2023_total_sum",
+      "lhs": "372596794135",
+      "rhs": "372596794135",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2023_contract_sum",
+      "lhs": "372596794135",
+      "rhs": "372596794135",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2024_service_sum",
+      "lhs": "345975508510",
+      "rhs": "345975508510",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2024_total_sum",
+      "lhs": "389589219642",
+      "rhs": "389589219642",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2024_contract_sum",
+      "lhs": "389589219642",
+      "rhs": "389589219642",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2025_service_sum",
+      "lhs": "347738431672",
+      "rhs": "347738431672",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2025_total_sum",
+      "lhs": "392222880560",
+      "rhs": "392222880560",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_2025_contract_sum",
+      "lhs": "392222880560",
+      "rhs": "392222880560",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_25H1_service_sum",
+      "lhs": "178356036169",
+      "rhs": "178356036169",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_25H1_total_sum",
+      "lhs": "200202431028",
+      "rhs": "200202431028",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_25H1_contract_sum",
+      "lhs": "200202431028",
+      "rhs": "200202431028",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_26H1_service_sum",
+      "lhs": "177955592892",
+      "rhs": "177955592892",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_26H1_total_sum",
+      "lhs": "201363902351",
+      "rhs": "201363902351",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cas_rev_26H1_contract_sum",
+      "lhs": "201363902351",
+      "rhs": "201363902351",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "hk_9m26_rev_sum",
+      "lhs": "294647",
+      "rhs": "294647",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "hk_9m25_rev_sum",
+      "lhs": "292985",
+      "rhs": "292985",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "capex_26h1_yoy_approx_19_2",
+      "lhs": "19.21",
+      "rhs": "19.21",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2021_bucket_sum",
+      "lhs": "29573867829",
+      "rhs": "29573867829",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2021_net_diff",
+      "lhs": "19351822927",
+      "rhs": "19351822927",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2022_bucket_sum",
+      "lhs": "42446865955",
+      "rhs": "42446865955",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2022_net_diff",
+      "lhs": "27970682465",
+      "rhs": "27970682465",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2023_bucket_sum",
+      "lhs": "58685579522",
+      "rhs": "58685579522",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2023_net_diff",
+      "lhs": "39983364547",
+      "rhs": "39983364547",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2024_bucket_sum",
+      "lhs": "81697845931",
+      "rhs": "81697845931",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2024_net_diff",
+      "lhs": "57601781500",
+      "rhs": "57601781500",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2025_bucket_sum",
+      "lhs": "92722517360",
+      "rhs": "92722517360",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_2025_net_diff",
+      "lhs": "64756738340",
+      "rhs": "64756738340",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_26H1_bucket_sum",
+      "lhs": "114204308719",
+      "rhs": "114204308719",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_aging_26H1_net_diff",
+      "lhs": "79502649359",
+      "rhs": "79502649359",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ar_25h1_net",
+      "lhs": "71504315308",
+      "rhs": "71504315308",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_2021",
+      "lhs": "10222044902",
+      "rhs": "10222044902",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_2022",
+      "lhs": "14476183490",
+      "rhs": "14476183490",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_2023",
+      "lhs": "18702214975",
+      "rhs": "18702214975",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_2024",
+      "lhs": "24096064431",
+      "rhs": "24096064431",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_2025",
+      "lhs": "27965779020",
+      "rhs": "27965779020",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_25H1",
+      "lhs": "32108620503",
+      "rhs": "32108620503",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "allow_roll_26H1",
+      "lhs": "34701659360",
+      "rhs": "34701659360",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2021_bal",
+      "lhs": "21139393446",
+      "rhs": "21139393446",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2021_allow",
+      "lhs": "6938582395",
+      "rhs": "6938582395",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2022_bal",
+      "lhs": "33022590889",
+      "rhs": "33022590889",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2022_allow",
+      "lhs": "10654679298",
+      "rhs": "10654679298",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2023_bal",
+      "lhs": "49454015025",
+      "rhs": "49454015025",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2023_allow",
+      "lhs": "14678681744",
+      "rhs": "14678681744",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2024_bal",
+      "lhs": "70249912911",
+      "rhs": "70249912911",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2024_allow",
+      "lhs": "19766312273",
+      "rhs": "19766312273",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2025_bal",
+      "lhs": "80148043878",
+      "rhs": "80148043878",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "gov_ecl_2025_allow",
+      "lhs": "23383773950",
+      "rhs": "23383773950",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "u_ci_25_sum",
+      "lhs": "5277213620",
+      "rhs": "5277213620",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "u_ci_9m26_sum",
+      "lhs": "9008093021",
+      "rhs": "9008093021",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "m_ci_25_sum",
+      "lhs": "8623",
+      "rhs": "8623",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "m_ci_9m26_sum",
+      "lhs": "16389",
+      "rhs": "16389",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "c_ci_25_sum",
+      "lhs": "5698719055.54",
+      "rhs": "5698719055.54",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "c_ci_9m26_sum",
+      "lhs": "8264682915.50",
+      "rhs": "8264682915.50",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cmcc_24_ar_net",
+      "lhs": "75741",
+      "rhs": "75741",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cmcc_25_ar_net",
+      "lhs": "99762",
+      "rhs": "99762",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cmcc_26h1_ar_net",
+      "lhs": "122239",
+      "rhs": "122239",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cmcc_25_aging",
+      "lhs": "141266",
+      "rhs": "141266",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "cmcc_26h1_aging",
+      "lhs": "175077",
+      "rhs": "175077",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ct_24_ar_net",
+      "lhs": "39648270450.34",
+      "rhs": "39648270450.34",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ct_25_ar_net",
+      "lhs": "50165259624.83",
+      "rhs": "50165259624.83",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ct_26h1_ar_net",
+      "lhs": "70684551830.44",
+      "rhs": "70684551830.44",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ct_25_aging",
+      "lhs": "64887957756.41",
+      "rhs": "64887957756.41",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ct_26h1_aging",
+      "lhs": "91476301150.97",
+      "rhs": "91476301150.97",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "ch1_2027e_np_repro",
+      "lhs": "19122.31",
+      "rhs": "19122.28",
+      "diff": "0.03",
+      "tol": "0.1",
+      "passed": true
+    },
+    {
+      "name": "ch1_2027e_a_np_repro",
+      "lhs": "8395.45",
+      "rhs": "8395.44",
+      "diff": "0.01",
+      "tol": "0.1",
+      "passed": true
+    },
+    {
+      "name": "ch1_2027e_h_dps_repro",
+      "lhs": "0.3836",
+      "rhs": "0.3836",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "ch1_2027e_a_dps_repro",
+      "lhs": "0.1485",
+      "rhs": "0.1485",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "gt1y_gov25_identity",
+      "lhs": "30480129123",
+      "rhs": "30480129123",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    }
+  ]
+}
