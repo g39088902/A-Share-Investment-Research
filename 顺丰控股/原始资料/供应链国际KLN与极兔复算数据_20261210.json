@@ -1,0 +1,1802 @@
+{
+  "meta": {
+    "ticker": "002352.SZ / 06936.HK (关联标的: 00636.HK KLN, 01519.HK 极兔速递)",
+    "company": "顺丰控股股份有限公司",
+    "chapter": "第2章：供应链及国际“第二增长曲线”去魅：KLN、KEX、利息重分类与极兔 10% 交叉持股审计",
+    "anchor_date": "2026-12-10",
+    "fx_anchor": "1 HKD = 0.8529 CNY (2026-06-30 SF报表汇率: 1 USD = 6.7964 CNY = 7.8424 HKD)",
+    "checks_total": 118,
+    "checks_passed": 118,
+    "checks_failed": 0,
+    "checks_detail": [
+      {
+        "name": "jt_sf_share_sum",
+        "passed": true,
+        "detail": "SF J&T shares sum"
+      },
+      {
+        "name": "sf_ah_premium_gt_30",
+        "passed": true,
+        "detail": "AH=32.42811325572514757153159440"
+      },
+      {
+        "name": "kln_pb_below_050",
+        "passed": true,
+        "detail": "PB=0.4923682722408806309197749515"
+      },
+      {
+        "name": "sf_kln_pct_5152",
+        "passed": true,
+        "detail": "KLN%=51.52119064137667407636895606"
+      },
+      {
+        "name": "jt_issued_2611_check",
+        "passed": true,
+        "detail": "9647868163"
+      },
+      {
+        "name": "sf_jt_econ_pct",
+        "passed": true,
+        "detail": "10.20532580173169697821132408"
+      },
+      {
+        "name": "sf_jt_voting_pct",
+        "passed": true,
+        "detail": "5.320976417527553004870947707"
+      },
+      {
+        "name": "sc_pbt_tax_np_2022",
+        "passed": true,
+        "detail": "2938917-993055!=1945862"
+      },
+      {
+        "name": "sc_pbt_tax_np_2023",
+        "passed": true,
+        "detail": "-328849-205652!=-534501"
+      },
+      {
+        "name": "sc_pbt_tax_np_2024_orig",
+        "passed": true,
+        "detail": "-547911-776502!=-1324413"
+      },
+      {
+        "name": "sc_pbt_tax_np_2024R",
+        "passed": true,
+        "detail": "14803-776502!=-761699"
+      },
+      {
+        "name": "sc_pbt_tax_np_2025",
+        "passed": true,
+        "detail": "866462-678822!=187640"
+      },
+      {
+        "name": "sc_pbt_tax_np_2025H1R",
+        "passed": true,
+        "detail": "402372-410103!=-7731"
+      },
+      {
+        "name": "sc_pbt_tax_np_2026H1",
+        "passed": true,
+        "detail": "267927-237614!=30313"
+      },
+      {
+        "name": "2024_orig_vs_2024R_pbt",
+        "passed": true,
+        "detail": "2024 PBT zero residual"
+      },
+      {
+        "name": "2024_orig_vs_2024R_np",
+        "passed": true,
+        "detail": "2024 NP zero residual"
+      },
+      {
+        "name": "2024_orig_vs_2024R_liab",
+        "passed": true,
+        "detail": "2024 Liab zero residual"
+      },
+      {
+        "name": "kln_cas_split_2024",
+        "passed": true,
+        "detail": "2024 KLN CAS parent+NCI!=total"
+      },
+      {
+        "name": "kln_cas_split_2025",
+        "passed": true,
+        "detail": "2025 KLN CAS parent+NCI!=total"
+      },
+      {
+        "name": "kln_cas_split_2025H1",
+        "passed": true,
+        "detail": "2025H1 KLN CAS parent+NCI!=total"
+      },
+      {
+        "name": "kln_cas_split_2026H1",
+        "passed": true,
+        "detail": "2026H1 KLN CAS parent+NCI!=total"
+      },
+      {
+        "name": "2025_attr_np_check",
+        "passed": true,
+        "detail": "2025 true attr NP"
+      },
+      {
+        "name": "2025H1_attr_np_check",
+        "passed": true,
+        "detail": "25H1 true attr NP"
+      },
+      {
+        "name": "tax_26h1_etr_8869",
+        "passed": true,
+        "detail": "26H1 ETR"
+      },
+      {
+        "name": "tax_2025_etr_7834",
+        "passed": true,
+        "detail": "2025 ETR"
+      },
+      {
+        "name": "kln_24_rev_sum",
+        "passed": true,
+        "detail": "KLN 24 rev sum"
+      },
+      {
+        "name": "kln_25_rev_sum",
+        "passed": true,
+        "detail": "KLN 25 rev sum"
+      },
+      {
+        "name": "kln_26h1_rev_sum",
+        "passed": true,
+        "detail": "KLN 26H1 rev sum"
+      },
+      {
+        "name": "kln_25h1_rev_sum",
+        "passed": true,
+        "detail": "KLN 25H1 rev sum"
+      },
+      {
+        "name": "kln_26h1_capex_sum",
+        "passed": true,
+        "detail": "KLN 26H1 capex"
+      },
+      {
+        "name": "kln_25_capex_sum",
+        "passed": true,
+        "detail": "KLN 25 capex"
+      },
+      {
+        "name": "kln_bank_debt_26h1",
+        "passed": true,
+        "detail": "8818566"
+      },
+      {
+        "name": "kln_26h1_net_debt_ex_rest",
+        "passed": true,
+        "detail": "2859240"
+      },
+      {
+        "name": "kln_acq_math",
+        "passed": true,
+        "detail": "931.21M * 18.80"
+      },
+      {
+        "name": "kln_cum_dps_202",
+        "passed": true,
+        "detail": "2.02"
+      },
+      {
+        "name": "gw_24_sum",
+        "passed": true,
+        "detail": "10004365"
+      },
+      {
+        "name": "gw_25_sum",
+        "passed": true,
+        "detail": "9545309"
+      },
+      {
+        "name": "gw_26h1_sum",
+        "passed": true,
+        "detail": "9351345"
+      },
+      {
+        "name": "sc_gw_share_gt_98",
+        "passed": true,
+        "detail": "98.40036914475939022675347771"
+      },
+      {
+        "name": "scope_seg_sum_2024",
+        "passed": true,
+        "detail": "2024"
+      },
+      {
+        "name": "scope_seg_sum_2025",
+        "passed": true,
+        "detail": "2025"
+      },
+      {
+        "name": "scope_seg_sum_2025H1",
+        "passed": true,
+        "detail": "2025H1"
+      },
+      {
+        "name": "scope_seg_sum_2026H1",
+        "passed": true,
+        "detail": "2026H1"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-01",
+        "passed": true,
+        "detail": "calc=13.55024711696869851729818780 rep=13.55"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-02",
+        "passed": true,
+        "detail": "calc=13.54642313546423135464231350 rep=13.55"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-03",
+        "passed": true,
+        "detail": "calc=6.701221769714920399851906700 rep=6.70"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-04",
+        "passed": true,
+        "detail": "calc=14.19741162835619084411821520 rep=14.20"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-05",
+        "passed": true,
+        "detail": "calc=5.020153902528398680835470900 rep=5.02"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-06",
+        "passed": true,
+        "detail": "calc=10.93088857545839210155148100 rep=10.93"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-07",
+        "passed": true,
+        "detail": "calc=-2.825745682888540031397174250 rep=-2.83"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-08",
+        "passed": true,
+        "detail": "calc=-7.611152976639035418236623960 rep=-7.61"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-09",
+        "passed": true,
+        "detail": "calc=-6.304248515303791685701233440 rep=-6.30"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-10",
+        "passed": true,
+        "detail": "calc=-0.9341429238673517048108360600 rep=-0.93"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-11",
+        "passed": true,
+        "detail": "calc=1.861119799812324053800437900 rep=1.86"
+      },
+      {
+        "name": "sc_monthly_yoy_2025-12",
+        "passed": true,
+        "detail": "calc=2.352595206587266578444346400 rep=2.35"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-01",
+        "passed": true,
+        "detail": "calc=17.22887196227783822996010160 rep=17.23"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-02",
+        "passed": true,
+        "detail": "calc=-0.7468402910762160091918805100 rep=-0.75"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-03",
+        "passed": true,
+        "detail": "calc=9.004163775156141568355308800 rep=9.00"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-04",
+        "passed": true,
+        "detail": "calc=18.25101488497970230040595400 rep=18.25"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-05",
+        "passed": true,
+        "detail": "calc=24.49406838799720865317515700 rep=24.49"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-06",
+        "passed": true,
+        "detail": "calc=24.96821360457724094087730450 rep=24.97"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-07",
+        "passed": true,
+        "detail": "calc=16.65589660743134087237479810 rep=16.66"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-08",
+        "passed": true,
+        "detail": "calc=15.54649265905383360522022840 rep=15.55"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-09",
+        "passed": true,
+        "detail": "calc=28.13261823500731350560702100 rep=28.13"
+      },
+      {
+        "name": "sc_monthly_yoy_2026-10",
+        "passed": true,
+        "detail": "calc=26.10403897532610403897532610 rep=26.10"
+      },
+      {
+        "name": "brief_24_sc_sum",
+        "passed": true,
+        "detail": "703.54"
+      },
+      {
+        "name": "brief_25_sc_sum",
+        "passed": true,
+        "detail": "727.46"
+      },
+      {
+        "name": "brief_25h1_26h1_sc",
+        "passed": true,
+        "detail": "344.36, 399.20"
+      },
+      {
+        "name": "brief_26q3_sc_sum",
+        "passed": true,
+        "detail": "221.88, 184.73"
+      },
+      {
+        "name": "sf_cap_plus_res",
+        "passed": true,
+        "detail": "SF share capital + cap reserve"
+      },
+      {
+        "name": "sf_jt_lti_init",
+        "passed": true,
+        "detail": "SF LTI initial cost"
+      },
+      {
+        "name": "sf_0609_implied_fx",
+        "passed": true,
+        "detail": "0.8695700796738166240835578083"
+      },
+      {
+        "name": "sf_0609_implied_jt_cost_hkd",
+        "passed": true,
+        "detail": "8.544942792773221732790753568"
+      },
+      {
+        "name": "jt_ifrs_fvoci_bridge",
+        "passed": true,
+        "detail": "JT FVOCI bridge"
+      },
+      {
+        "name": "jt_0609_implied_usd_hkd",
+        "passed": true,
+        "detail": "7.833685856457790510071373345"
+      },
+      {
+        "name": "kln_pbt_2021",
+        "passed": true,
+        "detail": "2021"
+      },
+      {
+        "name": "kln_np_2021",
+        "passed": true,
+        "detail": "2021"
+      },
+      {
+        "name": "kln_pbt_2022",
+        "passed": true,
+        "detail": "2022"
+      },
+      {
+        "name": "kln_np_2022",
+        "passed": true,
+        "detail": "2022"
+      },
+      {
+        "name": "kln_pbt_2023",
+        "passed": true,
+        "detail": "2023"
+      },
+      {
+        "name": "kln_np_2023",
+        "passed": true,
+        "detail": "2023"
+      },
+      {
+        "name": "kln_pbt_2024",
+        "passed": true,
+        "detail": "2024"
+      },
+      {
+        "name": "kln_np_2024",
+        "passed": true,
+        "detail": "2024"
+      },
+      {
+        "name": "kln_pbt_2025",
+        "passed": true,
+        "detail": "2025"
+      },
+      {
+        "name": "kln_np_2025",
+        "passed": true,
+        "detail": "2025"
+      },
+      {
+        "name": "kln_pbt_2025H1",
+        "passed": true,
+        "detail": "2025H1"
+      },
+      {
+        "name": "kln_np_2025H1",
+        "passed": true,
+        "detail": "2025H1"
+      },
+      {
+        "name": "kln_pbt_2026H1",
+        "passed": true,
+        "detail": "2026H1"
+      },
+      {
+        "name": "kln_np_2026H1",
+        "passed": true,
+        "detail": "2026H1"
+      },
+      {
+        "name": "kln_bs_26h1_eq",
+        "passed": true,
+        "detail": "KLN 26H1 equity"
+      },
+      {
+        "name": "kln_bs_25_eq",
+        "passed": true,
+        "detail": "KLN 25 equity"
+      },
+      {
+        "name": "kln_bs_24_eq",
+        "passed": true,
+        "detail": "KLN 24 equity"
+      },
+      {
+        "name": "kln_fcf_25",
+        "passed": true,
+        "detail": "KLN 25 FCF"
+      },
+      {
+        "name": "kln_fcf_26h1",
+        "passed": true,
+        "detail": "KLN 26H1 FCF"
+      },
+      {
+        "name": "jt_24_np",
+        "passed": true,
+        "detail": "JT 24 NP"
+      },
+      {
+        "name": "jt_25_np",
+        "passed": true,
+        "detail": "JT 25 NP"
+      },
+      {
+        "name": "jt_26h1_np",
+        "passed": true,
+        "detail": "JT 26H1 NP"
+      },
+      {
+        "name": "jt_26h1_geo_rev",
+        "passed": true,
+        "detail": "JT 26H1 rev sum"
+      },
+      {
+        "name": "jt_25_geo_rev",
+        "passed": true,
+        "detail": "JT 25 rev sum"
+      },
+      {
+        "name": "jt_26h1_vol",
+        "passed": true,
+        "detail": "JT 26H1 parcel vol"
+      },
+      {
+        "name": "jt_26q3_vol",
+        "passed": true,
+        "detail": "JT 26Q3 parcel vol"
+      },
+      {
+        "name": "jt_26h1_bs_balance",
+        "passed": true,
+        "detail": "JT 26H1 B/S balance"
+      },
+      {
+        "name": "gw_roll_KLN业务",
+        "passed": true,
+        "detail": "KLN业务"
+      },
+      {
+        "name": "gw_roll_丰豪供应链(Haven)",
+        "passed": true,
+        "detail": "丰豪供应链(Haven)"
+      },
+      {
+        "name": "gw_roll_顺新晖冷链及供应链",
+        "passed": true,
+        "detail": "顺新晖冷链及供应链"
+      },
+      {
+        "name": "gw_roll_KEX业务",
+        "passed": true,
+        "detail": "KEX业务"
+      },
+      {
+        "name": "gw_roll_供应链及国际-其他",
+        "passed": true,
+        "detail": "供应链及国际-其他"
+      },
+      {
+        "name": "gw_roll_顺心快运业务",
+        "passed": true,
+        "detail": "顺心快运业务"
+      },
+      {
+        "name": "gw_roll_速运及大件-其他",
+        "passed": true,
+        "detail": "速运及大件-其他"
+      },
+      {
+        "name": "scen_保守情景_2026E",
+        "passed": true,
+        "detail": "{'year': '2026E', 'sc_rev_yi_cny': '830', 'sc_np_pre_interest_yi_cny': '0.5', 'restored_acq_interest_yi_cny': '5.5', 'sc_np_post_interest_yi_cny': '-5.00', 'kln_nci_yi_cny': '6.3', 'sc_attr_np_post_interest_yi_cny': '-11.30', 'jt_assumed_owner_np_musd': '420', 'sf_jt_equity_income_yi_cny': '1.64', 'combined_intl_plus_jt_attr_yi_cny': '-9.66'}"
+      },
+      {
+        "name": "scen_保守情景_2027E",
+        "passed": true,
+        "detail": "{'year': '2027E', 'sc_rev_yi_cny': '905', 'sc_np_pre_interest_yi_cny': '2.0', 'restored_acq_interest_yi_cny': '5.5', 'sc_np_post_interest_yi_cny': '-3.50', 'kln_nci_yi_cny': '6.0', 'sc_attr_np_post_interest_yi_cny': '-9.50', 'jt_assumed_owner_np_musd': '460', 'sf_jt_equity_income_yi_cny': '3.19', 'combined_intl_plus_jt_attr_yi_cny': '-6.31'}"
+      },
+      {
+        "name": "scen_保守情景_2028E",
+        "passed": true,
+        "detail": "{'year': '2028E', 'sc_rev_yi_cny': '980', 'sc_np_pre_interest_yi_cny': '3.5', 'restored_acq_interest_yi_cny': '5.5', 'sc_np_post_interest_yi_cny': '-2.00', 'kln_nci_yi_cny': '6.2', 'sc_attr_np_post_interest_yi_cny': '-8.20', 'jt_assumed_owner_np_musd': '520', 'sf_jt_equity_income_yi_cny': '3.61', 'combined_intl_plus_jt_attr_yi_cny': '-4.59'}"
+      },
+      {
+        "name": "scen_基准情景_2026E",
+        "passed": true,
+        "detail": "{'year': '2026E', 'sc_rev_yi_cny': '865', 'sc_np_pre_interest_yi_cny': '2.5', 'restored_acq_interest_yi_cny': '5.4', 'sc_np_post_interest_yi_cny': '-2.90', 'kln_nci_yi_cny': '6.6', 'sc_attr_np_post_interest_yi_cny': '-9.50', 'jt_assumed_owner_np_musd': '500', 'sf_jt_equity_income_yi_cny': '1.95', 'combined_intl_plus_jt_attr_yi_cny': '-7.55'}"
+      },
+      {
+        "name": "scen_基准情景_2027E",
+        "passed": true,
+        "detail": "{'year': '2027E', 'sc_rev_yi_cny': '985', 'sc_np_pre_interest_yi_cny': '5.8', 'restored_acq_interest_yi_cny': '5.4', 'sc_np_post_interest_yi_cny': '0.40', 'kln_nci_yi_cny': '7.0', 'sc_attr_np_post_interest_yi_cny': '-6.60', 'jt_assumed_owner_np_musd': '620', 'sf_jt_equity_income_yi_cny': '4.30', 'combined_intl_plus_jt_attr_yi_cny': '-2.30'}"
+      },
+      {
+        "name": "scen_基准情景_2028E",
+        "passed": true,
+        "detail": "{'year': '2028E', 'sc_rev_yi_cny': '1120', 'sc_np_pre_interest_yi_cny': '9.5', 'restored_acq_interest_yi_cny': '5.4', 'sc_np_post_interest_yi_cny': '4.10', 'kln_nci_yi_cny': '7.5', 'sc_attr_np_post_interest_yi_cny': '-3.40', 'jt_assumed_owner_np_musd': '760', 'sf_jt_equity_income_yi_cny': '5.27', 'combined_intl_plus_jt_attr_yi_cny': '1.87'}"
+      },
+      {
+        "name": "scen_乐观情景_2026E",
+        "passed": true,
+        "detail": "{'year': '2026E', 'sc_rev_yi_cny': '900', 'sc_np_pre_interest_yi_cny': '4.5', 'restored_acq_interest_yi_cny': '5.2', 'sc_np_post_interest_yi_cny': '-0.70', 'kln_nci_yi_cny': '7.0', 'sc_attr_np_post_interest_yi_cny': '-7.70', 'jt_assumed_owner_np_musd': '580', 'sf_jt_equity_income_yi_cny': '2.26', 'combined_intl_plus_jt_attr_yi_cny': '-5.44'}"
+      },
+      {
+        "name": "scen_乐观情景_2027E",
+        "passed": true,
+        "detail": "{'year': '2027E', 'sc_rev_yi_cny': '1080', 'sc_np_pre_interest_yi_cny': '10.5', 'restored_acq_interest_yi_cny': '5.2', 'sc_np_post_interest_yi_cny': '5.30', 'kln_nci_yi_cny': '8.0', 'sc_attr_np_post_interest_yi_cny': '-2.70', 'jt_assumed_owner_np_musd': '780', 'sf_jt_equity_income_yi_cny': '5.41', 'combined_intl_plus_jt_attr_yi_cny': '2.71'}"
+      },
+      {
+        "name": "scen_乐观情景_2028E",
+        "passed": true,
+        "detail": "{'year': '2028E', 'sc_rev_yi_cny': '1290', 'sc_np_pre_interest_yi_cny': '16.5', 'restored_acq_interest_yi_cny': '5.2', 'sc_np_post_interest_yi_cny': '11.30', 'kln_nci_yi_cny': '9.2', 'sc_attr_np_post_interest_yi_cny': '2.10', 'jt_assumed_owner_np_musd': '980', 'sf_jt_equity_income_yi_cny': '6.80', 'combined_intl_plus_jt_attr_yi_cny': '8.90'}"
+      }
+    ]
+  },
+  "valuation_snapshot_20261210": {
+    "anchor_date": "2026-12-10",
+    "fx_hkd_to_cny": "0.8529",
+    "sf_holding": {
+      "a_price_cny": "33.41",
+      "h_price_hkd": "29.58",
+      "h_price_cny": "25.2288",
+      "ah_premium_pct": "32.43",
+      "shares_ex_treasury": "5090758878",
+      "shares_registered": "5105148078",
+      "new_h_shares_to_jt": "225877669",
+      "jt_h_dilution_of_ex_treasury_pct": "4.44"
+    },
+    "kln_00636_hk": {
+      "price_hkd": "4.925",
+      "shares_20261130": "1807429342",
+      "total_mv_mhkd": "8901.59",
+      "total_mv_yi_cny": "75.92",
+      "equity_attr_26h1_mhkd": "18079.13",
+      "pb_26h1": "0.4924",
+      "pe_2025_stat": "6.31",
+      "pe_2025_core": "6.37",
+      "sf_shares": "931209117",
+      "sf_pct": "51.5212",
+      "sf_stake_mv_mhkd": "4586.20",
+      "sf_stake_mv_yi_cny": "39.12"
+    },
+    "jt_01519_hk": {
+      "price_hkd": "9.205",
+      "class_a_shares_10v": "971390048",
+      "class_b_shares_issued_1v": "8676478115",
+      "treasury_class_b_shares": "123837800",
+      "total_issued_shares": "9647868163",
+      "total_ex_treasury_shares": "9524030363",
+      "total_ex_treasury_votes": "18266540795",
+      "mv_ex_treasury_mhkd": "87668.70",
+      "mv_ex_treasury_yi_cny": "747.73",
+      "mv_issued_mhkd": "88808.63",
+      "sf_shares": "971958328",
+      "sf_econ_pct_issued": "10.0743",
+      "sf_econ_pct_ex_treasury": "10.2053",
+      "sf_voting_pct_ex_treasury": "5.3210",
+      "sf_stake_mv_mhkd": "8946.88",
+      "sf_stake_mv_yi_cny": "76.31"
+    }
+  },
+  "sc_segment_restatement_and_tax_audit": {
+    "segment_pnl_and_bs_2022_2026H1": [
+      {
+        "period": "2022",
+        "revenue_kcny": "89916599",
+        "cost_kcny": "82148435",
+        "gross_profit_kcny": "7768164",
+        "gross_margin_pct": "8.64",
+        "pbt_reported_kcny": "2938917",
+        "tax_kcny": "993055",
+        "np_reported_kcny": "1945862",
+        "net_margin_reported_pct": "2.16",
+        "etr_reported_pct": "33.79",
+        "assets_kcny": "66235754",
+        "liabilities_reported_kcny": "53540703",
+        "debt_to_asset_reported_pct": "80.83",
+        "da_kcny": "1551214",
+        "rou_da_kcny": "1597267",
+        "credit_impairment_kcny": "384491",
+        "shifted_offshore_debt_kcny": "0",
+        "shifted_interest_kcny": "0",
+        "pbt_restored_kcny": "2938917",
+        "np_restored_kcny": "1945862",
+        "liabilities_restored_kcny": "53540703",
+        "debt_to_asset_restored_pct": "80.83",
+        "note": "2022/2023年报原口径（含KLN融资公司）"
+      },
+      {
+        "period": "2023",
+        "revenue_kcny": "62859302",
+        "cost_kcny": "58378382",
+        "gross_profit_kcny": "4480920",
+        "gross_margin_pct": "7.13",
+        "pbt_reported_kcny": "-328849",
+        "tax_kcny": "205652",
+        "np_reported_kcny": "-534501",
+        "net_margin_reported_pct": "-0.85",
+        "etr_reported_pct": "N/A (PBT<=0)",
+        "assets_kcny": "64308117",
+        "liabilities_reported_kcny": "53658452",
+        "debt_to_asset_reported_pct": "83.44",
+        "da_kcny": "1651130",
+        "rou_da_kcny": "1707837",
+        "credit_impairment_kcny": "82879",
+        "shifted_offshore_debt_kcny": "0",
+        "shifted_interest_kcny": "0",
+        "pbt_restored_kcny": "-328849",
+        "np_restored_kcny": "-534501",
+        "liabilities_restored_kcny": "53658452",
+        "debt_to_asset_restored_pct": "83.44",
+        "note": "2023年报原口径（含KLN融资公司）"
+      },
+      {
+        "period": "2024_orig",
+        "revenue_kcny": "74000342",
+        "cost_kcny": "69300296",
+        "gross_profit_kcny": "4700046",
+        "gross_margin_pct": "6.35",
+        "pbt_reported_kcny": "-547911",
+        "tax_kcny": "776502",
+        "np_reported_kcny": "-1324413",
+        "net_margin_reported_pct": "-1.79",
+        "etr_reported_pct": "N/A (PBT<=0)",
+        "assets_kcny": "66091896",
+        "liabilities_reported_kcny": "58800172",
+        "debt_to_asset_reported_pct": "88.97",
+        "da_kcny": "1801114",
+        "rou_da_kcny": "1698857",
+        "credit_impairment_kcny": "156095",
+        "shifted_offshore_debt_kcny": "0",
+        "shifted_interest_kcny": "0",
+        "pbt_restored_kcny": "-547911",
+        "np_restored_kcny": "-1324413",
+        "liabilities_restored_kcny": "58800172",
+        "debt_to_asset_restored_pct": "88.97",
+        "note": "2024年报原口径（含KLN融资公司）"
+      },
+      {
+        "period": "2024R",
+        "revenue_kcny": "74000342",
+        "cost_kcny": "69300296",
+        "gross_profit_kcny": "4700046",
+        "gross_margin_pct": "6.35",
+        "pbt_reported_kcny": "14803",
+        "tax_kcny": "776502",
+        "np_reported_kcny": "-761699",
+        "net_margin_reported_pct": "-1.03",
+        "etr_reported_pct": "5245.57",
+        "assets_kcny": "66091896",
+        "liabilities_reported_kcny": "42061436",
+        "debt_to_asset_reported_pct": "63.64",
+        "da_kcny": "1801114",
+        "rou_da_kcny": "1698857",
+        "credit_impairment_kcny": "156095",
+        "shifted_offshore_debt_kcny": "16738736",
+        "shifted_interest_kcny": "562714",
+        "pbt_restored_kcny": "-547911",
+        "np_restored_kcny": "-1324413",
+        "liabilities_restored_kcny": "58800172",
+        "debt_to_asset_restored_pct": "88.97",
+        "note": "2025年报重述口径（移出167.39亿负债及5.63亿利息）"
+      },
+      {
+        "period": "2025",
+        "revenue_kcny": "76345732",
+        "cost_kcny": "72255602",
+        "gross_profit_kcny": "4090130",
+        "gross_margin_pct": "5.36",
+        "pbt_reported_kcny": "866462",
+        "tax_kcny": "678822",
+        "np_reported_kcny": "187640",
+        "net_margin_reported_pct": "0.25",
+        "etr_reported_pct": "78.34",
+        "assets_kcny": "66414373",
+        "liabilities_reported_kcny": "43731175",
+        "debt_to_asset_reported_pct": "65.85",
+        "da_kcny": "1538385",
+        "rou_da_kcny": "1594318",
+        "credit_impairment_kcny": "32015",
+        "shifted_offshore_debt_kcny": "16359736",
+        "shifted_interest_kcny": "562509",
+        "pbt_restored_kcny": "303953",
+        "np_restored_kcny": "-374869",
+        "liabilities_restored_kcny": "60090911",
+        "debt_to_asset_restored_pct": "90.48",
+        "note": "2025年报新口径（移出163.60亿负债及5.63亿利息）"
+      },
+      {
+        "period": "2025H1R",
+        "revenue_kcny": "35768179",
+        "cost_kcny": "33651630",
+        "gross_profit_kcny": "2116549",
+        "gross_margin_pct": "5.92",
+        "pbt_reported_kcny": "402372",
+        "tax_kcny": "410103",
+        "np_reported_kcny": "-7731",
+        "net_margin_reported_pct": "-0.02",
+        "etr_reported_pct": "101.92",
+        "assets_kcny": "64227110",
+        "liabilities_reported_kcny": "41264278",
+        "debt_to_asset_reported_pct": "64.25",
+        "da_kcny": "763324",
+        "rou_da_kcny": "789829",
+        "credit_impairment_kcny": "-113195",
+        "shifted_offshore_debt_kcny": "16428010",
+        "shifted_interest_kcny": "288176",
+        "pbt_restored_kcny": "114196",
+        "np_restored_kcny": "-295907",
+        "liabilities_restored_kcny": "57692288",
+        "debt_to_asset_restored_pct": "89.83",
+        "note": "2026H1比较期重述口径（移出164.28亿负债及2.88亿利息）"
+      },
+      {
+        "period": "2026H1",
+        "revenue_kcny": "41297465",
+        "cost_kcny": "39889237",
+        "gross_profit_kcny": "1408228",
+        "gross_margin_pct": "3.41",
+        "pbt_reported_kcny": "267927",
+        "tax_kcny": "237614",
+        "np_reported_kcny": "30313",
+        "net_margin_reported_pct": "0.07",
+        "etr_reported_pct": "88.69",
+        "assets_kcny": "64322670",
+        "liabilities_reported_kcny": "42431585",
+        "debt_to_asset_reported_pct": "65.97",
+        "da_kcny": "741339",
+        "rou_da_kcny": "871829",
+        "credit_impairment_kcny": "78457",
+        "shifted_offshore_debt_kcny": "UNDISCLOSED_IN_26H1",
+        "shifted_interest_kcny": "UNDISCLOSED_IN_26H1",
+        "pbt_restored_kcny": "SEE_SENSITIVITY",
+        "np_restored_kcny": "SEE_SENSITIVITY",
+        "liabilities_restored_kcny": "UNDISCLOSED_IN_26H1",
+        "debt_to_asset_restored_pct": "UNDISCLOSED_IN_26H1",
+        "note": "2026H1新口径；当期被划转的KLN境外并购融资负债与利息未单列披露"
+      }
+    ],
+    "kln_cas_consolidated_disclosure_kcny": {
+      "2024": {
+        "total_np": "750674",
+        "parent_np": "341968",
+        "nci": "408706",
+        "div_to_nci": "351149"
+      },
+      "2025": {
+        "total_np": "1225726",
+        "parent_np": "565102",
+        "nci": "660624",
+        "div_to_nci": "315431"
+      },
+      "2025H1": {
+        "total_np": "639240",
+        "parent_np": "283307",
+        "nci": "355933",
+        "div_to_nci": "0"
+      },
+      "2026H1": {
+        "total_np": "607939",
+        "parent_np": "277212",
+        "nci": "330727",
+        "div_to_nci": "160680"
+      }
+    },
+    "attributable_np_penetration_2024_2025H1": [
+      {
+        "period": "2024",
+        "seg_np_restored_kcny": "-1324413",
+        "kln_nci_cas_kcny": "408706",
+        "implied_attr_np_before_minor_other_nci_kcny": "-1733119",
+        "kln_div_to_nci_kcny": "351149"
+      },
+      {
+        "period": "2025",
+        "seg_np_restored_kcny": "-374869",
+        "kln_nci_cas_kcny": "660624",
+        "implied_attr_np_before_minor_other_nci_kcny": "-1035493",
+        "kln_div_to_nci_kcny": "315431"
+      },
+      {
+        "period": "2025H1",
+        "seg_np_restored_kcny": "-295907",
+        "kln_nci_cas_kcny": "355933",
+        "implied_attr_np_before_minor_other_nci_kcny": "-651840",
+        "kln_div_to_nci_kcny": "0"
+      }
+    ],
+    "sc_2026H1_interest_sensitivity_conditional": [
+      {
+        "assumed_shifted_interest_kcny": "200000",
+        "restored_pbt_kcny": "67927",
+        "restored_seg_np_kcny": "-169687",
+        "kln_nci_cas_kcny": "330727",
+        "implied_attr_np_before_minor_other_nci_kcny": "-500414"
+      },
+      {
+        "assumed_shifted_interest_kcny": "250000",
+        "restored_pbt_kcny": "17927",
+        "restored_seg_np_kcny": "-219687",
+        "kln_nci_cas_kcny": "330727",
+        "implied_attr_np_before_minor_other_nci_kcny": "-550414"
+      },
+      {
+        "assumed_shifted_interest_kcny": "288176",
+        "restored_pbt_kcny": "-20249",
+        "restored_seg_np_kcny": "-257863",
+        "kln_nci_cas_kcny": "330727",
+        "implied_attr_np_before_minor_other_nci_kcny": "-588590"
+      }
+    ],
+    "tax_audit": {
+      "unrecognized_tax_losses_kcny": {
+        "2024": "18994127",
+        "2025": "17650113",
+        "2026H1": "17591384"
+      },
+      "new_unrecognized_dta_losses_temp_diff_kcny": {
+        "2024": "790710",
+        "2025": "654846",
+        "2025H1": "284032",
+        "2026H1": "293316"
+      },
+      "sc_segment_effective_tax_rate": {
+        "2022_pct": "33.79",
+        "2023": "loss_with_tax_205652_kcny",
+        "2024R_restated_pct": "5245.57",
+        "2024_orig": "pbt_-547911_tax_776502_kcny",
+        "2025_reported_pct": "78.34",
+        "2025_restored_pct": "223.33",
+        "2025H1R_reported_pct": "101.92",
+        "2025H1_restored_pct": "359.12",
+        "2026H1_reported_pct": "88.69"
+      },
+      "mechanism": "境外亏损主体（如KEX及其他亏损实体）在当地无盈利抵扣且未能按合并口径与盈利实体（中国内地/KLN盈利区域）税务合并冲抵；集团2026H1末累计未确认递延所得税资产的可抵扣亏损达175.91亿元，26H1单期新增未确认递延所得税影响2.93亿元。"
+    }
+  },
+  "kln_standalone_and_roic_audit": {
+    "kln_hkfrs_financials_khkd": {
+      "2021_cont": {
+        "rev": "74027614",
+        "il_rev": "14869000_chart",
+        "iff_rev": "59159000_chart",
+        "op": "5667112",
+        "fin": "-224554",
+        "pbt": "5600516",
+        "tax": "-1292054",
+        "np_cont": "4308462",
+        "sh_cont": "3357240",
+        "sh_disc": "4581413",
+        "sh_tot": "7938653",
+        "core_np": "3691807",
+        "dps_hkc": "799.1"
+      },
+      "2022_cont": {
+        "rev": "82329565",
+        "op": "6145994",
+        "fin": "-370566",
+        "pbt": "5942322",
+        "tax": "-1424766",
+        "np_cont": "4517556",
+        "sh_cont": "3959459",
+        "sh_disc": "-380268",
+        "sh_tot": "3579191",
+        "core_np": "3572175",
+        "da_cont": "1763301",
+        "dps_hkc": "66.0"
+      },
+      "2023_cont": {
+        "rev": "47407559",
+        "op": "2288025",
+        "fin": "-576720",
+        "pbt": "1906676",
+        "tax": "-464119",
+        "np_cont": "1442557",
+        "sh_cont": "1209818",
+        "sh_disc": "-418653",
+        "sh_tot": "791165",
+        "core_np": "777191",
+        "da_cont": "1717000_chart",
+        "dps_hkc": "22.0"
+      },
+      "2024_cont": {
+        "rev": "58274404",
+        "il_rev": "14448877",
+        "iff_rev": "43825527",
+        "core_op": "2724775",
+        "il_seg_p": "1250682",
+        "iff_seg_p": "1950641",
+        "op": "2814135",
+        "fin": "-625153",
+        "pbt": "2272275",
+        "tax": "-658682",
+        "np_cont": "1613593",
+        "sh_cont": "1320290",
+        "sh_disc": "221234",
+        "sh_tot": "1541524",
+        "core_np": "1356751_cont",
+        "core_np_tot": "1252036",
+        "da_cont": "1763301",
+        "ocf_tot": "2869933",
+        "capex_pp&e_r_ia": "781298",
+        "dps_hkc_cash": "25.0",
+        "dps_hkc_special_kex": "54.0"
+      },
+      "2025_cont": {
+        "rev": "56335842",
+        "il_rev": "14011166",
+        "iff_rev": "42324676",
+        "core_op": "2626680",
+        "il_seg_p": "1261935",
+        "iff_seg_p": "1873678",
+        "op": "2794884",
+        "fin": "-502715",
+        "pbt": "2338535",
+        "tax": "-638962",
+        "np_cont": "1699573",
+        "sh_cont": "1410926",
+        "sh_disc": "0",
+        "sh_tot": "1410926",
+        "core_np": "1396386",
+        "da_cont": "1699286",
+        "ocf_tot": "2919112",
+        "capex_pp&e_r_ia": "721342",
+        "dps_hkc_cash": "27.0"
+      },
+      "2025H1_cont": {
+        "rev": "27211248",
+        "il_rev": "7025603",
+        "iff_rev": "20185645",
+        "core_op": "1347928",
+        "il_seg_p": "713290",
+        "iff_seg_p": "918975",
+        "op": "1376194",
+        "fin": "-267322",
+        "pbt": "1138496",
+        "tax": "-317640",
+        "np_cont": "820856",
+        "sh_cont": "648208",
+        "core_np": "680524",
+        "da_cont": "844862",
+        "ocf_tot": "1417190",
+        "capex": "304638",
+        "dps_hkc": "11.0"
+      },
+      "2026H1_cont": {
+        "rev": "29850957",
+        "il_rev": "7742734",
+        "iff_rev": "22108223",
+        "core_op": "1235679",
+        "il_seg_p": "665148",
+        "iff_seg_p": "855122",
+        "op": "1268293",
+        "fin": "-221207",
+        "pbt": "1104924",
+        "tax": "-274228",
+        "np_cont": "830696",
+        "sh_cont": "674624",
+        "core_np": "695348",
+        "da_cont": "916797",
+        "ocf_tot": "546363",
+        "capex": "342585",
+        "dps_hkc": "12.0"
+      }
+    },
+    "kln_bs_net_debt_2026H1_khkd": {
+      "cash_unrestricted": "5959326",
+      "cash_restricted": "94142",
+      "total_bank_loans_and_overdrafts": "8818566",
+      "net_bank_debt_ex_restricted_ex_lease": "2859240",
+      "net_bank_debt_incl_restricted_ex_lease": "2765098",
+      "lease_liabilities_total": "2319766",
+      "equity_attributable_to_sh": "18079129",
+      "total_equity": "20716756"
+    },
+    "cas_vs_hkfrs_ppa_bridge": [
+      {
+        "period": "2024",
+        "implied_rev_fx_cny_per_hkd": "0.918",
+        "kln_hkfrs_total_np_khkd": "1755523",
+        "kln_hkfrs_sh_np_khkd": "1541524",
+        "kln_hkfrs_total_np_implied_kcny": "1611570",
+        "kln_cas_adjusted_total_np_kcny": "750674",
+        "ppa_and_policy_gap_total_kcny": "-860896",
+        "sf_share_5152_of_hkfrs_sh_implied_kcny": "729086",
+        "kln_cas_adjusted_parent_np_kcny": "341968",
+        "ppa_and_subsidiary_nci_gap_parent_kcny": "-387118"
+      },
+      {
+        "period": "2025",
+        "implied_rev_fx_cny_per_hkd": "0.9196",
+        "kln_hkfrs_total_np_khkd": "1699573",
+        "kln_hkfrs_sh_np_khkd": "1410926",
+        "kln_hkfrs_total_np_implied_kcny": "1562927",
+        "kln_cas_adjusted_total_np_kcny": "1225726",
+        "ppa_and_policy_gap_total_kcny": "-337201",
+        "sf_share_5152_of_hkfrs_sh_implied_kcny": "668481",
+        "kln_cas_adjusted_parent_np_kcny": "565102",
+        "ppa_and_subsidiary_nci_gap_parent_kcny": "-103379"
+      },
+      {
+        "period": "2025H1",
+        "implied_rev_fx_cny_per_hkd": "0.9304",
+        "kln_hkfrs_total_np_khkd": "820856",
+        "kln_hkfrs_sh_np_khkd": "648208",
+        "kln_hkfrs_total_np_implied_kcny": "763724",
+        "kln_cas_adjusted_total_np_kcny": "639240",
+        "ppa_and_policy_gap_total_kcny": "-124484",
+        "sf_share_5152_of_hkfrs_sh_implied_kcny": "310721",
+        "kln_cas_adjusted_parent_np_kcny": "283307",
+        "ppa_and_subsidiary_nci_gap_parent_kcny": "-27414"
+      },
+      {
+        "period": "2026H1",
+        "implied_rev_fx_cny_per_hkd": "0.8777",
+        "kln_hkfrs_total_np_khkd": "830696",
+        "kln_hkfrs_sh_np_khkd": "674624",
+        "kln_hkfrs_total_np_implied_kcny": "729102",
+        "kln_cas_adjusted_total_np_kcny": "607939",
+        "ppa_and_policy_gap_total_kcny": "-121163",
+        "sf_share_5152_of_hkfrs_sh_implied_kcny": "305066",
+        "kln_cas_adjusted_parent_np_kcny": "277212",
+        "ppa_and_subsidiary_nci_gap_parent_kcny": "-27854"
+      }
+    ],
+    "full_cycle_roic_and_cash_recovery": {
+      "acq_date": "2021-09-28",
+      "acq_shares": "931209117",
+      "acq_price_hkd_ex_special": "18.80",
+      "pre_acq_excluded_special_div_hkd_per_sh": "7.28",
+      "acq_cost_mhkd": "17506.73",
+      "acq_cost_yi_cny": "145.51",
+      "post_closing_dps_cumulative_hkd": "2.02",
+      "cum_cash_div_to_sf_mhkd": "1881.04",
+      "kex_in_specie_fv_to_sf_mhkd": "506.54",
+      "perp_cs_roundtrip_net_mhkd": "7.98",
+      "current_5152_stake_mv_mhkd": "4586.20",
+      "total_gross_recovery_incl_mv_mhkd": "6981.76",
+      "gross_value_pnl_mhkd": "-10524.97",
+      "gross_value_pnl_pct": "-60.12",
+      "est_475y_offshore_acq_interest_yi_cny_conditional": "26.72",
+      "net_economic_pnl_incl_interest_yi_cny_conditional": "-112.69"
+    }
+  },
+  "kex_thailand_audit": {
+    "distribution_date": "2024-03-26",
+    "kln_shares_distributed": "907200000",
+    "kln_pct_distributed": "52.1",
+    "sf_shares_received_from_distribution": "467373855",
+    "sf_tender_price_thb": "5.5",
+    "sf_shares_post_tender": "1091818327",
+    "sf_pct_post_tender": "62.7",
+    "goodwill_carved_out_2024_kcny": "62430",
+    "goodwill_2024_end_kcny": "64508",
+    "goodwill_2025_end_gross_kcny": "61725",
+    "goodwill_2025_impairment_kcny": "61725",
+    "goodwill_impairment_ratio_pct": "100.00",
+    "delisting_evidence": [
+      {
+        "source": "KLN 2024年报 释义 p.205",
+        "text": "於泰國證券交易所上市（股份代號：KEX）"
+      },
+      {
+        "source": "KLN 2025年报 释义 p.198",
+        "text": "曾於泰國證券交易所上市（股份代碼：KEX），為順豐控股的附屬公司"
+      },
+      {
+        "source": "SF 2024年报 vs 2025年报/2026中报 释义 p.6",
+        "text": "2024年报标注 KEX(KEX.BK)，2025年报及2026中报已删除(KEX.BK)证券代码，表明已从SET退市完成私有化退市流程"
+      }
+    ],
+    "loss_trajectory_facts": {
+      "kln_disc_ops_loss_2023_khkd": "-854902",
+      "kln_disc_ops_pre_dist_loss_2024_85days_khkd": "-202383",
+      "sf_2025h1_disclosed_kex_loss_yi_cny": "4.3",
+      "sf_2025fy_ex_kex_sc_intl_np_yoy_pct": "53.50",
+      "sf_2026h1_narrative": "供应链及国际分部2026H1报表净利润0.30亿元扭亏，主要得益于海外子公司KEX通过业务结构调优与精益经营降本实现同比减亏",
+      "data_gap_note": "SF与KLN 2025/2026H1未单列披露KEX私有化退市完成后的最新精确持股比例（2025/2026H1资本公积与少数股东交易减少分别为5.57亿元及0.64亿元，包含但未拆明对KEX等少数股东增持）及2025FY/2026H1 KEX单体损益绝对额，标为【待确认缺口】。"
+    }
+  },
+  "goodwill_cgu_and_stress_test": {
+    "goodwill_by_cgu_kcny": [
+      {
+        "cgu": "KLN业务",
+        "segment": "供应链及国际",
+        "net_2024": "6138923",
+        "net_2025": "5895878",
+        "add_26h1": "0",
+        "fx_26h1": "-204499",
+        "net_26h1": "5691379",
+        "imp_26h1": "0",
+        "viu_headroom_25_kcny": "1430181",
+        "viu_headroom_24_kcny": "1011530"
+      },
+      {
+        "cgu": "丰豪供应链(Haven)",
+        "segment": "供应链及国际",
+        "net_2024": "3184723",
+        "net_2025": "3047302",
+        "add_26h1": "0",
+        "fx_26h1": "-110754",
+        "net_26h1": "2936548",
+        "imp_26h1": "0",
+        "viu_headroom_25_kcny": "418364",
+        "viu_headroom_24_kcny": "442965"
+      },
+      {
+        "cgu": "顺新晖冷链及供应链",
+        "segment": "供应链及国际",
+        "net_2024": "380138",
+        "net_2025": "363743",
+        "add_26h1": "0",
+        "fx_26h1": "-13374",
+        "net_26h1": "350369",
+        "imp_26h1": "0",
+        "viu_headroom_25_kcny": "N/A",
+        "viu_headroom_24_kcny": "N/A"
+      },
+      {
+        "cgu": "KEX业务",
+        "segment": "供应链及国际",
+        "net_2024": "64508",
+        "net_2025": "0",
+        "add_26h1": "0",
+        "fx_26h1": "0",
+        "net_26h1": "0",
+        "imp_26h1": "-59481",
+        "viu_headroom_25_kcny": "0 (100%减值)",
+        "viu_headroom_24_kcny": "N/A"
+      },
+      {
+        "cgu": "供应链及国际-其他",
+        "segment": "供应链及国际",
+        "net_2024": "86486",
+        "net_2025": "88799",
+        "add_26h1": "137702",
+        "fx_26h1": "-3039",
+        "net_26h1": "223462",
+        "imp_26h1": "0",
+        "viu_headroom_25_kcny": "N/A",
+        "viu_headroom_24_kcny": "N/A"
+      },
+      {
+        "cgu": "顺心快运业务",
+        "segment": "速运及大件",
+        "net_2024": "149587",
+        "net_2025": "149587",
+        "add_26h1": "0",
+        "fx_26h1": "0",
+        "net_26h1": "149587",
+        "imp_26h1": "0",
+        "viu_headroom_25_kcny": "N/A",
+        "viu_headroom_24_kcny": "N/A"
+      },
+      {
+        "cgu": "速运及大件-其他",
+        "segment": "速运及大件",
+        "net_2024": "0",
+        "net_2025": "0",
+        "add_26h1": "0",
+        "fx_26h1": "0",
+        "net_26h1": "0",
+        "imp_26h1": "-2435",
+        "viu_headroom_25_kcny": "0",
+        "viu_headroom_24_kcny": "N/A"
+      }
+    ],
+    "totals_kcny": {
+      "2024_end": "10004365",
+      "2025_end": "9545309",
+      "2026H1_end": "9351345",
+      "2026Q3_end": "9229293",
+      "sc_intl_share_26h1_pct": "98.40",
+      "new_26h1_sc_intl_other_kcny": "137702",
+      "new_26h1_note": "2026H1合并范围未发生重大新增子公司，+1.38亿元商誉源自供应链及国际分部非重大非同一控制下企业合并（对应现金流量附注四(49)(f)企业合并对价1.71亿元）。"
+    },
+    "viu_assumptions_2025ar": {
+      "forecast_rev_growth_5y_pct": "4.00% - 25.00%",
+      "terminal_growth_pct": "2.00%",
+      "ebit_margin_pct": "0.01% - 5.40%",
+      "pre_tax_discount_rate_pct": "9.50% - 13.10%",
+      "kln_headroom_2025_kcny": "1430181",
+      "haven_headroom_2025_kcny": "418364"
+    },
+    "kln_carrying_vs_mv_gap": {
+      "kln_cas_net_assets_100pct_kcny": "20445230",
+      "kln_cas_nci_4848pct_kcny": "10433927",
+      "kln_cas_sf_equity_share_kcny": "10011303",
+      "kln_goodwill_26h1_kcny": "5691379",
+      "kln_sf_total_carrying_incl_gw_kcny": "15702682",
+      "kln_sf_stake_market_value_kcny": "3911574",
+      "carrying_above_market_value_kcny": "11791108",
+      "note": "因顺丰按VIU（预计未来现金流量现值）而非公允价值减处置费用（FVLCD）测试KLN商誉，0.49×PB并未触发会计减值；但若未来货代利润率下修或监管/审计师要求参考FVLCD，117.9亿元的账面与市值剪刀差是最大潜在商誉减值隐患。"
+    },
+    "conditional_wacc_stress_kln": [
+      {
+        "basis": "全额CGU近似口径(~275.7亿)",
+        "wacc_shock_bp": "50",
+        "ev_drop_pct": "5.10",
+        "ev_drop_yi_cny": "14.06",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "0.00"
+      },
+      {
+        "basis": "顺丰权益份额近似口径(~171.3亿)",
+        "wacc_shock_bp": "50",
+        "ev_drop_pct": "5.10",
+        "ev_drop_yi_cny": "8.74",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "0.00"
+      },
+      {
+        "basis": "全额CGU近似口径(~275.7亿)",
+        "wacc_shock_bp": "100",
+        "ev_drop_pct": "9.71",
+        "ev_drop_yi_cny": "26.76",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "12.46"
+      },
+      {
+        "basis": "顺丰权益份额近似口径(~171.3亿)",
+        "wacc_shock_bp": "100",
+        "ev_drop_pct": "9.71",
+        "ev_drop_yi_cny": "16.63",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "2.33"
+      },
+      {
+        "basis": "全额CGU近似口径(~275.7亿)",
+        "wacc_shock_bp": "150",
+        "ev_drop_pct": "13.89",
+        "ev_drop_yi_cny": "38.29",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "23.99"
+      },
+      {
+        "basis": "顺丰权益份额近似口径(~171.3亿)",
+        "wacc_shock_bp": "150",
+        "ev_drop_pct": "13.89",
+        "ev_drop_yi_cny": "23.80",
+        "headroom_yi_cny": "14.30",
+        "implied_goodwill_impairment_yi_cny": "9.49"
+      }
+    ]
+  },
+  "international_ex_kln_and_monthly_audit": {
+    "three_scopes_reconciliation_kcny": [
+      {
+        "period": "2024",
+        "seg_total_kcny": "74000342",
+        "logistics_sc_intl_kcny": "70492482",
+        "other_nonlog_kcny": "3507860",
+        "geo_hkmtw_kcny": "9467291",
+        "geo_overseas_kcny": "32156612",
+        "geo_ex_mainland_kcny": "41623903",
+        "kln_cas_rev_kcny": "54256276",
+        "brief_sum_yi": "703.54"
+      },
+      {
+        "period": "2025",
+        "seg_total_kcny": "76345732",
+        "logistics_sc_intl_kcny": "72939476",
+        "other_nonlog_kcny": "3406256",
+        "geo_hkmtw_kcny": "9862009",
+        "geo_overseas_kcny": "31546381",
+        "geo_ex_mainland_kcny": "41408390",
+        "kln_cas_rev_kcny": "51807059",
+        "brief_sum_yi": "727.46"
+      },
+      {
+        "period": "2025H1",
+        "seg_total_kcny": "35768179",
+        "logistics_sc_intl_kcny": "34234325",
+        "other_nonlog_kcny": "1533854",
+        "geo_hkmtw_kcny": "4705646",
+        "geo_overseas_kcny": "15216292",
+        "geo_ex_mainland_kcny": "19921938",
+        "kln_cas_rev_kcny": "25316546",
+        "brief_sum_yi": "344.36"
+      },
+      {
+        "period": "2026H1",
+        "seg_total_kcny": "41297465",
+        "logistics_sc_intl_kcny": "39578020",
+        "other_nonlog_kcny": "1719445",
+        "geo_hkmtw_kcny": "5010789",
+        "geo_overseas_kcny": "16038281",
+        "geo_ex_mainland_kcny": "21049070",
+        "kln_cas_rev_kcny": "26201160",
+        "brief_sum_yi": "399.20"
+      }
+    ],
+    "ex_kln_vs_kln_decomposition_2026H1": {
+      "logistics_sc_intl_26h1_kcny": "39578020",
+      "logistics_sc_intl_yoy_pct": "15.61",
+      "kln_cas_rev_26h1_kcny": "26201160",
+      "kln_cas_rev_25h1_kcny": "25316546",
+      "kln_cas_rev_yoy_cny_pct": "3.49",
+      "kln_hkfrs_rev_yoy_hkd_pct": "9.70",
+      "raw_arithmetic_ex_kln_26h1_kcny": "13376860",
+      "raw_arithmetic_ex_kln_25h1_kcny": "8917779",
+      "raw_arithmetic_ex_kln_yoy_pct": "50.00",
+      "reported_ex_kln_yoy_pct_excl_interco": "46.6",
+      "reported_ex_kln_intl_express_yoy_pct": "60.0",
+      "reported_ex_kln_intl_supply_chain_yoy_pct": "155.0",
+      "reported_2025fy_ex_kln_yoy_pct": "32.3",
+      "reported_2025fy_intl_express_yoy_pct": ">27.8",
+      "note": "官方披露含分部内部往来抵销前/后口径的顺丰（不含KLN）供应链及国际收入2026H1同比增长+46.6%（国际供应链+155%、国际快递及跨境电商+60%），直接减法口径为+50.0%（差异源于顺丰与KLN之间关联交易内部抵销增长）。同期KLN因港元贬值及运价波动人民币口径仅+3.49%。"
+    },
+    "sc_22_months_curve": [
+      {
+        "month": "2025-01",
+        "sc_rev_yi": "55.14",
+        "sc_rev_prev_yi": "48.56",
+        "rep_sc_yoy_pct": "13.55",
+        "calc_sc_yoy_pct": "13.55",
+        "sc_share_of_brief_total_pct": "20.98"
+      },
+      {
+        "month": "2025-02",
+        "sc_rev_yi": "52.22",
+        "sc_rev_prev_yi": "45.99",
+        "rep_sc_yoy_pct": "13.55",
+        "calc_sc_yoy_pct": "13.55",
+        "sc_share_of_brief_total_pct": "28.43"
+      },
+      {
+        "month": "2025-03",
+        "sc_rev_yi": "57.64",
+        "sc_rev_prev_yi": "54.02",
+        "rep_sc_yoy_pct": "6.70",
+        "calc_sc_yoy_pct": "6.70",
+        "sc_share_of_brief_total_pct": "24.36"
+      },
+      {
+        "month": "2025-04",
+        "sc_rev_yi": "59.12",
+        "sc_rev_prev_yi": "51.77",
+        "rep_sc_yoy_pct": "14.20",
+        "calc_sc_yoy_pct": "14.20",
+        "sc_share_of_brief_total_pct": "24.72"
+      },
+      {
+        "month": "2025-05",
+        "sc_rev_yi": "57.32",
+        "sc_rev_prev_yi": "54.58",
+        "rep_sc_yoy_pct": "5.02",
+        "calc_sc_yoy_pct": "5.02",
+        "sc_share_of_brief_total_pct": "22.82"
+      },
+      {
+        "month": "2025-06",
+        "sc_rev_yi": "62.92",
+        "sc_rev_prev_yi": "56.72",
+        "rep_sc_yoy_pct": "10.93",
+        "calc_sc_yoy_pct": "10.93",
+        "sc_share_of_brief_total_pct": "23.97"
+      },
+      {
+        "month": "2025-07",
+        "sc_rev_yi": "61.90",
+        "sc_rev_prev_yi": "63.70",
+        "rep_sc_yoy_pct": "-2.83",
+        "calc_sc_yoy_pct": "-2.83",
+        "sc_share_of_brief_total_pct": "24.91"
+      },
+      {
+        "month": "2025-08",
+        "sc_rev_yi": "61.30",
+        "sc_rev_prev_yi": "66.35",
+        "rep_sc_yoy_pct": "-7.61",
+        "calc_sc_yoy_pct": "-7.61",
+        "sc_share_of_brief_total_pct": "24.73"
+      },
+      {
+        "month": "2025-09",
+        "sc_rev_yi": "61.53",
+        "sc_rev_prev_yi": "65.67",
+        "rep_sc_yoy_pct": "-6.30",
+        "calc_sc_yoy_pct": "-6.30",
+        "sc_share_of_brief_total_pct": "22.78"
+      },
+      {
+        "month": "2025-10",
+        "sc_rev_yi": "63.63",
+        "sc_rev_prev_yi": "64.23",
+        "rep_sc_yoy_pct": "-0.93",
+        "calc_sc_yoy_pct": "-0.93",
+        "sc_share_of_brief_total_pct": "24.05"
+      },
+      {
+        "month": "2025-11",
+        "sc_rev_yi": "65.13",
+        "sc_rev_prev_yi": "63.94",
+        "rep_sc_yoy_pct": "1.86",
+        "calc_sc_yoy_pct": "1.86",
+        "sc_share_of_brief_total_pct": "23.97"
+      },
+      {
+        "month": "2025-12",
+        "sc_rev_yi": "69.61",
+        "sc_rev_prev_yi": "68.01",
+        "rep_sc_yoy_pct": "2.35",
+        "calc_sc_yoy_pct": "2.35",
+        "sc_share_of_brief_total_pct": "25.46"
+      },
+      {
+        "month": "2026-01",
+        "sc_rev_yi": "64.64",
+        "sc_rev_prev_yi": "55.14",
+        "rep_sc_yoy_pct": "17.23",
+        "calc_sc_yoy_pct": "17.23",
+        "sc_share_of_brief_total_pct": "24.07"
+      },
+      {
+        "month": "2026-02",
+        "sc_rev_yi": "51.83",
+        "sc_rev_prev_yi": "52.22",
+        "rep_sc_yoy_pct": "-0.75",
+        "calc_sc_yoy_pct": "-0.75",
+        "sc_share_of_brief_total_pct": "23.99"
+      },
+      {
+        "month": "2026-03",
+        "sc_rev_yi": "62.83",
+        "sc_rev_prev_yi": "57.64",
+        "rep_sc_yoy_pct": "9.00",
+        "calc_sc_yoy_pct": "9.00",
+        "sc_share_of_brief_total_pct": "25.85"
+      },
+      {
+        "month": "2026-04",
+        "sc_rev_yi": "69.91",
+        "sc_rev_prev_yi": "59.12",
+        "rep_sc_yoy_pct": "18.25",
+        "calc_sc_yoy_pct": "18.25",
+        "sc_share_of_brief_total_pct": "27.55"
+      },
+      {
+        "month": "2026-05",
+        "sc_rev_yi": "71.36",
+        "sc_rev_prev_yi": "57.32",
+        "rep_sc_yoy_pct": "24.49",
+        "calc_sc_yoy_pct": "24.49",
+        "sc_share_of_brief_total_pct": "26.84"
+      },
+      {
+        "month": "2026-06",
+        "sc_rev_yi": "78.63",
+        "sc_rev_prev_yi": "62.92",
+        "rep_sc_yoy_pct": "24.97",
+        "calc_sc_yoy_pct": "24.97",
+        "sc_share_of_brief_total_pct": "28.20"
+      },
+      {
+        "month": "2026-07",
+        "sc_rev_yi": "72.21",
+        "sc_rev_prev_yi": "61.90",
+        "rep_sc_yoy_pct": "16.66",
+        "calc_sc_yoy_pct": "16.66",
+        "sc_share_of_brief_total_pct": "27.39"
+      },
+      {
+        "month": "2026-08",
+        "sc_rev_yi": "70.83",
+        "sc_rev_prev_yi": "61.30",
+        "rep_sc_yoy_pct": "15.55",
+        "calc_sc_yoy_pct": "15.55",
+        "sc_share_of_brief_total_pct": "27.79"
+      },
+      {
+        "month": "2026-09",
+        "sc_rev_yi": "78.84",
+        "sc_rev_prev_yi": "61.53",
+        "rep_sc_yoy_pct": "28.13",
+        "calc_sc_yoy_pct": "28.13",
+        "sc_share_of_brief_total_pct": "27.45"
+      },
+      {
+        "month": "2026-10",
+        "sc_rev_yi": "80.24",
+        "sc_rev_prev_yi": "63.63",
+        "rep_sc_yoy_pct": "26.10",
+        "calc_sc_yoy_pct": "26.10",
+        "sc_share_of_brief_total_pct": "29.25"
+      }
+    ],
+    "quarterly_and_26q3_brief_yi": {
+      "26Q3_sc_rev_yi": "221.88",
+      "25Q3_sc_rev_yi": "184.73",
+      "26Q3_sc_yoy_pct": "20.11",
+      "26_10_sc_rev_yi": "80.24",
+      "26_10_sc_yoy_pct": "26.10"
+    }
+  },
+  "jt_cross_shareholding_audit": {
+    "deal_terms": {
+      "sign_date": "2026-01-15",
+      "completion_date": "2026-06-09",
+      "lockup_years": 5,
+      "board_seat_condition": "李杰先生承诺契据：只要顺丰遵守禁售承诺、持股>=8%、无重大利益冲突且战略合作推进，李杰须提名并投票支持顺丰委派人士出任极兔董事",
+      "board_seat_realized": "王卫先生自2026年8月起获委任为极兔速递非执行董事",
+      "wvr_governance": "李杰通过Jumping Summit持有971,390,048股A类股（10票/股）及7,943,362股B类股，合计占2026-11-30不含库存在外投票权约53.22%，掌握绝对控制权；顺丰经济权益10.2053%对应仅5.3210%投票权。"
+    },
+    "bilateral_accounting_exchange": {
+      "nominal_jt_issue_price_hkd": "10.10",
+      "nominal_sf_issue_price_hkd": "36.74",
+      "nominal_gross_value_mhkd": "8298.75",
+      "sf_disclosed_net_proceeds_mhkd": "8288.75",
+      "sf_disclosed_net_proceeds_kcny": "7207640",
+      "delivery_date_sf_h_closing_hkd": "31.04",
+      "sf_cas_new_h_fv_equity_kcny": "6096767",
+      "sf_cas_old_jt_1503m_fv_0609_kcny": "1125298",
+      "sf_cas_old_jt_orig_cost_25ar_kcny": "1811264",
+      "sf_cas_old_jt_oci_to_re_kcny": "-446255",
+      "sf_cas_total_lti_initial_cost_kcny": "7222065",
+      "sf_cas_implied_jt_cost_hkd_per_sh": "8.54",
+      "jt_ifrs_fvoci_initial_cost_kusd": "895012",
+      "jt_ifrs_fvoci_260630_mv_kusd": "869061",
+      "jt_ifrs_26h1_mtm_loss_kusd": "-25951",
+      "note": "双向法律形式为互以现金按10.10/36.74港元认购对方新股（伴随2026H1现金流量表双向约72.2亿人民币/8.95亿美元对流及顺丰短期过桥贷款阶段性跃升至172.5亿元，10月30日前已结清），但会计实质上双方均按2026年6月9日交割日顺丰H股公允市价31.04港元入账！导致顺丰账面长期股权投资初始成本仅72.22亿元（折合仅约8.54港元/股），而非名义协议对价10.10港元。"
+    },
+    "mtm_and_impairment_20261210": {
+      "sf_jt_mv_mhkd": "8946.88",
+      "sf_jt_mv_yi_cny": "76.31",
+      "sf_vs_1010_nominal_pct": "-8.86",
+      "sf_vs_1010_nominal_mhkd": "-735.38",
+      "sf_vs_cas_lti_cost_yi_cny": "4.09",
+      "sf_vs_cas_lti_cost_pct": "5.66",
+      "jt_sf_mv_mhkd": "6681.46",
+      "jt_vs_3674_nominal_pct": "-19.49",
+      "jt_vs_3104_ifrs_cost_pct": "-4.70",
+      "sf_lti_cas_impairment_trigger_hkd_approx": "显著低于账面成本约8.46港元/股（~7.43元人民币/股，较9.205港元仍有约8%-15%安全垫）"
+    },
+    "jt_fundamentals_and_synergy": {
+      "jt_2024_rev_kusd": "10259104",
+      "jt_2024_np_kusd": "113704",
+      "jt_2024_owner_np_kusd": "100559",
+      "jt_2024_adj_np_kusd": "200333",
+      "jt_2025_rev_kusd": "12157806",
+      "jt_2025_np_kusd": "225334",
+      "jt_2025_owner_np_kusd": "198412",
+      "jt_2025_adj_np_kusd": "425387",
+      "jt_2026h1_rev_kusd": "7672441",
+      "jt_2026h1_np_kusd": "258664",
+      "jt_2026h1_owner_np_kusd": "250017",
+      "jt_2026h1_adj_np_kusd": "350566",
+      "jt_sea_market_share_26h1_pct": "38.1",
+      "jt_sea_vol_26h1_m": "5522.6",
+      "jt_sea_vol_26h1_yoy_pct": "71.2",
+      "jt_china_vol_26h1_m": "11615.0",
+      "jt_china_vol_26h1_yoy_pct": "9.6",
+      "jt_26q3_vol_check": "26Q3东南亚3,294.2百万件(+70.6%)、中国5,947.5百万件(+7.7%)、新市场170.3百万件(+79.8%)、合计9,412.0百万件(+24.9%)",
+      "jt_max_customer_2025_pct": "31.0",
+      "realized_26h1_related_party_sf_provided_kusd": "375",
+      "realized_26h1_related_party_sf_received_kusd": "39",
+      "synergy_pilots_ir_20261112": "已在东南亚（马来/泰国/越南等）、拉美（墨西哥/巴西）、中东等14个海外国家开展网点及末端派送协同试点，但2026H1尚未体现为重大的关联方利润贡献，顺丰对极兔当年20天(6/9-6/30)权益法损益未单列，对2026-2027年短期EPS以轻度摊薄为主（盈亏平衡需极兔年归母净利约711百万美元）。"
+    },
+    "eps_accretion_dilution_sensitivity": [
+      {
+        "assumed_jt_annual_owner_np_musd": "350",
+        "assumed_jt_annual_owner_np_yi_cny": "23.79",
+        "sf_1021pct_equity_income_yi_cny": "2.43",
+        "implied_sf_eps_impact_vs_pre_issue_pct": "-2.35"
+      },
+      {
+        "assumed_jt_annual_owner_np_musd": "500",
+        "assumed_jt_annual_owner_np_yi_cny": "33.98",
+        "sf_1021pct_equity_income_yi_cny": "3.47",
+        "implied_sf_eps_impact_vs_pre_issue_pct": "-1.46"
+      },
+      {
+        "assumed_jt_annual_owner_np_musd": "650",
+        "assumed_jt_annual_owner_np_yi_cny": "44.18",
+        "sf_1021pct_equity_income_yi_cny": "4.51",
+        "implied_sf_eps_impact_vs_pre_issue_pct": "-0.56"
+      },
+      {
+        "assumed_jt_annual_owner_np_musd": "800",
+        "assumed_jt_annual_owner_np_yi_cny": "54.37",
+        "sf_1021pct_equity_income_yi_cny": "5.55",
+        "implied_sf_eps_impact_vs_pre_issue_pct": "0.33"
+      }
+    ]
+  },
+  "conditional_scenarios_sc_and_jt_2026E_2028E": [
+    {
+      "scenario": "保守情景",
+      "assumptions": "欧美国际运价承压、ex-KLN增速放缓至20%-25%、KEX仍留轻微尾亏、极兔中国/东南亚竞争加剧（不计潜在商誉减值假定，另单列减值敏感性）",
+      "projections": [
+        {
+          "year": "2026E",
+          "sc_rev_yi_cny": "830",
+          "sc_np_pre_interest_yi_cny": "0.5",
+          "restored_acq_interest_yi_cny": "5.5",
+          "sc_np_post_interest_yi_cny": "-5.00",
+          "kln_nci_yi_cny": "6.3",
+          "sc_attr_np_post_interest_yi_cny": "-11.30",
+          "jt_assumed_owner_np_musd": "420",
+          "sf_jt_equity_income_yi_cny": "1.64",
+          "combined_intl_plus_jt_attr_yi_cny": "-9.66"
+        },
+        {
+          "year": "2027E",
+          "sc_rev_yi_cny": "905",
+          "sc_np_pre_interest_yi_cny": "2.0",
+          "restored_acq_interest_yi_cny": "5.5",
+          "sc_np_post_interest_yi_cny": "-3.50",
+          "kln_nci_yi_cny": "6.0",
+          "sc_attr_np_post_interest_yi_cny": "-9.50",
+          "jt_assumed_owner_np_musd": "460",
+          "sf_jt_equity_income_yi_cny": "3.19",
+          "combined_intl_plus_jt_attr_yi_cny": "-6.31"
+        },
+        {
+          "year": "2028E",
+          "sc_rev_yi_cny": "980",
+          "sc_np_pre_interest_yi_cny": "3.5",
+          "restored_acq_interest_yi_cny": "5.5",
+          "sc_np_post_interest_yi_cny": "-2.00",
+          "kln_nci_yi_cny": "6.2",
+          "sc_attr_np_post_interest_yi_cny": "-8.20",
+          "jt_assumed_owner_np_musd": "520",
+          "sf_jt_equity_income_yi_cny": "3.61",
+          "combined_intl_plus_jt_attr_yi_cny": "-4.59"
+        }
+      ]
+    },
+    {
+      "scenario": "基准情景",
+      "assumptions": "ex-KLN跨境及海外供应链维持30%-40%高增、KLN核心盈利企稳、KEX逐步减亏至近盈亏平衡、极兔东南亚稳健放量但新市场维持投入",
+      "projections": [
+        {
+          "year": "2026E",
+          "sc_rev_yi_cny": "865",
+          "sc_np_pre_interest_yi_cny": "2.5",
+          "restored_acq_interest_yi_cny": "5.4",
+          "sc_np_post_interest_yi_cny": "-2.90",
+          "kln_nci_yi_cny": "6.6",
+          "sc_attr_np_post_interest_yi_cny": "-9.50",
+          "jt_assumed_owner_np_musd": "500",
+          "sf_jt_equity_income_yi_cny": "1.95",
+          "combined_intl_plus_jt_attr_yi_cny": "-7.55"
+        },
+        {
+          "year": "2027E",
+          "sc_rev_yi_cny": "985",
+          "sc_np_pre_interest_yi_cny": "5.8",
+          "restored_acq_interest_yi_cny": "5.4",
+          "sc_np_post_interest_yi_cny": "0.40",
+          "kln_nci_yi_cny": "7.0",
+          "sc_attr_np_post_interest_yi_cny": "-6.60",
+          "jt_assumed_owner_np_musd": "620",
+          "sf_jt_equity_income_yi_cny": "4.30",
+          "combined_intl_plus_jt_attr_yi_cny": "-2.30"
+        },
+        {
+          "year": "2028E",
+          "sc_rev_yi_cny": "1120",
+          "sc_np_pre_interest_yi_cny": "9.5",
+          "restored_acq_interest_yi_cny": "5.4",
+          "sc_np_post_interest_yi_cny": "4.10",
+          "kln_nci_yi_cny": "7.5",
+          "sc_attr_np_post_interest_yi_cny": "-3.40",
+          "jt_assumed_owner_np_musd": "760",
+          "sf_jt_equity_income_yi_cny": "5.27",
+          "combined_intl_plus_jt_attr_yi_cny": "1.87"
+        }
+      ]
+    },
+    {
+      "scenario": "乐观情景",
+      "assumptions": "东南亚/拉美产业转移叠加KLN运价与货量双升、KEX扭亏、极兔14国末端深度协同兑现且自身净利突破高增阈值",
+      "projections": [
+        {
+          "year": "2026E",
+          "sc_rev_yi_cny": "900",
+          "sc_np_pre_interest_yi_cny": "4.5",
+          "restored_acq_interest_yi_cny": "5.2",
+          "sc_np_post_interest_yi_cny": "-0.70",
+          "kln_nci_yi_cny": "7.0",
+          "sc_attr_np_post_interest_yi_cny": "-7.70",
+          "jt_assumed_owner_np_musd": "580",
+          "sf_jt_equity_income_yi_cny": "2.26",
+          "combined_intl_plus_jt_attr_yi_cny": "-5.44"
+        },
+        {
+          "year": "2027E",
+          "sc_rev_yi_cny": "1080",
+          "sc_np_pre_interest_yi_cny": "10.5",
+          "restored_acq_interest_yi_cny": "5.2",
+          "sc_np_post_interest_yi_cny": "5.30",
+          "kln_nci_yi_cny": "8.0",
+          "sc_attr_np_post_interest_yi_cny": "-2.70",
+          "jt_assumed_owner_np_musd": "780",
+          "sf_jt_equity_income_yi_cny": "5.41",
+          "combined_intl_plus_jt_attr_yi_cny": "2.71"
+        },
+        {
+          "year": "2028E",
+          "sc_rev_yi_cny": "1290",
+          "sc_np_pre_interest_yi_cny": "16.5",
+          "restored_acq_interest_yi_cny": "5.2",
+          "sc_np_post_interest_yi_cny": "11.30",
+          "kln_nci_yi_cny": "9.2",
+          "sc_attr_np_post_interest_yi_cny": "2.10",
+          "jt_assumed_owner_np_musd": "980",
+          "sf_jt_equity_income_yi_cny": "6.80",
+          "combined_intl_plus_jt_attr_yi_cny": "8.90"
+        }
+      ]
+    }
+  ]
+}
