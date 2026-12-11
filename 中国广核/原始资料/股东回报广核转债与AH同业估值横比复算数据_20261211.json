@@ -1,0 +1,846 @@
+{
+  "as_of": "2026-12-12",
+  "primary_anchor": {
+    "date": "2026-12-08",
+    "003816.SZ": "4.87",
+    "01816.HK_hkd": "3.385",
+    "fx_plan_hkdcny": "0.8513",
+    "fx_spot_1208": "0.8523",
+    "601985.SH": "9.82",
+    "600900.SH": "30.50",
+    "600025.SH": "11.63"
+  },
+  "primary_anchor_derived": {
+    "01816_cny_planfx": "2.8817",
+    "ah_prem_1208_planfx_pct": "69.00",
+    "ah_prem_1208_spotfx_pct": "68.80"
+  },
+  "verification_close_1211": {
+    "date": "2026-12-11",
+    "003816.SZ": "4.87",
+    "01816.HK_hkd": "3.340",
+    "fx_spot_1211": "0.8526",
+    "601985.SH": "9.75",
+    "600900.SH": "30.64",
+    "600025.SH": "11.54",
+    "01816_cny_spotfx": "2.8477",
+    "ah_prem_1211_spotfx_pct": "71.02",
+    "ah_prem_1211_planfx_pct": "71.28"
+  },
+  "module1_dividend_and_parent_funnel": {
+    "has_2026_2030_div_plan": false,
+    "fy20_fy25_ledger": [
+      {
+        "fy": 2020,
+        "dps_cny": "0.080",
+        "theo_pool_yi": "40.40",
+        "actual_pool_yi": "40.42",
+        "attr_np_yi": "95.62",
+        "payout_theo_pct": "42.25",
+        "payout_actual_pct": "42.27",
+        "note": "2020AR基准(按504.99亿股测算)"
+      },
+      {
+        "fy": 2021,
+        "dps_cny": "0.084",
+        "theo_pool_yi": "42.42",
+        "actual_pool_yi": "42.44",
+        "attr_np_yi": "97.33",
+        "payout_theo_pct": "43.58",
+        "payout_actual_pct": "43.60",
+        "note": "2022AR P183"
+      },
+      {
+        "fy": 2022,
+        "dps_cny": "0.087",
+        "theo_pool_yi": "43.93",
+        "actual_pool_yi": "43.93",
+        "attr_np_yi": "99.65",
+        "payout_theo_pct": "44.09",
+        "payout_actual_pct": "44.09",
+        "note": "2022AR P52"
+      },
+      {
+        "fy": 2023,
+        "dps_cny": "0.094",
+        "theo_pool_yi": "47.47",
+        "actual_pool_yi": "47.47",
+        "attr_np_yi": "107.25",
+        "payout_theo_pct": "44.26",
+        "payout_actual_pct": "44.26",
+        "note": "2023AR P54"
+      },
+      {
+        "fy": 2024,
+        "dps_cny": "0.095",
+        "theo_pool_yi": "47.97",
+        "actual_pool_yi": "47.97",
+        "attr_np_yi": "108.14",
+        "payout_theo_pct": "44.36",
+        "payout_actual_pct": "44.36",
+        "note": "2024AR P56"
+      },
+      {
+        "fy": 2025,
+        "dps_cny": "0.086",
+        "theo_pool_yi": "43.43",
+        "actual_pool_yi": "43.43",
+        "attr_np_yi": "97.65",
+        "payout_theo_pct": "44.47",
+        "payout_actual_pct": "44.47",
+        "note": "2025AR P99 / 2026H1 P133(含转债转股微增)"
+      }
+    ],
+    "h_share_fy25_settlement": {
+      "declared_dps_cny": "0.086",
+      "hkd_conversion_rate": "1.14485",
+      "gross_dps_hkd": "0.09846",
+      "implicit_hkdcny_may2026": "0.8735",
+      "fx_drift_may_to_dec1208_pct": "-2.54",
+      "stock_connect_20pct_net_hkd": "0.078768",
+      "stock_connect_20pct_net_cny": "0.0688",
+      "non_res_ent_10pct_net_hkd": "0.088614"
+    },
+    "parent_funnel": {
+      "parent_np_2025_yi": "167.04",
+      "stat_extract_2025_yi": "16.70",
+      "stat_reserve_end_yi": "81.92",
+      "cap_50pct_post_cb_yi": "259.34",
+      "stat_gap_post_cb_yi": "177.42",
+      "years_to_cap_at_12b_to_167b_np": [
+        "10.62",
+        "11.83",
+        "14.78"
+      ],
+      "parent_undistributed_25ye_yi": "332.76",
+      "parent_undistributed_26h1_yi": "306.09",
+      "parent_cash_25ye_yi": "63.10",
+      "parent_cash_26h1_yi": "80.21",
+      "parent_55y_div_in_yi": "499.03",
+      "parent_55y_div_int_out_yi": "245.43",
+      "parent_25_26h1_ma_out_yi": "204.51"
+    },
+    "payout_capacity_matrix_2026_2030": {
+      "Scenario_A_19Units": {
+        "cum_l3_fcfe_2026_2030_yi": "-926.90",
+        "tiers": {
+          "44.47pct_Current": {
+            "cum_ord_div_26_30_yi": "287.13",
+            "extra_div_vs_45pct_base_27_30_yi": "-2.90",
+            "cum_external_gap_26_30_yi": "-1214.03"
+          },
+          "50.00pct_ModerateUp": {
+            "cum_ord_div_26_30_yi": "317.43",
+            "extra_div_vs_45pct_base_27_30_yi": "27.40",
+            "cum_external_gap_26_30_yi": "-1244.33"
+          },
+          "55.00pct_HighExpect": {
+            "cum_ord_div_26_30_yi": "344.83",
+            "extra_div_vs_45pct_base_27_30_yi": "54.80",
+            "cum_external_gap_26_30_yi": "-1271.73"
+          }
+        }
+      },
+      "Scenario_B_Rolling2Units": {
+        "cum_l3_fcfe_2026_2030_yi": "-1326.90",
+        "tiers": {
+          "44.47pct_Current": {
+            "cum_ord_div_26_30_yi": "287.13",
+            "extra_div_vs_45pct_base_27_30_yi": "-2.90",
+            "cum_external_gap_26_30_yi": "-1614.03"
+          },
+          "50.00pct_ModerateUp": {
+            "cum_ord_div_26_30_yi": "317.43",
+            "extra_div_vs_45pct_base_27_30_yi": "27.40",
+            "cum_external_gap_26_30_yi": "-1644.33"
+          },
+          "55.00pct_HighExpect": {
+            "cum_ord_div_26_30_yi": "344.83",
+            "extra_div_vs_45pct_base_27_30_yi": "54.80",
+            "cum_external_gap_26_30_yi": "-1671.73"
+          }
+        }
+      },
+      "Scenario_C_HighStress": {
+        "cum_l3_fcfe_2026_2030_yi": "-1726.90",
+        "tiers": {
+          "44.47pct_Current": {
+            "cum_ord_div_26_30_yi": "287.13",
+            "extra_div_vs_45pct_base_27_30_yi": "-2.90",
+            "cum_external_gap_26_30_yi": "-2014.03"
+          },
+          "50.00pct_ModerateUp": {
+            "cum_ord_div_26_30_yi": "317.43",
+            "extra_div_vs_45pct_base_27_30_yi": "27.40",
+            "cum_external_gap_26_30_yi": "-2044.33"
+          },
+          "55.00pct_HighExpect": {
+            "cum_ord_div_26_30_yi": "344.83",
+            "extra_div_vs_45pct_base_27_30_yi": "54.80",
+            "cum_external_gap_26_30_yi": "-2071.73"
+          }
+        }
+      }
+    }
+  },
+  "module2_49b_cb_redemption": {
+    "face_value_yi": "49.00",
+    "issue_cost_exvat_baiwan": "2.16",
+    "net_proceeds_baiwan": "4897.84",
+    "init_liability_baiwan": "4828.26",
+    "init_equity_baiwan": "52.21",
+    "unallocated_deferred_tax_baiwan": "17.37",
+    "1y_effective_acct_interest_baiwan": "90.09",
+    "y2_cash_coupon_baiwan": "19.60",
+    "y6_cash_coupon_baiwan": "98.00",
+    "conv_price_init": "3.67",
+    "conv_price_adj_20260710": "3.58",
+    "trigger_price": "4.654",
+    "stop_trading_date": "2026-12-24",
+    "redemption_record_date": "2026-12-28",
+    "stop_conv_and_redemption_date": "2026-12-29",
+    "redemption_price_cny": "100.19",
+    "shares_25ye_yi": "504.9861",
+    "shares_26h1_yi": "504.9881",
+    "shares_26q3_yi": "504.9882",
+    "shares_1130_yi": "510.3953",
+    "rem_cb_1130_yi": "29.63",
+    "shares_1203_yi": "513.2358",
+    "est_rem_cb_1203_yi": "19.47",
+    "est_rem_shares_1203_to_1229_yi": "5.4374",
+    "shares_post_cb_yi": "518.6732",
+    "new_a_shares_yi": "13.6871",
+    "share_expansion_pct": "2.71",
+    "a_float_expansion_pct": "3.48",
+    "eps_dps_static_dilution_pct": "-2.64",
+    "h_voting_share_pre_pct": "22.11",
+    "h_voting_share_post_pct": "21.52",
+    "cgnpc_pct_pre": "58.89",
+    "cgnpc_pct_1203": "57.94",
+    "cgnpc_pct_post": "57.33",
+    "bvps_26q3_pre_cny": "2.5219",
+    "bvps_26q3_pf_cny": "2.5499",
+    "bvps_accretion_pct": "1.11",
+    "lev_26q3_pre_pct": "68.08",
+    "lev_26q3_pf_pct": "67.27"
+  },
+  "module3_ah_premium_and_frictions": {
+    "history_sample": {
+      "period": "2019-08-26 to 2026-12-11",
+      "trading_days": 1720,
+      "mean_pct": "70.72",
+      "median_pct": "68.68",
+      "min_pct": "25.31",
+      "min_date": "2025-08-19",
+      "max_pct": "174.19",
+      "max_date": "2019-08-30",
+      "1208_percentile_pct": "50.12",
+      "1211_percentile_pct": "56.16"
+    },
+    "liquidity_2026_12_08": {
+      "a_20d_60d_250d_yi_cny": [
+        "10.284",
+        "7.347",
+        "6.410"
+      ],
+      "h_20d_60d_250d_yi_hkd": [
+        "2.287",
+        "2.355",
+        "1.940"
+      ],
+      "h_20d_60d_250d_yi_cny": [
+        "1.947",
+        "2.005",
+        "1.651"
+      ],
+      "ah_turnover_multiple": [
+        "5.28",
+        "3.66",
+        "3.88"
+      ]
+    },
+    "southbound_ccass_2026_12_10": {
+      "shares_held": "5029854241",
+      "h_total_shares": "11163625000",
+      "hkex_reported_pct": "45.04",
+      "computed_pct": "45.06"
+    },
+    "ah_power_peers_spot_pct": {
+      "华能国际": {
+        "1208": "49.45",
+        "1211": "47.15"
+      },
+      "华电国际": {
+        "1208": "43.29",
+        "1211": "38.34"
+      },
+      "中国广核": {
+        "1208_planfx": "69.00",
+        "1208_spotfx": "68.71",
+        "1211_spotfx": "71.01"
+      },
+      "大唐发电": {
+        "1208": "117.73",
+        "1211": "118.57"
+      },
+      "龙源电力": {
+        "1208": "224.87",
+        "1211": "222.41"
+      }
+    },
+    "yield_bridge": {
+      "a_fy25_yield_pct": "1.77",
+      "h_fy25_gross_yield_pct": "2.98",
+      "h_fy25_net20_yield_pct": "2.39",
+      "h_fy25_net10_yield_pct": "2.69",
+      "ah_net20_spread_fy25_bp": "62.16",
+      "a_pf_yield_pct": "1.72",
+      "h_pf_gross_yield_pct": "2.91",
+      "h_pf_net20_yield_pct": "2.32",
+      "ah_net20_spread_pf_bp": "60.52",
+      "breakeven_ah_prem_for_equal_net20_yield_pct": "25.00",
+      "mixed_a_plus_h_mcap_yi": "2303.97"
+    }
+  },
+  "module4_five_seat_peer_comparison": {
+    "003816.SZ": {
+      "name": "中国广核(A)",
+      "price_1208_cny": "4.8700",
+      "price_1211_cny": "4.8700",
+      "shares_yi": "518.67",
+      "mcap_1208_yi": "2525.94",
+      "mcap_1211_yi": "2525.94",
+      "common_eq_yi": "1322.59",
+      "perp_yi": "0.00",
+      "mi_eq_yi": "659.12",
+      "net_debt_yi": "3309.67",
+      "ev_1208_yi": "6494.73",
+      "ev_ex_assoc_yi": "6334.79",
+      "bvps_common_cny": "2.5499",
+      "bvps_naive_cny": "2.5499",
+      "pb_common": "1.91",
+      "pb_naive": "1.91",
+      "common_np_fy25_yi": "97.65",
+      "common_np_ttm_yi": "108.51",
+      "pe_fy25": "25.87",
+      "pe_ttm": "23.28",
+      "roe_fy25_common_pct": "7.38",
+      "roe_ttm_common_pct": "8.20",
+      "ebitda_fy25_yi": "369.98",
+      "ebitda_ttm_yi": "373.81",
+      "ev_ebitda_fy25": "17.55",
+      "ev_ebitda_ttm": "17.37",
+      "ev_ebitda_ex_assoc_ttm": "18.02",
+      "op_ctrl_gw": "35.450",
+      "ev_per_ctrl_gw_yi": "183.21",
+      "ev_ex_assoc_per_ctrl_gw_yi": "178.70",
+      "ocf_fy25_yi": "299.71",
+      "capex_fy25_yi": "340.57",
+      "l1_fcf_fy25_yi": "-40.86",
+      "ocf_ttm_yi": "342.13",
+      "capex_ttm_yi": "379.35",
+      "l1_fcf_ttm_yi": "-37.22",
+      "dps_ttm_cny": "0.086",
+      "div_yield_gross_pct": "1.77",
+      "div_yield_connect_net_pct": "1.77",
+      "div_yield_pf_gross_pct": "1.72",
+      "div_yield_pf_net_pct": "1.72",
+      "mi_np_share_ttm_pct": "35.24",
+      "mi_eq_share_pct": "33.26"
+    },
+    "01816.HK": {
+      "name": "中广核电力(H)",
+      "price_1208_cny": "2.8817",
+      "price_1211_cny": "2.8477",
+      "shares_yi": "518.67",
+      "mcap_1208_yi": "1494.63",
+      "mcap_1211_yi": "1477.02",
+      "common_eq_yi": "1322.59",
+      "perp_yi": "0.00",
+      "mi_eq_yi": "659.12",
+      "net_debt_yi": "3309.67",
+      "ev_1208_yi": "5463.43",
+      "ev_ex_assoc_yi": "5303.49",
+      "bvps_common_cny": "2.5499",
+      "bvps_naive_cny": "2.5499",
+      "pb_common": "1.13",
+      "pb_naive": "1.13",
+      "common_np_fy25_yi": "97.65",
+      "common_np_ttm_yi": "108.51",
+      "pe_fy25": "15.31",
+      "pe_ttm": "13.77",
+      "roe_fy25_common_pct": "7.38",
+      "roe_ttm_common_pct": "8.20",
+      "ebitda_fy25_yi": "369.98",
+      "ebitda_ttm_yi": "373.81",
+      "ev_ebitda_fy25": "14.77",
+      "ev_ebitda_ttm": "14.62",
+      "ev_ebitda_ex_assoc_ttm": "15.09",
+      "op_ctrl_gw": "35.450",
+      "ev_per_ctrl_gw_yi": "154.12",
+      "ev_ex_assoc_per_ctrl_gw_yi": "149.60",
+      "ocf_fy25_yi": "299.71",
+      "capex_fy25_yi": "340.57",
+      "l1_fcf_fy25_yi": "-40.86",
+      "ocf_ttm_yi": "342.13",
+      "capex_ttm_yi": "379.35",
+      "l1_fcf_ttm_yi": "-37.22",
+      "dps_ttm_cny": "0.086",
+      "div_yield_gross_pct": "2.98",
+      "div_yield_connect_net_pct": "2.39",
+      "div_yield_pf_gross_pct": "2.91",
+      "div_yield_pf_net_pct": "2.32",
+      "mi_np_share_ttm_pct": "35.24",
+      "mi_eq_share_pct": "33.26"
+    },
+    "601985.SH": {
+      "name": "中国核电",
+      "price_1208_cny": "9.8200",
+      "price_1211_cny": "9.7500",
+      "shares_yi": "205.14",
+      "mcap_1208_yi": "2014.47",
+      "mcap_1211_yi": "2000.11",
+      "common_eq_yi": "1205.20",
+      "perp_yi": "10.00",
+      "mi_eq_yi": "1164.90",
+      "net_debt_yi": "4812.02",
+      "ev_1208_yi": "8001.40",
+      "ev_ex_assoc_yi": "7892.52",
+      "bvps_common_cny": "5.8750",
+      "bvps_naive_cny": "5.9238",
+      "pb_common": "1.67",
+      "pb_naive": "1.66",
+      "common_np_fy25_yi": "92.78",
+      "common_np_ttm_yi": "73.48",
+      "pe_fy25": "21.71",
+      "pe_ttm": "27.42",
+      "roe_fy25_common_pct": "7.70",
+      "roe_ttm_common_pct": "6.10",
+      "ebitda_fy25_yi": "514.32",
+      "ebitda_ttm_yi": "477.01",
+      "ev_ebitda_fy25": "15.56",
+      "ev_ebitda_ttm": "16.77",
+      "ev_ebitda_ex_assoc_ttm": "16.64",
+      "op_ctrl_gw": "62.1276",
+      "ev_per_ctrl_gw_yi": "128.79",
+      "ev_ex_assoc_per_ctrl_gw_yi": "127.04",
+      "ocf_fy25_yi": "374.08",
+      "capex_fy25_yi": "936.84",
+      "l1_fcf_fy25_yi": "-562.75",
+      "ocf_ttm_yi": "423.11",
+      "capex_ttm_yi": "830.25",
+      "l1_fcf_ttm_yi": "-407.14",
+      "dps_ttm_cny": "0.18",
+      "div_yield_gross_pct": "1.83",
+      "div_yield_connect_net_pct": "1.83",
+      "div_yield_pf_gross_pct": "1.83",
+      "div_yield_pf_net_pct": "1.83",
+      "mi_np_share_ttm_pct": "49.26",
+      "mi_eq_share_pct": "48.94"
+    },
+    "600900.SH": {
+      "name": "长江电力",
+      "price_1208_cny": "30.5000",
+      "price_1211_cny": "30.6400",
+      "shares_yi": "244.68",
+      "mcap_1208_yi": "7462.81",
+      "mcap_1211_yi": "7497.06",
+      "common_eq_yi": "2283.93",
+      "perp_yi": "0.00",
+      "mi_eq_yi": "120.22",
+      "net_debt_yi": "2793.08",
+      "ev_1208_yi": "10376.11",
+      "ev_ex_assoc_yi": "9615.28",
+      "bvps_common_cny": "9.3343",
+      "bvps_naive_cny": "9.3343",
+      "pb_common": "3.27",
+      "pb_naive": "3.27",
+      "common_np_fy25_yi": "345.03",
+      "common_np_ttm_yi": "326.54",
+      "pe_fy25": "21.63",
+      "pe_ttm": "22.85",
+      "roe_fy25_common_pct": "15.11",
+      "roe_ttm_common_pct": "14.30",
+      "ebitda_fy25_yi": "707.78",
+      "ebitda_ttm_yi": "677.48",
+      "ev_ebitda_fy25": "14.66",
+      "ev_ebitda_ttm": "15.32",
+      "ev_ebitda_ex_assoc_ttm": "15.17",
+      "op_ctrl_gw": "71.795",
+      "ev_per_ctrl_gw_yi": "144.52",
+      "ev_ex_assoc_per_ctrl_gw_yi": "133.93",
+      "ocf_fy25_yi": "605.63",
+      "capex_fy25_yi": "184.88",
+      "l1_fcf_fy25_yi": "420.74",
+      "ocf_ttm_yi": "580.11",
+      "capex_ttm_yi": "160.06",
+      "l1_fcf_ttm_yi": "420.05",
+      "dps_ttm_cny": "1.00",
+      "div_yield_gross_pct": "3.28",
+      "div_yield_connect_net_pct": "3.28",
+      "div_yield_pf_gross_pct": "3.28",
+      "div_yield_pf_net_pct": "3.28",
+      "mi_np_share_ttm_pct": "1.46",
+      "mi_eq_share_pct": "5.00"
+    },
+    "600025.SH": {
+      "name": "华能水电",
+      "price_1208_cny": "11.6300",
+      "price_1211_cny": "11.5400",
+      "shares_yi": "186.31",
+      "mcap_1208_yi": "2166.80",
+      "mcap_1211_yi": "2150.03",
+      "common_eq_yi": "730.45",
+      "perp_yi": "162.17",
+      "mi_eq_yi": "65.68",
+      "net_debt_yi": "1217.71",
+      "ev_1208_yi": "3612.35",
+      "ev_ex_assoc_yi": "3578.33",
+      "bvps_common_cny": "3.9206",
+      "bvps_naive_cny": "4.7910",
+      "pb_common": "2.97",
+      "pb_naive": "2.43",
+      "common_np_fy25_yi": "81.27",
+      "common_np_ttm_yi": "81.09",
+      "pe_fy25": "26.66",
+      "pe_ttm": "26.72",
+      "roe_fy25_common_pct": "11.13",
+      "roe_ttm_common_pct": "11.10",
+      "ebitda_fy25_yi": "207.35",
+      "ebitda_ttm_yi": "209.49",
+      "ev_ebitda_fy25": "17.42",
+      "ev_ebitda_ttm": "17.24",
+      "ev_ebitda_ex_assoc_ttm": "17.26",
+      "op_ctrl_gw": "37.2605",
+      "ev_per_ctrl_gw_yi": "96.95",
+      "ev_ex_assoc_per_ctrl_gw_yi": "96.04",
+      "ocf_fy25_yi": "190.49",
+      "capex_fy25_yi": "164.61",
+      "l1_fcf_fy25_yi": "25.88",
+      "ocf_ttm_yi": "199.09",
+      "capex_ttm_yi": "179.13",
+      "l1_fcf_ttm_yi": "19.96",
+      "dps_ttm_cny": "0.205",
+      "div_yield_gross_pct": "1.76",
+      "div_yield_connect_net_pct": "1.76",
+      "div_yield_pf_gross_pct": "1.76",
+      "div_yield_pf_net_pct": "1.76",
+      "mi_np_share_ttm_pct": "7.94",
+      "mi_eq_share_pct": "6.85"
+    }
+  },
+  "module4_cgn_growth_adjusted_ev_gw": {
+    "op_ctrl_gw": "35.450",
+    "op_eq_gw": "19.637",
+    "terminal_ctrl_gw": "58.494",
+    "terminal_eq_gw": "38.710",
+    "rem_total_capex_yi": "2492.15",
+    "rem_eq_capex_yi": "2120.56",
+    "01816_spot_ev_per_ctrl_gw_yi": "154.12",
+    "01816_terminal_ev_incl_rem_ctrl_capex_per_gw_yi": "136.01",
+    "003816_spot_ev_per_ctrl_gw_yi": "183.21",
+    "003816_terminal_ev_incl_rem_ctrl_capex_per_gw_yi": "153.64",
+    "01816_mcap_plus_netdebt_per_op_eq_gw_yi": "244.65",
+    "01816_terminal_eq_val_per_eq_gw_yi": "178.89"
+  },
+  "module5_gordon_pb_roe_reverse_engineering": {
+    "003816.SZ": {
+      "name": "中国广核(A)",
+      "pb_common": "1.91",
+      "roe_ttm_common_pct": "8.20",
+      "implied_r_at_g0_pct": "4.30",
+      "implied_r_at_g2_pct": "5.25",
+      "implied_r_at_g3_pct": "5.73",
+      "implied_steady_roe_at_r75_g2_pct": "12.50",
+      "implied_g_at_r75_current_roe_pct": "6.73"
+    },
+    "01816.HK": {
+      "name": "中广核电力(H)",
+      "pb_common": "1.13",
+      "roe_ttm_common_pct": "8.20",
+      "implied_r_at_g0_pct": "7.26",
+      "implied_r_at_g2_pct": "7.49",
+      "implied_r_at_g3_pct": "7.61",
+      "implied_steady_roe_at_r75_g2_pct": "8.22",
+      "implied_g_at_r75_current_roe_pct": "2.08"
+    },
+    "601985.SH": {
+      "name": "中国核电",
+      "pb_common": "1.67",
+      "roe_ttm_common_pct": "6.10",
+      "implied_r_at_g0_pct": "3.65",
+      "implied_r_at_g2_pct": "4.45",
+      "implied_r_at_g3_pct": "4.85",
+      "implied_steady_roe_at_r75_g2_pct": "11.19",
+      "implied_g_at_r75_current_roe_pct": "9.59"
+    },
+    "600900.SH": {
+      "name": "长江电力",
+      "pb_common": "3.27",
+      "roe_ttm_common_pct": "14.30",
+      "implied_r_at_g0_pct": "4.38",
+      "implied_r_at_g2_pct": "5.76",
+      "implied_r_at_g3_pct": "6.46",
+      "implied_steady_roe_at_r75_g2_pct": "19.97",
+      "implied_g_at_r75_current_roe_pct": "4.50"
+    },
+    "600025.SH": {
+      "name": "华能水电",
+      "pb_common": "2.97",
+      "roe_ttm_common_pct": "11.10",
+      "implied_r_at_g0_pct": "3.74",
+      "implied_r_at_g2_pct": "5.07",
+      "implied_r_at_g3_pct": "5.73",
+      "implied_steady_roe_at_r75_g2_pct": "18.32",
+      "implied_g_at_r75_current_roe_pct": "5.67"
+    }
+  },
+  "assertions": {
+    "total": 30,
+    "passed": 30,
+    "failed": 0,
+    "all_pass": true,
+    "details": [
+      {
+        "name": "Anchor_1208_H_CNY",
+        "lhs": "2.8817",
+        "rhs": "2.8817",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "status": "PASS"
+      },
+      {
+        "name": "Anchor_1208_AH_Prem_Pct",
+        "lhs": "69.00",
+        "rhs": "69.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Anchor_1211_AH_Prem_Spot_Pct",
+        "lhs": "71.02",
+        "rhs": "71.01",
+        "diff": "0.01",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CGN_FY25_Payout_Pct",
+        "lhs": "44.47",
+        "rhs": "44.47",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CGN_FY25_DPS_YoY_Pct",
+        "lhs": "-9.47",
+        "rhs": "-9.47",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "H_FY25_Div_HKD",
+        "lhs": "0.09846",
+        "rhs": "0.09846",
+        "diff": "0.00000",
+        "tol": "0.000001",
+        "status": "PASS"
+      },
+      {
+        "name": "PostCB_Total_Shares",
+        "lhs": "51867321040",
+        "rhs": "51867321040",
+        "diff": "0",
+        "tol": "0",
+        "status": "PASS"
+      },
+      {
+        "name": "Parent_55Y_DivIn_Check",
+        "lhs": "499.03",
+        "rhs": "499.03",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CB_BVPS_Pre",
+        "lhs": "2.5219",
+        "rhs": "2.5219",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "CB_BVPS_PF",
+        "lhs": "2.5499",
+        "rhs": "2.5500",
+        "diff": "0.0001",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "CB_BVPS_Accretion_Pct",
+        "lhs": "1.11",
+        "rhs": "1.11",
+        "diff": "0.00",
+        "tol": "0.02",
+        "status": "PASS"
+      },
+      {
+        "name": "CB_Share_Expansion_Pct",
+        "lhs": "2.71",
+        "rhs": "2.71",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CB_EPS_Static_Dilution_Pct",
+        "lhs": "-2.64",
+        "rhs": "-2.64",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CGNPC_Pre_Pct",
+        "lhs": "58.89",
+        "rhs": "58.89",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CGNPC_1203_Pct",
+        "lhs": "57.94",
+        "rhs": "57.94",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "CGNPC_Post_Pct",
+        "lhs": "57.33",
+        "rhs": "57.33",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Yield_A_FY25_Pct",
+        "lhs": "1.77",
+        "rhs": "1.77",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Yield_H_Gross_FY25_Pct",
+        "lhs": "2.98",
+        "rhs": "2.98",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Yield_H_Net20_FY25_Pct",
+        "lhs": "2.39",
+        "rhs": "2.39",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Breakeven_AH_Prem_Pct",
+        "lhs": "25.00",
+        "rhs": "25.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "status": "PASS"
+      },
+      {
+        "name": "Southbound_Pct_H",
+        "lhs": "45.06",
+        "rhs": "45.06",
+        "diff": "0.00",
+        "tol": "0.05",
+        "status": "PASS"
+      },
+      {
+        "name": "HNHP_Perp_Principal_Sum",
+        "lhs": "16217000000",
+        "rhs": "16217000000",
+        "diff": "0",
+        "tol": "0",
+        "status": "PASS"
+      },
+      {
+        "name": "HNHP_Perp_Coupon_Sum",
+        "lhs": "410024000.0000",
+        "rhs": "410024000",
+        "diff": "0.0000",
+        "tol": "0",
+        "status": "PASS"
+      },
+      {
+        "name": "003816.SZ_Identity_PB_ROE_PE_TTM",
+        "lhs": "23.2780",
+        "rhs": "23.2780",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "01816.HK_Identity_PB_ROE_PE_TTM",
+        "lhs": "13.7739",
+        "rhs": "13.7739",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "601985.SH_Identity_PB_ROE_PE_TTM",
+        "lhs": "27.4171",
+        "rhs": "27.4171",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "600900.SH_Identity_PB_ROE_PE_TTM",
+        "lhs": "22.8544",
+        "rhs": "22.8544",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "600025.SH_Identity_PB_ROE_PE_TTM",
+        "lhs": "26.7224",
+        "rhs": "26.7224",
+        "diff": "0.0000",
+        "tol": "0.0005",
+        "status": "PASS"
+      },
+      {
+        "name": "Ch3_Align_01816_EV_Yi",
+        "lhs": "5463.43",
+        "rhs": "5463.42",
+        "diff": "0.01",
+        "tol": "0.02",
+        "status": "PASS"
+      },
+      {
+        "name": "Ch3_Align_003816_EV_Yi",
+        "lhs": "6494.73",
+        "rhs": "6494.71",
+        "diff": "0.02",
+        "tol": "0.02",
+        "status": "PASS"
+      }
+    ]
+  }
+}
