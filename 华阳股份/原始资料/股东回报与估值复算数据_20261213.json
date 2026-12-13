@@ -1,0 +1,1761 @@
+{
+  "meta": {
+    "chapter": "第6章：股东回报、真实PB-ROE还原与同业估值反推",
+    "generated_at": "2026-12-13",
+    "precision": "decimal.Decimal(prec=40, ROUND_HALF_UP)",
+    "anchor_date": "2026-12-07",
+    "latest_date": "2026-12-11",
+    "anchor_price_yuan": "7.88",
+    "latest_price_yuan": "7.98"
+  },
+  "module_A_pb_roe_and_pe_history": {
+    "window_anchor_20261207": {
+      "label": "2019-01-02_to_2026-12-07_anchor",
+      "start_date": "2019-01-02",
+      "end_date": "2026-12-07",
+      "trading_days": 1923,
+      "end_close": "7.88",
+      "end_nom_bvps_26q3": "10.5734",
+      "end_true_bvps_26q3": "7.8082",
+      "end_nom_pb": "0.7453",
+      "end_true_pb": "1.0092",
+      "nominal_pb_stats": {
+        "min": "0.4364",
+        "min_date": "2020-06-15",
+        "p25": "0.6261",
+        "median": "0.8985",
+        "mean": "0.9843",
+        "p75": "1.1947",
+        "max": "2.5807",
+        "max_date": "2022-08-16",
+        "end_percentile_pct": "34.63",
+        "below_1x_days": 1141,
+        "below_1x_pct": "59.33"
+      },
+      "true_common_pb_stats": {
+        "min": "0.5933",
+        "min_date": "2020-06-15",
+        "p25": "0.8313",
+        "median": "1.0527",
+        "mean": "1.1655",
+        "p75": "1.3677",
+        "max": "2.8441",
+        "max_date": "2022-08-16",
+        "end_percentile_pct": "46.91",
+        "below_1x_days": 877,
+        "below_1x_pct": "45.61"
+      },
+      "csrc_guideline_10_nominal": {
+        "total_below_days": 1140,
+        "total_below_pct": "59.28",
+        "longest_streak": {
+          "start_date": "2019-01-02",
+          "end_date": "2021-07-22",
+          "trading_days": 621,
+          "calendar_days": 933,
+          "meets_12_calendar_months": true,
+          "min_close": "4.09",
+          "max_close": "9.29"
+        },
+        "current_streak_at_end": {
+          "start_date": "2026-05-12",
+          "end_date": "2026-12-07",
+          "trading_days": 143,
+          "calendar_days": 210,
+          "meets_12_calendar_months": false,
+          "min_close": "7.65",
+          "max_close": "9.88"
+        },
+        "streaks_ge_12m_count": 2,
+        "streaks_ge_12m": [
+          {
+            "start_date": "2019-01-02",
+            "end_date": "2021-07-22",
+            "trading_days": 621,
+            "calendar_days": 933,
+            "meets_12_calendar_months": true,
+            "min_close": "4.09",
+            "max_close": "9.29"
+          },
+          {
+            "start_date": "2024-11-22",
+            "end_date": "2026-01-16",
+            "trading_days": 281,
+            "calendar_days": 421,
+            "meets_12_calendar_months": true,
+            "min_close": "6.20",
+            "max_close": "8.92"
+          }
+        ]
+      },
+      "csrc_guideline_10_true_common": {
+        "total_below_days": 869,
+        "total_below_pct": "45.19",
+        "longest_streak": {
+          "start_date": "2019-01-02",
+          "end_date": "2021-06-11",
+          "trading_days": 593,
+          "calendar_days": 892,
+          "meets_12_calendar_months": true,
+          "min_close": "4.09",
+          "max_close": "6.95"
+        },
+        "current_streak_at_end": null,
+        "streaks_ge_12m_count": 1,
+        "streaks_ge_12m": [
+          {
+            "start_date": "2019-01-02",
+            "end_date": "2021-06-11",
+            "trading_days": 593,
+            "calendar_days": 892,
+            "meets_12_calendar_months": true,
+            "min_close": "4.09",
+            "max_close": "6.95"
+          }
+        ]
+      },
+      "yearly_snapshots": [
+        {
+          "year": "2019",
+          "last_date": "2019-12-31",
+          "close": "5.53",
+          "pit_label": "2018AR",
+          "nom_bvps": "8.8009",
+          "true_bvps": "6.7353",
+          "nom_pb_end": "0.6283",
+          "true_pb_end": "0.8210",
+          "true_pb_median": "0.8047"
+        },
+        {
+          "year": "2020",
+          "last_date": "2020-12-31",
+          "close": "5.61",
+          "pit_label": "2019AR",
+          "nom_bvps": "9.3719",
+          "true_bvps": "6.8937",
+          "nom_pb_end": "0.5986",
+          "true_pb_end": "0.8138",
+          "true_pb_median": "0.7050"
+        },
+        {
+          "year": "2021",
+          "last_date": "2021-12-31",
+          "close": "11.85",
+          "pit_label": "2020AR",
+          "nom_bvps": "9.8478",
+          "true_bvps": "6.9585",
+          "nom_pb_end": "1.2033",
+          "true_pb_end": "1.7029",
+          "true_pb_median": "1.0476"
+        },
+        {
+          "year": "2022",
+          "last_date": "2022-12-30",
+          "close": "14.25",
+          "pit_label": "2021AR",
+          "nom_bvps": "8.8929",
+          "true_bvps": "8.0692",
+          "nom_pb_end": "1.6024",
+          "true_pb_end": "1.7660",
+          "true_pb_median": "1.8057"
+        },
+        {
+          "year": "2023",
+          "last_date": "2023-12-29",
+          "close": "9.76",
+          "pit_label": "2022AR",
+          "nom_bvps": "7.3113",
+          "true_bvps": "7.0372",
+          "nom_pb_end": "1.3349",
+          "true_pb_end": "1.3869",
+          "true_pb_median": "1.2263"
+        },
+        {
+          "year": "2024",
+          "last_date": "2024-12-31",
+          "close": "7.09",
+          "pit_label": "2023AR",
+          "nom_bvps": "7.7238",
+          "true_bvps": "7.7238",
+          "nom_pb_end": "0.9179",
+          "true_pb_end": "0.9179",
+          "true_pb_median": "1.2080"
+        },
+        {
+          "year": "2025",
+          "last_date": "2025-12-31",
+          "close": "8.26",
+          "pit_label": "2025Q3",
+          "nom_bvps": "9.3081",
+          "true_bvps": "7.6529",
+          "nom_pb_end": "0.8874",
+          "true_pb_end": "1.0793",
+          "true_pb_median": "0.9036"
+        },
+        {
+          "year": "2026",
+          "last_date": "2026-12-07",
+          "close": "7.88",
+          "pit_label": "2026Q3",
+          "nom_bvps": "10.5734",
+          "true_bvps": "7.8082",
+          "nom_pb_end": "0.7453",
+          "true_pb_end": "1.0092",
+          "true_pb_median": "1.1628"
+        }
+      ]
+    },
+    "window_latest_20261211": {
+      "label": "2019-01-02_to_2026-12-11_latest",
+      "start_date": "2019-01-02",
+      "end_date": "2026-12-11",
+      "trading_days": 1927,
+      "end_close": "7.98",
+      "end_nom_bvps_26q3": "10.5734",
+      "end_true_bvps_26q3": "7.8082",
+      "end_nom_pb": "0.7547",
+      "end_true_pb": "1.0220",
+      "nominal_pb_stats": {
+        "min": "0.4364",
+        "min_date": "2020-06-15",
+        "p25": "0.6262",
+        "median": "0.8959",
+        "mean": "0.9838",
+        "p75": "1.1942",
+        "max": "2.5807",
+        "max_date": "2022-08-16",
+        "end_percentile_pct": "35.13",
+        "below_1x_days": 1145,
+        "below_1x_pct": "59.42"
+      },
+      "true_common_pb_stats": {
+        "min": "0.5933",
+        "min_date": "2020-06-15",
+        "p25": "0.8318",
+        "median": "1.0514",
+        "mean": "1.1652",
+        "p75": "1.3658",
+        "max": "2.8441",
+        "max_date": "2022-08-16",
+        "end_percentile_pct": "48.21",
+        "below_1x_days": 877,
+        "below_1x_pct": "45.51"
+      },
+      "csrc_guideline_10_nominal": {
+        "total_below_days": 1144,
+        "total_below_pct": "59.37",
+        "longest_streak": {
+          "start_date": "2019-01-02",
+          "end_date": "2021-07-22",
+          "trading_days": 621,
+          "calendar_days": 933,
+          "meets_12_calendar_months": true,
+          "min_close": "4.09",
+          "max_close": "9.29"
+        },
+        "current_streak_at_end": {
+          "start_date": "2026-05-12",
+          "end_date": "2026-12-11",
+          "trading_days": 147,
+          "calendar_days": 214,
+          "meets_12_calendar_months": false,
+          "min_close": "7.65",
+          "max_close": "9.88"
+        },
+        "streaks_ge_12m_count": 2,
+        "streaks_ge_12m": [
+          {
+            "start_date": "2019-01-02",
+            "end_date": "2021-07-22",
+            "trading_days": 621,
+            "calendar_days": 933,
+            "meets_12_calendar_months": true,
+            "min_close": "4.09",
+            "max_close": "9.29"
+          },
+          {
+            "start_date": "2024-11-22",
+            "end_date": "2026-01-16",
+            "trading_days": 281,
+            "calendar_days": 421,
+            "meets_12_calendar_months": true,
+            "min_close": "6.20",
+            "max_close": "8.92"
+          }
+        ]
+      },
+      "csrc_guideline_10_true_common": {
+        "total_below_days": 869,
+        "total_below_pct": "45.10",
+        "longest_streak": {
+          "start_date": "2019-01-02",
+          "end_date": "2021-06-11",
+          "trading_days": 593,
+          "calendar_days": 892,
+          "meets_12_calendar_months": true,
+          "min_close": "4.09",
+          "max_close": "6.95"
+        },
+        "current_streak_at_end": null,
+        "streaks_ge_12m_count": 1,
+        "streaks_ge_12m": [
+          {
+            "start_date": "2019-01-02",
+            "end_date": "2021-06-11",
+            "trading_days": 593,
+            "calendar_days": 892,
+            "meets_12_calendar_months": true,
+            "min_close": "4.09",
+            "max_close": "6.95"
+          }
+        ]
+      },
+      "yearly_snapshots": [
+        {
+          "year": "2019",
+          "last_date": "2019-12-31",
+          "close": "5.53",
+          "pit_label": "2018AR",
+          "nom_bvps": "8.8009",
+          "true_bvps": "6.7353",
+          "nom_pb_end": "0.6283",
+          "true_pb_end": "0.8210",
+          "true_pb_median": "0.8047"
+        },
+        {
+          "year": "2020",
+          "last_date": "2020-12-31",
+          "close": "5.61",
+          "pit_label": "2019AR",
+          "nom_bvps": "9.3719",
+          "true_bvps": "6.8937",
+          "nom_pb_end": "0.5986",
+          "true_pb_end": "0.8138",
+          "true_pb_median": "0.7050"
+        },
+        {
+          "year": "2021",
+          "last_date": "2021-12-31",
+          "close": "11.85",
+          "pit_label": "2020AR",
+          "nom_bvps": "9.8478",
+          "true_bvps": "6.9585",
+          "nom_pb_end": "1.2033",
+          "true_pb_end": "1.7029",
+          "true_pb_median": "1.0476"
+        },
+        {
+          "year": "2022",
+          "last_date": "2022-12-30",
+          "close": "14.25",
+          "pit_label": "2021AR",
+          "nom_bvps": "8.8929",
+          "true_bvps": "8.0692",
+          "nom_pb_end": "1.6024",
+          "true_pb_end": "1.7660",
+          "true_pb_median": "1.8057"
+        },
+        {
+          "year": "2023",
+          "last_date": "2023-12-29",
+          "close": "9.76",
+          "pit_label": "2022AR",
+          "nom_bvps": "7.3113",
+          "true_bvps": "7.0372",
+          "nom_pb_end": "1.3349",
+          "true_pb_end": "1.3869",
+          "true_pb_median": "1.2263"
+        },
+        {
+          "year": "2024",
+          "last_date": "2024-12-31",
+          "close": "7.09",
+          "pit_label": "2023AR",
+          "nom_bvps": "7.7238",
+          "true_bvps": "7.7238",
+          "nom_pb_end": "0.9179",
+          "true_pb_end": "0.9179",
+          "true_pb_median": "1.2080"
+        },
+        {
+          "year": "2025",
+          "last_date": "2025-12-31",
+          "close": "8.26",
+          "pit_label": "2025Q3",
+          "nom_bvps": "9.3081",
+          "true_bvps": "7.6529",
+          "nom_pb_end": "0.8874",
+          "true_pb_end": "1.0793",
+          "true_pb_median": "0.9036"
+        },
+        {
+          "year": "2026",
+          "last_date": "2026-12-11",
+          "close": "7.98",
+          "pit_label": "2026Q3",
+          "nom_bvps": "10.5734",
+          "true_bvps": "7.8082",
+          "nom_pb_end": "0.7547",
+          "true_pb_end": "1.0220",
+          "true_pb_median": "1.1615"
+        }
+      ]
+    },
+    "proforma_post_24y1_at_20261207": {
+      "close": "7.88",
+      "market_cap_yi": "284.27",
+      "common_eq_pf_yi": "281.6552",
+      "common_bvps_pf": "7.8075",
+      "common_pb_pf_x": "1.0093",
+      "true_pb_percentile_1923d_pct": "46.91",
+      "nominal_pb_percentile_1923d_pct": "34.63"
+    },
+    "proforma_post_24y1_at_20261211": {
+      "close": "7.98",
+      "market_cap_yi": "287.88",
+      "common_pb_pf_x": "1.0221",
+      "nominal_pb_26q3_x": "0.7547"
+    },
+    "ttm_pe_and_roe_at_788": {
+      "parent_np_ttm_yi": "22.6136",
+      "ebt_ttm_yi": "40.1807",
+      "ebit_ttm_yi": "46.3945",
+      "ebitda_ttm_yi": "69.1480",
+      "perp_declared_fy25_yi": "1.6600",
+      "perp_accrued_9m26_yi": "1.6336",
+      "perp_static_pf_yi": "2.1640",
+      "common_np_ttm_decl_yi": "20.9536",
+      "common_np_ttm_pf_yi": "20.4496",
+      "pe_ttm_nominal_x": "12.57",
+      "pe_ttm_decl_common_x": "13.57",
+      "pe_ttm_pf_common_x": "13.90",
+      "avg_nom_eq_25_26q3_yi": "371.43",
+      "avg_true_eq_25_26q3_yi": "276.70",
+      "nom_roe_ttm_pct": "6.09",
+      "true_roe_ttm_decl_pct": "7.57",
+      "true_roe_ttm_pf_pct": "7.39"
+    }
+  },
+  "module_B_dividend_and_2027_stress": {
+    "dividend_history_2018_2025": [
+      {
+        "year": 2018,
+        "dps_yuan": "0.280",
+        "ord_div_yi": "6.7340",
+        "ex_date": "2019-06-21",
+        "parent_np_yi": null,
+        "other_eq_div_yi": null,
+        "common_np_yi": "19.7127",
+        "nominal_payout_pct": null,
+        "common_payout_pct": "34.16",
+        "note": "EPS注附已核归属普通股股东净利润19.71亿"
+      },
+      {
+        "year": 2019,
+        "dps_yuan": "0.280",
+        "ord_div_yi": "6.7340",
+        "ex_date": "2020-06-01",
+        "parent_np_yi": "17.0067",
+        "other_eq_div_yi": "3.3865",
+        "common_np_yi": "17.0082",
+        "nominal_payout_pct": "39.60",
+        "common_payout_pct": "39.59",
+        "note": "2019/2020AR普通股EPS分子为17.01亿"
+      },
+      {
+        "year": 2020,
+        "dps_yuan": "0.250",
+        "ord_div_yi": "6.0125",
+        "ex_date": "2021-06-11",
+        "parent_np_yi": "15.5300",
+        "other_eq_div_yi": "0.4800",
+        "common_np_yi": "15.0500",
+        "nominal_payout_pct": "38.72",
+        "common_payout_pct": "39.95",
+        "note": "2020AR EPS附注扣优先股0.48亿（另当年权益表兑付永续息3.90亿）"
+      },
+      {
+        "year": 2021,
+        "dps_yuan": "0.500",
+        "ord_div_yi": "12.0250",
+        "ex_date": "2022-07-13",
+        "parent_np_yi": "35.3130",
+        "other_eq_div_yi": "3.5628",
+        "common_np_yi": "31.7503",
+        "nominal_payout_pct": "34.05",
+        "common_payout_pct": "37.87",
+        "note": "2022AR重述归母净利35.31亿，扣永续/优先股宣告3.56亿"
+      },
+      {
+        "year": 2022,
+        "dps_yuan": "0.877",
+        "ord_div_yi": "21.0919",
+        "ex_date": "2023-06-16",
+        "parent_np_yi": "70.2396",
+        "other_eq_div_yi": "0.9970",
+        "common_np_yi": "69.2426",
+        "nominal_payout_pct": "30.03",
+        "common_payout_pct": "30.46",
+        "note": "10派8.77元+10送5股，2023AR重述归母净利70.24亿"
+      },
+      {
+        "year": 2023,
+        "dps_yuan": "0.718",
+        "ord_div_yi": "25.9019",
+        "ex_date": "2024-07-18",
+        "parent_np_yi": "51.7928",
+        "other_eq_div_yi": "0.4800",
+        "common_np_yi": "51.3128",
+        "nominal_payout_pct": "50.01",
+        "common_payout_pct": "50.48",
+        "note": "分红比例由30%提至50.01%"
+      },
+      {
+        "year": 2024,
+        "dps_yuan": "0.309",
+        "ord_div_yi": "11.1472",
+        "ex_date": "2025-07-15",
+        "parent_np_yi": "22.2475",
+        "other_eq_div_yi": "0.8330",
+        "common_np_yi": "21.4145",
+        "nominal_payout_pct": "50.11",
+        "common_payout_pct": "52.05",
+        "note": "表观分红率50.11%，扣永续债宣告息后普通股分红率52.05%"
+      },
+      {
+        "year": 2025,
+        "dps_yuan": "0.237",
+        "ord_div_yi": "8.5498",
+        "ex_date": "2026-07-15",
+        "parent_np_yi": "17.0303",
+        "other_eq_div_yi": "1.6600",
+        "common_np_yi": "15.3703",
+        "nominal_payout_pct": "50.20",
+        "common_payout_pct": "55.63",
+        "note": "表观分红率50.20%，扣永续债宣告息后普通股分红率55.63%；2025年度股东会中小股东反对/弃权合计12.7831%"
+      }
+    ],
+    "summary_stats": {
+      "cum_ord_2018_2025_yi": "98.1962",
+      "cum_ord_2021_2025_yi": "78.7157",
+      "cum_ord_2023_2025_yi": "45.5988",
+      "buyback_2018_2025_yi": "0.00",
+      "parent_retained_earnings_25ye_yi": "120.46",
+      "fy25_yield_at_788_pct": "3.01",
+      "q3_top10_div_etf_shares": "42715372",
+      "q3_top10_div_etf_pct": "1.18",
+      "q3_top10_div_etf_mv_788_yi": "3.37",
+      "agm_2025_minority_non_approval_pct": "12.7831",
+      "charter_floor_pct": "10.00",
+      "return_plan_2024_2026_floor_pct": "30.00",
+      "return_plan_expiry": "2026-12-31"
+    },
+    "breakeven_coal_prices_for_cash_dividends_yuan": {
+      "fcfe_zero_capex52": "578.51",
+      "fcfe_zero_capex40": "519.57",
+      "self_funded_50pct_div_capex52": "705.02",
+      "self_funded_50pct_div_capex40": "599.82",
+      "self_funded_30pct_div_capex52": "636.27",
+      "self_funded_30pct_div_capex40": "556.21"
+    },
+    "stress_test_2027_matrix": [
+      {
+        "coal_price_yuan": "490",
+        "capex_yi": "52",
+        "parent_np_yi": "13.01",
+        "common_np_yi": "10.85",
+        "common_roe_pct": "3.85",
+        "fcfe_common_yi": "-18.02",
+        "div_50pct_parent_yi": "6.51",
+        "yield_50pct_parent_pct": "2.29",
+        "gap_50pct_parent_yi": "-24.53",
+        "div_50pct_common_yi": "5.42",
+        "yield_50pct_common_pct": "1.91",
+        "gap_50pct_common_yi": "-23.44",
+        "div_30pct_parent_yi": "3.90",
+        "yield_30pct_parent_pct": "1.37",
+        "gap_30pct_parent_yi": "-21.92"
+      },
+      {
+        "coal_price_yuan": "490",
+        "capex_yi": "40",
+        "parent_np_yi": "13.01",
+        "common_np_yi": "10.85",
+        "common_roe_pct": "3.85",
+        "fcfe_common_yi": "-6.02",
+        "div_50pct_parent_yi": "6.51",
+        "yield_50pct_parent_pct": "2.29",
+        "gap_50pct_parent_yi": "-12.53",
+        "div_50pct_common_yi": "5.42",
+        "yield_50pct_common_pct": "1.91",
+        "gap_50pct_common_yi": "-11.44",
+        "div_30pct_parent_yi": "3.90",
+        "yield_30pct_parent_pct": "1.37",
+        "gap_30pct_parent_yi": "-9.92"
+      },
+      {
+        "coal_price_yuan": "510",
+        "capex_yi": "52",
+        "parent_np_yi": "16.59",
+        "common_np_yi": "14.43",
+        "common_roe_pct": "5.12",
+        "fcfe_common_yi": "-13.95",
+        "div_50pct_parent_yi": "8.30",
+        "yield_50pct_parent_pct": "2.92",
+        "gap_50pct_parent_yi": "-22.25",
+        "div_50pct_common_yi": "7.21",
+        "yield_50pct_common_pct": "2.54",
+        "gap_50pct_common_yi": "-21.16",
+        "div_30pct_parent_yi": "4.98",
+        "yield_30pct_parent_pct": "1.75",
+        "gap_30pct_parent_yi": "-18.93"
+      },
+      {
+        "coal_price_yuan": "510",
+        "capex_yi": "40",
+        "parent_np_yi": "16.59",
+        "common_np_yi": "14.43",
+        "common_roe_pct": "5.12",
+        "fcfe_common_yi": "-1.95",
+        "div_50pct_parent_yi": "8.30",
+        "yield_50pct_parent_pct": "2.92",
+        "gap_50pct_parent_yi": "-10.25",
+        "div_50pct_common_yi": "7.21",
+        "yield_50pct_common_pct": "2.54",
+        "gap_50pct_common_yi": "-9.16",
+        "div_30pct_parent_yi": "4.98",
+        "yield_30pct_parent_pct": "1.75",
+        "gap_30pct_parent_yi": "-6.93"
+      },
+      {
+        "coal_price_yuan": "550",
+        "capex_yi": "52",
+        "parent_np_yi": "23.76",
+        "common_np_yi": "21.59",
+        "common_roe_pct": "7.67",
+        "fcfe_common_yi": "-5.80",
+        "div_50pct_parent_yi": "11.88",
+        "yield_50pct_parent_pct": "4.18",
+        "gap_50pct_parent_yi": "-17.68",
+        "div_50pct_common_yi": "10.80",
+        "yield_50pct_common_pct": "3.80",
+        "gap_50pct_common_yi": "-16.60",
+        "div_30pct_parent_yi": "7.13",
+        "yield_30pct_parent_pct": "2.51",
+        "gap_30pct_parent_yi": "-12.93"
+      },
+      {
+        "coal_price_yuan": "550",
+        "capex_yi": "40",
+        "parent_np_yi": "23.76",
+        "common_np_yi": "21.59",
+        "common_roe_pct": "7.67",
+        "fcfe_common_yi": "6.20",
+        "div_50pct_parent_yi": "11.88",
+        "yield_50pct_parent_pct": "4.18",
+        "gap_50pct_parent_yi": "-5.68",
+        "div_50pct_common_yi": "10.80",
+        "yield_50pct_common_pct": "3.80",
+        "gap_50pct_common_yi": "-4.60",
+        "div_30pct_parent_yi": "7.13",
+        "yield_30pct_parent_pct": "2.51",
+        "gap_30pct_parent_yi": "-0.93"
+      },
+      {
+        "coal_price_yuan": "600",
+        "capex_yi": "52",
+        "parent_np_yi": "32.71",
+        "common_np_yi": "30.55",
+        "common_roe_pct": "10.85",
+        "fcfe_common_yi": "4.38",
+        "div_50pct_parent_yi": "16.36",
+        "yield_50pct_parent_pct": "5.75",
+        "gap_50pct_parent_yi": "-11.98",
+        "div_50pct_common_yi": "15.27",
+        "yield_50pct_common_pct": "5.37",
+        "gap_50pct_common_yi": "-10.90",
+        "div_30pct_parent_yi": "9.81",
+        "yield_30pct_parent_pct": "3.45",
+        "gap_30pct_parent_yi": "-5.44"
+      },
+      {
+        "coal_price_yuan": "600",
+        "capex_yi": "40",
+        "parent_np_yi": "32.71",
+        "common_np_yi": "30.55",
+        "common_roe_pct": "10.85",
+        "fcfe_common_yi": "16.38",
+        "div_50pct_parent_yi": "16.36",
+        "yield_50pct_parent_pct": "5.75",
+        "gap_50pct_parent_yi": "0.02",
+        "div_50pct_common_yi": "15.27",
+        "yield_50pct_common_pct": "5.37",
+        "gap_50pct_common_yi": "1.10",
+        "div_30pct_parent_yi": "9.81",
+        "yield_30pct_parent_pct": "3.45",
+        "gap_30pct_parent_yi": "6.56"
+      }
+    ]
+  },
+  "module_C_peer_cross_section_and_ols": {
+    "peers_table": [
+      {
+        "code": "sh600348",
+        "ticker": "600348.SH",
+        "name": "华阳股份",
+        "price_1207": "7.88",
+        "price_1211": "7.98",
+        "mc_1207_yi": "284.27",
+        "mc_1211_yi": "287.88",
+        "perp_pref_26q3_yi": "99.76",
+        "cash_total_yi": "119.54",
+        "cash_total_26q3_raw_yi": "124.54",
+        "restricted_cash_yi": "19.50",
+        "unrestricted_cash_yi": "100.04",
+        "debt_std_yi": "287.36",
+        "minority_yi": "51.61",
+        "ev_allcash_yi": "498.70",
+        "ev_unrest_nominal_yi": "523.21",
+        "ev_penetration_yi": "618.21",
+        "ev3_offbs_yi": "665.75",
+        "ebitda_ttm_yi": "69.15",
+        "np_ttm_common_yi": "20.45",
+        "fcf_ttm_yi": "-12.19",
+        "fcfe_ttm_yi": "-20.56",
+        "nom_pb_x": "0.7453",
+        "true_pb_x": "1.0093",
+        "true_roe_ttm_pct": "7.39",
+        "true_roe_fy25_pct": "5.66",
+        "pe_ttm_x": "13.90",
+        "ev_ebitda_x": "8.94",
+        "ev3_ebitda_x": "9.63",
+        "ev_per_t_cap_yuan": "1346.85",
+        "ev_per_t_res_yuan": "21.08",
+        "fcf_yield_pct": "-4.29",
+        "fcfe_yield_pct": "-7.23",
+        "div_yield_fy25_pct": "3.01",
+        "div_yield_ltm_pct": "3.01",
+        "reserves_yit": "29.33",
+        "reserves_basis": "保有/评估可采口径(含新景/榆树坡等)",
+        "capacity_want": "4590",
+        "capacity_basis": "核定产能4590万t（2025原煤4161万t）",
+        "note": "含100亿(备考95亿)永续债及47.54亿表外七元采矿权未折现PV"
+      },
+      {
+        "code": "sh601088",
+        "ticker": "601088.SH / 01088.HK",
+        "name": "中国神华",
+        "price_1207": "49.90",
+        "price_1211": "50.44",
+        "mc_1207_yi": "10270.53",
+        "mc_1211_yi": "10373.46",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "1331.74",
+        "cash_total_26q3_raw_yi": "1331.74",
+        "restricted_cash_yi": "176.37",
+        "unrestricted_cash_yi": "1155.37",
+        "debt_std_yi": "1628.53",
+        "minority_yi": "969.25",
+        "ev_allcash_yi": "11536.57",
+        "ev_unrest_nominal_yi": "11712.94",
+        "ev_penetration_yi": "11712.94",
+        "ev3_offbs_yi": "11712.94",
+        "ebitda_ttm_yi": "1224.29",
+        "np_ttm_common_yi": "592.04",
+        "fcf_ttm_yi": "606.92",
+        "fcfe_ttm_yi": "559.17",
+        "nom_pb_x": "2.3102",
+        "true_pb_x": "2.3102",
+        "true_roe_ttm_pct": "12.38",
+        "true_roe_fy25_pct": "12.92",
+        "pe_ttm_x": "17.35",
+        "ev_ebitda_x": "9.57",
+        "ev3_ebitda_x": "9.57",
+        "ev_per_t_cap_yuan": "3526.93",
+        "ev_per_t_res_yuan": "67.67",
+        "fcf_yield_pct": "5.91",
+        "fcfe_yield_pct": "5.44",
+        "div_yield_fy25_pct": "4.03",
+        "div_yield_ltm_pct": "4.03",
+        "reserves_yit": "173.1",
+        "reserves_basis": "中国标准可采储量173.1亿t(25AR)",
+        "capacity_want": "33210",
+        "capacity_basis": "2025年商品煤产量33,210万t（另含煤电/铁路）",
+        "note": "2026年实施大型并购重述：主口径按9M26并表后年化测算，另列25Q4(旧)+9M26(新)混合TTM与A+H混合市值",
+        "shenhua_extras": {
+          "mc_a_equiv_1207_yi": "10823.03",
+          "np_ttm_hybrid_yi": "582.00",
+          "ebt_ttm_hybrid_yi": "898.85",
+          "ocf_ttm_hybrid_yi": "1025.06",
+          "pe_ttm_hybrid_blended_x": "17.65",
+          "pe_ttm_a_equiv_ann_x": "18.28"
+        }
+      },
+      {
+        "code": "sh601225",
+        "ticker": "601225.SH",
+        "name": "陕西煤业",
+        "price_1207": "28.14",
+        "price_1211": "29.40",
+        "mc_1207_yi": "2728.17",
+        "mc_1211_yi": "2850.33",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "635.42",
+        "cash_total_26q3_raw_yi": "635.42",
+        "restricted_cash_yi": "99.38",
+        "unrestricted_cash_yi": "536.04",
+        "debt_std_yi": "300.64",
+        "minority_yi": "518.66",
+        "ev_allcash_yi": "2912.06",
+        "ev_unrest_nominal_yi": "3011.43",
+        "ev_penetration_yi": "3011.43",
+        "ev3_offbs_yi": "3011.43",
+        "ebitda_ttm_yi": "543.41",
+        "np_ttm_common_yi": "211.17",
+        "fcf_ttm_yi": "300.74",
+        "fcfe_ttm_yi": "295.32",
+        "nom_pb_x": "2.5389",
+        "true_pb_x": "2.5389",
+        "true_roe_ttm_pct": "20.66",
+        "true_roe_fy25_pct": "17.30",
+        "pe_ttm_x": "12.92",
+        "ev_ebitda_x": "5.54",
+        "ev3_ebitda_x": "5.54",
+        "ev_per_t_cap_yuan": "1836.24",
+        "ev_per_t_res_yuan": "26.16",
+        "fcf_yield_pct": "11.02",
+        "fcfe_yield_pct": "10.82",
+        "div_yield_fy25_pct": "3.37",
+        "div_yield_ltm_pct": "3.44",
+        "reserves_yit": "115.11",
+        "reserves_basis": "可采储量115.11亿t(25AR)",
+        "capacity_want": "16400",
+        "capacity_basis": "核定产能16,400万t（2025原煤产量17,489万t）",
+        "note": "净现金状态，分红比例高且含中期分红"
+      },
+      {
+        "code": "sh600546",
+        "ticker": "600546.SH",
+        "name": "山煤国际",
+        "price_1207": "10.50",
+        "price_1211": "10.69",
+        "mc_1207_yi": "208.16",
+        "mc_1211_yi": "211.92",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "75.86",
+        "cash_total_26q3_raw_yi": "75.86",
+        "restricted_cash_yi": "28.13",
+        "unrestricted_cash_yi": "47.73",
+        "debt_std_yi": "65.01",
+        "minority_yi": "36.18",
+        "ev_allcash_yi": "233.49",
+        "ev_unrest_nominal_yi": "261.61",
+        "ev_penetration_yi": "261.61",
+        "ev3_offbs_yi": "261.61",
+        "ebitda_ttm_yi": "58.40",
+        "np_ttm_common_yi": "16.46",
+        "fcf_ttm_yi": "34.25",
+        "fcfe_ttm_yi": "31.62",
+        "nom_pb_x": "1.2143",
+        "true_pb_x": "1.2143",
+        "true_roe_ttm_pct": "9.88",
+        "true_roe_fy25_pct": "7.22",
+        "pe_ttm_x": "12.65",
+        "ev_ebitda_x": "4.48",
+        "ev3_ebitda_x": "4.48",
+        "ev_per_t_cap_yuan": "745.55",
+        "ev_per_t_res_yuan": "37.81",
+        "fcf_yield_pct": "16.46",
+        "fcfe_yield_pct": "15.19",
+        "div_yield_fy25_pct": "3.38",
+        "div_yield_ltm_pct": "3.38",
+        "reserves_yit": "6.919",
+        "reserves_basis": "保有/可采储量约6.92亿t(25AR，偏低)",
+        "capacity_want": "3509",
+        "capacity_basis": "2025年原煤产量3,509万t（无单独合计核定披露）",
+        "note": "低资本开支、高FCF转换率，但可采储量年限偏短"
+      },
+      {
+        "code": "sh601699",
+        "ticker": "601699.SH",
+        "name": "潞安环能",
+        "price_1207": "12.67",
+        "price_1211": "12.65",
+        "mc_1207_yi": "379.01",
+        "mc_1211_yi": "378.41",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "145.69",
+        "cash_total_26q3_raw_yi": "145.69",
+        "restricted_cash_yi": "53.65",
+        "unrestricted_cash_yi": "92.04",
+        "debt_std_yi": "58.54",
+        "minority_yi": "11.76",
+        "ev_allcash_yi": "303.63",
+        "ev_unrest_nominal_yi": "357.27",
+        "ev_penetration_yi": "357.27",
+        "ev3_offbs_yi": "357.27",
+        "ebitda_ttm_yi": "61.26",
+        "np_ttm_common_yi": "22.43",
+        "fcf_ttm_yi": "-37.00",
+        "fcfe_ttm_yi": "-40.33",
+        "nom_pb_x": "0.7941",
+        "true_pb_x": "0.7941",
+        "true_roe_ttm_pct": "4.82",
+        "true_roe_fy25_pct": "2.46",
+        "pe_ttm_x": "16.90",
+        "ev_ebitda_x": "5.83",
+        "ev3_ebitda_x": "5.83",
+        "ev_per_t_cap_yuan": "634.59",
+        "ev_per_t_res_yuan": "43.51",
+        "fcf_yield_pct": "-9.76",
+        "fcfe_yield_pct": "-10.64",
+        "div_yield_fy25_pct": "1.48",
+        "div_yield_ltm_pct": "1.48",
+        "reserves_yit": "8.211",
+        "reserves_basis": "证实储量8.211亿t(25AR未单列总可采，显性偏保守)",
+        "capacity_want": "5630",
+        "capacity_basis": "2025年原煤产量5,630万t",
+        "note": "净现金状态；9M26因大额购建/矿权支出致TTM FCF阶段转负"
+      },
+      {
+        "code": "sh601001",
+        "ticker": "601001.SH",
+        "name": "晋控煤业",
+        "price_1207": "14.36",
+        "price_1211": "15.55",
+        "mc_1207_yi": "240.34",
+        "mc_1211_yi": "260.26",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "174.75",
+        "cash_total_26q3_raw_yi": "174.75",
+        "restricted_cash_yi": "20.42",
+        "unrestricted_cash_yi": "154.32",
+        "debt_std_yi": "7.92",
+        "minority_yi": "91.57",
+        "ev_allcash_yi": "165.08",
+        "ev_unrest_nominal_yi": "185.51",
+        "ev_penetration_yi": "185.51",
+        "ev3_offbs_yi": "185.51",
+        "ebitda_ttm_yi": "50.03",
+        "np_ttm_common_yi": "18.73",
+        "fcf_ttm_yi": "34.13",
+        "fcfe_ttm_yi": "32.78",
+        "nom_pb_x": "1.2137",
+        "true_pb_x": "1.2137",
+        "true_roe_ttm_pct": "9.63",
+        "true_roe_fy25_pct": "9.60",
+        "pe_ttm_x": "12.83",
+        "ev_ebitda_x": "3.71",
+        "ev3_ebitda_x": "3.71",
+        "ev_per_t_cap_yuan": "525.67",
+        "ev_per_t_res_yuan": "9.89",
+        "fcf_yield_pct": "14.20",
+        "fcfe_yield_pct": "13.64",
+        "div_yield_fy25_pct": "3.81",
+        "div_yield_ltm_pct": "3.81",
+        "reserves_yit": "18.748",
+        "reserves_basis": "保有/可采储量口径(25AR)",
+        "capacity_want": "3529",
+        "capacity_basis": "2025年原煤产量3,529万t",
+        "note": "同煤集团煤业资产平台，货币资金174.75亿远超7.92亿有息债"
+      },
+      {
+        "code": "sh600123",
+        "ticker": "600123.SH",
+        "name": "兰花科创",
+        "price_1207": "5.41",
+        "price_1211": "5.49",
+        "mc_1207_yi": "79.70",
+        "mc_1211_yi": "80.88",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "45.66",
+        "cash_total_26q3_raw_yi": "45.66",
+        "restricted_cash_yi": "10.23",
+        "unrestricted_cash_yi": "35.43",
+        "debt_std_yi": "152.55",
+        "minority_yi": "-5.81",
+        "ev_allcash_yi": "180.78",
+        "ev_unrest_nominal_yi": "191.01",
+        "ev_penetration_yi": "191.01",
+        "ev3_offbs_yi": "191.01",
+        "ebitda_ttm_yi": "16.78",
+        "np_ttm_common_yi": "-4.07",
+        "fcf_ttm_yi": "-1.95",
+        "fcfe_ttm_yi": "-5.36",
+        "nom_pb_x": "0.5190",
+        "true_pb_x": "0.5190",
+        "true_roe_ttm_pct": "-2.67",
+        "true_roe_fy25_pct": "-3.57",
+        "pe_ttm_x": "N/A(亏损)",
+        "ev_ebitda_x": "11.39",
+        "ev3_ebitda_x": "11.39",
+        "ev_per_t_cap_yuan": "1273.37",
+        "ev_per_t_res_yuan": "29.70",
+        "fcf_yield_pct": "-2.45",
+        "fcfe_yield_pct": "-6.73",
+        "div_yield_fy25_pct": "0.00",
+        "div_yield_ltm_pct": "0.00",
+        "reserves_yit": "6.431",
+        "reserves_basis": "可采储量6.431亿t(25AR)",
+        "capacity_want": "1500",
+        "capacity_basis": "在产煤炭核定产能1,500万t（2025原煤1,444.16万t）",
+        "note": "唯一直接无烟煤可比公司，FY25受煤化工拖累及大额矿权支出亏损停分红"
+      },
+      {
+        "code": "sh600985",
+        "ticker": "600985.SH",
+        "name": "淮北矿业",
+        "price_1207": "13.24",
+        "price_1211": "13.85",
+        "mc_1207_yi": "356.59",
+        "mc_1211_yi": "373.02",
+        "perp_pref_26q3_yi": "0.00",
+        "cash_total_yi": "62.46",
+        "cash_total_26q3_raw_yi": "62.46",
+        "restricted_cash_yi": "8.52",
+        "unrestricted_cash_yi": "53.94",
+        "debt_std_yi": "151.75",
+        "minority_yi": "41.65",
+        "ev_allcash_yi": "487.53",
+        "ev_unrest_nominal_yi": "496.05",
+        "ev_penetration_yi": "496.05",
+        "ev3_offbs_yi": "496.05",
+        "ebitda_ttm_yi": "74.13",
+        "np_ttm_common_yi": "25.82",
+        "fcf_ttm_yi": "0.94",
+        "fcfe_ttm_yi": "-5.32",
+        "nom_pb_x": "0.8246",
+        "true_pb_x": "0.8246",
+        "true_roe_ttm_pct": "6.10",
+        "true_roe_fy25_pct": "3.63",
+        "pe_ttm_x": "13.81",
+        "ev_ebitda_x": "6.69",
+        "ev3_ebitda_x": "6.69",
+        "ev_per_t_cap_yuan": "2853.49",
+        "ev_per_t_res_yuan": "24.71",
+        "fcf_yield_pct": "0.26",
+        "fcfe_yield_pct": "-1.49",
+        "div_yield_fy25_pct": "1.89",
+        "div_yield_ltm_pct": "2.64",
+        "reserves_yit": "20.072",
+        "reserves_basis": "保有/可采储量口径(25AR)",
+        "capacity_want": "1738.38",
+        "capacity_basis": "2025年洗精煤/商品煤1,738.38万t（另有焦炭等煤化工）",
+        "note": "含煤化工高Capex期，26Q1-3中期分红0.10元/股（2026-12-08除权）"
+      }
+    ],
+    "peer_benchmarks_ex_huayang": {
+      "median_true_pb_x": "1.2137",
+      "median_true_roe_ttm_pct": "9.63",
+      "median_pe_ttm_pos_x": "13.37",
+      "median_ev_ebitda_7peers_x": "5.83",
+      "median_ev_ebitda_allcash_7peers_x": "5.36",
+      "median_ev_ebitda_shanxi4_x": "5.16",
+      "median_ev_per_t_cap_7peers_yuan": "1273.37",
+      "median_ev_per_t_cap_shanxi4_yuan": "690.07",
+      "median_ev_per_t_res_7peers_yuan": "29.70",
+      "median_fcf_yield_7peers_pct": "5.91",
+      "median_div_yield_ltm_7peers_pct": "3.38"
+    },
+    "huayang_ev_layers": {
+      "mc_788_yi": "284.27",
+      "std_debt_26q3_yi": "287.36",
+      "trad_debt_ch5_26q3_yi": "297.55",
+      "minority_26q3_yi": "51.61",
+      "cash_total_26q3_raw_yi": "124.54",
+      "cash_total_pf_yi": "119.54",
+      "restricted_cash_yi": "19.50",
+      "unrestricted_cash_26q3_raw_yi": "105.04",
+      "unrestricted_cash_pf_yi": "100.04",
+      "ev1_allcash_comparable_yi": "498.70",
+      "ev1_unrestricted_cash_26q3_yi": "518.21",
+      "ev1_unrestricted_cash_pf_yi": "523.21",
+      "ev2_perp_95_yi": "618.21",
+      "ev3_plus_qiyuan_4754_yi": "665.75",
+      "ev3_trad_debt_pf_yi": "675.94"
+    },
+    "ols_true_pb_vs_true_roe": {
+      "sample_7_ex_huayang": {
+        "slope_per_1pct_roe": "0.0982",
+        "intercept": "0.4919",
+        "r_squared": "0.8193",
+        "huayang_ttm_roe_pct": "7.39",
+        "huayang_actual_true_pb_x": "1.0093",
+        "huayang_implied_true_pb_at_ttm_x": "1.2177",
+        "residual_pb_x": "-0.2084",
+        "residual_pct_vs_implied": "-17.11",
+        "implied_pb_at_510_roe_x": "0.9950",
+        "implied_pb_at_550_roe_x": "1.2447"
+      },
+      "sample_8_all": {
+        "slope_per_1pct_roe": "0.0990",
+        "intercept": "0.4594",
+        "r_squared": "0.8140"
+      }
+    }
+  },
+  "module_D_cycle_and_steady_matrix": {
+    "matrix_current_3350wt_baseline": [
+      {
+        "coal_price_yuan": "450",
+        "ebt_yi": "9.93",
+        "ebitda_yi": "38.88",
+        "parent_np_yi": "5.85",
+        "common_np_yi": "3.68",
+        "true_roe_pct": "1.31",
+        "pe_common_at_788_x": "77.17",
+        "ev2_ebitda_x": "15.90",
+        "ev3_ebitda_x": "17.12",
+        "ocf_yi": "36.40",
+        "fcf_capex52_yi": "-15.60",
+        "fcfe_capex52_yi": "-26.17",
+        "fcfe_yield_capex52_pct": "-9.20",
+        "fcf_capex40_yi": "-3.60",
+        "fcfe_capex40_yi": "-14.17",
+        "fcfe_yield_capex40_pct": "-4.98"
+      },
+      {
+        "coal_price_yuan": "490",
+        "ebt_yi": "22.10",
+        "ebitda_yi": "51.05",
+        "parent_np_yi": "13.01",
+        "common_np_yi": "10.85",
+        "true_roe_pct": "3.85",
+        "pe_common_at_788_x": "26.21",
+        "ev2_ebitda_x": "12.11",
+        "ev3_ebitda_x": "13.04",
+        "ocf_yi": "45.53",
+        "fcf_capex52_yi": "-6.48",
+        "fcfe_capex52_yi": "-18.02",
+        "fcfe_yield_capex52_pct": "-6.34",
+        "fcf_capex40_yi": "5.53",
+        "fcfe_capex40_yi": "-6.02",
+        "fcfe_yield_capex40_pct": "-2.12"
+      },
+      {
+        "coal_price_yuan": "510",
+        "ebt_yi": "28.18",
+        "ebitda_yi": "57.13",
+        "parent_np_yi": "16.59",
+        "common_np_yi": "14.43",
+        "true_roe_pct": "5.12",
+        "pe_common_at_788_x": "19.70",
+        "ev2_ebitda_x": "10.82",
+        "ev3_ebitda_x": "11.65",
+        "ocf_yi": "50.09",
+        "fcf_capex52_yi": "-1.91",
+        "fcfe_capex52_yi": "-13.95",
+        "fcfe_yield_capex52_pct": "-4.91",
+        "fcf_capex40_yi": "10.09",
+        "fcfe_capex40_yi": "-1.95",
+        "fcfe_yield_capex40_pct": "-0.69"
+      },
+      {
+        "coal_price_yuan": "550",
+        "ebt_yi": "40.35",
+        "ebitda_yi": "69.30",
+        "parent_np_yi": "23.76",
+        "common_np_yi": "21.59",
+        "true_roe_pct": "7.67",
+        "pe_common_at_788_x": "13.17",
+        "ev2_ebitda_x": "8.92",
+        "ev3_ebitda_x": "9.61",
+        "ocf_yi": "59.21",
+        "fcf_capex52_yi": "7.21",
+        "fcfe_capex52_yi": "-5.80",
+        "fcfe_yield_capex52_pct": "-2.04",
+        "fcf_capex40_yi": "19.21",
+        "fcfe_capex40_yi": "6.20",
+        "fcfe_yield_capex40_pct": "2.18"
+      },
+      {
+        "coal_price_yuan": "600",
+        "ebt_yi": "55.56",
+        "ebitda_yi": "84.51",
+        "parent_np_yi": "32.71",
+        "common_np_yi": "30.55",
+        "true_roe_pct": "10.85",
+        "pe_common_at_788_x": "9.31",
+        "ev2_ebitda_x": "7.32",
+        "ev3_ebitda_x": "7.88",
+        "ocf_yi": "70.62",
+        "fcf_capex52_yi": "18.62",
+        "fcfe_capex52_yi": "4.38",
+        "fcfe_yield_capex52_pct": "1.54",
+        "fcf_capex40_yi": "30.62",
+        "fcfe_capex40_yi": "16.38",
+        "fcfe_yield_capex40_pct": "5.76"
+      }
+    ],
+    "matrix_post_ramp_qiyuan_poli": [
+      {
+        "coal_price_yuan": "450",
+        "depletion_offset_case": "0pct_净增量",
+        "base_common_np_yi": "3.68",
+        "incremental_common_np_yi": "4.62",
+        "steady_common_np_yi": "8.30",
+        "steady_true_roe_pct": "2.95",
+        "steady_pe_at_788_x": "34.24",
+        "steady_ebitda_consolidated_yi": "53.56",
+        "steady_ev3_ebitda_x": "12.43",
+        "steady_ocf_yi": "47.97"
+      },
+      {
+        "coal_price_yuan": "450",
+        "depletion_offset_case": "30pct_老矿接续对冲",
+        "base_common_np_yi": "3.68",
+        "incremental_common_np_yi": "3.23",
+        "steady_common_np_yi": "6.92",
+        "steady_true_roe_pct": "2.46",
+        "steady_pe_at_788_x": "41.09",
+        "steady_ebitda_consolidated_yi": "49.15",
+        "steady_ev3_ebitda_x": "13.54",
+        "steady_ocf_yi": "44.50"
+      },
+      {
+        "coal_price_yuan": "450",
+        "depletion_offset_case": "50pct_高接续对冲",
+        "base_common_np_yi": "3.68",
+        "incremental_common_np_yi": "2.31",
+        "steady_common_np_yi": "5.99",
+        "steady_true_roe_pct": "2.13",
+        "steady_pe_at_788_x": "47.43",
+        "steady_ebitda_consolidated_yi": "46.22",
+        "steady_ev3_ebitda_x": "14.40",
+        "steady_ocf_yi": "42.19"
+      },
+      {
+        "coal_price_yuan": "510",
+        "depletion_offset_case": "0pct_净增量",
+        "base_common_np_yi": "14.43",
+        "incremental_common_np_yi": "7.70",
+        "steady_common_np_yi": "22.13",
+        "steady_true_roe_pct": "7.86",
+        "steady_pe_at_788_x": "12.84",
+        "steady_ebitda_consolidated_yi": "76.64",
+        "steady_ev3_ebitda_x": "8.69",
+        "steady_ocf_yi": "65.28"
+      },
+      {
+        "coal_price_yuan": "510",
+        "depletion_offset_case": "30pct_老矿接续对冲",
+        "base_common_np_yi": "14.43",
+        "incremental_common_np_yi": "5.39",
+        "steady_common_np_yi": "19.82",
+        "steady_true_roe_pct": "7.04",
+        "steady_pe_at_788_x": "14.34",
+        "steady_ebitda_consolidated_yi": "70.79",
+        "steady_ev3_ebitda_x": "9.41",
+        "steady_ocf_yi": "60.72"
+      },
+      {
+        "coal_price_yuan": "510",
+        "depletion_offset_case": "50pct_高接续对冲",
+        "base_common_np_yi": "14.43",
+        "incremental_common_np_yi": "3.85",
+        "steady_common_np_yi": "18.28",
+        "steady_true_roe_pct": "6.49",
+        "steady_pe_at_788_x": "15.55",
+        "steady_ebitda_consolidated_yi": "66.89",
+        "steady_ev3_ebitda_x": "9.95",
+        "steady_ocf_yi": "57.68"
+      },
+      {
+        "coal_price_yuan": "550",
+        "depletion_offset_case": "0pct_净增量",
+        "base_common_np_yi": "21.59",
+        "incremental_common_np_yi": "9.75",
+        "steady_common_np_yi": "31.35",
+        "steady_true_roe_pct": "11.13",
+        "steady_pe_at_788_x": "9.07",
+        "steady_ebitda_consolidated_yi": "92.03",
+        "steady_ev3_ebitda_x": "7.23",
+        "steady_ocf_yi": "76.83"
+      },
+      {
+        "coal_price_yuan": "550",
+        "depletion_offset_case": "30pct_老矿接续对冲",
+        "base_common_np_yi": "21.59",
+        "incremental_common_np_yi": "6.83",
+        "steady_common_np_yi": "28.42",
+        "steady_true_roe_pct": "10.09",
+        "steady_pe_at_788_x": "10.00",
+        "steady_ebitda_consolidated_yi": "85.21",
+        "steady_ev3_ebitda_x": "7.81",
+        "steady_ocf_yi": "71.54"
+      },
+      {
+        "coal_price_yuan": "550",
+        "depletion_offset_case": "50pct_高接续对冲",
+        "base_common_np_yi": "21.59",
+        "incremental_common_np_yi": "4.88",
+        "steady_common_np_yi": "26.47",
+        "steady_true_roe_pct": "9.40",
+        "steady_pe_at_788_x": "10.74",
+        "steady_ebitda_consolidated_yi": "80.66",
+        "steady_ev3_ebitda_x": "8.25",
+        "steady_ocf_yi": "68.02"
+      },
+      {
+        "coal_price_yuan": "600",
+        "depletion_offset_case": "0pct_净增量",
+        "base_common_np_yi": "30.55",
+        "incremental_common_np_yi": "12.32",
+        "steady_common_np_yi": "42.87",
+        "steady_true_roe_pct": "15.22",
+        "steady_pe_at_788_x": "6.63",
+        "steady_ebitda_consolidated_yi": "111.26",
+        "steady_ev3_ebitda_x": "5.98",
+        "steady_ocf_yi": "91.25"
+      },
+      {
+        "coal_price_yuan": "600",
+        "depletion_offset_case": "30pct_老矿接续对冲",
+        "base_common_np_yi": "30.55",
+        "incremental_common_np_yi": "8.62",
+        "steady_common_np_yi": "39.17",
+        "steady_true_roe_pct": "13.91",
+        "steady_pe_at_788_x": "7.26",
+        "steady_ebitda_consolidated_yi": "103.24",
+        "steady_ev3_ebitda_x": "6.45",
+        "steady_ocf_yi": "85.06"
+      },
+      {
+        "coal_price_yuan": "600",
+        "depletion_offset_case": "50pct_高接续对冲",
+        "base_common_np_yi": "30.55",
+        "incremental_common_np_yi": "6.16",
+        "steady_common_np_yi": "36.71",
+        "steady_true_roe_pct": "13.03",
+        "steady_pe_at_788_x": "7.74",
+        "steady_ebitda_consolidated_yi": "97.89",
+        "steady_ev3_ebitda_x": "6.80",
+        "steady_ocf_yi": "80.94"
+      }
+    ]
+  },
+  "module_E_four_dim_reverse_and_sotp": {
+    "gordon_pb_roe_reverse_engineering": [
+      {
+        "ke_pct": "8.00",
+        "g_pct": "0.00",
+        "implied_true_roe_pct": "8.07",
+        "implied_common_np_yi": "22.74",
+        "implied_coal_price_current_baseline_yuan": "556.42"
+      },
+      {
+        "ke_pct": "8.00",
+        "g_pct": "1.00",
+        "implied_true_roe_pct": "8.07",
+        "implied_common_np_yi": "22.72",
+        "implied_coal_price_current_baseline_yuan": "556.27"
+      },
+      {
+        "ke_pct": "8.00",
+        "g_pct": "2.00",
+        "implied_true_roe_pct": "8.06",
+        "implied_common_np_yi": "22.69",
+        "implied_coal_price_current_baseline_yuan": "556.12"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "0.00",
+        "implied_true_roe_pct": "9.08",
+        "implied_common_np_yi": "25.58",
+        "implied_coal_price_current_baseline_yuan": "572.29"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "1.00",
+        "implied_true_roe_pct": "9.07",
+        "implied_common_np_yi": "25.56",
+        "implied_coal_price_current_baseline_yuan": "572.14"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "2.00",
+        "implied_true_roe_pct": "9.07",
+        "implied_common_np_yi": "25.53",
+        "implied_coal_price_current_baseline_yuan": "572.00"
+      },
+      {
+        "ke_pct": "10.00",
+        "g_pct": "0.00",
+        "implied_true_roe_pct": "10.09",
+        "implied_common_np_yi": "28.43",
+        "implied_coal_price_current_baseline_yuan": "588.16"
+      },
+      {
+        "ke_pct": "10.00",
+        "g_pct": "1.00",
+        "implied_true_roe_pct": "10.08",
+        "implied_common_np_yi": "28.40",
+        "implied_coal_price_current_baseline_yuan": "588.02"
+      },
+      {
+        "ke_pct": "10.00",
+        "g_pct": "2.00",
+        "implied_true_roe_pct": "10.07",
+        "implied_common_np_yi": "28.37",
+        "implied_coal_price_current_baseline_yuan": "587.87"
+      }
+    ],
+    "peer_ev_ebitda_reverse_engineering": [
+      {
+        "ev_layer": "EV2_永续债穿透(618.21亿)",
+        "ev_yi": "618.21",
+        "multiple_anchor": "7家同业中位数",
+        "multiple_x": "5.83",
+        "implied_ebitda_yi": "106.04",
+        "implied_coal_price_current_baseline_yuan": "670.78"
+      },
+      {
+        "ev_layer": "EV2_永续债穿透(618.21亿)",
+        "ev_yi": "618.21",
+        "multiple_anchor": "晋系4家可比中位数",
+        "multiple_x": "5.16",
+        "implied_ebitda_yi": "119.81",
+        "implied_coal_price_current_baseline_yuan": "716.04"
+      },
+      {
+        "ev_layer": "EV2_永续债穿透(618.21亿)",
+        "ev_yi": "618.21",
+        "multiple_anchor": "6.0x周期中性参照",
+        "multiple_x": "6.00",
+        "implied_ebitda_yi": "103.04",
+        "implied_coal_price_current_baseline_yuan": "660.90"
+      },
+      {
+        "ev_layer": "EV3_含七元表外(665.75亿)",
+        "ev_yi": "665.75",
+        "multiple_anchor": "7家同业中位数",
+        "multiple_x": "5.83",
+        "implied_ebitda_yi": "114.19",
+        "implied_coal_price_current_baseline_yuan": "697.59"
+      },
+      {
+        "ev_layer": "EV3_含七元表外(665.75亿)",
+        "ev_yi": "665.75",
+        "multiple_anchor": "晋系4家可比中位数",
+        "multiple_x": "5.16",
+        "implied_ebitda_yi": "129.02",
+        "implied_coal_price_current_baseline_yuan": "746.33"
+      },
+      {
+        "ev_layer": "EV3_含七元表外(665.75亿)",
+        "ev_yi": "665.75",
+        "multiple_anchor": "6.0x周期中性参照",
+        "multiple_x": "6.00",
+        "implied_ebitda_yi": "110.96",
+        "implied_coal_price_current_baseline_yuan": "686.95"
+      }
+    ],
+    "sotp_residual_no_double_count": {
+      "anti_double_counting_redlines_enforced": [
+        "受限货币资金19.50亿已从现金中剔除，故不再重复扣减7.74亿矿山生态修复预计负债",
+        "应付股利2.94亿系子公司应付少数股东款项，EV层已计入少数股东权益，不单列扣减",
+        "应收账款已按会计准则计提信用减值，不再从净资产重复扣减",
+        "于家庄68亿已付探矿权已在表内无形资产中体现，不再从净资产或SOTP中重复计入成本",
+        "华阳财务公司53.27亿存款不作本金核销，仅作为年化-1.27亿利差机会成本贴现敏感性展示"
+      ],
+      "cases": [
+        {
+          "case": "中性情景(新能源按50%减值8.04亿+财务公司利差贴现-10亿)",
+          "ev3_total_yi": "665.75",
+          "ne_consolidated_val_yi": "10.09",
+          "finco_spread_drag_pv_yi": "10.00",
+          "implied_coal_core_ev_yi": "665.66",
+          "implied_coal_ev_per_t_cap_4590_yuan": "1450.24",
+          "implied_coal_ev_per_t_res_yuan": "22.70",
+          "implied_coal_ev_to_ebitda_510_x": "11.65",
+          "implied_coal_ev_to_ebitda_550_x": "9.61",
+          "implied_coal_ev_to_ebitda_ttm_x": "9.63"
+        },
+        {
+          "case": "乐观情景(新能源按账面16.00亿+不单扣利差折价)",
+          "ev3_total_yi": "665.75",
+          "ne_consolidated_val_yi": "20.08",
+          "finco_spread_drag_pv_yi": "0.00",
+          "implied_coal_core_ev_yi": "645.67",
+          "implied_coal_ev_per_t_cap_4590_yuan": "1406.69",
+          "implied_coal_ev_per_t_res_yuan": "22.01",
+          "implied_coal_ev_to_ebitda_510_x": "11.30",
+          "implied_coal_ev_to_ebitda_550_x": "9.32",
+          "implied_coal_ev_to_ebitda_ttm_x": "9.34"
+        },
+        {
+          "case": "严厉压力(新能源减值10.26亿剩5.74亿+财务公司利差贴现-12亿)",
+          "ev3_total_yi": "665.75",
+          "ne_consolidated_val_yi": "7.20",
+          "finco_spread_drag_pv_yi": "12.00",
+          "implied_coal_core_ev_yi": "670.55",
+          "implied_coal_ev_per_t_cap_4590_yuan": "1460.89",
+          "implied_coal_ev_per_t_res_yuan": "22.86",
+          "implied_coal_ev_to_ebitda_510_x": "11.74",
+          "implied_coal_ev_to_ebitda_550_x": "9.68",
+          "implied_coal_ev_to_ebitda_ttm_x": "9.70"
+        }
+      ]
+    },
+    "ddm_and_fcfe_yield_boundary": [
+      {
+        "coal_price_yuan": "490",
+        "fcfe_yield_capex52_pct": "-6.34",
+        "fcfe_yield_capex40_pct": "-2.12",
+        "cash_self_funded_yield_capex52_pct": "0.00",
+        "cash_self_funded_yield_capex40_pct": "0.00",
+        "acct_50pct_div_yield_pct": "2.29",
+        "acct_30pct_div_yield_pct": "1.37"
+      },
+      {
+        "coal_price_yuan": "510",
+        "fcfe_yield_capex52_pct": "-4.91",
+        "fcfe_yield_capex40_pct": "-0.69",
+        "cash_self_funded_yield_capex52_pct": "0.00",
+        "cash_self_funded_yield_capex40_pct": "0.00",
+        "acct_50pct_div_yield_pct": "2.92",
+        "acct_30pct_div_yield_pct": "1.75"
+      },
+      {
+        "coal_price_yuan": "550",
+        "fcfe_yield_capex52_pct": "-2.04",
+        "fcfe_yield_capex40_pct": "2.18",
+        "cash_self_funded_yield_capex52_pct": "0.00",
+        "cash_self_funded_yield_capex40_pct": "2.18",
+        "acct_50pct_div_yield_pct": "4.18",
+        "acct_30pct_div_yield_pct": "2.51"
+      },
+      {
+        "coal_price_yuan": "600",
+        "fcfe_yield_capex52_pct": "1.54",
+        "fcfe_yield_capex40_pct": "5.76",
+        "cash_self_funded_yield_capex52_pct": "1.54",
+        "cash_self_funded_yield_capex40_pct": "5.76",
+        "acct_50pct_div_yield_pct": "5.75",
+        "acct_30pct_div_yield_pct": "3.45"
+      }
+    ]
+  },
+  "checks_summary": {
+    "total": 43,
+    "passed": 43,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "A1_daily_bar_counts",
+      "passed": true,
+      "detail": "1207=1923, 1211=1927"
+    },
+    {
+      "name": "A2_26q3_pb_matches_ch5",
+      "passed": true,
+      "detail": "nom_pb=0.7453, true_pb=1.0092"
+    },
+    {
+      "name": "A3_pf_pb_matches_ch5",
+      "passed": true,
+      "detail": "pf_bvps=7.8075, pf_pb=1.0093"
+    },
+    {
+      "name": "A4_csrc_10_nominal_streak_present",
+      "passed": true,
+      "detail": "nom_current={'start_date': '2026-05-12', 'end_date': '2026-12-07', 'trading_days': 143, 'calendar_days': 210, 'meets_12_calendar_months': False, 'min_close': '7.65', 'max_close': '9.88'}, ge12m_hist=2"
+    },
+    {
+      "name": "A5_csrc_10_true_vs_nom_divergence",
+      "passed": true,
+      "detail": "2026-12-07 close 7.88 > 2025AR audited True Common BVPS 7.5319"
+    },
+    {
+      "name": "B1_cum_2023_2025_div",
+      "passed": true,
+      "detail": "23_25_cum=45.5988"
+    },
+    {
+      "name": "B2_cum_2021_2025_div",
+      "passed": true,
+      "detail": "21_25_cum=78.7157"
+    },
+    {
+      "name": "B3_fcfe_breakeven_matches_ch5",
+      "passed": true,
+      "detail": "be52=578.51, be40=519.57"
+    },
+    {
+      "name": "B4_25_payout_ratios",
+      "passed": true,
+      "detail": "nom=50.20, comm=55.63"
+    },
+    {
+      "name": "B5_etf_shares_share",
+      "passed": true,
+      "detail": "etf_pct=1.18"
+    },
+    {
+      "name": "C1_all_7_peers_zero_perp",
+      "passed": true,
+      "detail": "7 peers 0 perp/pref"
+    },
+    {
+      "name": "C2_huayang_ev1_ev2_ev3_waterfall",
+      "passed": true,
+      "detail": "EV1=523.21, EV2=618.21, EV3=665.75"
+    },
+    {
+      "name": "C3_shenhua_blended_mc_below_a_equiv",
+      "passed": true,
+      "detail": "H-share discount reduces blended MC"
+    },
+    {
+      "name": "C4_ols_positive_slope_7peers",
+      "passed": true,
+      "detail": "slope=0.0982, R2=0.8193"
+    },
+    {
+      "name": "C5_huayang_true_pb_vs_ols_implied",
+      "passed": true,
+      "detail": "hy_true_pb=1.0093, implied=1.2177"
+    },
+    {
+      "name": "D1_510_matches_ch5",
+      "passed": true,
+      "detail": "510_np=14.43, fcfe=-13.95"
+    },
+    {
+      "name": "D2_550_matches_ch5",
+      "passed": true,
+      "detail": "550_np=21.59, fcfe40=6.20 (Ch5=6.19, tail<=0.01)"
+    },
+    {
+      "name": "D3_steady_510_roe_bounded",
+      "passed": true,
+      "detail": "steady_510_30_roe=7.04%"
+    },
+    {
+      "name": "E1_gordon_base_ke9_g1",
+      "passed": true,
+      "detail": "count=9"
+    },
+    {
+      "name": "E2_sotp_zero_double_count",
+      "passed": true,
+      "detail": "base_coal_ev=665.66"
+    },
+    {
+      "name": "E3_gordon_implied_roe_exceeds_current",
+      "passed": true,
+      "detail": "gordon_9_1_roe=9.07% vs ttm=7.39%"
+    },
+    {
+      "name": "E4_ev3_ebitda_above_shanxi4_median",
+      "passed": true,
+      "detail": "510_ev3_ebitda=11.65 vs sx4=5.16"
+    },
+    {
+      "name": "X1_anchor_date_frozen",
+      "passed": true,
+      "detail": "7.880"
+    },
+    {
+      "name": "X2_latest_date_present",
+      "passed": true,
+      "detail": "2026-12-11"
+    },
+    {
+      "name": "X3_peer_count_is_8",
+      "passed": true,
+      "detail": "count=8"
+    },
+    {
+      "name": "X4_div_history_8_years",
+      "passed": true,
+      "detail": "count=8"
+    },
+    {
+      "name": "X5_stress_matrix_8_cells",
+      "passed": true,
+      "detail": "count=8"
+    },
+    {
+      "name": "X6_cycle_matrix_5_prices",
+      "passed": true,
+      "detail": "count=5"
+    },
+    {
+      "name": "X7_steady_matrix_12_cells",
+      "passed": true,
+      "detail": "count=12"
+    },
+    {
+      "name": "X8_ddm_matrix_4_prices",
+      "passed": true,
+      "detail": "count=4"
+    },
+    {
+      "name": "X9_ev_ebitda_reverse_6_cells",
+      "passed": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "X_peer_check_sh600348",
+      "passed": true,
+      "detail": "华阳股份 cash=124.54 > restr=19.50"
+    },
+    {
+      "name": "X_peer_check_sh601088",
+      "passed": true,
+      "detail": "中国神华 cash=1331.74 > restr=176.37"
+    },
+    {
+      "name": "X_peer_check_sh601225",
+      "passed": true,
+      "detail": "陕西煤业 cash=635.42 > restr=99.38"
+    },
+    {
+      "name": "X_peer_check_sh600546",
+      "passed": true,
+      "detail": "山煤国际 cash=75.86 > restr=28.13"
+    },
+    {
+      "name": "X_peer_check_sh601699",
+      "passed": true,
+      "detail": "潞安环能 cash=145.69 > restr=53.65"
+    },
+    {
+      "name": "X_peer_check_sh601001",
+      "passed": true,
+      "detail": "晋控煤业 cash=174.75 > restr=20.42"
+    },
+    {
+      "name": "X_peer_check_sh600123",
+      "passed": true,
+      "detail": "兰花科创 cash=45.66 > restr=10.23"
+    },
+    {
+      "name": "X_peer_check_sh600985",
+      "passed": true,
+      "detail": "淮北矿业 cash=62.46 > restr=8.52"
+    },
+    {
+      "name": "X_hy_price_move_1207_to_1211",
+      "passed": true,
+      "detail": "7.88 -> 7.98 (+1.27%)"
+    },
+    {
+      "name": "X_breakeven_monotonicity",
+      "passed": true,
+      "detail": "52亿:705.02>636.27>578.51"
+    },
+    {
+      "name": "X_sotp_coal_ev_cap_vs_shanxi",
+      "passed": true,
+      "detail": "HY_sotp_cap=1450.24 vs Shanxi4_med=690.07"
+    },
+    {
+      "name": "X_ttm_roe_vs_9m26_pf",
+      "passed": true,
+      "detail": "TTM=7.39% > 9M26=5.49%"
+    }
+  ]
+}
