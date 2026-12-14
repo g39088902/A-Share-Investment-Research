@@ -1,0 +1,778 @@
+{
+  "meta": {
+    "script": "verify_ch3.py",
+    "anchor_date": "2026-12-11",
+    "price_rmb": "10.38",
+    "shares_reg": "1463502683",
+    "shares_ex_treasury": "1449098783",
+    "mcap_reg_rmb": "15191157849.54",
+    "mcap_ex_treasury_rmb": "15041645367.54",
+    "equity_2026q3_rmb": "22300970948",
+    "pb_reg": "0.6812",
+    "pb_ex_treasury": "0.6745",
+    "checks_passed": 124,
+    "checks_failed": 0
+  },
+  "module_a_cost_inv_ar_wc": {
+    "main_cogs_shares_pct": {
+      "2021": {
+        "raw_material": "76.18",
+        "labor": "6.76",
+        "depreciation": "6.37",
+        "energy": "6.13",
+        "freight": "3.78",
+        "other": "0.77"
+      },
+      "2022": {
+        "raw_material": "74.40",
+        "labor": "7.21",
+        "depreciation": "7.14",
+        "energy": "6.56",
+        "freight": "4.07",
+        "other": "0.63"
+      },
+      "2023_orig": {
+        "raw_material": "73.46",
+        "labor": "7.58",
+        "depreciation": "6.99",
+        "energy": "7.67",
+        "freight": "3.36",
+        "other": "0.94"
+      },
+      "2023_restated": {
+        "raw_material": "72.78",
+        "labor": "7.51",
+        "depreciation": "6.92",
+        "energy": "7.60",
+        "freight": "3.33",
+        "warranty": "0.93",
+        "other": "0.93"
+      },
+      "2024": {
+        "raw_material": "72.89",
+        "labor": "7.29",
+        "depreciation": "7.15",
+        "energy": "7.21",
+        "freight": "3.78",
+        "warranty": "0.65",
+        "other": "1.05"
+      },
+      "2025": {
+        "raw_material": "73.92",
+        "labor": "7.05",
+        "depreciation": "7.43",
+        "energy": "6.44",
+        "freight": "3.44",
+        "warranty": "0.60",
+        "other": "1.12"
+      }
+    },
+    "quarter_ops_11q": [
+      {
+        "quarter": "2024Q1",
+        "asp_qoq_pct": "7.27",
+        "asp_yoy_pct": "1.84",
+        "mat4_qoq_pct": "0.35",
+        "mat4_yoy_pct": "-0.16",
+        "asp_index_23Q4_100": "107.27",
+        "mat4_index_23Q4_100": "100.35",
+        "scissors_yoy_pp": "2.00"
+      },
+      {
+        "quarter": "2024Q2",
+        "asp_qoq_pct": "-4.17",
+        "asp_yoy_pct": "0.83",
+        "mat4_qoq_pct": "7.25",
+        "mat4_yoy_pct": "14.88",
+        "asp_index_23Q4_100": "102.80",
+        "mat4_index_23Q4_100": "107.63",
+        "scissors_yoy_pp": "-14.05"
+      },
+      {
+        "quarter": "2024Q3",
+        "asp_qoq_pct": "2.24",
+        "asp_yoy_pct": "-4.32",
+        "mat4_qoq_pct": "1.87",
+        "mat4_yoy_pct": "15.40",
+        "asp_index_23Q4_100": "105.10",
+        "mat4_index_23Q4_100": "109.64",
+        "scissors_yoy_pp": "-19.72"
+      },
+      {
+        "quarter": "2024Q4",
+        "asp_qoq_pct": "-2.52",
+        "asp_yoy_pct": "2.47",
+        "mat4_qoq_pct": "4.71",
+        "mat4_yoy_pct": "14.80",
+        "asp_index_23Q4_100": "102.45",
+        "mat4_index_23Q4_100": "114.80",
+        "scissors_yoy_pp": "-12.33"
+      },
+      {
+        "quarter": "2025Q1",
+        "asp_qoq_pct": "5.28",
+        "asp_yoy_pct": "0.56",
+        "mat4_qoq_pct": "-0.40",
+        "mat4_yoy_pct": "13.95",
+        "asp_index_23Q4_100": "107.86",
+        "mat4_index_23Q4_100": "114.34",
+        "scissors_yoy_pp": "-13.39"
+      },
+      {
+        "quarter": "2025Q2",
+        "asp_qoq_pct": "0.29",
+        "asp_yoy_pct": "5.24",
+        "mat4_qoq_pct": "-5.24",
+        "mat4_yoy_pct": "0.68",
+        "asp_index_23Q4_100": "108.17",
+        "mat4_index_23Q4_100": "108.35",
+        "scissors_yoy_pp": "4.56"
+      },
+      {
+        "quarter": "2025Q3",
+        "asp_qoq_pct": "3.12",
+        "asp_yoy_pct": "6.14",
+        "mat4_qoq_pct": "-7.43",
+        "mat4_yoy_pct": "-8.51",
+        "asp_index_23Q4_100": "111.55",
+        "mat4_index_23Q4_100": "100.30",
+        "scissors_yoy_pp": "14.65"
+      },
+      {
+        "quarter": "2025Q4",
+        "asp_qoq_pct": "-1.33",
+        "asp_yoy_pct": "7.43",
+        "mat4_qoq_pct": "-1.19",
+        "mat4_yoy_pct": "-13.67",
+        "asp_index_23Q4_100": "110.06",
+        "mat4_index_23Q4_100": "99.11",
+        "scissors_yoy_pp": "21.10"
+      },
+      {
+        "quarter": "2026Q1",
+        "asp_qoq_pct": "1.92",
+        "asp_yoy_pct": "4.00",
+        "mat4_qoq_pct": "5.08",
+        "mat4_yoy_pct": "-8.93",
+        "asp_index_23Q4_100": "112.18",
+        "mat4_index_23Q4_100": "104.14",
+        "scissors_yoy_pp": "12.93"
+      },
+      {
+        "quarter": "2026Q2",
+        "asp_qoq_pct": "3.72",
+        "asp_yoy_pct": "7.55",
+        "mat4_qoq_pct": "15.07",
+        "mat4_yoy_pct": "10.59",
+        "asp_index_23Q4_100": "116.35",
+        "mat4_index_23Q4_100": "119.84",
+        "scissors_yoy_pp": "-3.04"
+      },
+      {
+        "quarter": "2026Q3",
+        "asp_qoq_pct": "0.09",
+        "asp_yoy_pct": "4.40",
+        "mat4_qoq_pct": "1.85",
+        "mat4_yoy_pct": "15.17",
+        "asp_index_23Q4_100": "116.46",
+        "mat4_index_23Q4_100": "122.05",
+        "scissors_yoy_pp": "-10.77"
+      }
+    ],
+    "cumulative_26q1_q3_mat4_pct": "23.15",
+    "cumulative_26q1_q3_asp_pct": "5.81",
+    "inventory_provision_rollforward": {
+      "2024": {
+        "open": "246359922",
+        "add": "381900593",
+        "writeoff": "315541914",
+        "close": "312718601"
+      },
+      "2025": {
+        "open": "312718601",
+        "add": "471350861",
+        "writeoff": "476842166",
+        "close": "307227296"
+      },
+      "2026H1": {
+        "open": "307227296",
+        "add": "119347959",
+        "writeoff": "177534232",
+        "close": "249041023"
+      }
+    },
+    "implied_26q3_impairment_rmb": "-103639556",
+    "ar_aging_26h1_within_1y_pct": "97.85",
+    "ar_26h1_dom_vs_overseas_prov_pct": {
+      "domestic": "2.84",
+      "overseas": "0.93"
+    },
+    "working_capital_days": {
+      "2021": {
+        "days_basis": "365",
+        "DIO": "88.0",
+        "DSO": "57.1",
+        "DPO_AP_only": "61.1",
+        "DPO_AP_plus_NP": "150.0",
+        "CCC_AP_only": "84.0",
+        "CCC_AP_plus_NP": "-4.9"
+      },
+      "2022": {
+        "days_basis": "365",
+        "DIO": "111.9",
+        "DSO": "61.5",
+        "DPO_AP_only": "66.1",
+        "DPO_AP_plus_NP": "154.1",
+        "CCC_AP_only": "107.3",
+        "CCC_AP_plus_NP": "19.3"
+      },
+      "2023": {
+        "days_basis": "365",
+        "DIO": "104.6",
+        "DSO": "61.3",
+        "DPO_AP_only": "68.4",
+        "DPO_AP_plus_NP": "124.2",
+        "CCC_AP_only": "97.5",
+        "CCC_AP_plus_NP": "41.7"
+      },
+      "2024": {
+        "days_basis": "365",
+        "DIO": "111.8",
+        "DSO": "69.8",
+        "DPO_AP_only": "76.2",
+        "DPO_AP_plus_NP": "114.6",
+        "CCC_AP_only": "105.4",
+        "CCC_AP_plus_NP": "67.0"
+      },
+      "2025": {
+        "days_basis": "365",
+        "DIO": "100.5",
+        "DSO": "69.3",
+        "DPO_AP_only": "68.5",
+        "DPO_AP_plus_NP": "93.3",
+        "CCC_AP_only": "101.3",
+        "CCC_AP_plus_NP": "76.5"
+      },
+      "2026H1": {
+        "days_basis": "181",
+        "DIO": "94.1",
+        "DSO": "72.2",
+        "DPO_AP_only": "68.7",
+        "DPO_AP_plus_NP": "87.3",
+        "CCC_AP_only": "97.6",
+        "CCC_AP_plus_NP": "79.0"
+      },
+      "9M26": {
+        "days_basis": "273",
+        "DIO": "100.7",
+        "DSO": "72.6",
+        "DPO_AP_only": "70.7",
+        "DPO_AP_plus_NP": "92.2",
+        "CCC_AP_only": "102.6",
+        "CCC_AP_plus_NP": "81.1"
+      }
+    }
+  },
+  "module_b_fx_and_hedge": {
+    "fin_breakdown": {
+      "2021": {
+        "total": "134262526",
+        "int_exp": "176334587",
+        "int_inc": "-40202057",
+        "fx": "-14957514",
+        "fee": "13087510"
+      },
+      "2022": {
+        "total": "56278824",
+        "int_exp": "166368767",
+        "int_inc": "-52268367",
+        "fx": "-73819664",
+        "fee": "15998088"
+      },
+      "2023": {
+        "total": "80252782",
+        "int_exp": "272185216",
+        "int_inc": "-81721560",
+        "fx": "-130027552",
+        "fee": "19816678"
+      },
+      "2024": {
+        "total": "323985587",
+        "int_exp": "290937305",
+        "int_inc": "-151604784",
+        "fx": "166739621",
+        "fee": "17913445"
+      },
+      "2025": {
+        "total": "-315524536",
+        "int_exp": "290895987",
+        "int_inc": "-99725414",
+        "fx": "-519064860",
+        "fee": "12369751"
+      },
+      "2024H1": {
+        "total": "147672408",
+        "int_exp": "142283262",
+        "int_inc": "-53895537",
+        "fx": "49352147",
+        "fee": "9932536"
+      },
+      "2025H1": {
+        "total": "-588378001",
+        "int_exp": "147473030",
+        "int_inc": "-53653327",
+        "fx": "-690513151",
+        "fee": "8315447"
+      },
+      "2026H1": {
+        "total": "477207871",
+        "int_exp": "157684862",
+        "int_inc": "-37312496",
+        "fx": "342106345",
+        "fee": "14729160"
+      }
+    },
+    "fin_9m25_vs_9m26": {
+      "9m25_total": "-471121740",
+      "9m26_total": "638290152",
+      "yoy_fin_drag": "1109411892",
+      "yoy_net_int_drag": "42395712",
+      "oci_fx_9m26": "-616547799",
+      "combined_fx_equity_hit_9m26": "-1053547799"
+    },
+    "parent_fin_swing_26h1": "782059338",
+    "parent_share_of_group_swing_pct": "73.39",
+    "external_fx_net_26h1_rmb": {
+      "USD": {
+        "net_fc": "442303355",
+        "net_rmb": "3012483920"
+      },
+      "EUR": {
+        "net_fc": "-357079688",
+        "net_rmb": "-2773473646"
+      },
+      "THB": {
+        "net_fc": "-514039634",
+        "net_rmb": "-104966893"
+      },
+      "RSD": {
+        "net_fc": "-38313609",
+        "net_rmb": "-2524867"
+      }
+    },
+    "parent_intercompany_debt_inv_rmb": {
+      "2024YE": {
+        "cred_inv": "4019449200",
+        "cred_1y": "0",
+        "lt_eq_inv": "8341245650",
+        "total_debt_inv": "4019449200"
+      },
+      "2025YE": {
+        "cred_inv": "4593081618",
+        "cred_1y": "498212988",
+        "lt_eq_inv": "9178274500",
+        "total_debt_inv": "5091294606"
+      },
+      "2026H1": {
+        "cred_inv": "2261504778",
+        "cred_1y": "497070824",
+        "lt_eq_inv": "10562403725",
+        "total_debt_inv": "2758575602"
+      }
+    },
+    "ye25_intercompany_fx_loans": {
+      "eur": "423000000",
+      "usd": "185000000",
+      "rmb_equiv_ye25": "4783944500.0000"
+    },
+    "fx_sensitivity_matrix_26h1": [
+      {
+        "fx_move_vs_rmb_pct": "-10",
+        "ext_usd_ebt_impact_m": "-301.25",
+        "ext_eur_ebt_impact_m": "277.35",
+        "parent_interco_27_59b_ebt_m": "-275.86",
+        "parent_interco_np_15pct_tax_m": "-234.48"
+      },
+      {
+        "fx_move_vs_rmb_pct": "-5",
+        "ext_usd_ebt_impact_m": "-150.62",
+        "ext_eur_ebt_impact_m": "138.67",
+        "parent_interco_27_59b_ebt_m": "-137.93",
+        "parent_interco_np_15pct_tax_m": "-117.24"
+      },
+      {
+        "fx_move_vs_rmb_pct": "5",
+        "ext_usd_ebt_impact_m": "150.62",
+        "ext_eur_ebt_impact_m": "-138.67",
+        "parent_interco_27_59b_ebt_m": "137.93",
+        "parent_interco_np_15pct_tax_m": "117.24"
+      },
+      {
+        "fx_move_vs_rmb_pct": "10",
+        "ext_usd_ebt_impact_m": "301.25",
+        "ext_eur_ebt_impact_m": "-277.35",
+        "parent_interco_27_59b_ebt_m": "275.86",
+        "parent_interco_np_15pct_tax_m": "234.48"
+      }
+    ],
+    "hedge_quota_utilization_pct": "0.98"
+  },
+  "module_c_debt_liquidity_offshore_re": {
+    "consolidated_debt_history": {
+      "2021YE": {
+        "st": "5831214408",
+        "nc1y": "634209583",
+        "lt": "718664450",
+        "lease": "32239924",
+        "cash_bs": "2317339039",
+        "cash_eq": "1788808772",
+        "short_rigid": "6465423991",
+        "total_debt": "7216328365",
+        "short_share_pct": "89.59",
+        "net_debt_unrestr": "5427519593",
+        "net_debt_bs": "4898989326",
+        "cash_eq_to_st": "0.28",
+        "cash_bs_to_st": "0.36"
+      },
+      "2022YE": {
+        "st": "6637100431",
+        "nc1y": "257521573",
+        "lt": "1998100870",
+        "lease": "25629093",
+        "cash_bs": "2944929652",
+        "cash_eq": "2299936672",
+        "short_rigid": "6894622004",
+        "total_debt": "8918351967",
+        "short_share_pct": "77.31",
+        "net_debt_unrestr": "6618415295",
+        "net_debt_bs": "5973422315",
+        "cash_eq_to_st": "0.33",
+        "cash_bs_to_st": "0.43"
+      },
+      "2023YE": {
+        "st": "9354664557",
+        "nc1y": "758677302",
+        "lt": "2164785280",
+        "lease": "54040974",
+        "cash_bs": "3980022396",
+        "cash_eq": "3005651897",
+        "short_rigid": "10113341859",
+        "total_debt": "12332168113",
+        "short_share_pct": "82.01",
+        "net_debt_unrestr": "9326516216",
+        "net_debt_bs": "8352145717",
+        "cash_eq_to_st": "0.30",
+        "cash_bs_to_st": "0.39"
+      },
+      "2024YE": {
+        "st": "9159453215",
+        "nc1y": "1417946011",
+        "lt": "4344558540",
+        "lease": "78190639",
+        "cash_bs": "3626469068",
+        "cash_eq": "3111923301",
+        "short_rigid": "10577399226",
+        "total_debt": "15000148405",
+        "short_share_pct": "70.52",
+        "net_debt_unrestr": "11888225104",
+        "net_debt_bs": "11373679337",
+        "cash_eq_to_st": "0.29",
+        "cash_bs_to_st": "0.34"
+      },
+      "2025YE": {
+        "st": "5408533470",
+        "nc1y": "3449927558",
+        "lt": "5270890020",
+        "lease": "44295905",
+        "cash_bs": "3332293575",
+        "cash_eq": "3028665298",
+        "short_rigid": "8858461028",
+        "total_debt": "14173646953",
+        "short_share_pct": "62.50",
+        "net_debt_unrestr": "11144981655",
+        "net_debt_bs": "10841353378",
+        "cash_eq_to_st": "0.34",
+        "cash_bs_to_st": "0.38"
+      },
+      "2026H1": {
+        "st": "4263792379",
+        "nc1y": "2476981235",
+        "lt": "6264383040",
+        "lease": "40011186",
+        "cash_bs": "3049549681",
+        "cash_eq": "2805999261",
+        "short_rigid": "6740773614",
+        "total_debt": "13045167840",
+        "short_share_pct": "51.67",
+        "net_debt_unrestr": "10239168579",
+        "net_debt_bs": "9995618159",
+        "cash_eq_to_st": "0.42",
+        "cash_bs_to_st": "0.45"
+      },
+      "2026Q3": {
+        "st": "4813160834",
+        "nc1y": "2654496794",
+        "lt": "6187053040",
+        "lease": "37327808",
+        "cash_bs": "2952590510",
+        "cash_eq": "2680933132",
+        "short_rigid": "7467657628",
+        "total_debt": "13692038476",
+        "short_share_pct": "54.54",
+        "net_debt_unrestr": "11011105344",
+        "net_debt_bs": "10739447966",
+        "cash_eq_to_st": "0.36",
+        "cash_bs_to_st": "0.40"
+      }
+    },
+    "restricted_and_offshore_26h1": {
+      "cash_st_restr": "240007660",
+      "lt_deposit_pledged": "388572294",
+      "fixed_assets_mortgaged": "1115058325",
+      "total_restr_assets": "1743638279",
+      "offshore_cash": "1145213169"
+    },
+    "parent_standalone_26h1": {
+      "st": "2414379527",
+      "nc1y": "2037823696",
+      "lt": "4405940000",
+      "lease": "37841803",
+      "cash_bs": "1686068497",
+      "cash_eq": "1604915473",
+      "short_rigid": "4452203223",
+      "total_debt": "8895985026",
+      "cash_eq_to_st": "0.36",
+      "share_of_group_debt_pct": "68.19"
+    },
+    "offshore_retained_earnings_temp_diff": {
+      "2020YE": "4928311977",
+      "2021YE": "6032211825",
+      "2022YE": "6830402751",
+      "2023YE": "5307847572",
+      "2024YE": "6135291990",
+      "2025YE": "7446709735",
+      "2026H1": "7638429986"
+    },
+    "offshore_re_tax_sensitivity_100m_rmb": {
+      "5pct": "3.82",
+      "10pct": "7.64",
+      "15pct": "11.46"
+    },
+    "guarantee_quota_and_used": {
+      "2024_quota": "11820000000",
+      "2025_quota": "13270000000",
+      "2026_quota": "12400000000",
+      "used_2026_04": "3307040000",
+      "used_2026_09": "3369000000",
+      "used_2026_10": "3867000000"
+    }
+  },
+  "module_d_ocf_capex_fcfe": {
+    "indirect_ocf_bridge": {
+      "2021": {
+        "reported_ocf": "489984059",
+        "ocf_ex_wc": "2313196604",
+        "wc_change": "-1823212545",
+        "da_total": "1193198626",
+        "wc_inv": "-1949833952",
+        "wc_rec": "-1476646229",
+        "wc_pay": "1603267636"
+      },
+      "2022": {
+        "reported_ocf": "146246651",
+        "ocf_ex_wc": "1701453628",
+        "wc_change": "-1555206977",
+        "da_total": "1258194016",
+        "wc_inv": "-226653689",
+        "wc_rec": "-96282446",
+        "wc_pay": "-1232270842"
+      },
+      "2023": {
+        "reported_ocf": "1198550639",
+        "ocf_ex_wc": "3172392816",
+        "wc_change": "-1973842177",
+        "da_total": "1366057129",
+        "wc_inv": "-641510226",
+        "wc_rec": "-1274401520",
+        "wc_pay": "-57930431"
+      },
+      "2024": {
+        "reported_ocf": "1937091850",
+        "ocf_ex_wc": "4007048875",
+        "wc_change": "-2069957025",
+        "da_total": "1619891757",
+        "wc_inv": "-1427200502",
+        "wc_rec": "-972577821",
+        "wc_pay": "329821298"
+      },
+      "2025": {
+        "reported_ocf": "1988798172",
+        "ocf_ex_wc": "3368262764",
+        "wc_change": "-1379464592",
+        "da_total": "1875387229",
+        "wc_inv": "-154019259",
+        "wc_rec": "-1081200233",
+        "wc_pay": "-144245100"
+      },
+      "2025H1": {
+        "reported_ocf": "41283649",
+        "ocf_ex_wc": "1723542902",
+        "wc_change": "-1682259253",
+        "da_total": "921583551",
+        "wc_inv": "-348977519",
+        "wc_rec": "-1100498438",
+        "wc_pay": "-232783296"
+      },
+      "2026H1": {
+        "reported_ocf": "1316385431",
+        "ocf_ex_wc": "1394731855",
+        "wc_change": "-78346424",
+        "da_total": "953663429",
+        "wc_inv": "-325763229",
+        "wc_rec": "27123735",
+        "wc_pay": "220293070"
+      }
+    },
+    "bill_capex_21_25_sum_rmb": "3454839893",
+    "cash_capex_21_25_sum_rmb": "15553838675",
+    "supplier_fin_reclass_rmb": {
+      "2024YE": "170056960",
+      "2025YE": "120939040",
+      "2026H1": "101000000"
+    },
+    "fcfe_3tier_table": {
+      "2021": {
+        "ocf": "489984059",
+        "cash_capex": "4888915833",
+        "bill_capex": "965511465",
+        "apparent_fcf": "-4398931774",
+        "cf_div_and_int": "802844038",
+        "cash_div_paid": "672223249",
+        "cash_int_paid": "130620789",
+        "accrual_int_exp_plus_cap": "185309763",
+        "exbill_cash_fcfe": "-4529552563",
+        "fullscope_bill_adj_fcfe": "-5495064028"
+      },
+      "2022": {
+        "ocf": "146246651",
+        "cash_capex": "3521979717",
+        "bill_capex": "794257550",
+        "apparent_fcf": "-3375733066",
+        "cf_div_and_int": "401319208",
+        "cash_div_paid": "230438992",
+        "cash_int_paid": "170880216",
+        "accrual_int_exp_plus_cap": "184221549",
+        "exbill_cash_fcfe": "-3546613282",
+        "fullscope_bill_adj_fcfe": "-4340870832"
+      },
+      "2023": {
+        "ocf": "1198550639",
+        "cash_capex": "3124061249",
+        "bill_capex": "881293483",
+        "apparent_fcf": "-1925510610",
+        "cf_div_and_int": "384919178",
+        "cash_div_paid": "85797605",
+        "cash_int_paid": "299121573",
+        "accrual_int_exp_plus_cap": "321883667",
+        "exbill_cash_fcfe": "-2224632183",
+        "fullscope_bill_adj_fcfe": "-3105925666"
+      },
+      "2024": {
+        "ocf": "1937091850",
+        "cash_capex": "2442512210",
+        "bill_capex": "549468220",
+        "apparent_fcf": "-505420360",
+        "cf_div_and_int": "1276082160",
+        "cash_div_paid": "935178219",
+        "cash_int_paid": "340903941",
+        "accrual_int_exp_plus_cap": "313881055",
+        "exbill_cash_fcfe": "-846324301",
+        "fullscope_bill_adj_fcfe": "-1395792521"
+      },
+      "2025": {
+        "ocf": "1988798172",
+        "cash_capex": "1576369666",
+        "bill_capex": "264309175",
+        "apparent_fcf": "412428506",
+        "cf_div_and_int": "652271535",
+        "cash_div_paid": "379047209",
+        "cash_int_paid": "273224326",
+        "accrual_int_exp_plus_cap": "317311801",
+        "exbill_cash_fcfe": "139204180",
+        "fullscope_bill_adj_fcfe": "-125104995"
+      },
+      "2026H1": {
+        "ocf": "1316385431",
+        "cash_capex": "365783402",
+        "bill_capex": "PENDING_DISCLOSURE",
+        "apparent_fcf": "950602029",
+        "cf_div_and_int": "220425399",
+        "cash_div_paid": "61467113",
+        "cash_int_paid": "158958286",
+        "accrual_int_exp_plus_cap": "160985672",
+        "exbill_cash_fcfe": "791643743",
+        "fullscope_bill_adj_fcfe": "PENDING_AR_BILL_CAPEX"
+      },
+      "9M26": {
+        "ocf": "1893318602",
+        "cash_capex": "608398124",
+        "bill_capex": "PENDING_DISCLOSURE",
+        "apparent_fcf": "1284920478",
+        "cf_div_and_int": "293388240",
+        "cash_div_paid": "61467113",
+        "cash_int_paid": "231921127",
+        "accrual_int_exp_plus_cap": "N/A",
+        "exbill_cash_fcfe": "1052999351",
+        "fullscope_bill_adj_fcfe": "PENDING_AR_BILL_CAPEX"
+      },
+      "TTM_26Q3": {
+        "ocf": "2511917696",
+        "cash_capex": "971577631",
+        "bill_capex": "264309175",
+        "apparent_fcf": "1540340065",
+        "cf_div_and_int": "604014177",
+        "cash_div_paid": "317580092",
+        "cash_int_paid": "286434085",
+        "accrual_int_exp_plus_cap": "N/A",
+        "exbill_cash_fcfe": "1253905980",
+        "fullscope_bill_adj_fcfe": "989596805"
+      }
+    },
+    "ttm_exbill_fcfe_yield_pct": {
+      "reg_shares": "8.25",
+      "ex_treasury_shares": "8.34"
+    }
+  },
+  "module_e_2027_2028_stress_test": [
+    {
+      "scenario": "情景一：压力情景（高原材料+欧元升值/美元贬值+埃及重投入）",
+      "ocf_annual_100m": "16.00",
+      "capex_annual_100m": "20.00",
+      "interest_annual_100m": "3.20",
+      "div_buyback_annual_100m": "2.50",
+      "annual_fcfe_100m": "-7.20",
+      "annual_net_debt_change_100m": "9.70",
+      "2028E_net_debt_100m": "129.50"
+    },
+    {
+      "scenario": "情景二：中性基准（成本小幅企稳+正常营运节奏+埃及常规施工）",
+      "ocf_annual_100m": "23.00",
+      "capex_annual_100m": "16.00",
+      "interest_annual_100m": "3.00",
+      "div_buyback_annual_100m": "3.00",
+      "annual_fcfe_100m": "4.00",
+      "annual_net_debt_change_100m": "-1.00",
+      "2028E_net_debt_100m": "108.10"
+    },
+    {
+      "scenario": "情景三：改善情景（双反转口与巴西/欧美提价修复+存货去化释放）",
+      "ocf_annual_100m": "30.00",
+      "capex_annual_100m": "15.00",
+      "interest_annual_100m": "2.70",
+      "div_buyback_annual_100m": "4.00",
+      "annual_fcfe_100m": "12.30",
+      "annual_net_debt_change_100m": "-8.30",
+      "2028E_net_debt_100m": "93.50"
+    }
+  ]
+}
