@@ -1,0 +1,830 @@
+{
+  "metadata": {
+    "title": "美团补充研究第1章：可替代市场与订单筛选 Decimal 复算底稿",
+    "updated": "2026-12-16",
+    "precision": "python decimal.Decimal",
+    "disclaimer": "条件测算仅供投研分析参考，不构成投资建议；缺口处均标明上下界及待核实边界"
+  },
+  "module_a_official_diff_and_cases": {
+    "description": "停用累计除单年错误口径；基于官方时点差分复算同期流量、深圳单站密度、龙华航网几何与时效压缩",
+    "drone_milestones": {
+      "2025_09_30_cum": 670000,
+      "2025_12_31_cum": 780000,
+      "2026_06_30_cum": 1000000,
+      "2026_09_30_cum": 1100000,
+      "inc_q4_2025": 110000,
+      "daily_q4_2025": "1195.65",
+      "inc_h1_2026": 220000,
+      "daily_h1_2026": "1215.47",
+      "inc_q3_2026": 100000,
+      "daily_q3_2026": "1086.96",
+      "inc_9m_2026": 320000,
+      "daily_9m_2026": "1172.16",
+      "annualized_9m_2026": "427838.83",
+      "share_9m26_vs_75m": "0.00156%",
+      "share_9m26_vs_84m": "0.00140%",
+      "share_9m26_vs_85m": "0.00138%",
+      "share_q3_vs_75m": "0.00145%",
+      "share_q3_vs_84m": "0.00129%",
+      "share_q3_vs_85m": "0.00128%"
+    },
+    "shenzhen_site_density": {
+      "sites_count_floor": 60,
+      "sz_share_range": [
+        "0.80",
+        "0.85"
+      ],
+      "sz_daily_orders_9m26_range": [
+        "937.73",
+        "996.34"
+      ],
+      "sz_orders_per_site_per_day_range": [
+        "15.63",
+        "16.61"
+      ]
+    },
+    "longhua_network_upgrade": {
+      "nodes_before": 12,
+      "nodes_after": 15,
+      "nodes_growth_pct": "25.00%",
+      "radius_km_before": "3",
+      "radius_km_after": "5",
+      "radius_growth_pct": "66.67%",
+      "theoretical_area_km2_before": "28.27",
+      "theoretical_area_km2_after": "78.54",
+      "theoretical_area_growth_pct": "177.78%",
+      "huilong_merchants_before": 48,
+      "huilong_merchants_after": 95,
+      "huilong_merchants_growth_pct": "97.92%",
+      "yifang_5km_coffee_drone_min": "9",
+      "yifang_5km_coffee_ground_implied_min": "20.45",
+      "yifang_5km_coffee_saved_min": "11.45"
+    },
+    "medical_and_river_cases": {
+      "longhua_hospital_ground_min": "20-30",
+      "longhua_hospital_drone_min": "3-7",
+      "longhua_hospital_saved_min": "13-27",
+      "longhua_hospital_same_bound_compression_pct": [
+        "76.67%",
+        "85.00%"
+      ],
+      "longhua_hospital_extreme_compression_pct": [
+        "65.00%",
+        "90.00%"
+      ],
+      "gz_haizhu_distance_km": ">6",
+      "gz_haizhu_ground_min": ">=20",
+      "gz_haizhu_drone_min": "~10",
+      "gz_haizhu_saved_min": ">=10",
+      "gz_haizhu_compression_pct": ">=50.00%",
+      "gz_haizhu_batch_orders": "3-5"
+    },
+    "ugv_and_relay_dedup": {
+      "ugv_cum_2025_12": 5500000,
+      "ugv_cum_2026_11": 6000000,
+      "ugv_inc_11m_approx": 500000,
+      "ugv_daily_11m_approx": "1497.01",
+      "xiaodai_relay_daily_floor": 10000,
+      "xiaodai_share_vs_84m_partial_auto": "0.012%",
+      "relay_dedup_net_platform_order_addition": 0
+    }
+  },
+  "module_b_four_constraint_funnel": {
+    "2026": {
+      "categories": {
+        "餐饮外卖": {
+          "weight_pct": "67.00%",
+          "rider_human_min_per_order": "9.5",
+          "full_auto_pct": [
+            "0.50%",
+            "1.50%"
+          ],
+          "partial_relay_dedup_pct": [
+            "3.00%",
+            "6.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "3.50%",
+            "7.50%"
+          ],
+          "weighted_saved_min_per_order": [
+            "0.090",
+            "0.338"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "0.95%",
+            "3.55%"
+          ]
+        },
+        "商超便利": {
+          "weight_pct": "15.00%",
+          "rider_human_min_per_order": "11.0",
+          "full_auto_pct": [
+            "1.50%",
+            "3.50%"
+          ],
+          "partial_relay_dedup_pct": [
+            "5.00%",
+            "10.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "6.50%",
+            "13.50%"
+          ],
+          "weighted_saved_min_per_order": [
+            "0.263",
+            "0.850"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "2.39%",
+            "7.73%"
+          ]
+        },
+        "生鲜果蔬": {
+          "weight_pct": "13.00%",
+          "rider_human_min_per_order": "12.0",
+          "full_auto_pct": [
+            "1.00%",
+            "2.50%"
+          ],
+          "partial_relay_dedup_pct": [
+            "6.00%",
+            "12.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "7.00%",
+            "14.50%"
+          ],
+          "weighted_saved_min_per_order": [
+            "0.290",
+            "0.995"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "2.42%",
+            "8.29%"
+          ]
+        },
+        "医药健康": {
+          "weight_pct": "5.00%",
+          "rider_human_min_per_order": "13.0",
+          "full_auto_pct": [
+            "4.00%",
+            "9.00%"
+          ],
+          "partial_relay_dedup_pct": [
+            "6.00%",
+            "12.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "10.00%",
+            "21.00%"
+          ],
+          "weighted_saved_min_per_order": [
+            "0.570",
+            "1.740"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "4.38%",
+            "13.38%"
+          ]
+        }
+      },
+      "weighted_total": {
+        "base_rider_human_min_per_order": "10.225",
+        "full_auto_pct": [
+          "0.89%",
+          "2.31%"
+        ],
+        "partial_relay_dedup_pct": [
+          "3.84%",
+          "7.68%"
+        ],
+        "combined_touched_dedup_pct": [
+          "4.73%",
+          "9.99%"
+        ],
+        "weighted_saved_min_per_order": [
+          "0.166",
+          "0.570"
+        ],
+        "equiv_labor_time_replaced_pct": [
+          "1.62%",
+          "5.57%"
+        ],
+        "meituan_84m_implied_full_auto_daily_orders_wan": [
+          "74.8",
+          "193.6"
+        ],
+        "meituan_84m_implied_partial_relay_daily_orders_wan": [
+          "322.6",
+          "645.1"
+        ]
+      }
+    },
+    "2030_mid": {
+      "categories": {
+        "餐饮外卖": {
+          "weight_pct": "67.00%",
+          "rider_human_min_per_order": "9.5",
+          "full_auto_pct": [
+            "3.00%",
+            "8.00%"
+          ],
+          "partial_relay_dedup_pct": [
+            "10.00%",
+            "20.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "13.00%",
+            "28.00%"
+          ],
+          "weighted_saved_min_per_order": [
+            "0.445",
+            "1.580"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "4.68%",
+            "16.63%"
+          ]
+        },
+        "商超便利": {
+          "weight_pct": "15.00%",
+          "rider_human_min_per_order": "11.0",
+          "full_auto_pct": [
+            "8.00%",
+            "18.00%"
+          ],
+          "partial_relay_dedup_pct": [
+            "15.00%",
+            "25.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "23.00%",
+            "43.00%"
+          ],
+          "weighted_saved_min_per_order": [
+            "1.165",
+            "3.175"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "10.59%",
+            "28.86%"
+          ]
+        },
+        "生鲜果蔬": {
+          "weight_pct": "13.00%",
+          "rider_human_min_per_order": "12.0",
+          "full_auto_pct": [
+            "6.00%",
+            "14.00%"
+          ],
+          "partial_relay_dedup_pct": [
+            "18.00%",
+            "30.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "24.00%",
+            "44.00%"
+          ],
+          "weighted_saved_min_per_order": [
+            "1.230",
+            "3.490"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "10.25%",
+            "29.08%"
+          ]
+        },
+        "医药健康": {
+          "weight_pct": "5.00%",
+          "rider_human_min_per_order": "13.0",
+          "full_auto_pct": [
+            "15.00%",
+            "32.00%"
+          ],
+          "partial_relay_dedup_pct": [
+            "15.00%",
+            "25.00%"
+          ],
+          "combined_touched_dedup_pct": [
+            "30.00%",
+            "57.00%"
+          ],
+          "weighted_saved_min_per_order": [
+            "2.025",
+            "5.340"
+          ],
+          "equiv_labor_time_replaced_pct": [
+            "15.58%",
+            "41.08%"
+          ]
+        }
+      },
+      "weighted_total": {
+        "base_rider_human_min_per_order": "10.225",
+        "full_auto_pct": [
+          "4.74%",
+          "11.48%"
+        ],
+        "partial_relay_dedup_pct": [
+          "12.04%",
+          "22.30%"
+        ],
+        "combined_touched_dedup_pct": [
+          "16.78%",
+          "33.78%"
+        ],
+        "weighted_saved_min_per_order": [
+          "0.734",
+          "2.256"
+        ],
+        "equiv_labor_time_replaced_pct": [
+          "7.18%",
+          "22.06%"
+        ],
+        "meituan_84m_implied_full_auto_daily_orders_wan": [
+          "398.2",
+          "964.3"
+        ],
+        "meituan_84m_implied_partial_relay_daily_orders_wan": [
+          "1011.4",
+          "1873.2"
+        ]
+      }
+    }
+  },
+  "module_c_zone_hour_density": {
+    "national_26q3_gs_reference": {
+      "meituan_wan_day": 8400,
+      "taobao_sg_wan_day": 7500,
+      "jd_wan_day": 1800,
+      "total_wan_day": 17700,
+      "implied_shares_pct": {
+        "meituan": "47.46%",
+        "taobao_sg": "42.37%",
+        "jd": "10.17%"
+      }
+    },
+    "representative_zones": {
+      "华南高密度综合商圈（深圳龙华/南山参考型）": {
+        "daily_total_orders": 60000,
+        "platforms": {
+          "meituan": {
+            "zone_share_pct": "55.00%",
+            "platform_daily_orders": "33000.0",
+            "peak_hour_total_orders": "4620.0",
+            "offpeak_hour_total_orders": "1155.0",
+            "effective_matched_peak_hour": "166.3",
+            "effective_matched_offpeak_hour": "41.6"
+          },
+          "taobao_sg": {
+            "zone_share_pct": "38.00%",
+            "platform_daily_orders": "22800.0",
+            "peak_hour_total_orders": "3192.0",
+            "offpeak_hour_total_orders": "798.0",
+            "effective_matched_peak_hour": "114.9",
+            "effective_matched_offpeak_hour": "28.7"
+          },
+          "jd": {
+            "zone_share_pct": "7.00%",
+            "platform_daily_orders": "4200.0",
+            "peak_hour_total_orders": "588.0",
+            "offpeak_hour_total_orders": "147.0",
+            "effective_matched_peak_hour": "21.2",
+            "effective_matched_offpeak_hour": "5.3"
+          }
+        },
+        "third_party_non_meituan_agg": {
+          "combined_share_pct": "45.00%",
+          "effective_matched_peak_hour": "136.1",
+          "effective_matched_offpeak_hour": "34.0",
+          "ratio_vs_meituan": "0.82",
+          "breakeven_share_needed_to_match_meituan": "55.00%"
+        }
+      },
+      "华东强竞争白领商圈（上海徐汇/杭州参考型）": {
+        "daily_total_orders": 50000,
+        "platforms": {
+          "meituan": {
+            "zone_share_pct": "46.00%",
+            "platform_daily_orders": "23000.0",
+            "peak_hour_total_orders": "3450.0",
+            "offpeak_hour_total_orders": "920.0",
+            "effective_matched_peak_hour": "110.4",
+            "effective_matched_offpeak_hour": "29.4"
+          },
+          "taobao_sg": {
+            "zone_share_pct": "46.00%",
+            "platform_daily_orders": "23000.0",
+            "peak_hour_total_orders": "3450.0",
+            "offpeak_hour_total_orders": "920.0",
+            "effective_matched_peak_hour": "110.4",
+            "effective_matched_offpeak_hour": "29.4"
+          },
+          "jd": {
+            "zone_share_pct": "8.00%",
+            "platform_daily_orders": "4000.0",
+            "peak_hour_total_orders": "600.0",
+            "offpeak_hour_total_orders": "160.0",
+            "effective_matched_peak_hour": "19.2",
+            "effective_matched_offpeak_hour": "5.1"
+          }
+        },
+        "third_party_non_meituan_agg": {
+          "combined_share_pct": "54.00%",
+          "effective_matched_peak_hour": "129.6",
+          "effective_matched_offpeak_hour": "34.6",
+          "ratio_vs_meituan": "1.17",
+          "breakeven_share_needed_to_match_meituan": "46.00%"
+        }
+      },
+      "低密度县域对照组（三四线/县城）": {
+        "daily_total_orders": 8000,
+        "platforms": {
+          "meituan": {
+            "zone_share_pct": "55.00%",
+            "platform_daily_orders": "4400.0",
+            "peak_hour_total_orders": "616.0",
+            "offpeak_hour_total_orders": "132.0",
+            "effective_matched_peak_hour": "6.2",
+            "effective_matched_offpeak_hour": "1.3"
+          },
+          "taobao_sg": {
+            "zone_share_pct": "40.00%",
+            "platform_daily_orders": "3200.0",
+            "peak_hour_total_orders": "448.0",
+            "offpeak_hour_total_orders": "96.0",
+            "effective_matched_peak_hour": "4.5",
+            "effective_matched_offpeak_hour": "1.0"
+          },
+          "jd": {
+            "zone_share_pct": "5.00%",
+            "platform_daily_orders": "400.0",
+            "peak_hour_total_orders": "56.0",
+            "offpeak_hour_total_orders": "12.0",
+            "effective_matched_peak_hour": "0.6",
+            "effective_matched_offpeak_hour": "0.1"
+          }
+        },
+        "third_party_non_meituan_agg": {
+          "combined_share_pct": "45.00%",
+          "effective_matched_peak_hour": "5.0",
+          "effective_matched_offpeak_hour": "1.1",
+          "ratio_vs_meituan": "0.81",
+          "breakeven_share_needed_to_match_meituan": "55.00%"
+        }
+      }
+    }
+  },
+  "module_d_peak_vs_idle_utilization": {
+    "description": "16小时营业日模型：定量比较峰值拥堵 vs 非高峰闲置对设备利用率的制约",
+    "base_daily_demand": 200,
+    "peak_hourly_demand": "37.33",
+    "trough_hourly_demand": "5.14",
+    "peak_to_trough_ratio": "7.26",
+    "periods_detail": [
+      {
+        "name": "午高峰(11:30-13:00)",
+        "hours": "1.5",
+        "demand_share_pct": "28.00%",
+        "hourly_demand": "37.33"
+      },
+      {
+        "name": "晚高峰(17:30-19:30)",
+        "hours": "2.0",
+        "demand_share_pct": "24.00%",
+        "hourly_demand": "24.00"
+      },
+      {
+        "name": "次高峰(早/下午茶/夜宵)",
+        "hours": "5.5",
+        "demand_share_pct": "30.00%",
+        "hourly_demand": "10.91"
+      },
+      {
+        "name": "平峰低谷(非餐闲时)",
+        "hours": "7.0",
+        "demand_share_pct": "18.00%",
+        "hourly_demand": "5.14"
+      }
+    ],
+    "strategy_1_peak_sized_100pct": {
+      "hourly_capacity": "37.33",
+      "daily_theoretical_capacity": "597.33",
+      "daily_orders_served": "200.00",
+      "utilization_rate_pct": "33.48%",
+      "idle_rate_pct": "66.52%"
+    },
+    "strategy_2_baseload_35pct_plus_rider_overflow": {
+      "hourly_capacity": "13.07",
+      "daily_theoretical_capacity": "209.07",
+      "daily_orders_served_by_unmanned": "141.73",
+      "daily_orders_overflow_to_riders": "58.27",
+      "rider_overflow_share_pct": "29.13%",
+      "utilization_rate_pct": "67.79%",
+      "utilization_gain_vs_s1_pct": "+34.31%"
+    },
+    "strategy_3_baseload_plus_offpeak_nonfood_fill": {
+      "total_demand_with_offpeak_fill": "235.00",
+      "daily_orders_served_by_unmanned": "172.10",
+      "utilization_rate_pct": "82.32%",
+      "marginal_utilization_gain_vs_s2_pct": "+14.52%"
+    }
+  },
+  "verification_summary": {
+    "total_checks": 36,
+    "passed_checks": 36,
+    "failed_checks": 0,
+    "max_residual": "1E-28",
+    "checks": [
+      {
+        "name": "days_9m26_sum",
+        "lhs": "273",
+        "rhs": "273",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "inc_9m26_sum",
+        "lhs": "320000",
+        "rhs": "320000",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "lh_area_growth_exact",
+        "lhs": "1.777777777777777777777777778",
+        "rhs": "1.777777777777777777777777778",
+        "residual": "0E-27",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "coffee_ground_ratio",
+        "lhs": "0.5599999999999999999999999999",
+        "rhs": "0.56",
+        "residual": "1E-28",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "category_weights_sum",
+        "lhs": "1.00",
+        "rhs": "1.00",
+        "residual": "0.00",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_餐饮外卖_full_low_le_minL",
+        "lhs": "0.005",
+        "rhs": "0.03",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_餐饮外卖_full_high_le_minL",
+        "lhs": "0.015",
+        "rhs": "0.07",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_餐饮外卖_sum_le_1",
+        "lhs": "0.075",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_商超便利_full_low_le_minL",
+        "lhs": "0.015",
+        "rhs": "0.06",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_商超便利_full_high_le_minL",
+        "lhs": "0.035",
+        "rhs": "0.12",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_商超便利_sum_le_1",
+        "lhs": "0.135",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_生鲜果蔬_full_low_le_minL",
+        "lhs": "0.010",
+        "rhs": "0.05",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_生鲜果蔬_full_high_le_minL",
+        "lhs": "0.025",
+        "rhs": "0.10",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_生鲜果蔬_sum_le_1",
+        "lhs": "0.145",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_医药健康_full_low_le_minL",
+        "lhs": "0.040",
+        "rhs": "0.12",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_医药健康_full_high_le_minL",
+        "lhs": "0.090",
+        "rhs": "0.25",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2026_医药健康_sum_le_1",
+        "lhs": "0.210",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_餐饮外卖_full_low_le_minL",
+        "lhs": "0.030",
+        "rhs": "0.10",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_餐饮外卖_full_high_le_minL",
+        "lhs": "0.080",
+        "rhs": "0.22",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_餐饮外卖_sum_le_1",
+        "lhs": "0.280",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_商超便利_full_low_le_minL",
+        "lhs": "0.080",
+        "rhs": "0.18",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_商超便利_full_high_le_minL",
+        "lhs": "0.180",
+        "rhs": "0.32",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_商超便利_sum_le_1",
+        "lhs": "0.430",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_生鲜果蔬_full_low_le_minL",
+        "lhs": "0.060",
+        "rhs": "0.15",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_生鲜果蔬_full_high_le_minL",
+        "lhs": "0.140",
+        "rhs": "0.28",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_生鲜果蔬_sum_le_1",
+        "lhs": "0.440",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_医药健康_full_low_le_minL",
+        "lhs": "0.150",
+        "rhs": "0.30",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_医药健康_full_high_le_minL",
+        "lhs": "0.320",
+        "rhs": "0.50",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "2030_mid_医药健康_sum_le_1",
+        "lhs": "0.570",
+        "rhs": "1.0",
+        "residual": "0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "gs_shares_sum",
+        "lhs": "0.9999999999999999999999999999",
+        "rhs": "1",
+        "residual": "1E-28",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "zone_share_sum_华南高密度综合商圈（深圳龙华/南山参考型）",
+        "lhs": "1.00",
+        "rhs": "1",
+        "residual": "0.00",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "zone_share_sum_华东强竞争白领商圈（上海徐汇/杭州参考型）",
+        "lhs": "1.00",
+        "rhs": "1",
+        "residual": "0.00",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "zone_share_sum_低密度县域对照组（三四线/县城）",
+        "lhs": "1.00",
+        "rhs": "1",
+        "residual": "0.00",
+        "tolerance": "1E-24",
+        "passed": true
+      },
+      {
+        "name": "periods_hours_sum",
+        "lhs": "16.0",
+        "rhs": "16.0",
+        "residual": "0.0",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "periods_share_sum",
+        "lhs": "1.00",
+        "rhs": "1.00",
+        "residual": "0.00",
+        "tolerance": "0",
+        "passed": true
+      },
+      {
+        "name": "s1_serves_100pct",
+        "lhs": "200.0000000000000000000000000",
+        "rhs": "200",
+        "residual": "0E-25",
+        "tolerance": "1E-12",
+        "passed": true
+      }
+    ]
+  }
+}
