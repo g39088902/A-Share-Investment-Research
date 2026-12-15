@@ -1,0 +1,1197 @@
+{
+  "meta": {
+    "company": "雅戈尔（600177.SH）",
+    "topic": "9.91元历史高价加强调研与估值筹码穿透",
+    "anchor_date": "2026-12-15",
+    "anchor_price_yuan": "9.91",
+    "live_note_2026_12_15": {
+      "close_1214": "9.80",
+      "intraday_1215_range": "9.71 - 9.95",
+      "live_1215_price": "9.86",
+      "live_1215_time": "20261215101039",
+      "hkdcny_live": "0.8544014491"
+    },
+    "precision": "Python Decimal(28), 0.01/0.0001 residual assertions passed",
+    "ALL_CHECKS_PASSED": true,
+    "total_checks_passed": 11
+  },
+  "checks": [
+    {
+      "name": "A_mcap_identity",
+      "lhs": "458.1830924882",
+      "rhs": "458.1830924882",
+      "diff": "0E-10",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "A_pb_26q3_check",
+      "lhs": "1.064059372551994320798025925",
+      "rhs": "1.064058238666867094723731398",
+      "diff": "0.000001133885127226074294527",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "A_hfq_count_ge_991",
+      "lhs": "2",
+      "rhs": "2",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "A_all_7_episodes_negative_fwd_tr",
+      "lhs": "7",
+      "rhs": "7",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "B_csi_4_indices_grand_slam_and_njgk_exit",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "C_sum_8_holdings_delta",
+      "lhs": "5.48",
+      "rhs": "5.500959201570828257773217064",
+      "diff": "0.020959201570828257773217064",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "C_base_nav_ps_check",
+      "lhs": "8.006609946616580805858977075",
+      "rhs": "8.006609946616580805858977075",
+      "diff": "0E-27",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "D_ch6_path_b_identity",
+      "lhs": "364.67",
+      "rhs": "364.68",
+      "diff": "0.01",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "E_kunlun_rem_shares",
+      "lhs": "352341591",
+      "rhs": "352341591",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "E_ctrl_rem_max",
+      "lhs": "14393114",
+      "rhs": "14393114",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "D_path1_10pct_disc_nb_hurdle_identity",
+      "lhs": "458.17",
+      "rhs": "458.18",
+      "diff": "0.01",
+      "tol": "0.05",
+      "passed": true
+    }
+  ],
+  "module_a_history_and_episodes": {
+    "snapshot_at_991": {
+      "price_yuan": "9.91",
+      "shares": "4623441902",
+      "mcap_yi": "458.18",
+      "pb_26q3": "1.0641",
+      "pb_25a": "1.0823",
+      "pe_ttm": "14.41",
+      "pe_ttm_ded": "14.81",
+      "fy25_static_yield_pct": "4.44"
+    },
+    "rarity_percentiles": {
+      "hfq_20y_days": 5110,
+      "hfq_at_991": "302.74",
+      "hfq_20y_percentile_pct": "99.96",
+      "hfq_days_ge_991": [
+        "2007-08-23",
+        "2007-08-27"
+      ],
+      "pb_2019_2026_days": 1928,
+      "pb_2019_2026_pct_26q3": "61.88",
+      "pb_2019_2026_pct_25a": "64.99",
+      "pb_2022_2026_5y_days": 1198,
+      "pb_2022_2026_pct_26q3": "94.32",
+      "pb_2022_2026_pct_25a": "95.41",
+      "days_ge_10641pb_since_20220426": [
+        [
+          "2024-12-16",
+          "9.05",
+          "1.0682"
+        ],
+        [
+          "2024-12-17",
+          "9.38",
+          "1.1072"
+        ],
+        [
+          "2026-12-14",
+          "9.80",
+          "1.0703"
+        ]
+      ]
+    },
+    "seven_historical_peaks_hfq": [
+      {
+        "episode": "2007牛市顶(中信证券)",
+        "peak_close_date": "2007-08-27",
+        "peak_raw_close": "33.48",
+        "peak_hfq_close": "312.38",
+        "peak_high_date": "2007-06-20",
+        "peak_raw_high": "34.50",
+        "peak_hfq_high": "321.69",
+        "fwd_60d_tr_pct": "-33.75",
+        "fwd_120d_tr_pct": "-35.89",
+        "fwd_240d_tr_pct": "-68.97",
+        "one_yr_tr_mdd_pct": "-72.94",
+        "one_yr_tr_mdd_date": "2008-08-20",
+        "one_yr_raw_mdd_pct": "-76.11",
+        "one_yr_raw_mdd_date": "2008-08-20",
+        "one_yr_raw_mdd_low": "8.00"
+      },
+      {
+        "episode": "2015杠杆牛顶",
+        "peak_close_date": "2015-05-26",
+        "peak_raw_close": "25.71",
+        "peak_hfq_close": "271.15",
+        "peak_high_date": "2015-06-12",
+        "peak_raw_high": "25.57",
+        "peak_hfq_high": "274.44",
+        "fwd_60d_tr_pct": "-39.90",
+        "fwd_120d_tr_pct": "-32.70",
+        "fwd_240d_tr_pct": "-33.10",
+        "one_yr_tr_mdd_pct": "-47.80",
+        "one_yr_tr_mdd_date": "2015-08-26",
+        "one_yr_raw_mdd_pct": "-57.22",
+        "one_yr_raw_mdd_date": "2015-08-26",
+        "one_yr_raw_mdd_low": "11.00"
+      },
+      {
+        "episode": "2018白马金融顶",
+        "peak_close_date": "2018-01-26",
+        "peak_raw_close": "10.20",
+        "peak_hfq_close": "183.31",
+        "peak_high_date": "2018-01-29",
+        "peak_raw_high": "10.24",
+        "peak_hfq_high": "183.82",
+        "fwd_60d_tr_pct": "-13.93",
+        "fwd_120d_tr_pct": "-17.48",
+        "fwd_240d_tr_pct": "-17.06",
+        "one_yr_tr_mdd_pct": "-21.18",
+        "one_yr_tr_mdd_date": "2018-08-06",
+        "one_yr_raw_mdd_pct": "-33.73",
+        "one_yr_raw_mdd_date": "2018-08-06",
+        "one_yr_raw_mdd_low": "6.76"
+      },
+      {
+        "episode": "2019春季高股息顶",
+        "peak_close_date": "2019-04-08",
+        "peak_raw_close": "9.62",
+        "peak_hfq_close": "181.02",
+        "peak_high_date": "2019-03-25",
+        "peak_raw_high": "9.79",
+        "peak_hfq_high": "183.19",
+        "fwd_60d_tr_pct": "-1.52",
+        "fwd_120d_tr_pct": "-1.03",
+        "fwd_240d_tr_pct": "-1.52",
+        "one_yr_tr_mdd_pct": "-5.93",
+        "one_yr_tr_mdd_date": "2019-04-26",
+        "one_yr_raw_mdd_pct": "-36.59",
+        "one_yr_raw_mdd_date": "2019-08-06",
+        "one_yr_raw_mdd_low": "6.10"
+      },
+      {
+        "episode": "2021核心资产顶",
+        "peak_close_date": "2021-02-19",
+        "peak_raw_close": "8.58",
+        "peak_hfq_close": "221.52",
+        "peak_high_date": "2021-02-19",
+        "peak_raw_high": "8.75",
+        "peak_hfq_high": "224.56",
+        "fwd_60d_tr_pct": "-9.85",
+        "fwd_120d_tr_pct": "-12.83",
+        "fwd_240d_tr_pct": "-9.36",
+        "one_yr_tr_mdd_pct": "-14.77",
+        "one_yr_tr_mdd_date": "2021-08-02",
+        "one_yr_raw_mdd_pct": "-27.16",
+        "one_yr_raw_mdd_date": "2021-08-02",
+        "one_yr_raw_mdd_low": "6.25"
+      },
+      {
+        "episode": "2024-12银泰/红利顶",
+        "peak_close_date": "2024-12-17",
+        "peak_raw_close": "9.38",
+        "peak_hfq_close": "275.12",
+        "peak_high_date": "2024-12-17",
+        "peak_raw_high": "9.96",
+        "peak_hfq_high": "285.49",
+        "fwd_60d_tr_pct": "-7.99",
+        "fwd_120d_tr_pct": "-11.76",
+        "fwd_240d_tr_pct": "-9.30",
+        "one_yr_tr_mdd_pct": "-12.99",
+        "one_yr_tr_mdd_date": "2025-04-07",
+        "one_yr_raw_mdd_pct": "-23.24",
+        "one_yr_raw_mdd_date": "2025-06-23",
+        "one_yr_raw_mdd_low": "7.20"
+      },
+      {
+        "episode": "2025-03阶段高点",
+        "peak_close_date": "2025-03-04",
+        "peak_raw_close": "8.33",
+        "peak_hfq_close": "258.14",
+        "peak_high_date": "2025-03-06",
+        "peak_raw_high": "8.37",
+        "peak_hfq_high": "258.86",
+        "fwd_60d_tr_pct": "-5.61",
+        "fwd_120d_tr_pct": "-3.81",
+        "fwd_240d_tr_pct": "-4.99",
+        "one_yr_tr_mdd_pct": "-7.49",
+        "one_yr_tr_mdd_date": "2026-03-05",
+        "one_yr_raw_mdd_pct": "-17.29",
+        "one_yr_raw_mdd_date": "2026-03-05",
+        "one_yr_raw_mdd_low": "6.89"
+      }
+    ]
+  },
+  "module_b_csi_indices_and_microstructure": {
+    "csi_four_indices_verified": {
+      "H30269": {
+        "cons_date": "20261214",
+        "cons_count": 50,
+        "yg_in_post_rebal": true,
+        "yg_in_pre_rebal_1130": false,
+        "yg_weight_1130_pct": null,
+        "yg_rank_1130": null,
+        "added": [
+          [
+            "000895",
+            "双汇发展"
+          ],
+          [
+            "002032",
+            "苏泊尔"
+          ],
+          [
+            "600177",
+            "雅戈尔"
+          ],
+          [
+            "600398",
+            "海澜之家"
+          ],
+          [
+            "600582",
+            "天地科技"
+          ],
+          [
+            "600642",
+            "申能股份"
+          ],
+          [
+            "601166",
+            "兴业银行"
+          ],
+          [
+            "601818",
+            "光大银行"
+          ],
+          [
+            "601916",
+            "浙商银行"
+          ],
+          [
+            "601997",
+            "贵阳银行"
+          ]
+        ],
+        "removed": [
+          [
+            "000708",
+            "中信特钢"
+          ],
+          [
+            "600350",
+            "山东高速"
+          ],
+          [
+            "600750",
+            "华润江中"
+          ],
+          [
+            "600803",
+            "新奥股份"
+          ],
+          [
+            "600938",
+            "中国海油"
+          ],
+          [
+            "601288",
+            "农业银行"
+          ],
+          [
+            "601369",
+            "陕鼓动力"
+          ],
+          [
+            "601665",
+            "齐鲁银行"
+          ],
+          [
+            "601939",
+            "建设银行"
+          ],
+          [
+            "601988",
+            "中国银行"
+          ]
+        ]
+      },
+      "000015": {
+        "cons_date": "20261214",
+        "cons_count": 50,
+        "yg_in_post_rebal": true,
+        "yg_in_pre_rebal_1130": true,
+        "yg_weight_1130_pct": "2.504",
+        "yg_rank_1130": "9/50",
+        "added": [
+          [
+            "600023",
+            "浙能电力"
+          ],
+          [
+            "600036",
+            "招商银行"
+          ],
+          [
+            "600502",
+            "安徽建工"
+          ],
+          [
+            "600566",
+            "济川药业"
+          ],
+          [
+            "600681",
+            "百川能源"
+          ],
+          [
+            "600866",
+            "星湖科技"
+          ],
+          [
+            "601216",
+            "君正集团"
+          ],
+          [
+            "601886",
+            "江河集团"
+          ],
+          [
+            "603279",
+            "景津装备"
+          ],
+          [
+            "605377",
+            "华旺科技"
+          ]
+        ],
+        "removed": [
+          [
+            "600123",
+            "兰花科创"
+          ],
+          [
+            "600350",
+            "山东高速"
+          ],
+          [
+            "600938",
+            "中国海油"
+          ],
+          [
+            "600971",
+            "恒源煤电"
+          ],
+          [
+            "600997",
+            "开滦股份"
+          ],
+          [
+            "601168",
+            "西部矿业"
+          ],
+          [
+            "601288",
+            "农业银行"
+          ],
+          [
+            "601699",
+            "潞安环能"
+          ],
+          [
+            "601939",
+            "建设银行"
+          ],
+          [
+            "601988",
+            "中国银行"
+          ]
+        ]
+      },
+      "000922": {
+        "cons_date": "20261214",
+        "cons_count": 100,
+        "yg_in_post_rebal": true,
+        "yg_in_pre_rebal_1130": true,
+        "yg_weight_1130_pct": "1.541",
+        "yg_rank_1130": "9/100",
+        "added": [
+          [
+            "000001",
+            "平安银行"
+          ],
+          [
+            "000581",
+            "威孚高科"
+          ],
+          [
+            "002032",
+            "苏泊尔"
+          ],
+          [
+            "002293",
+            "罗莱生活"
+          ],
+          [
+            "002394",
+            "联发股份"
+          ],
+          [
+            "002833",
+            "弘亚数控"
+          ],
+          [
+            "002895",
+            "川恒股份"
+          ],
+          [
+            "300770",
+            "新媒股份"
+          ],
+          [
+            "600023",
+            "浙能电力"
+          ],
+          [
+            "600566",
+            "济川药业"
+          ],
+          [
+            "600582",
+            "天地科技"
+          ],
+          [
+            "600642",
+            "申能股份"
+          ],
+          [
+            "600681",
+            "百川能源"
+          ],
+          [
+            "600694",
+            "大商股份"
+          ],
+          [
+            "600866",
+            "星湖科技"
+          ],
+          [
+            "601339",
+            "百隆东方"
+          ],
+          [
+            "601886",
+            "江河集团"
+          ],
+          [
+            "603279",
+            "景津装备"
+          ],
+          [
+            "605377",
+            "华旺科技"
+          ],
+          [
+            "605599",
+            "菜百股份"
+          ]
+        ],
+        "removed": [
+          [
+            "000090",
+            "天健集团"
+          ],
+          [
+            "000408",
+            "藏格矿业"
+          ],
+          [
+            "000933",
+            "神火股份"
+          ],
+          [
+            "002154",
+            "报喜鸟"
+          ],
+          [
+            "002267",
+            "陕天然气"
+          ],
+          [
+            "002416",
+            "爱施德"
+          ],
+          [
+            "002737",
+            "葵花药业"
+          ],
+          [
+            "002756",
+            "永兴材料"
+          ],
+          [
+            "600057",
+            "厦门象屿"
+          ],
+          [
+            "600064",
+            "南京高科"
+          ],
+          [
+            "600123",
+            "兰花科创"
+          ],
+          [
+            "600373",
+            "中文传媒"
+          ],
+          [
+            "600585",
+            "海螺水泥"
+          ],
+          [
+            "600971",
+            "恒源煤电"
+          ],
+          [
+            "600997",
+            "开滦股份"
+          ],
+          [
+            "601019",
+            "山东出版"
+          ],
+          [
+            "601168",
+            "西部矿业"
+          ],
+          [
+            "601699",
+            "潞安环能"
+          ],
+          [
+            "603706",
+            "东方环宇"
+          ],
+          [
+            "603967",
+            "中创物流"
+          ]
+        ]
+      },
+      "930955": {
+        "cons_date": "20261214",
+        "cons_count": 100,
+        "yg_in_post_rebal": true,
+        "yg_in_pre_rebal_1130": true,
+        "yg_weight_1130_pct": "2.037",
+        "yg_rank_1130": "1/100",
+        "added": [
+          [
+            "000429",
+            "粤高速A"
+          ],
+          [
+            "000550",
+            "江铃汽车"
+          ],
+          [
+            "002027",
+            "分众传媒"
+          ],
+          [
+            "002060",
+            "广东建工"
+          ],
+          [
+            "002061",
+            "浙江交科"
+          ],
+          [
+            "002216",
+            "三全食品"
+          ],
+          [
+            "002236",
+            "大华股份"
+          ],
+          [
+            "002557",
+            "洽洽食品"
+          ],
+          [
+            "002690",
+            "美亚光电"
+          ],
+          [
+            "002736",
+            "国信证券"
+          ],
+          [
+            "300146",
+            "汤臣倍健"
+          ],
+          [
+            "301109",
+            "军信股份"
+          ],
+          [
+            "600210",
+            "紫江企业"
+          ],
+          [
+            "600269",
+            "赣粤高速"
+          ],
+          [
+            "600694",
+            "大商股份"
+          ],
+          [
+            "600729",
+            "重百集团"
+          ],
+          [
+            "601311",
+            "骆驼股份"
+          ],
+          [
+            "601390",
+            "中国中铁"
+          ],
+          [
+            "601555",
+            "东吴证券"
+          ],
+          [
+            "603299",
+            "苏盐井神"
+          ]
+        ],
+        "removed": [
+          [
+            "000088",
+            "盐田港"
+          ],
+          [
+            "000513",
+            "丽珠集团"
+          ],
+          [
+            "000538",
+            "云南白药"
+          ],
+          [
+            "002332",
+            "仙琚制药"
+          ],
+          [
+            "002966",
+            "苏州银行"
+          ],
+          [
+            "600000",
+            "浦发银行"
+          ],
+          [
+            "600018",
+            "上港集团"
+          ],
+          [
+            "600027",
+            "华电国际"
+          ],
+          [
+            "600377",
+            "宁沪高速"
+          ],
+          [
+            "600519",
+            "贵州茅台"
+          ],
+          [
+            "600795",
+            "国电电力"
+          ],
+          [
+            "601288",
+            "农业银行"
+          ],
+          [
+            "601298",
+            "青岛港"
+          ],
+          [
+            "601328",
+            "交通银行"
+          ],
+          [
+            "601398",
+            "工商银行"
+          ],
+          [
+            "601766",
+            "中国中车"
+          ],
+          [
+            "601988",
+            "中国银行"
+          ],
+          [
+            "603128",
+            "华贸物流"
+          ],
+          [
+            "603658",
+            "安图生物"
+          ],
+          [
+            "603883",
+            "老百姓"
+          ]
+        ]
+      }
+    },
+    "investable_weight_cap_20261214": {
+      "H30269": {
+        "constituent_count": 50,
+        "adv_valid_count": 50,
+        "total_mcap_yi": "155792.05",
+        "yg_mcap_yi": "455.87",
+        "yg_mcap_share_pct": "0.2926",
+        "cap_8x_mcap_pct": "2.3409",
+        "total_3m_adv_yi": "389.88",
+        "yg_3m_adv_yi": "2.78",
+        "yg_adv_share_pct": "0.7140",
+        "cap_4x_adv_pct": "2.8562",
+        "effective_investable_cap_pct": "2.3409",
+        "binding_constraint": "MCAP*8"
+      },
+      "000015": {
+        "constituent_count": 50,
+        "adv_valid_count": 50,
+        "total_mcap_yi": "127991.46",
+        "yg_mcap_yi": "455.87",
+        "yg_mcap_share_pct": "0.3562",
+        "cap_8x_mcap_pct": "2.8494",
+        "total_3m_adv_yi": "338.32",
+        "yg_3m_adv_yi": "2.78",
+        "yg_adv_share_pct": "0.8229",
+        "cap_4x_adv_pct": "3.2915",
+        "effective_investable_cap_pct": "2.8494",
+        "binding_constraint": "MCAP*8"
+      }
+    },
+    "margin_and_blocks_note": {
+      "2026_total_block_trades": 28,
+      "1211_ubs_to_inst_block": {
+        "shares": 2464000,
+        "price": "9.31",
+        "amt_wan": "2293.98"
+      },
+      "1211_1500_auction_amt_wan": "7357.2",
+      "1211_day_amt_yi": "10.45",
+      "1214_open_15m_chg_pct": "+4.94",
+      "1214_day_amt_yi": "7.98",
+      "rz_balance_1214_yi": "2.783",
+      "rq_shares_1118_to_1210_to_1214_wan": [
+        "93.59",
+        "201.70",
+        "188.87"
+      ]
+    }
+  },
+  "module_c_dynamic_nav_mtm_20261215": {
+    "eight_listed_holdings_mtm": [
+      {
+        "name": "宁波银行",
+        "ticker": "002142.SZ",
+        "currency": "CNY",
+        "shares_wan": "66036.01",
+        "price_1202": "34.30",
+        "price_1215": "35.04",
+        "mv_1202_yi": "226.50",
+        "mv_1215_yi": "231.39",
+        "delta_yi": "4.89",
+        "share_source": "法定持股(10.00%)"
+      },
+      {
+        "name": "中信股份",
+        "ticker": "00267.HK",
+        "currency": "HKD",
+        "shares_wan": "54246.00",
+        "price_1202": "12.35",
+        "price_1215": "12.360",
+        "mv_1202_yi": "56.97",
+        "mv_1215_yi": "57.29",
+        "delta_yi": "0.32",
+        "share_source": "26H1股息反推"
+      },
+      {
+        "name": "格力电器",
+        "ticker": "000651.SZ",
+        "currency": "CNY",
+        "shares_wan": "9245.60",
+        "price_1202": "39.89",
+        "price_1215": "40.39",
+        "mv_1202_yi": "36.88",
+        "mv_1215_yi": "37.34",
+        "delta_yi": "0.46",
+        "share_source": "格力26Q3第6大股东"
+      },
+      {
+        "name": "东方海外国际",
+        "ticker": "00316.HK",
+        "currency": "HKD",
+        "shares_wan": "284.25",
+        "price_1202": "156.60",
+        "price_1215": "139.300",
+        "mv_1202_yi": "3.79",
+        "mv_1215_yi": "3.38",
+        "delta_yi": "-0.40",
+        "share_source": "26H1账面÷(06-30收盘×0.8686)"
+      },
+      {
+        "name": "爱芯元智",
+        "ticker": "00600.HK",
+        "currency": "HKD",
+        "shares_wan": "1777.62",
+        "price_1202": "13.80",
+        "price_1215": "14.560",
+        "mv_1202_yi": "2.09",
+        "mv_1215_yi": "2.21",
+        "delta_yi": "0.13",
+        "share_source": "26H1账面÷(06-30收盘×0.8686)"
+      },
+      {
+        "name": "林清轩",
+        "ticker": "02657.HK",
+        "currency": "HKD",
+        "shares_wan": "542.89",
+        "price_1202": "57.00",
+        "price_1215": "55.600",
+        "mv_1202_yi": "2.63",
+        "mv_1215_yi": "2.58",
+        "delta_yi": "-0.05",
+        "share_source": "26H1账面÷(06-30收盘×0.8686)"
+      },
+      {
+        "name": "上美股份",
+        "ticker": "02145.HK",
+        "currency": "HKD",
+        "shares_wan": "356.43",
+        "price_1202": "20.38",
+        "price_1215": "26.700",
+        "mv_1202_yi": "0.62",
+        "mv_1215_yi": "0.81",
+        "delta_yi": "0.20",
+        "share_source": "26H1账面÷(06-30收盘×0.8686)"
+      },
+      {
+        "name": "豪威集团",
+        "ticker": "00501.HK",
+        "currency": "HKD",
+        "shares_wan": "33.40",
+        "price_1202": "68.75",
+        "price_1215": "55.950",
+        "mv_1202_yi": "0.20",
+        "mv_1215_yi": "0.16",
+        "delta_yi": "-0.04",
+        "share_source": "26H1账面÷(06-30收盘×0.8686)"
+      }
+    ],
+    "summary_delta_1202_to_1215": {
+      "nb_delta_yi": "4.89",
+      "fvoci_delta_pretax_yi": "0.61",
+      "total_8_holdings_pretax_delta_yi": "5.50",
+      "delta_per_share_yuan": "0.1190"
+    },
+    "reanchored_nav_scenarios_k2": [
+      {
+        "scenario": "乐观 Opt (K2)",
+        "nav_1202_yi": "431.09",
+        "nav_1202_ps": "9.32",
+        "nav_1215_yi": "436.59",
+        "nav_1215_ps": "9.44",
+        "p_nav_at_991": "1.0495",
+        "premium_pct": "4.95"
+      },
+      {
+        "scenario": "基准 Base (K2)",
+        "nav_1202_yi": "364.68",
+        "nav_1202_ps": "7.89",
+        "nav_1215_yi": "370.18",
+        "nav_1215_ps": "8.01",
+        "p_nav_at_991": "1.2377",
+        "premium_pct": "23.77"
+      },
+      {
+        "scenario": "基准 Base_激励解锁 (K2)",
+        "nav_1202_yi": "372.75",
+        "nav_1202_ps": "8.06",
+        "nav_1215_yi": "378.25",
+        "nav_1215_ps": "8.18",
+        "p_nav_at_991": "1.2113",
+        "premium_pct": "21.13"
+      },
+      {
+        "scenario": "资产悲观 Asset_Pess (K2)",
+        "nav_1202_yi": "309.74",
+        "nav_1202_ps": "6.70",
+        "nav_1215_yi": "315.24",
+        "nav_1215_ps": "6.82",
+        "p_nav_at_991": "1.4534",
+        "premium_pct": "45.34"
+      },
+      {
+        "scenario": "综合悲观 Comp_Pess (K2)",
+        "nav_1202_yi": "263.13",
+        "nav_1202_ps": "5.69",
+        "nav_1215_yi": "268.63",
+        "nav_1215_ps": "5.81",
+        "p_nav_at_991": "1.7056",
+        "premium_pct": "70.56"
+      }
+    ]
+  },
+  "module_d_reverse_pricing_and_hurdles": {
+    "implied_non_fin_shell_at_991": [
+      {
+        "nb_discount_pct": "0",
+        "nb_recognized_yi": "234.03",
+        "fin_ex_nb_yi": "137.91",
+        "implied_non_fin_shell_yi": "86.24",
+        "overpay_vs_base_shell_yi": "88.01",
+        "overpay_per_share": "1.90"
+      },
+      {
+        "nb_discount_pct": "10",
+        "nb_recognized_yi": "210.89",
+        "fin_ex_nb_yi": "137.91",
+        "implied_non_fin_shell_yi": "109.38",
+        "overpay_vs_base_shell_yi": "111.15",
+        "overpay_per_share": "2.40"
+      },
+      {
+        "nb_discount_pct": "15",
+        "nb_recognized_yi": "199.32",
+        "fin_ex_nb_yi": "137.91",
+        "implied_non_fin_shell_yi": "120.95",
+        "overpay_vs_base_shell_yi": "122.72",
+        "overpay_per_share": "2.65"
+      },
+      {
+        "nb_discount_pct": "20",
+        "nb_recognized_yi": "187.75",
+        "fin_ex_nb_yi": "137.91",
+        "implied_non_fin_shell_yi": "132.52",
+        "overpay_vs_base_shell_yi": "134.29",
+        "overpay_per_share": "2.90"
+      }
+    ],
+    "pb_roe_implied_at_991": [
+      {
+        "ke_pct": "8.50",
+        "g_pct": "0.00",
+        "implied_roe_pct": "9.04",
+        "implied_np_yi": "38.95"
+      },
+      {
+        "ke_pct": "8.50",
+        "g_pct": "1.00",
+        "implied_roe_pct": "8.98",
+        "implied_np_yi": "38.67"
+      },
+      {
+        "ke_pct": "8.50",
+        "g_pct": "2.00",
+        "implied_roe_pct": "8.92",
+        "implied_np_yi": "38.39"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "0.00",
+        "implied_roe_pct": "9.58",
+        "implied_np_yi": "41.24"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "1.00",
+        "implied_roe_pct": "9.51",
+        "implied_np_yi": "40.96"
+      },
+      {
+        "ke_pct": "9.00",
+        "g_pct": "2.00",
+        "implied_roe_pct": "9.45",
+        "implied_np_yi": "40.68"
+      },
+      {
+        "ke_pct": "9.50",
+        "g_pct": "0.00",
+        "implied_roe_pct": "10.11",
+        "implied_np_yi": "43.53"
+      },
+      {
+        "ke_pct": "9.50",
+        "g_pct": "1.00",
+        "implied_roe_pct": "10.04",
+        "implied_np_yi": "43.25"
+      },
+      {
+        "ke_pct": "9.50",
+        "g_pct": "2.00",
+        "implied_roe_pct": "9.98",
+        "implied_np_yi": "42.98"
+      }
+    ],
+    "four_hurdle_paths_to_justify_991": {
+      "gap_over_base_nav_yi": "88.00",
+      "path1_nb_price_needed_0pct_disc": "48.37",
+      "path1_nb_pb_needed_0pct_disc": "1.30",
+      "path1_nb_price_needed_10pct_disc": "53.74",
+      "path1_nb_pb_needed_10pct_disc": "1.45",
+      "path2_fashion_incremental_val_needed_yi": "88.00",
+      "path2_fashion_implied_total_val_yi": "215.68",
+      "path2_fashion_np_needed_at_12x_15x_yi": "14.38 - 17.97",
+      "path3_self_bldg_needed_mult_on_80yi": "2.10",
+      "path4_ddm_implied_ke_minus_g_at_044_pct": "4.44",
+      "path4_yields_at_991_by_dps": {
+        "dps_0.44": "4.44",
+        "dps_0.40": "4.04",
+        "dps_0.30": "3.03",
+        "dps_0.20": "2.02"
+      }
+    }
+  },
+  "module_e_chips_and_reflexivity": {
+    "kunlun_trust": {
+      "statutory_1119_shares": "365341591",
+      "post_1119_yongxing_blocks_shares": "13000000",
+      "post_1119_yongxing_blocks_amt_yi": "1.17",
+      "est_remaining_shares_max": "352341591",
+      "est_remaining_pct": "7.62",
+      "est_remaining_mv_at_991_yi": "34.92"
+    },
+    "controlling_shareholder_ammo": {
+      "bought_to_1120_shares": "78075686",
+      "plan_floor_shares": "46234400",
+      "plan_cap_shares": "92468800",
+      "remaining_to_cap_max_shares": "14393114",
+      "remaining_to_cap_max_yi_at_991": "1.43"
+    },
+    "equity_incentive_2705_unlock": {
+      "first_batch_shares": "59890000",
+      "grant_price": "6.92",
+      "gain_at_991_pct": "43.21",
+      "mv_at_991_yi": "5.94"
+    }
+  },
+  "module_f_peer_cross_section": {
+    "youngor_600177": {
+      "price": "9.91",
+      "pb_26q3": "1.0641",
+      "dyn_nav_ps": "8.01",
+      "p_nav": "1.2377"
+    },
+    "ningbo_bank_002142": {
+      "price": "35.04",
+      "bvps_26q3": "37.12",
+      "pb_26q3": "0.9440"
+    },
+    "nanjing_gaoke_600064": {
+      "price": "7.31",
+      "bvps_26q3": "11.7366",
+      "pb_26q3": "0.6228",
+      "dyn_nav_ps_est": "9.83",
+      "p_nav_est": "0.7434",
+      "note": "2026-12-14刚被调出中证红利(000922)"
+    },
+    "quzhou_dev_600208": {
+      "price": "2.31",
+      "bvps_26q3": "4.89",
+      "pb_26q3": "0.4724"
+    },
+    "apparel_peers": {
+      "600398": {
+        "name": "海澜之家",
+        "price": "7.21",
+        "mcap_yi": "346.28"
+      },
+      "002832": {
+        "name": "比音勒芬",
+        "price": "32.82",
+        "mcap_yi": "187.31"
+      },
+      "002154": {
+        "name": "报 喜 鸟",
+        "price": "3.46",
+        "mcap_yi": "50.49"
+      },
+      "601566": {
+        "name": "九牧王",
+        "price": "8.20",
+        "mcap_yi": "47.12"
+      },
+      "002293": {
+        "name": "罗莱生活",
+        "price": "14.42",
+        "mcap_yi": "120.77"
+      },
+      "002032": {
+        "name": "苏 泊 尔",
+        "price": "60.06",
+        "mcap_yi": "478.78"
+      }
+    }
+  }
+}
