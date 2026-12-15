@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "company": "华阳股份 (600348.SH)",
+    "chapter": "第3章：无烟煤供需格局、动力煤周期与山西安监政策",
+    "date": "2026-12-13",
+    "decimal_precision": 40,
+    "checks_total": 10,
+    "checks_passed": 10,
+    "checks_failed": 0
+  },
+  "checks": [
+    {
+      "name": "A1_four_prov_2025_share_matches_nbs_bulletin_81_72pct",
+      "pass": true,
+      "detail": "calc=81.75%"
+    },
+    {
+      "name": "A2_shanxi_contraction_exceeds_national_drop",
+      "pass": true,
+      "detail": "Shanxi diff=-16949.3 vs Nat diff=-15126.6 万t"
+    },
+    {
+      "name": "B1_nbs_prices_peak_ordering",
+      "pass": true,
+      "detail": "peaks: anth=('2026-09上', Decimal('1618.2'), Decimal('946.3'), Decimal('2597.5')), 5500=('2026-10下', Decimal('1514.5'), Decimal('1029.3'), Decimal('2260.7')), coke=('2026-09上', Decimal('1618.2'), Decimal('946.3'), Decimal('2597.5'))"
+    },
+    {
+      "name": "B2_nov_late_retreat_from_peak",
+      "pass": true,
+      "detail": "nov_late=('2026-11下', Decimal('1556.8'), Decimal('1009.8'), Decimal('2150.0'))"
+    },
+    {
+      "name": "C1_oct_coking_plus_non_coking_closes_total",
+      "pass": true,
+      "detail": "sum=3943.12 vs 3943.1"
+    },
+    {
+      "name": "C2_1_11m_vs_1_10m_plus_nov_consistent",
+      "pass": true,
+      "detail": "1_10M+11M=43323.5 vs 1_11M=43321.7"
+    },
+    {
+      "name": "D1_shanxi_central_south_peers_all_cut_output_and_surged_price",
+      "pass": true,
+      "detail": "Verified all 4 Shanxi central/south coal names had negative output YoY and >19% price YoY in 9M26"
+    },
+    {
+      "name": "E1_coal_gp_sum_matches_76_48",
+      "pass": true,
+      "detail": "sum=76.48"
+    },
+    {
+      "name": "F1_ch2_model_exact_match_500",
+      "pass": true,
+      "detail": "m500={'price': '500.00', 'ucost': '290.00', 'vol_wt': '3350', 'coal_gp_yi': '70.35', 'ebt_yi': '25.14', 'np_parent_gaap_yi': '14.51', 'np_common_yi': '11.21', 'common_roe_pct': '3.98', 'ocf_approx_yi': '41.23', 'fcf_47b_capex_yi': '-9.02', 'fcf_61b_capex_yi': '-23.42'} vs ch2={'price': '500.00', 'ucost': '290.00', 'vol_wt': '3350', 'coal_gp_yi': '70.35', 'ebt_yi': '25.14', 'np_parent_gaap_yi': '14.51', 'np_common_yi': '11.21', 'eps_common': '0.311', 'common_roe_pct': '3.98', 'ocf_approx_yi': '41.23', 'fcf_after_perp_47b_capex_yi': '-9.02', 'fcf_after_perp_61b_capex_yi': '-23.42'}"
+    },
+    {
+      "name": "F2_ch2_model_exact_match_550",
+      "pass": true,
+      "detail": "m550={'price': '550.00', 'ucost': '290.00', 'vol_wt': '3350', 'coal_gp_yi': '87.10', 'ebt_yi': '40.35', 'np_parent_gaap_yi': '23.28', 'np_common_yi': '19.98', 'common_roe_pct': '7.09', 'ocf_approx_yi': '52.41', 'fcf_47b_capex_yi': '2.16', 'fcf_61b_capex_yi': '-12.24'} vs ch2={'price': '550.00', 'ucost': '290.00', 'vol_wt': '3350', 'coal_gp_yi': '87.10', 'ebt_yi': '40.35', 'np_parent_gaap_yi': '23.28', 'np_common_yi': '19.98', 'eps_common': '0.554', 'common_roe_pct': '7.09', 'ocf_approx_yi': '52.41', 'fcf_after_perp_47b_capex_yi': '2.16', 'fcf_after_perp_61b_capex_yi': '-12.24'}"
+    }
+  ],
+  "results": {
+    "A_nbs_production_and_power": {
+      "monthly_series": [
+        {
+          "period": "2025-12",
+          "coal_yi_t": "4.4",
+          "coal_yoy_pct": "-1.0",
+          "daily_wt": "1410",
+          "cum_yi_t": "48.3",
+          "cum_yoy_pct": "1.2",
+          "thermal_yoy_pct": "-3.2",
+          "hydro_yoy_pct": "4.1",
+          "nuclear_yoy_pct": "3.1",
+          "wind_yoy_pct": "8.9",
+          "solar_yoy_pct": "18.2",
+          "total_power_yoy_pct": "0.1"
+        },
+        {
+          "period": "2026-01-02",
+          "coal_yi_t": "7.6",
+          "coal_yoy_pct": "-0.3",
+          "daily_wt": "1293",
+          "cum_yi_t": "7.6",
+          "cum_yoy_pct": "-0.3",
+          "thermal_yoy_pct": "3.3",
+          "hydro_yoy_pct": "6.8",
+          "nuclear_yoy_pct": "0.8",
+          "wind_yoy_pct": "5.3",
+          "solar_yoy_pct": "9.9",
+          "total_power_yoy_pct": "4.1"
+        },
+        {
+          "period": "2026-03",
+          "coal_yi_t": "4.4",
+          "coal_yoy_pct": "0.0",
+          "daily_wt": "1421",
+          "cum_yi_t": "12.0",
+          "cum_yoy_pct": "0.1",
+          "thermal_yoy_pct": "4.2",
+          "hydro_yoy_pct": "10.8",
+          "nuclear_yoy_pct": "-11.8",
+          "wind_yoy_pct": "-17.3",
+          "solar_yoy_pct": "10.0",
+          "total_power_yoy_pct": "1.4"
+        },
+        {
+          "period": "2026-04",
+          "coal_yi_t": "3.9",
+          "coal_yoy_pct": "-1.0",
+          "daily_wt": "1285",
+          "cum_yi_t": "15.8",
+          "cum_yoy_pct": "-0.1",
+          "thermal_yoy_pct": "3.1",
+          "hydro_yoy_pct": "12.2",
+          "nuclear_yoy_pct": "-8.7",
+          "wind_yoy_pct": "-5.0",
+          "solar_yoy_pct": "7.1",
+          "total_power_yoy_pct": "2.6"
+        },
+        {
+          "period": "2026-05",
+          "coal_yi_t": "4.0",
+          "coal_yoy_pct": "-1.7",
+          "daily_wt": "1281",
+          "cum_yi_t": "19.8",
+          "cum_yoy_pct": "-0.3",
+          "thermal_yoy_pct": "2.1",
+          "hydro_yoy_pct": "13.0",
+          "nuclear_yoy_pct": "5.0",
+          "wind_yoy_pct": "0.5",
+          "solar_yoy_pct": "12.1",
+          "total_power_yoy_pct": "4.2"
+        },
+        {
+          "period": "2026-06",
+          "coal_yi_t": "3.8",
+          "coal_yoy_pct": "-9.7",
+          "daily_wt": "1270",
+          "cum_yi_t": "23.7",
+          "cum_yoy_pct": "-1.7",
+          "thermal_yoy_pct": "0.5",
+          "hydro_yoy_pct": "4.8",
+          "nuclear_yoy_pct": "8.5",
+          "wind_yoy_pct": "-5.6",
+          "solar_yoy_pct": "14.2",
+          "total_power_yoy_pct": "2.0"
+        },
+        {
+          "period": "2026-07",
+          "coal_yi_t": "3.4",
+          "coal_yoy_pct": "-10.1",
+          "daily_wt": "1107",
+          "cum_yi_t": "27.0",
+          "cum_yoy_pct": "-2.9",
+          "thermal_yoy_pct": "-3.5",
+          "hydro_yoy_pct": "6.7",
+          "nuclear_yoy_pct": "6.6",
+          "wind_yoy_pct": "4.5",
+          "solar_yoy_pct": "5.6",
+          "total_power_yoy_pct": "-0.1"
+        },
+        {
+          "period": "2026-08",
+          "coal_yi_t": "3.6",
+          "coal_yoy_pct": "-7.7",
+          "daily_wt": "1167",
+          "cum_yi_t": "30.6",
+          "cum_yoy_pct": "-3.3",
+          "thermal_yoy_pct": "-4.3",
+          "hydro_yoy_pct": "2.8",
+          "nuclear_yoy_pct": "9.4",
+          "wind_yoy_pct": "7.9",
+          "solar_yoy_pct": "10.3",
+          "total_power_yoy_pct": "-0.8"
+        },
+        {
+          "period": "2026-09",
+          "coal_yi_t": "3.9",
+          "coal_yoy_pct": "-6.8",
+          "daily_wt": "1284",
+          "cum_yi_t": "34.5",
+          "cum_yoy_pct": "-3.5",
+          "thermal_yoy_pct": "-1.4",
+          "hydro_yoy_pct": "-18.1",
+          "nuclear_yoy_pct": "21.5",
+          "wind_yoy_pct": "10.6",
+          "solar_yoy_pct": "19.5",
+          "total_power_yoy_pct": "-1.2"
+        },
+        {
+          "period": "2026-10",
+          "coal_yi_t": "3.8",
+          "coal_yoy_pct": "-5.8",
+          "daily_wt": "1242",
+          "cum_yi_t": "38.3",
+          "cum_yoy_pct": "-3.8",
+          "thermal_yoy_pct": "-7.3",
+          "hydro_yoy_pct": "-18.9",
+          "nuclear_yoy_pct": "17.5",
+          "wind_yoy_pct": "33.7",
+          "solar_yoy_pct": "31.0",
+          "total_power_yoy_pct": "-2.1"
+        }
+      ],
+      "pre_vs_post_522": {
+        "1_5m_cum_yi_t": "19.8",
+        "1_5m_yoy_pct": "-0.3",
+        "6_10m_implied_wt": "184942.4",
+        "avg_daily_jan_may_wt": "1315.2",
+        "avg_daily_jun_oct_wt": "1213.2",
+        "july_trough_daily_wt": "1107",
+        "july_yoy_pct": "-10.1",
+        "oct_daily_wt": "1242",
+        "oct_yoy_pct": "-5.8"
+      },
+      "provincial_1_10m_26": {
+        "内蒙古": {
+          "cum_1_10m_26_wt": "109416.9",
+          "yoy_pct": "4.2",
+          "implied_1_10m_25_wt": "105006.6",
+          "yoy_diff_wt": "4410.3",
+          "share_of_nat_26_pct": "28.57",
+          "contrib_to_nat_yoy_pct": "1.11",
+          "source": "国家统计局/Mysteel"
+        },
+        "山西": {
+          "cum_1_10m_26_wt": "91700.0",
+          "yoy_pct": "-15.6",
+          "implied_1_10m_25_wt": "108649.3",
+          "yoy_diff_wt": "-16949.3",
+          "share_of_nat_26_pct": "23.95",
+          "contrib_to_nat_yoy_pct": "-4.26",
+          "source": "国家统计局同比-15.6%/绝对量估算~9.17亿t"
+        },
+        "陕西": {
+          "cum_1_10m_26_wt": "68100.0",
+          "yoy_pct": "3.6",
+          "implied_1_10m_25_wt": "65733.6",
+          "yoy_diff_wt": "2366.4",
+          "share_of_nat_26_pct": "17.78",
+          "contrib_to_nat_yoy_pct": "0.59",
+          "source": "国家统计局同比+3.6%/绝对量估算~6.81亿t"
+        },
+        "新疆": {
+          "cum_1_10m_26_wt": "43411.0",
+          "yoy_pct": "-3.5",
+          "implied_1_10m_25_wt": "44985.5",
+          "yoy_diff_wt": "-1574.5",
+          "share_of_nat_26_pct": "11.34",
+          "contrib_to_nat_yoy_pct": "-0.40",
+          "source": "新疆统计局4.34亿t(-3.5%)"
+        }
+      },
+      "four_prov_share_2025_pct": "81.75",
+      "four_prov_share_1_10m_26_pct": "81.64",
+      "nat_implied_1_10m_25_wt": "398069.0",
+      "nat_yoy_diff_wt": "-15126.6",
+      "shanxi_diff_vs_nat_diff_ratio": "1.12",
+      "industrial_profits_coal_mining_yi": {
+        "2025_FY": {
+          "rev": "26088.6",
+          "rev_yoy": "-17.8",
+          "profit": "3520.0",
+          "profit_yoy": "-41.8"
+        },
+        "2025_1_10M": {
+          "rev": "21004.9",
+          "rev_yoy": "-19.4",
+          "profit": "2570.4",
+          "profit_yoy": "-49.2"
+        },
+        "2026_1_6M": {
+          "rev": "13598.0",
+          "rev_yoy": "9.3",
+          "profit": "2107.2",
+          "profit_yoy": "41.1"
+        },
+        "2026_1_9M": {
+          "rev": "21028.1",
+          "rev_yoy": "11.9",
+          "profit": "3530.4",
+          "profit_yoy": "57.0"
+        },
+        "2026_1_10M": {
+          "rev": "23959.2",
+          "rev_yoy": "13.4",
+          "profit": "4171.4",
+          "profit_yoy": "61.4"
+        },
+        "power_heat_2026_1_10M": {
+          "rev": "83363.3",
+          "rev_yoy": "0.1",
+          "profit": "5170.0",
+          "profit_yoy": "-18.4"
+        },
+        "ferrous_smelting_2026_1_10M": {
+          "rev": "61764.6",
+          "rev_yoy": "-1.6",
+          "profit": "846.1",
+          "profit_yoy": "-14.2"
+        }
+      }
+    },
+    "B_nbs_official_coal_prices": {
+      "series": [
+        {
+          "period": "2025-06下",
+          "anthracite_washed_lump": "822.5",
+          "shanxi_5500": "618.9",
+          "coking_coal": "1075.0",
+          "anth_minus_5500": "203.6",
+          "coke_minus_anth": "252.5"
+        },
+        {
+          "period": "2025-12下",
+          "anthracite_washed_lump": "887.7",
+          "shanxi_5500": "697.7",
+          "coking_coal": "1500.0",
+          "anth_minus_5500": "190.0",
+          "coke_minus_anth": "612.3"
+        },
+        {
+          "period": "2026-01上",
+          "anthracite_washed_lump": "863.0",
+          "shanxi_5500": "694.2",
+          "coking_coal": "1475.0",
+          "anth_minus_5500": "168.8",
+          "coke_minus_anth": "612.0"
+        },
+        {
+          "period": "2026-01中",
+          "anthracite_washed_lump": "904.2",
+          "shanxi_5500": "702.7",
+          "coking_coal": "1482.1",
+          "anth_minus_5500": "201.5",
+          "coke_minus_anth": "577.9"
+        },
+        {
+          "period": "2026-01下",
+          "anthracite_washed_lump": "906.5",
+          "shanxi_5500": "692.7",
+          "coking_coal": "1489.3",
+          "anth_minus_5500": "213.8",
+          "coke_minus_anth": "582.8"
+        },
+        {
+          "period": "2026-02上",
+          "anthracite_washed_lump": "912.4",
+          "shanxi_5500": "697.0",
+          "coking_coal": "1475.0",
+          "anth_minus_5500": "215.4",
+          "coke_minus_anth": "562.6"
+        },
+        {
+          "period": "2026-02下",
+          "anthracite_washed_lump": "911.0",
+          "shanxi_5500": "732.8",
+          "coking_coal": "1453.8",
+          "anth_minus_5500": "178.2",
+          "coke_minus_anth": "542.8"
+        },
+        {
+          "period": "2026-03上",
+          "anthracite_washed_lump": "900.4",
+          "shanxi_5500": "751.1",
+          "coking_coal": "1415.0",
+          "anth_minus_5500": "149.3",
+          "coke_minus_anth": "514.6"
+        },
+        {
+          "period": "2026-03中",
+          "anthracite_washed_lump": "897.9",
+          "shanxi_5500": "736.1",
+          "coking_coal": "1420.7",
+          "anth_minus_5500": "161.8",
+          "coke_minus_anth": "522.8"
+        },
+        {
+          "period": "2026-03下",
+          "anthracite_washed_lump": "920.0",
+          "shanxi_5500": "756.3",
+          "coking_coal": "1495.8",
+          "anth_minus_5500": "163.7",
+          "coke_minus_anth": "575.8"
+        },
+        {
+          "period": "2026-04上",
+          "anthracite_washed_lump": "961.7",
+          "shanxi_5500": "759.3",
+          "coking_coal": "1500.0",
+          "anth_minus_5500": "202.4",
+          "coke_minus_anth": "538.3"
+        },
+        {
+          "period": "2026-04中",
+          "anthracite_washed_lump": "955.0",
+          "shanxi_5500": "768.7",
+          "coking_coal": "1500.0",
+          "anth_minus_5500": "186.3",
+          "coke_minus_anth": "545.0"
+        },
+        {
+          "period": "2026-04下",
+          "anthracite_washed_lump": "950.0",
+          "shanxi_5500": "780.3",
+          "coking_coal": "1500.0",
+          "anth_minus_5500": "169.7",
+          "coke_minus_anth": "550.0"
+        },
+        {
+          "period": "2026-05上",
+          "anthracite_washed_lump": "955.5",
+          "shanxi_5500": "823.0",
+          "coking_coal": "1552.5",
+          "anth_minus_5500": "132.5",
+          "coke_minus_anth": "597.0"
+        },
+        {
+          "period": "2026-05中",
+          "anthracite_washed_lump": "984.3",
+          "shanxi_5500": "835.0",
+          "coking_coal": "1557.5",
+          "anth_minus_5500": "149.3",
+          "coke_minus_anth": "573.2"
+        },
+        {
+          "period": "2026-05下",
+          "anthracite_washed_lump": "1001.4",
+          "shanxi_5500": "843.6",
+          "coking_coal": "1581.4",
+          "anth_minus_5500": "157.8",
+          "coke_minus_anth": "580.0"
+        },
+        {
+          "period": "2026-06上",
+          "anthracite_washed_lump": "1079.7",
+          "shanxi_5500": "861.0",
+          "coking_coal": "1770.6",
+          "anth_minus_5500": "218.7",
+          "coke_minus_anth": "690.9"
+        },
+        {
+          "period": "2026-06中",
+          "anthracite_washed_lump": "1195.8",
+          "shanxi_5500": "862.0",
+          "coking_coal": "1912.5",
+          "anth_minus_5500": "333.8",
+          "coke_minus_anth": "716.7"
+        },
+        {
+          "period": "2026-06下",
+          "anthracite_washed_lump": "1200.3",
+          "shanxi_5500": "854.6",
+          "coking_coal": "1925.0",
+          "anth_minus_5500": "345.7",
+          "coke_minus_anth": "724.7"
+        },
+        {
+          "period": "2026-07上",
+          "anthracite_washed_lump": "1190.3",
+          "shanxi_5500": "816.9",
+          "coking_coal": "1925.0",
+          "anth_minus_5500": "373.4",
+          "coke_minus_anth": "734.7"
+        },
+        {
+          "period": "2026-07中",
+          "anthracite_washed_lump": "1258.7",
+          "shanxi_5500": "812.7",
+          "coking_coal": "1908.3",
+          "anth_minus_5500": "446.0",
+          "coke_minus_anth": "649.6"
+        },
+        {
+          "period": "2026-07下",
+          "anthracite_washed_lump": "1321.9",
+          "shanxi_5500": "824.8",
+          "coking_coal": "1875.0",
+          "anth_minus_5500": "497.1",
+          "coke_minus_anth": "553.1"
+        },
+        {
+          "period": "2026-08上",
+          "anthracite_washed_lump": "1314.0",
+          "shanxi_5500": "840.8",
+          "coking_coal": "1908.3",
+          "anth_minus_5500": "473.2",
+          "coke_minus_anth": "594.3"
+        },
+        {
+          "period": "2026-08中",
+          "anthracite_washed_lump": "1354.5",
+          "shanxi_5500": "862.0",
+          "coking_coal": "2043.1",
+          "anth_minus_5500": "492.5",
+          "coke_minus_anth": "688.6"
+        },
+        {
+          "period": "2026-08下",
+          "anthracite_washed_lump": "1477.1",
+          "shanxi_5500": "870.1",
+          "coking_coal": "2371.4",
+          "anth_minus_5500": "607.0",
+          "coke_minus_anth": "894.3"
+        },
+        {
+          "period": "2026-09上",
+          "anthracite_washed_lump": "1618.2",
+          "shanxi_5500": "946.3",
+          "coking_coal": "2597.5",
+          "anth_minus_5500": "671.9",
+          "coke_minus_anth": "979.3"
+        },
+        {
+          "period": "2026-09中",
+          "anthracite_washed_lump": "1592.8",
+          "shanxi_5500": "982.7",
+          "coking_coal": "2549.3",
+          "anth_minus_5500": "610.1",
+          "coke_minus_anth": "956.5"
+        },
+        {
+          "period": "2026-09下",
+          "anthracite_washed_lump": "1551.8",
+          "shanxi_5500": "987.7",
+          "coking_coal": "2470.0",
+          "anth_minus_5500": "564.1",
+          "coke_minus_anth": "918.2"
+        },
+        {
+          "period": "2026-10中",
+          "anthracite_washed_lump": "1496.7",
+          "shanxi_5500": "1019.0",
+          "coking_coal": "2232.1",
+          "anth_minus_5500": "477.7",
+          "coke_minus_anth": "735.4"
+        },
+        {
+          "period": "2026-10下",
+          "anthracite_washed_lump": "1514.5",
+          "shanxi_5500": "1029.3",
+          "coking_coal": "2260.7",
+          "anth_minus_5500": "485.2",
+          "coke_minus_anth": "746.2"
+        },
+        {
+          "period": "2026-11上",
+          "anthracite_washed_lump": "1517.4",
+          "shanxi_5500": "1015.9",
+          "coking_coal": "2253.6",
+          "anth_minus_5500": "501.5",
+          "coke_minus_anth": "736.2"
+        },
+        {
+          "period": "2026-11中",
+          "anthracite_washed_lump": "1584.5",
+          "shanxi_5500": "1020.0",
+          "coking_coal": "2150.0",
+          "anth_minus_5500": "564.5",
+          "coke_minus_anth": "565.5"
+        },
+        {
+          "period": "2026-11下",
+          "anthracite_washed_lump": "1556.8",
+          "shanxi_5500": "1009.8",
+          "coking_coal": "2150.0",
+          "anth_minus_5500": "547.0",
+          "coke_minus_anth": "593.2"
+        }
+      ],
+      "quarterly_averages_2026": {
+        "Q1": {
+          "anth": "901.93",
+          "t5500": "720.36",
+          "coke": "1463.34",
+          "hy_realized": "457.61"
+        },
+        "Q2": {
+          "anth": "1031.52",
+          "t5500": "820.83",
+          "coke": "1644.39",
+          "hy_realized": "530.36"
+        },
+        "Q3": {
+          "anth": "1408.81",
+          "t5500": "882.67",
+          "coke": "2183.10",
+          "hy_realized": "690.18"
+        },
+        "10M_11M": {
+          "anth": "1533.98",
+          "t5500": "1018.80",
+          "coke": "2209.28"
+        }
+      },
+      "key_milestones": {
+        "2025_12_late_base": {
+          "anth": "887.7",
+          "t5500": "697.7",
+          "coke": "1500.0"
+        },
+        "pre_522_2026_05_mid": {
+          "anth": "984.3",
+          "t5500": "835.0",
+          "coke": "1557.5"
+        },
+        "peaks": {
+          "anth": {
+            "period": "2026-09上",
+            "price": "1618.2",
+            "vs_25_12_pct": "82.29",
+            "vs_pre522_pct": "64.40"
+          },
+          "t5500": {
+            "period": "2026-10下",
+            "price": "1029.3",
+            "vs_25_12_pct": "47.53",
+            "vs_pre522_pct": "23.27"
+          },
+          "coke": {
+            "period": "2026-09上",
+            "price": "2597.5",
+            "vs_25_12_pct": "73.17",
+            "vs_pre522_pct": "66.77"
+          }
+        },
+        "latest_2026_11_late": {
+          "anth": "1556.8",
+          "anth_vs_peak_pct": "-3.79",
+          "t5500": "1009.8",
+          "t5500_vs_peak_pct": "-1.89",
+          "coke": "2150.0",
+          "coke_vs_peak_pct": "-17.23"
+        },
+        "hy_q3_vs_q1_pct": "50.82",
+        "nbs_q3_vs_q1_pct": {
+          "anth": "56.20",
+          "t5500": "22.53",
+          "coke": "49.19"
+        }
+      }
+    },
+    "C_customs_imports_and_structure": {
+      "2025_FY_imp_wt": "49000.0",
+      "2026_1_10M": {
+        "total_wt": "39296.1",
+        "total_yoy_pct": "1.4",
+        "implied_25_total_wt": "38753.6",
+        "coking_coal_wt": "12000.0",
+        "coking_yoy_pct": "27.1",
+        "coking_share_pct": "30.54",
+        "non_coking_wt": "27300.0",
+        "non_coking_yoy_pct": "-6.93",
+        "non_coking_share_pct": "69.47",
+        "anthracite_wt": "1067.0",
+        "anth_yoy_pct": "-16.8",
+        "anth_share_pct": "2.72",
+        "coking_yoy_diff_wt": "2558.6",
+        "non_coking_yoy_diff_wt": "-2032.8",
+        "anth_yoy_diff_wt": "-215.5"
+      },
+      "2026_10M_and_11M": {
+        "oct_26_total_wt": "3943.1",
+        "oct_26_yoy_pct": "-5.1",
+        "oct_26_coking_wt": "1264.11",
+        "oct_26_coking_yoy_pct": "19.34",
+        "oct_26_non_coking_wt": "2679.01",
+        "oct_26_non_coking_yoy_pct": "-13.98",
+        "oct_26_anth_wt": "149.0",
+        "nov_26_total_wt": "4027.4",
+        "nov_26_yoy_pct": "-8.6",
+        "nov_26_mom_pct": "2.1",
+        "1_11M_26_total_wt": "43321.7",
+        "1_11M_26_yoy_pct": "0.4"
+      },
+      "anthracite_macro_ratio": {
+        "china_2025_anth_prod_yi_t": "3.90",
+        "imp_1_10m_anth_vs_china_annual_pct": "2.74",
+        "imp_1_10m_anth_vs_hy_9m_raw_pct": "35.87"
+      }
+    },
+    "D_peer_2026q3_volume_price_matrix": [
+      {
+        "name": "华阳股份",
+        "code": "600348",
+        "region": "山西阳泉",
+        "coal_type": "无烟+焦/气+贫瘦",
+        "prod_9m26_wt": "2975.00",
+        "prod_yoy_pct": "-4.49",
+        "sold_9m26_wt": "2577.00",
+        "sold_yoy_pct": "-16.33",
+        "price_9m26": "554.43",
+        "price_9m25": "449.82",
+        "price_yoy_pct": "23.26",
+        "np_9m26_yi": "16.82",
+        "np_yoy_pct": "49.67",
+        "q3_np_yoy_pct": "81.82",
+        "note": "含外购缩量(408->~100万t)；自产销量约-6%～-8%，Q3综合均价690.18元/t"
+      },
+      {
+        "name": "兰花科创",
+        "code": "600123",
+        "region": "山西晋城",
+        "coal_type": "无烟煤+化工",
+        "prod_9m26_wt": "1001.07",
+        "prod_yoy_pct": "-12.30",
+        "sold_9m26_wt": "956.38",
+        "sold_yoy_pct": "5.88",
+        "price_9m26": "650.44",
+        "price_9m25": "485.76",
+        "price_yoy_pct": "33.90",
+        "np_9m26_yi": "1.44",
+        "np_yoy_pct": "1268.84",
+        "q3_np_yoy_pct": "229.48",
+        "note": "原煤受安监减产-12.30%，但吨煤均价由485.76跳涨至650.44元(+33.9%)，毛利+82.91%"
+      },
+      {
+        "name": "潞安环能",
+        "code": "601699",
+        "region": "山西长治",
+        "coal_type": "喷吹煤+混煤",
+        "prod_9m26_wt": "3688.00",
+        "prod_yoy_pct": "-13.12",
+        "sold_9m26_wt": "3231.00",
+        "sold_yoy_pct": "-14.02",
+        "price_9m26": "649.22",
+        "price_9m25": "519.76",
+        "price_yoy_pct": "24.91",
+        "np_9m26_yi": "26.99",
+        "np_yoy_pct": "71.78",
+        "q3_np_yoy_pct": "313.53",
+        "note": "原煤-13.12%、销量-14.02%，综合售价+24.91%(其中喷吹煤销1609万t微降-1.1%)，Q3归母+313.53%"
+      },
+      {
+        "name": "山煤国际",
+        "code": "600546",
+        "region": "山西多地",
+        "coal_type": "自产动力+冶金煤",
+        "prod_9m26_wt": "2440.53",
+        "prod_yoy_pct": "-8.39",
+        "sold_9m26_wt": "1845.47",
+        "sold_yoy_pct": "-6.89",
+        "price_9m26": "606.28",
+        "price_9m25": "509.30",
+        "price_yoy_pct": "19.04",
+        "np_9m26_yi": "15.26",
+        "np_yoy_pct": "45.80",
+        "q3_np_yoy_pct": "31.87",
+        "note": "自产口径(剔贸易708万t)：Q3原煤638.12万t同比-27.65%，自产均价由Q1 556.8升至Q3 677.3元/t"
+      },
+      {
+        "name": "晋控煤业",
+        "code": "601001",
+        "region": "山西大同/内蒙",
+        "coal_type": "动力煤(长协高)",
+        "prod_9m26_wt": "2987.55",
+        "prod_yoy_pct": "14.09",
+        "sold_9m26_wt": "2096.35",
+        "sold_yoy_pct": "0.51",
+        "price_9m26": "449.21",
+        "price_9m25": "422.84",
+        "price_yoy_pct": "6.24",
+        "np_9m26_yi": "13.18",
+        "np_yoy_pct": "3.27",
+        "q3_np_yoy_pct": "48.55",
+        "note": "产量+14.09%（与晋中南高瓦斯矿群分化），9M售价仅+6.24%(422.8->449.2元/t)，Q3单季归母+48.55%"
+      },
+      {
+        "name": "淮北矿业",
+        "code": "600985",
+        "region": "安徽淮北",
+        "coal_type": "炼焦精煤+焦化",
+        "prod_9m26_wt": "1359.37",
+        "prod_yoy_pct": "4.26",
+        "sold_9m26_wt": "1007.05",
+        "sold_yoy_pct": "2.62",
+        "price_9m26": "947.14",
+        "price_9m25": "803.73",
+        "price_yoy_pct": "17.84",
+        "np_9m26_yi": "21.46",
+        "np_yoy_pct": "100.51",
+        "q3_np_yoy_pct": "2242.36",
+        "note": "商品煤产量+4.26%，对外售价由803.73升至947.14元/t(+17.84%)，Q3利润高弹性"
+      },
+      {
+        "name": "陕西煤业",
+        "code": "601225",
+        "region": "陕北/彬黄",
+        "coal_type": "优质动力煤",
+        "prod_9m26_wt": "13548.27",
+        "prod_yoy_pct": "3.92",
+        "sold_9m26_wt": "17836.57",
+        "sold_yoy_pct": "-5.73",
+        "price_9m26": "609.08",
+        "price_9m25": "540.18",
+        "price_yoy_pct": "12.75",
+        "np_9m26_yi": "170.65",
+        "np_yoy_pct": "34.23",
+        "q3_np_yoy_pct": "14.15",
+        "note": "产量+3.92%，综合含外购吨价540.18->609.08元(+12.75%)，毛利+34.15%"
+      },
+      {
+        "name": "中国神华",
+        "code": "601088",
+        "region": "蒙陕晋",
+        "coal_type": "动力煤(长协主导)",
+        "prod_9m26_wt": "38190.00",
+        "prod_yoy_pct": "-2.30",
+        "sold_9m26_wt": "46060.00",
+        "sold_yoy_pct": "0.13",
+        "price_9m26": "448.00",
+        "price_9m25": "417.00",
+        "price_yoy_pct": "7.43",
+        "np_9m26_yi": "444.03",
+        "np_yoy_pct": "3.80",
+        "q3_np_yoy_pct": "3.20",
+        "note": "并表重组重述后口径：自产动力煤长协占比67.6%均价仅+3.4%，其他自产动力煤+13.7%、自产焦煤+32.7%"
+      }
+    ],
+    "E_huayang_4track_exposure": {
+      "resource_vs_recoverable_2025": {
+        "pure_anthracite_res_pct": "61.9",
+        "mixed_anth_lean_res_pct": "18.5",
+        "coking_gas_lean_res_pct": "19.6",
+        "pure_plus_mixed_res_pct": "80.4",
+        "non_anth_recoverable_pct": "7.4"
+      },
+      "gross_profit_mix_2025": {
+        "末煤(主要发电长协)": {
+          "gp_yi": "50.29",
+          "share_pct": "65.76"
+        },
+        "洗块煤(化工造气)": {
+          "gp_yi": "12.71",
+          "share_pct": "16.62"
+        },
+        "洗末煤(高炉喷吹)": {
+          "gp_yi": "9.84",
+          "share_pct": "12.87"
+        },
+        "煤泥": {
+          "gp_yi": "3.64",
+          "share_pct": "4.76"
+        }
+      },
+      "yushupo_coking_gas_weight": {
+        "2025_merged_np_share_pct": "31.8",
+        "2025_parent_np_share_pct": "20.69",
+        "2026H1_merged_np_share_pct": "37.5",
+        "2026H1_parent_np_share_pct": "23.82",
+        "remaining_life_years_at_500wt": "20.6"
+      },
+      "rail_contract_coverage_2025": {
+        "power_coal_rail_contract_pct": ">90%",
+        "pci_steel_rail_share_pct": ">80%"
+      }
+    },
+    "F_2027_scenario_bridge_to_ch2": {
+      "S1_强安监紧平衡延续(580-620元)": {
+        "desc": "高瓦斯安监维持高压、山西复产偏慢、焦钢煤化工刚需偏韧性",
+        "low_580_cost330": {
+          "price": "580.00",
+          "ucost": "330.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "83.75",
+          "ebt_yi": "36.07",
+          "np_parent_gaap_yi": "20.81",
+          "np_common_yi": "17.51",
+          "common_roe_pct": "6.22",
+          "ocf_approx_yi": "49.26",
+          "fcf_47b_capex_yi": "-0.99",
+          "fcf_61b_capex_yi": "-15.39"
+        },
+        "mid_600_cost310": {
+          "price": "600.00",
+          "ucost": "310.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "97.15",
+          "ebt_yi": "48.86",
+          "np_parent_gaap_yi": "28.19",
+          "np_common_yi": "24.89",
+          "common_roe_pct": "8.84",
+          "ocf_approx_yi": "58.66",
+          "fcf_47b_capex_yi": "8.41",
+          "fcf_61b_capex_yi": "-5.99"
+        },
+        "high_620_cost290": {
+          "price": "620.00",
+          "ucost": "290.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "110.55",
+          "ebt_yi": "61.64",
+          "np_parent_gaap_yi": "35.57",
+          "np_common_yi": "32.27",
+          "common_roe_pct": "11.45",
+          "ocf_approx_yi": "68.06",
+          "fcf_47b_capex_yi": "17.81",
+          "fcf_61b_capex_yi": "3.41"
+        }
+      },
+      "S2_脉冲退潮回归中周期(490-530元)": {
+        "desc": "山西验收复产推进、长协常态保供、高油价煤化工溢价收敛、钢厂低盈利压喷吹",
+        "low_490_cost310": {
+          "price": "490.00",
+          "ucost": "310.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "60.30",
+          "ebt_yi": "15.40",
+          "np_parent_gaap_yi": "8.88",
+          "np_common_yi": "5.58",
+          "common_roe_pct": "1.98",
+          "ocf_approx_yi": "34.07",
+          "fcf_47b_capex_yi": "-16.18",
+          "fcf_61b_capex_yi": "-30.58"
+        },
+        "mid_510_cost290": {
+          "price": "510.00",
+          "ucost": "290.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "73.70",
+          "ebt_yi": "28.18",
+          "np_parent_gaap_yi": "16.26",
+          "np_common_yi": "12.96",
+          "common_roe_pct": "4.60",
+          "ocf_approx_yi": "43.46",
+          "fcf_47b_capex_yi": "-6.79",
+          "fcf_61b_capex_yi": "-21.19"
+        },
+        "high_530_cost290": {
+          "price": "530.00",
+          "ucost": "290.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "80.40",
+          "ebt_yi": "34.27",
+          "np_parent_gaap_yi": "19.77",
+          "np_common_yi": "16.47",
+          "common_roe_pct": "5.85",
+          "ocf_approx_yi": "47.94",
+          "fcf_47b_capex_yi": "-2.31",
+          "fcf_61b_capex_yi": "-16.71"
+        }
+      },
+      "S3_复产与进口需求共振承压(440-460元)": {
+        "desc": "山西/新疆产量释放 + 炼焦/低价进口压制 + 火电被风光挤出 + 钢材出口回流",
+        "low_440_cost310": {
+          "price": "440.00",
+          "ucost": "310.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "43.55",
+          "ebt_yi": "0.19",
+          "np_parent_gaap_yi": "0.11",
+          "np_common_yi": "-3.19",
+          "common_roe_pct": "-1.13",
+          "ocf_approx_yi": "22.89",
+          "fcf_47b_capex_yi": "-27.36",
+          "fcf_61b_capex_yi": "-41.76"
+        },
+        "mid_450_cost290": {
+          "price": "450.00",
+          "ucost": "290.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "53.60",
+          "ebt_yi": "9.93",
+          "np_parent_gaap_yi": "5.73",
+          "np_common_yi": "2.43",
+          "common_roe_pct": "0.86",
+          "ocf_approx_yi": "30.05",
+          "fcf_47b_capex_yi": "-20.20",
+          "fcf_61b_capex_yi": "-34.60"
+        },
+        "high_460_cost290": {
+          "price": "460.00",
+          "ucost": "290.00",
+          "vol_wt": "3350",
+          "coal_gp_yi": "56.95",
+          "ebt_yi": "12.97",
+          "np_parent_gaap_yi": "7.48",
+          "np_common_yi": "4.18",
+          "common_roe_pct": "1.49",
+          "ocf_approx_yi": "32.29",
+          "fcf_47b_capex_yi": "-17.96",
+          "fcf_61b_capex_yi": "-32.36"
+        }
+      }
+    }
+  }
+}
