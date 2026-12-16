@@ -1,6 +1,6 @@
-# AGENTS.md —— A-Share-Investment-Research
+# AGENTS.md —— AH-Share-Investment-Research
 
-> A 股（含港股通视角）上市公司深度投研归档仓库。最后更新：2026-12-15。
+> A 股与港股（含港股通视角）上市公司深度投研归档仓库。最后更新：2026-12-16。
 > 投资相关内容仅供参考，**不构成投资建议**。
 
 ---
