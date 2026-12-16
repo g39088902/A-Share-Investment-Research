@@ -1,0 +1,1460 @@
+{
+  "metadata": {
+    "title": "美团补充研究第2章：技术路线能力边界与时间/成本模型 Decimal 复算底稿",
+    "updated": "2026-12-16",
+    "precision": "python decimal.Decimal (prec=28)",
+    "disclaimer": "条件测算仅供投研分析参考，不构成投资建议；缺口处均标明上下界及待核实边界"
+  },
+  "verification_summary": {
+    "total_checks": 85,
+    "passed": 85,
+    "failed": 0,
+    "max_residual": "0"
+  },
+  "module_a_drone_and_longhua": {
+    "longhua_topology": {
+      "nodes_before": 12,
+      "nodes_after": 15,
+      "nodes_growth_pct": "25.00%",
+      "directed_pairs_before": 132,
+      "directed_pairs_after": 210,
+      "directed_pairs_growth_pct": "59.09%"
+    },
+    "mesh_empty_return_effect": {
+      "spoke_empty_return_pct": "50.00%",
+      "spoke_flight_mult": "2.00x",
+      "mesh_empty_return_range_pct": [
+        "25.00%",
+        "35.00%"
+      ],
+      "mesh_flight_mult_range": [
+        "1.33",
+        "1.54"
+      ],
+      "energy_and_battery_saving_pct": [
+        "23.1%",
+        "33.3%"
+      ]
+    },
+    "weather_availability_and_backup": {
+      "shenzhen_grounded_days": [
+        25,
+        40
+      ],
+      "shenzhen_avail_pct": [
+        "89.04%",
+        "93.15%"
+      ],
+      "shenzhen_backup_cost_rmb": [
+        "0.14",
+        "0.44"
+      ],
+      "shanghai_grounded_days": [
+        45,
+        65
+      ],
+      "shanghai_avail_pct": [
+        "82.19%",
+        "87.67%"
+      ],
+      "shanghai_backup_cost_rmb": [
+        "0.25",
+        "0.71"
+      ]
+    },
+    "station_unit_cost_curve": {
+      "low_fixed_180": {
+        "16_orders": {
+          "fixed_per_order": "11.25",
+          "var_per_order": "1.80",
+          "total_per_order": "13.05"
+        },
+        "40_orders": {
+          "fixed_per_order": "4.50",
+          "var_per_order": "1.80",
+          "total_per_order": "6.30"
+        },
+        "80_orders": {
+          "fixed_per_order": "2.25",
+          "var_per_order": "1.80",
+          "total_per_order": "4.05"
+        },
+        "150_orders": {
+          "fixed_per_order": "1.20",
+          "var_per_order": "1.80",
+          "total_per_order": "3.00"
+        },
+        "220_orders": {
+          "fixed_per_order": "0.82",
+          "var_per_order": "1.80",
+          "total_per_order": "2.62"
+        }
+      },
+      "base_fixed_260": {
+        "16_orders": {
+          "fixed_per_order": "16.25",
+          "var_per_order": "2.20",
+          "total_per_order": "18.45"
+        },
+        "40_orders": {
+          "fixed_per_order": "6.50",
+          "var_per_order": "2.20",
+          "total_per_order": "8.70"
+        },
+        "80_orders": {
+          "fixed_per_order": "3.25",
+          "var_per_order": "2.20",
+          "total_per_order": "5.45"
+        },
+        "150_orders": {
+          "fixed_per_order": "1.73",
+          "var_per_order": "2.20",
+          "total_per_order": "3.93"
+        },
+        "220_orders": {
+          "fixed_per_order": "1.18",
+          "var_per_order": "2.20",
+          "total_per_order": "3.38"
+        }
+      },
+      "high_fixed_350": {
+        "16_orders": {
+          "fixed_per_order": "21.88",
+          "var_per_order": "2.60",
+          "total_per_order": "24.48"
+        },
+        "40_orders": {
+          "fixed_per_order": "8.75",
+          "var_per_order": "2.60",
+          "total_per_order": "11.35"
+        },
+        "80_orders": {
+          "fixed_per_order": "4.38",
+          "var_per_order": "2.60",
+          "total_per_order": "6.98"
+        },
+        "150_orders": {
+          "fixed_per_order": "2.33",
+          "var_per_order": "2.60",
+          "total_per_order": "4.93"
+        },
+        "220_orders": {
+          "fixed_per_order": "1.59",
+          "var_per_order": "2.60",
+          "total_per_order": "4.19"
+        }
+      }
+    },
+    "base_tier_breakeven": {
+      "target_3_50_rmb_orders_per_day": "200.00",
+      "target_3_50_mult_vs_16": "12.50",
+      "target_5_00_rmb_orders_per_day": "92.86",
+      "target_5_00_mult_vs_16": "5.80"
+    }
+  },
+  "module_b_ugv_deflation_and_scissors": {
+    "external_vendor_monthly_cost": {
+      "zelos_e6_hw_36m": "550.00",
+      "zelos_e6_fsd": "1800.00",
+      "zelos_e6_hw_plus_fsd": "2350.00",
+      "cainiao_gt_lite_hw_36m": "466.67",
+      "cainiao_gt_lite_fsd_monthly": "1666.67",
+      "cainiao_gt_lite_hw_plus_fsd": "2133.33",
+      "neolix_48m_allin_pack": [
+        "2406.25",
+        "2606.25"
+      ]
+    },
+    "human_car_ratio_scissors": {
+      "1_to_5": {
+        "op_per_car_daily": "53.33",
+        "car_total_daily": "203.33",
+        "express_300_per_piece": "0.68",
+        "express_600_per_piece": "0.34",
+        "instant_25_car_only": "8.13",
+        "instant_60_car_only": "3.39",
+        "warehouse_80_car_only": "2.54",
+        "warehouse_120_car_only": "1.69"
+      },
+      "1_to_10": {
+        "op_per_car_daily": "26.67",
+        "car_total_daily": "176.67",
+        "express_300_per_piece": "0.59",
+        "express_600_per_piece": "0.29",
+        "instant_25_car_only": "7.07",
+        "instant_60_car_only": "2.94",
+        "warehouse_80_car_only": "2.21",
+        "warehouse_120_car_only": "1.47"
+      },
+      "1_to_20": {
+        "op_per_car_daily": "13.33",
+        "car_total_daily": "163.33",
+        "express_300_per_piece": "0.54",
+        "express_600_per_piece": "0.27",
+        "instant_25_car_only": "6.53",
+        "instant_60_car_only": "2.72",
+        "warehouse_80_car_only": "2.04",
+        "warehouse_120_car_only": "1.36"
+      }
+    },
+    "instant_retail_allin_with_relay": [
+      "3.72",
+      "10.63"
+    ]
+  },
+  "module_c_building_and_warehouse_robots": {
+    "yunji_asp_deflation_pct": {
+      "run_series": "-43.53%",
+      "gege_series": "-22.01%",
+      "up_series": "-58.86%"
+    },
+    "building_robot_dep_36m_monthly": [
+      "363.89",
+      "619.44"
+    ],
+    "office_self_invested_unit_cost": [
+      "1.29",
+      "4.00"
+    ],
+    "galbot_pharmacy_economics": {
+      "pick_minutes_per_order": "1.13",
+      "mature_daily_orders": [
+        400,
+        500
+      ],
+      "monthly_orders": [
+        12000,
+        15000
+      ],
+      "monthly_labor_saving_rmb": [
+        9000,
+        14000
+      ],
+      "implied_36m_capex_ceiling_wan_rmb": [
+        "32.40",
+        "50.40"
+      ],
+      "implied_unit_amortization_rmb": [
+        "0.60",
+        "1.17"
+      ]
+    }
+  },
+  "module_d_end_to_end_time_and_cost": {
+    "time_p50_totals_min": {
+      "baseline_human_3km": "28.0",
+      "baseline_human_5km_barrier": "38.0",
+      "route_1_drone_mport3": "21.0",
+      "route_2a_ugv_instant_retail": "34.0",
+      "route_2b_ugv_express_bench": "45.0",
+      "route_3a_hotel_xiaodai_yunji": "28.5",
+      "route_3b_office_xiaohuangfeng": "32.5",
+      "route_4_warehouse_galbot_plus_rider": "23.0",
+      "route_5_multi_device_relay": "24.5"
+    },
+    "time_segments_detail": {
+      "baseline_human_3km": {
+        "prep": "8.0",
+        "load": "1.5",
+        "linehaul": "10.0",
+        "relay_wait": "0.0",
+        "last_mile": "6.5",
+        "handover": "2.0",
+        "p95": "42.0",
+        "human_min": "9.5",
+        "on_time_pct": "99.4%"
+      },
+      "baseline_human_5km_barrier": {
+        "prep": "8.0",
+        "load": "1.5",
+        "linehaul": "19.0",
+        "relay_wait": "0.0",
+        "last_mile": "7.5",
+        "handover": "2.0",
+        "p95": "58.0",
+        "human_min": "15.0",
+        "on_time_pct": "96.5%-98.0%"
+      },
+      "route_1_drone_mport3": {
+        "prep": "7.5",
+        "load": "2.5",
+        "linehaul": "6.5",
+        "relay_wait": "1.5",
+        "last_mile": "0.0",
+        "handover": "3.0",
+        "p95": "29.0",
+        "human_min": "1.8",
+        "on_time_pct": "97.0%-99.0% (适飞期)"
+      },
+      "route_2a_ugv_instant_retail": {
+        "prep": "5.0",
+        "load": "3.0",
+        "linehaul": "16.0",
+        "relay_wait": "2.5",
+        "last_mile": "5.0",
+        "handover": "2.5",
+        "p95": "50.0",
+        "human_min": "4.5",
+        "on_time_pct": "93.0%-96.0%"
+      },
+      "route_2b_ugv_express_bench": {
+        "prep": "10.0",
+        "load": "8.0",
+        "linehaul": "22.0",
+        "relay_wait": "3.0",
+        "last_mile": "0.0",
+        "handover": "2.0",
+        "p95": "60.0",
+        "human_min": "0.8",
+        "on_time_pct": "99.0%+"
+      },
+      "route_3a_hotel_xiaodai_yunji": {
+        "prep": "8.0",
+        "load": "1.5",
+        "linehaul": "9.5",
+        "relay_wait": "2.5",
+        "last_mile": "5.5",
+        "handover": "1.5",
+        "p95": "41.0",
+        "human_min": "7.0",
+        "on_time_pct": "98.0%-99.0%"
+      },
+      "route_3b_office_xiaohuangfeng": {
+        "prep": "8.0",
+        "load": "1.5",
+        "linehaul": "9.5",
+        "relay_wait": "3.5",
+        "last_mile": "8.0",
+        "handover": "2.0",
+        "p95": "49.0",
+        "human_min": "7.5",
+        "on_time_pct": "94.0%-97.0%"
+      },
+      "route_4_warehouse_galbot_plus_rider": {
+        "prep": "1.5",
+        "load": "1.0",
+        "linehaul": "12.0",
+        "relay_wait": "1.0",
+        "last_mile": "6.0",
+        "handover": "1.5",
+        "p95": "33.0",
+        "human_min": "8.5",
+        "on_time_pct": "99.0%+"
+      },
+      "route_5_multi_device_relay": {
+        "prep": "2.0",
+        "load": "2.5",
+        "linehaul": "7.5",
+        "relay_wait": "4.5",
+        "last_mile": "6.0",
+        "handover": "2.0",
+        "p95": "38.0",
+        "human_min": "2.2",
+        "on_time_pct": "93.0%-96.5%"
+      }
+    },
+    "cost_totals_rmb": {
+      "route_1_drone_mport3": {
+        "current_2026": {
+          "low": "14.75",
+          "high": "22.10",
+          "breakdown": {
+            "equipment_dep": [
+              "9.50",
+              "13.00"
+            ],
+            "energy_maint": [
+              "0.65",
+              "0.95"
+            ],
+            "packaging_box": [
+              "0.60",
+              "1.00"
+            ],
+            "human_labor": [
+              "1.00",
+              "1.60"
+            ],
+            "site_or_fee": [
+              "2.50",
+              "4.50"
+            ],
+            "idle_weather_loss": [
+              "0.30",
+              "0.65"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.20",
+              "0.40"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "3.25",
+          "high": "5.25",
+          "breakdown": {
+            "equipment_dep": [
+              "1.20",
+              "1.80"
+            ],
+            "energy_maint": [
+              "0.40",
+              "0.60"
+            ],
+            "packaging_box": [
+              "0.40",
+              "0.60"
+            ],
+            "human_labor": [
+              "0.45",
+              "0.75"
+            ],
+            "site_or_fee": [
+              "0.45",
+              "0.80"
+            ],
+            "idle_weather_loss": [
+              "0.20",
+              "0.45"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.15",
+              "0.25"
+            ]
+          }
+        }
+      },
+      "route_2a_ugv_instant_retail": {
+        "current_2026": {
+          "low": "4.85",
+          "high": "10.70",
+          "breakdown": {
+            "equipment_dep": [
+              "1.20",
+              "2.40"
+            ],
+            "energy_maint": [
+              "0.50",
+              "1.20"
+            ],
+            "packaging_box": [
+              "0.15",
+              "0.30"
+            ],
+            "human_labor": [
+              "2.20",
+              "4.60"
+            ],
+            "site_or_fee": [
+              "0.50",
+              "1.50"
+            ],
+            "idle_weather_loss": [
+              "0.15",
+              "0.40"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.15",
+              "0.30"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "2.60",
+          "high": "4.55",
+          "breakdown": {
+            "equipment_dep": [
+              "0.55",
+              "0.90"
+            ],
+            "energy_maint": [
+              "0.25",
+              "0.45"
+            ],
+            "packaging_box": [
+              "0.10",
+              "0.20"
+            ],
+            "human_labor": [
+              "1.20",
+              "2.00"
+            ],
+            "site_or_fee": [
+              "0.30",
+              "0.60"
+            ],
+            "idle_weather_loss": [
+              "0.10",
+              "0.20"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.10",
+              "0.20"
+            ]
+          }
+        }
+      },
+      "route_2b_ugv_express_bench": {
+        "current_2026": {
+          "low": "0.30",
+          "high": "0.70",
+          "breakdown": {
+            "equipment_dep": [
+              "0.10",
+              "0.22"
+            ],
+            "energy_maint": [
+              "0.05",
+              "0.12"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "0.08",
+              "0.20"
+            ],
+            "site_or_fee": [
+              "0.05",
+              "0.12"
+            ],
+            "idle_weather_loss": [
+              "0.01",
+              "0.02"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.01",
+              "0.02"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "0.19",
+          "high": "0.40",
+          "breakdown": {
+            "equipment_dep": [
+              "0.06",
+              "0.12"
+            ],
+            "energy_maint": [
+              "0.04",
+              "0.08"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "0.04",
+              "0.10"
+            ],
+            "site_or_fee": [
+              "0.03",
+              "0.06"
+            ],
+            "idle_weather_loss": [
+              "0.01",
+              "0.02"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.01",
+              "0.02"
+            ]
+          }
+        }
+      },
+      "route_3a_hotel_xiaodai_yunji": {
+        "current_2026": {
+          "low": "3.60",
+          "high": "4.85",
+          "breakdown": {
+            "equipment_dep": [
+              "0.00",
+              "0.00"
+            ],
+            "energy_maint": [
+              "0.00",
+              "0.00"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "3.50",
+              "4.50"
+            ],
+            "site_or_fee": [
+              "0.05",
+              "0.20"
+            ],
+            "idle_weather_loss": [
+              "0.00",
+              "0.00"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.05",
+              "0.15"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "3.28",
+          "high": "4.20",
+          "breakdown": {
+            "equipment_dep": [
+              "0.00",
+              "0.00"
+            ],
+            "energy_maint": [
+              "0.00",
+              "0.00"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "3.20",
+              "4.00"
+            ],
+            "site_or_fee": [
+              "0.03",
+              "0.10"
+            ],
+            "idle_weather_loss": [
+              "0.00",
+              "0.00"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.05",
+              "0.10"
+            ]
+          }
+        }
+      },
+      "route_3b_office_xiaohuangfeng": {
+        "current_2026": {
+          "low": "5.10",
+          "high": "8.70",
+          "breakdown": {
+            "equipment_dep": [
+              "0.60",
+              "1.50"
+            ],
+            "energy_maint": [
+              "0.20",
+              "0.50"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "3.80",
+              "5.00"
+            ],
+            "site_or_fee": [
+              "0.30",
+              "1.20"
+            ],
+            "idle_weather_loss": [
+              "0.10",
+              "0.30"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.10",
+              "0.20"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "4.00",
+          "high": "5.90",
+          "breakdown": {
+            "equipment_dep": [
+              "0.30",
+              "0.65"
+            ],
+            "energy_maint": [
+              "0.15",
+              "0.30"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.00"
+            ],
+            "human_labor": [
+              "3.30",
+              "4.20"
+            ],
+            "site_or_fee": [
+              "0.15",
+              "0.45"
+            ],
+            "idle_weather_loss": [
+              "0.05",
+              "0.15"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.05",
+              "0.15"
+            ]
+          }
+        }
+      },
+      "route_4_warehouse_galbot_plus_rider": {
+        "current_2026": {
+          "low": "4.87",
+          "high": "6.65",
+          "breakdown": {
+            "equipment_dep": [
+              "0.45",
+              "0.85"
+            ],
+            "energy_maint": [
+              "0.10",
+              "0.20"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.10"
+            ],
+            "human_labor": [
+              "4.20",
+              "5.20"
+            ],
+            "site_or_fee": [
+              "0.10",
+              "0.25"
+            ],
+            "idle_weather_loss": [
+              "0.00",
+              "0.00"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.02",
+              "0.05"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "4.30",
+          "high": "5.70",
+          "breakdown": {
+            "equipment_dep": [
+              "0.25",
+              "0.50"
+            ],
+            "energy_maint": [
+              "0.08",
+              "0.15"
+            ],
+            "packaging_box": [
+              "0.00",
+              "0.05"
+            ],
+            "human_labor": [
+              "3.90",
+              "4.80"
+            ],
+            "site_or_fee": [
+              "0.05",
+              "0.15"
+            ],
+            "idle_weather_loss": [
+              "0.00",
+              "0.00"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.02",
+              "0.05"
+            ]
+          }
+        }
+      },
+      "route_5_multi_device_relay": {
+        "current_2026": {
+          "low": "10.60",
+          "high": "17.50",
+          "breakdown": {
+            "equipment_dep": [
+              "5.50",
+              "8.50"
+            ],
+            "energy_maint": [
+              "0.70",
+              "1.10"
+            ],
+            "packaging_box": [
+              "0.60",
+              "1.00"
+            ],
+            "human_labor": [
+              "1.40",
+              "2.40"
+            ],
+            "site_or_fee": [
+              "1.80",
+              "3.20"
+            ],
+            "idle_weather_loss": [
+              "0.35",
+              "0.75"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.25",
+              "0.55"
+            ]
+          }
+        },
+        "steady_state": {
+          "low": "3.95",
+          "high": "6.55",
+          "breakdown": {
+            "equipment_dep": [
+              "1.50",
+              "2.40"
+            ],
+            "energy_maint": [
+              "0.45",
+              "0.70"
+            ],
+            "packaging_box": [
+              "0.40",
+              "0.60"
+            ],
+            "human_labor": [
+              "0.70",
+              "1.10"
+            ],
+            "site_or_fee": [
+              "0.55",
+              "1.00"
+            ],
+            "idle_weather_loss": [
+              "0.20",
+              "0.45"
+            ],
+            "claim_or_subsidy_adj": [
+              "0.15",
+              "0.30"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "module_e_robot_three_layer_ssot": {
+    "unitree_688836_shares": 27706770,
+    "unitree_post_ipo_pct": "6.8502%",
+    "unitree_mv_20261203_billion_rmb": "206.42",
+    "unitree_after_tax_20261203_billion_rmb": "117.36",
+    "yunji_02670_meituan_direct_pct": "0.00%",
+    "yunji_02670_bigtech_peers_pct": {
+      "tencent": "9.09%",
+      "lenovo": "4.22%",
+      "alibaba": "2.94%",
+      "trip_com": "2.69%",
+      "sum": "18.94%"
+    }
+  },
+  "checks": [
+    {
+      "name": "A01_longhua_nodes_growth",
+      "actual": "0.25",
+      "expected": "0.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A02_longhua_directed_pairs_before",
+      "actual": "132",
+      "expected": "132",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "A03_longhua_directed_pairs_after",
+      "actual": "210",
+      "expected": "210",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "A04_longhua_pairs_growth_round4",
+      "actual": "0.5909",
+      "expected": "0.5909",
+      "residual": "0.0000",
+      "passed": true
+    },
+    {
+      "name": "A05_spoke_flight_mult",
+      "actual": "2",
+      "expected": "2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "A06_mesh_energy_saving_low_pct",
+      "actual": "23.1",
+      "expected": "23.1",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "A07_mesh_energy_saving_high_pct",
+      "actual": "33.3",
+      "expected": "33.3",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "A08_sz_avail_low_pct",
+      "actual": "89.04",
+      "expected": "89.04",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A09_sz_avail_high_pct",
+      "actual": "93.15",
+      "expected": "93.15",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A10_sh_avail_low_pct",
+      "actual": "82.19",
+      "expected": "82.19",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A11_sh_avail_high_pct",
+      "actual": "87.67",
+      "expected": "87.67",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A12_sz_backup_cost_low",
+      "actual": "0.14",
+      "expected": "0.14",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A13_sz_backup_cost_high",
+      "actual": "0.44",
+      "expected": "0.44",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A14_sh_backup_cost_low",
+      "actual": "0.25",
+      "expected": "0.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A15_sh_backup_cost_high",
+      "actual": "0.71",
+      "expected": "0.71",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A16_base_16_orders",
+      "actual": "18.45",
+      "expected": "18.45",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A17_base_40_orders",
+      "actual": "8.70",
+      "expected": "8.70",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A18_base_80_orders",
+      "actual": "5.45",
+      "expected": "5.45",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A19_base_150_orders",
+      "actual": "3.93",
+      "expected": "3.93",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A20_base_220_orders",
+      "actual": "3.38",
+      "expected": "3.38",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A21_breakeven_350_orders",
+      "actual": "200.00",
+      "expected": "200.00",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A22_breakeven_500_orders",
+      "actual": "92.86",
+      "expected": "92.86",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A23_mult_vs_16_at_350",
+      "actual": "12.50",
+      "expected": "12.50",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "A24_mult_vs_16_at_500",
+      "actual": "5.80",
+      "expected": "5.80",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B01_zelos_e6_hw_monthly",
+      "actual": "550.00",
+      "expected": "550.00",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B02_zelos_e6_hw_fsd_monthly",
+      "actual": "2350.00",
+      "expected": "2350.00",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B03_cainiao_gt_hw_monthly",
+      "actual": "466.67",
+      "expected": "466.67",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B04_cainiao_gt_fsd_monthly",
+      "actual": "1666.67",
+      "expected": "1666.67",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B05_cainiao_gt_hw_fsd_monthly",
+      "actual": "2133.33",
+      "expected": "2133.33",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B06_neolix_pack_low_monthly",
+      "actual": "2406.25",
+      "expected": "2406.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B07_neolix_pack_high_monthly",
+      "actual": "2606.25",
+      "expected": "2606.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B08_ratio_1_5_op_daily",
+      "actual": "53.33",
+      "expected": "53.33",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B09_ratio_1_10_op_daily",
+      "actual": "26.67",
+      "expected": "26.67",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B10_ratio_1_20_op_daily",
+      "actual": "13.33",
+      "expected": "13.33",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B11_express_1_10_600",
+      "actual": "0.29",
+      "expected": "0.29",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B12_express_1_5_300",
+      "actual": "0.68",
+      "expected": "0.68",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B13_instant_1_20_60",
+      "actual": "2.72",
+      "expected": "2.72",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B14_instant_1_5_25",
+      "actual": "8.13",
+      "expected": "8.13",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B15_instant_allin_low",
+      "actual": "3.72",
+      "expected": "3.72",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B16_instant_allin_high",
+      "actual": "10.63",
+      "expected": "10.63",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B17_warehouse_1_20_120",
+      "actual": "1.36",
+      "expected": "1.36",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "B18_warehouse_1_5_80",
+      "actual": "2.54",
+      "expected": "2.54",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C01_yunji_run_drop_pct",
+      "actual": "-43.53",
+      "expected": "-43.53",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C02_yunji_gege_drop_pct",
+      "actual": "-22.01",
+      "expected": "-22.01",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C03_yunji_up_drop_pct",
+      "actual": "-58.86",
+      "expected": "-58.86",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C04_robot_dep_monthly_low",
+      "actual": "363.89",
+      "expected": "363.89",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C05_robot_dep_monthly_high",
+      "actual": "619.44",
+      "expected": "619.44",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C06_office_robot_unit_low",
+      "actual": "1.29",
+      "expected": "1.29",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C07_office_robot_unit_high",
+      "actual": "4.00",
+      "expected": "4.00",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C08_pharmacy_pick_min",
+      "actual": "1.13",
+      "expected": "1.13",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C09_pharma_36m_capex_limit_low_wan",
+      "actual": "32.40",
+      "expected": "32.40",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C10_pharma_36m_capex_limit_high_wan",
+      "actual": "50.40",
+      "expected": "50.40",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C11_pharma_unit_cost_low",
+      "actual": "0.60",
+      "expected": "0.60",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "C12_pharma_unit_cost_high",
+      "actual": "1.17",
+      "expected": "1.17",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D01_time_base_3km",
+      "actual": "28.0",
+      "expected": "28.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D02_time_base_5km",
+      "actual": "38.0",
+      "expected": "38.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D03_time_r1_drone",
+      "actual": "21.0",
+      "expected": "21.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D04_time_r2a_ugv_instant",
+      "actual": "34.0",
+      "expected": "34.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D05_time_r2b_ugv_express",
+      "actual": "45.0",
+      "expected": "45.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D06_time_r3a_hotel",
+      "actual": "28.5",
+      "expected": "28.5",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D07_time_r3b_office",
+      "actual": "32.5",
+      "expected": "32.5",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D08_time_r4_warehouse",
+      "actual": "23.0",
+      "expected": "23.0",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D09_time_r5_multi_relay",
+      "actual": "24.5",
+      "expected": "24.5",
+      "residual": "0.0",
+      "passed": true
+    },
+    {
+      "name": "D10_r1_cur_low",
+      "actual": "14.75",
+      "expected": "14.75",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D11_r1_cur_high",
+      "actual": "22.10",
+      "expected": "22.10",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D12_r1_steady_low",
+      "actual": "3.25",
+      "expected": "3.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D13_r1_steady_high",
+      "actual": "5.25",
+      "expected": "5.25",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D14_r2a_cur_low",
+      "actual": "4.85",
+      "expected": "4.85",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D15_r2a_cur_high",
+      "actual": "10.70",
+      "expected": "10.70",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D16_r2a_steady_low",
+      "actual": "2.60",
+      "expected": "2.60",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D17_r2a_steady_high",
+      "actual": "4.55",
+      "expected": "4.55",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D18_r2b_cur_low",
+      "actual": "0.30",
+      "expected": "0.30",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D19_r2b_cur_high",
+      "actual": "0.70",
+      "expected": "0.70",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D20_r3a_cur_low",
+      "actual": "3.60",
+      "expected": "3.60",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D21_r3a_cur_high",
+      "actual": "4.85",
+      "expected": "4.85",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D22_r3b_cur_low",
+      "actual": "5.10",
+      "expected": "5.10",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D23_r3b_cur_high",
+      "actual": "8.70",
+      "expected": "8.70",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D24_r4_cur_low",
+      "actual": "4.87",
+      "expected": "4.87",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D25_r4_cur_high",
+      "actual": "6.65",
+      "expected": "6.65",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D26_r5_cur_low",
+      "actual": "10.60",
+      "expected": "10.60",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D27_r5_cur_high",
+      "actual": "17.50",
+      "expected": "17.50",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D28_r5_steady_low",
+      "actual": "3.95",
+      "expected": "3.95",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "D29_r5_steady_high",
+      "actual": "6.55",
+      "expected": "6.55",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "E01_unitree_implied_price_approx",
+      "actual": "745.02",
+      "expected": "745.02",
+      "residual": "0.00",
+      "passed": true
+    },
+    {
+      "name": "E02_yunji_bigtech_peers_sum",
+      "actual": "18.94",
+      "expected": "18.94",
+      "residual": "0.00",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-16",
+  "units": "现金均为人民币元，期间为月。预算均为条件假设，非实际支出、报价或审批期限。",
+  "definition": "一个增量试点包。A=试点启动到取得所需条件，B=商业磨合月，W=连续观察月。快慢两档不代表分位数。收款和变动成本净贡献为零，固定付现持续，基准补助为零。",
+  "formulas": {
+    "K": "units * (hardware + site) + compliance + trainees * training_per_person",
+    "M": "units * fixed_monthly_per_unit + coordination_monthly",
+    "T": "A + B + W",
+    "C": "K + M * T",
+    "delay3": "3 * M",
+    "breakeven": "ceil(260*365/(days*(5-2.2)))",
+    "simple_return": "(q*330*2.8-150*365-120000/3+grant/3)/120000，简单年均净收益/初始投入，三年零残值无贴现"
+  },
+  "training_per_person": 2000,
+  "W": 3,
+  "projects": [
+    {
+      "name": "龙华旧站改造",
+      "units": 3,
+      "hardware": 50000,
+      "site": 10000,
+      "compliance": 30000,
+      "trainees": 3,
+      "fixed_monthly_per_unit": 4500,
+      "coordination_monthly": 6000,
+      "K": 216000,
+      "M": 19500,
+      "delay3": 58500,
+      "fast": {
+        "A": 1,
+        "B": 1,
+        "T": 5,
+        "C": 313500
+      },
+      "slow": {
+        "A": 3,
+        "B": 3,
+        "T": 9,
+        "C": 391500
+      }
+    },
+    {
+      "name": "南山新站",
+      "units": 4,
+      "hardware": 100000,
+      "site": 20000,
+      "compliance": 50000,
+      "trainees": 4,
+      "fixed_monthly_per_unit": 4500,
+      "coordination_monthly": 8000,
+      "K": 538000,
+      "M": 26000,
+      "delay3": 78000,
+      "fast": {
+        "A": 2,
+        "B": 2,
+        "T": 7,
+        "C": 720000
+      },
+      "slow": {
+        "A": 5,
+        "B": 4,
+        "T": 12,
+        "C": 850000
+      }
+    },
+    {
+      "name": "海珠采购运力平台侧",
+      "units": 1,
+      "hardware": 0,
+      "site": 50000,
+      "compliance": 30000,
+      "trainees": 2,
+      "fixed_monthly_per_unit": 10000,
+      "coordination_monthly": 6000,
+      "K": 84000,
+      "M": 16000,
+      "delay3": 48000,
+      "fast": {
+        "A": 1,
+        "B": 2,
+        "T": 6,
+        "C": 180000
+      },
+      "slow": {
+        "A": 4,
+        "B": 5,
+        "T": 12,
+        "C": 276000
+      }
+    },
+    {
+      "name": "顺义商超试点",
+      "units": 5,
+      "hardware": 30000,
+      "site": 5000,
+      "compliance": 50000,
+      "trainees": 3,
+      "fixed_monthly_per_unit": 3000,
+      "coordination_monthly": 6000,
+      "K": 231000,
+      "M": 21000,
+      "delay3": 63000,
+      "fast": {
+        "A": 2,
+        "B": 2,
+        "T": 7,
+        "C": 378000
+      },
+      "slow": {
+        "A": 6,
+        "B": 4,
+        "T": 13,
+        "C": 504000
+      }
+    },
+    {
+      "name": "徐汇西岸新站等价",
+      "units": 5,
+      "hardware": 100000,
+      "site": 20000,
+      "compliance": 60000,
+      "trainees": 5,
+      "fixed_monthly_per_unit": 4500,
+      "coordination_monthly": 10000,
+      "K": 670000,
+      "M": 32500,
+      "delay3": 97500,
+      "fast": {
+        "A": 2,
+        "B": 2,
+        "T": 7,
+        "C": 897500
+      },
+      "slow": {
+        "A": 6,
+        "B": 5,
+        "T": 14,
+        "C": 1125000
+      }
+    },
+    {
+      "name": "开化邮路委托运营委托方侧",
+      "units": 1,
+      "hardware": 0,
+      "site": 30000,
+      "compliance": 20000,
+      "trainees": 2,
+      "fixed_monthly_per_unit": 6000,
+      "coordination_monthly": 3000,
+      "K": 54000,
+      "M": 9000,
+      "delay3": 27000,
+      "fast": {
+        "A": 1,
+        "B": 3,
+        "T": 7,
+        "C": 117000
+      },
+      "slow": {
+        "A": 4,
+        "B": 6,
+        "T": 13,
+        "C": 171000
+      }
+    }
+  ],
+  "air": {
+    "fixed_per_calendar_day": 260,
+    "manual": 5,
+    "variable": 2.2,
+    "days_to_min_orders": {
+      "365": 93,
+      "330": 103,
+      "300": 113,
+      "319": 107,
+      "315": 108
+    },
+    "cash_per_day": 150,
+    "capex": 120000,
+    "life_years": 3,
+    "ns_grant_if_eligible": 30000,
+    "tests": [
+      {
+        "q": 90,
+        "grant": 0,
+        "annual_net": -11590,
+        "simple_return_pct": -9.658
+      },
+      {
+        "q": 90,
+        "grant": 30000,
+        "annual_net": -1590,
+        "simple_return_pct": -1.325
+      },
+      {
+        "q": 110,
+        "grant": 0,
+        "annual_net": 6890,
+        "simple_return_pct": 5.742
+      },
+      {
+        "q": 110,
+        "grant": 30000,
+        "annual_net": 16890,
+        "simple_return_pct": 14.075
+      }
+    ]
+  },
+  "grants": {
+    "LH_expired_conditional_only": {
+      "eligible_asset_per_unit": 40000,
+      "n": 3,
+      "rate": 0.5,
+      "per_unit_cap": 200000,
+      "grant": 60000,
+      "qualifying_flights": 5000,
+      "rate_per_flight": 35,
+      "flight_grant": 175000
+    },
+    "NS_conditional_only": {
+      "eligible_cost_per_unit": 60000,
+      "units": 4,
+      "rate": 0.5,
+      "project_cap": 1000000,
+      "max_grant": 120000
+    },
+    "SZ_first_year_small_aircraft_one_new_route": {
+      "route_threshold": 5000,
+      "route_reward": 200000,
+      "enterprise_step": 20000,
+      "step_reward": 400000,
+      "examples": [
+        [
+          24999,
+          200000,
+          400000
+        ],
+        [
+          25000,
+          600000,
+          400000
+        ]
+      ],
+      "columns": [
+        "总架次",
+        "同时申报，先扣新线5000架次",
+        "仅申报企业总量"
+      ]
+    }
+  },
+  "renewal_stress": {
+    "daily_before": 110,
+    "days": 330,
+    "retention": 0.8,
+    "rent_and_api_increase_daily": 30,
+    "net_per_order": 2.8,
+    "fixed_daily": 260,
+    "annual_before": 6740,
+    "annual_after": -24538,
+    "remaining_daily_margin": 18.47,
+    "required_daily_after": 115
+  },
+  "jobs": {
+    "orders": 10000,
+    "removed_minutes": 6,
+    "added_minutes": 3,
+    "freed_hours": 500,
+    "training_hours_per_person": 40,
+    "trainees": 3,
+    "hourly_cost": 50,
+    "training_total": 6000
+  },
+  "city_sensitivity": {
+    "realized_days_assumed": 330,
+    "extra_opex_per_order": 1,
+    "minimum_daily_orders": 160,
+    "ns_annual_coordination": 96000,
+    "ns_four_units_after_grant_net": -28440,
+    "ns_fixed_scenarios": [
+      {
+        "fixed_daily": 180,
+        "capex_implied": 32850,
+        "fast_cash": 371400
+      },
+      {
+        "fixed_daily": 350,
+        "capex_implied": 219000,
+        "fast_cash": 1116000
+      }
+    ],
+    "BJ_30_day_cost_per_order": {
+      "25": [
+        5.33,
+        7.33
+      ],
+      "60": [
+        2.22,
+        3.06
+      ],
+      "200": [
+        0.67,
+        0.92
+      ]
+    }
+  },
+  "basis": {
+    "projects": "第3.6节，预算参数均为条件假设。数量参考公开规模或等价测试组合，非资产清单。",
+    "air": "第2章 2.1 / 本章 3.6–3.7 条件假设，固定费用按365日付现并年化，测试天数为可飞日。",
+    "grants": "第3.4节政策条文，金额为名义上限算例，无实际获补依据。",
+    "renewal_stress": "第3.4节优先权到期压力情景，非合同事实。",
+    "jobs": "第3.5节假设，培训费已含在启动款。",
+    "city_sensitivity": "第3.3、3.6、3.7节反推情景，金额单位元。"
+  }
+}
