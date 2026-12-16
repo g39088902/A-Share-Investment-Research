@@ -43,6 +43,17 @@ def acquisition(spend, incremental, orders, margin, cross_orders, cross_margin):
                 每人配送贡献元=direct, 每人保本交叉单=max(0,cost-direct)/cross_margin,
                 每人交叉单=cross_orders, 整组净贡献元=incremental*(direct+cross_orders*cross_margin)-spend)
 
+def merchant(total, diverted, margin, difference, upkeep, crowd_out):
+    """商家开第二个平台的月增量。贡献差按新渠道减旧渠道，金额为元。"""
+    if not 0 <= diverted <= total or margin <= 0:
+        raise ValueError("转移单量超出总单量或新增单贡献非正")
+    net = total - diverted
+    cost = upkeep + crowd_out - diverted * difference
+    return dict(月订单=total, 转移单=diverted, 新增单=net, 单笔净贡献元=margin,
+                转移单贡献差元=difference, 维护费元=upkeep, 挤出损失元=crowd_out,
+                月增量利润元=net*margin-cost, 保本纯新增单数=max(D(0),D(cost)/margin))
+
+
 def run():
     checks.clear()
     m = rows(M, "配送 商服 商品 其他 核心收入 销售成本 毛利 经营开支 核心经营利润 新业务损益 未分配 集团经营利润 集团营销 集团股权激励", 100000)
@@ -81,7 +92,17 @@ def run():
     check("三方日单合计万",sum([8400,7500,1800]),17700)
     check("券分摊",7+4,11)
     check("2017份额合计",D("43.1")+D("48.8")+D("8.1"),100)
+    shops = [merchant(200,100,5,0,cost,0) for cost in (600,300)]
+    check("商户原维护费保本量",shops[0]["保本纯新增单数"],120)
+    check("商户原维护费月利润",shops[0]["月增量利润元"],-100)
+    check("商户降低维护费月利润",shops[1]["月增量利润元"],200)
+    check("转移单少赚与高峰挤出",merchant(200,100,5,-1,300,100)["月增量利润元"],0)
+    check("团购毛利管控组合",73*15,1095)
+    orders = [D(z) for z in ("62.4","64.3","68.5")]
+    check("美团餐饮外卖2018至2020订单份额变化",orders[-1]-orders[0],D("6.1"))
     return {
+        "条件_商户经营第二平台_独立示例元每月":shops,
+        "决定书_美团2018至2020餐饮外卖订单份额%":orders,
         "说明":"自然季，财报为人民币亿元，费用正列，损益带符号。变化为后减前，利润率差为百分点。来源及假设见 README。",
         "美团":m, "阿里重列":a, "变动":bridges, "两年三季度相对二季度变动之差_非因果":seasonal,
         "旧报表25Q3即时零售与重列差额":a["25Q3"]["中国即时零售"]-D("229.06"),
