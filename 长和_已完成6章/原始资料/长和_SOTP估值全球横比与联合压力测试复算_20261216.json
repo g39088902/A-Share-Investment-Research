@@ -1,0 +1,943 @@
+{
+  "meta": {
+    "chapter": "第6章：SOTP重估NAV、现价反推、全球综合企业横比与联合压力测试",
+    "as_of_market": "2026-12-15",
+    "as_of_financials": "2026-06-30 (plus 2026-07-30 VF3 £4.3B completion, Aug 2026 AUD prepay, CKHGT Q3, Cenovus 12-03 Athabasca)",
+    "share_price_hkd": "62.70",
+    "issued_shares": "3830044500",
+    "market_cap_hkd_m": "240143.79",
+    "bvps_26h1_post_hkd": "151.04",
+    "pb_26h1_post": "0.4151",
+    "fx_hkd_cny_safe_1215": "0.85608",
+    "fx_jpy100_cny_cfets_1215": "4.1431",
+    "fx_jpy_hkd_1215": "0.0484",
+    "total_archived_primary_files": 52
+  },
+  "file_manifest_new_6": [
+    {
+      "filename": "20260806_太古股份2026中期业绩公告.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0806/2026080600207.pdf",
+      "bytes": 1588669,
+      "mb": "1.52",
+      "pages": 82,
+      "chars": 242827,
+      "kib_per_page": "18.92",
+      "sha256": "05555cafc037648070132bf9efb41381ae49afff6d728c35ba9bb4a1749b993c"
+    },
+    {
+      "filename": "20261201_太古股份2026年11月证券变动月报.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120101442.pdf",
+      "bytes": 356529,
+      "mb": "0.34",
+      "pages": 5,
+      "chars": 4358,
+      "kib_per_page": "69.63",
+      "sha256": "39017ead2f8a1c1922b30c63c8a0bde286fb625284daf5a1e1598b639a600c3b"
+    },
+    {
+      "filename": "20260813_长实集团2026中期业绩公告.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300220.pdf",
+      "bytes": 536190,
+      "mb": "0.51",
+      "pages": 25,
+      "chars": 48726,
+      "kib_per_page": "20.94",
+      "sha256": "8f4c5ead14b815a87e3c78799d9d35cf57e3ef92fa46b682ebad5def69a07dd4"
+    },
+    {
+      "filename": "20261202_长实集团2026年11月证券变动月报.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201370.pdf",
+      "bytes": 353955,
+      "mb": "0.34",
+      "pages": 3,
+      "chars": 2400,
+      "kib_per_page": "115.22",
+      "sha256": "757e91da09678108c11470b1a3742103a0068d393e1395ac82daa59c5ce15978"
+    },
+    {
+      "filename": "20260827_第一太平2026中期业绩公告.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700163.pdf",
+      "bytes": 939983,
+      "mb": "0.90",
+      "pages": 32,
+      "chars": 129407,
+      "kib_per_page": "28.69",
+      "sha256": "7997f34545f9d3929f39ed4794238e39605f8cc9a1a7d478d59a386d8125eca1"
+    },
+    {
+      "filename": "20261201_第一太平2026年11月证券变动月报.pdf",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120101476.pdf",
+      "bytes": 68507,
+      "mb": "0.07",
+      "pages": 10,
+      "chars": 6559,
+      "kib_per_page": "6.69",
+      "sha256": "93d306a8cbfc22a3ca5fcbbaab2802384846576324baf12d4560c7948213a19c"
+    }
+  ],
+  "hq_costs_and_debt_like_audit": {
+    "fi_company_subs_series": {
+      "2023": {
+        "ebit_und": "5123",
+        "warrant_gain": "1829",
+        "other_sources_rev": "4543",
+        "da": "508",
+        "ex_interest_oneoff_ebit": "-1249"
+      },
+      "2024": {
+        "ebit_und": "3068",
+        "warrant_gain": "0",
+        "other_sources_rev": "5076",
+        "da": "496",
+        "ex_interest_oneoff_ebit": "-2008"
+      },
+      "2025": {
+        "ebit_und": "1389",
+        "warrant_gain": "0",
+        "other_sources_rev": "3962",
+        "da": "215",
+        "ex_interest_oneoff_ebit": "-2573"
+      },
+      "1H25": {
+        "ebit_und": "841",
+        "warrant_gain": "0",
+        "other_sources_rev": "1935",
+        "da": null,
+        "ex_interest_oneoff_ebit": "-1094"
+      },
+      "1H26": {
+        "ebit_und": "711",
+        "warrant_gain": "0",
+        "other_sources_rev": "1848",
+        "da": "110",
+        "ex_interest_oneoff_ebit": "-1137"
+      }
+    },
+    "ttm_fi_ex_interest_drag_m": "-2616.00",
+    "ann_1h26_fi_ex_interest_drag_m": "-2274.00",
+    "ch5_directors_only_hq_floor_m": "341.22",
+    "hq_drag_opt_8x_2023_m": "9992.00",
+    "hq_drag_base_10x_1h26ann_m": "22740.00",
+    "hq_drag_bear_10x_ttm_m": "26160.00",
+    "spectrum_total_m": "3322.00",
+    "spectrum_hthk_embedded_m": "2057.00",
+    "spectrum_net_ex_hthk_m": "1265.00",
+    "pension_net_deficit_m": "668.00",
+    "pension_gross_liab_m": "3433.00",
+    "econ_benefit_liab_m": "2166.00",
+    "nci_loans_m": "3914.00",
+    "debt_like_base_m": "8013.00",
+    "debt_like_bear_m": "10778.00",
+    "non_cash_acq_dtl_note18_m": "13945.00",
+    "contingent_guarantees_assoc_jv_facility_m": "6730.00",
+    "contingent_guarantees_assoc_jv_utilised_m": "6515.00",
+    "contingent_performance_guarantees_m": "6375.00"
+  },
+  "module_a_sotp_nav": {
+    "listed_9_entities_mtm_m": {
+      "CKI_01038": "135081.87",
+      "HTHKH_00215": "3423.81",
+      "HPHT_NS8U": "4411.97",
+      "Cenovus_CVE": "59765.21",
+      "TPG_AX": "9626.13",
+      "HUTCHMED_00013": "7430.76",
+      "ISAT_JK": "6374.45",
+      "CKLS_00775": "1938.30",
+      "TOM_02383": "471.58"
+    },
+    "listed_total_base_m": "228524.08",
+    "listed_pct_of_ckhh_mcap": "95.16",
+    "unlisted_base_gross_ev_m": "341028.83",
+    "hq_net_debt_path_a_safe1215_m": "58076.88",
+    "hq_net_debt_path_b_residual_m": "42959.23",
+    "ports_retail_debt_deducted_ch2_m": "15117.65",
+    "scenarios": {
+      "optimistic": {
+        "label": "乐观情景",
+        "gross_assets_path_a_m": "643267.52",
+        "hq_net_debt_path_a_m": "58076.88",
+        "core_operating_nav_m": "585190.64",
+        "core_operating_nav_ps_hkd": "152.79",
+        "p_nav_core": "0.4104",
+        "debt_like_deductions_m": "8013.00",
+        "hq_drag_deduction_m": "9992.00",
+        "contingency_exit_buffer_m": "0.00",
+        "strict_economic_nav_m": "567185.64",
+        "strict_economic_nav_ps_hkd": "148.09",
+        "p_nav_strict": "0.4234",
+        "implied_discount_strict_pct": "57.66",
+        "path_b_reconciliation_diff_m": "0.0000"
+      },
+      "base": {
+        "label": "基准情景",
+        "gross_assets_path_a_m": "569552.91",
+        "hq_net_debt_path_a_m": "58076.88",
+        "core_operating_nav_m": "511476.03",
+        "core_operating_nav_ps_hkd": "133.54",
+        "p_nav_core": "0.4695",
+        "debt_like_deductions_m": "8013.00",
+        "hq_drag_deduction_m": "22740.00",
+        "contingency_exit_buffer_m": "0.00",
+        "strict_economic_nav_m": "480723.03",
+        "strict_economic_nav_ps_hkd": "125.51",
+        "p_nav_strict": "0.4995",
+        "implied_discount_strict_pct": "50.05",
+        "path_b_reconciliation_diff_m": "0.0000"
+      },
+      "bear": {
+        "label": "静态悲观情景",
+        "gross_assets_path_a_m": "503763.34",
+        "hq_net_debt_path_a_m": "58076.88",
+        "core_operating_nav_m": "445686.46",
+        "core_operating_nav_ps_hkd": "116.37",
+        "p_nav_core": "0.5388",
+        "debt_like_deductions_m": "10778.00",
+        "hq_drag_deduction_m": "26160.00",
+        "contingency_exit_buffer_m": "4500.00",
+        "strict_economic_nav_m": "404248.46",
+        "strict_economic_nav_ps_hkd": "105.55",
+        "p_nav_strict": "0.5940",
+        "implied_discount_strict_pct": "40.60",
+        "path_b_reconciliation_diff_m": "0.0000"
+      },
+      "s1_stress": {
+        "label": "联合压力 S1（宏调+汇率+油价$60）",
+        "gross_assets_path_a_m": "470924.10",
+        "hq_net_debt_path_a_m": "58076.88",
+        "core_operating_nav_m": "412847.22",
+        "core_operating_nav_ps_hkd": "107.79",
+        "p_nav_core": "0.5817",
+        "debt_like_deductions_m": "10778.00",
+        "hq_drag_deduction_m": "26160.00",
+        "contingency_exit_buffer_m": "4500.00",
+        "strict_economic_nav_m": "371409.22",
+        "strict_economic_nav_ps_hkd": "96.97",
+        "p_nav_strict": "0.6466",
+        "implied_discount_strict_pct": "35.34",
+        "path_b_reconciliation_diff_m": "0.0000"
+      },
+      "s2_extreme": {
+        "label": "极限尾部 S2（油价$50+减值+港口冲击）",
+        "gross_assets_path_a_m": "400017.77",
+        "hq_net_debt_path_a_m": "58076.88",
+        "core_operating_nav_m": "341940.89",
+        "core_operating_nav_ps_hkd": "89.28",
+        "p_nav_core": "0.7023",
+        "debt_like_deductions_m": "10778.00",
+        "hq_drag_deduction_m": "26160.00",
+        "contingency_exit_buffer_m": "8000.00",
+        "strict_economic_nav_m": "297002.89",
+        "strict_economic_nav_ps_hkd": "77.55",
+        "p_nav_strict": "0.8086",
+        "implied_discount_strict_pct": "19.14",
+        "path_b_reconciliation_diff_m": "0.0000"
+      }
+    },
+    "base_memo_sensitivities": {
+      "base_strict_at_signing_fx_m": "482969.91",
+      "base_strict_at_signing_fx_ps_hkd": "126.10",
+      "base_strict_ch5_directors_floor_only_m": "500050.83",
+      "base_strict_ch5_directors_floor_only_ps_hkd": "130.56"
+    }
+  },
+  "module_b_reverse_engineering": {
+    "listed_net_of_fin_nd_m": "166533.20",
+    "listed_net_of_fin_nd_ps_hkd": "43.48",
+    "implied_unlisted_before_hq_drag_m": "73610.59",
+    "listed_net_of_all_hq_debt_and_debtlike_m": "162434.20",
+    "listed_net_of_all_hq_debt_and_debtlike_ps_hkd": "42.41",
+    "implied_unlisted_equity_ex_debt_m": "77709.59",
+    "implied_unlisted_equity_ex_debt_ps_hkd": "20.29",
+    "unlisted_attr_pre_ebitda_m": "43756.67",
+    "implied_unlisted_ebitda_multiple_raw_x": "1.78",
+    "implied_unlisted_ebitda_multiple_ex_hq_drag_x": "2.30",
+    "implied_unlisted_discount_vs_base_pct": "75.59",
+    "listed_plus_asw_net_debt_m": "290312.95",
+    "listed_plus_asw_mcap_cover_x": "1.21",
+    "listed_plus_hph_net_debt_m": "273356.68",
+    "listed_plus_hph_mcap_cover_x": "1.14",
+    "discount_attribution_pct": {
+      "total_strict_base_discount_pct": "50.05",
+      "conglomerate_structural_pct": "20.00",
+      "capital_hoarding_zero_incentive_pct": "15.00",
+      "stock_connect_tax_and_fx_friction_pct": "5.00",
+      "macro_geopolitical_excess_residual_pct": "10.05"
+    },
+    "sensitivity_2d_matrix": [
+      {
+        "listed_shock_pct": 0,
+        "cells": [
+          {
+            "unlisted_mult_delta": 1,
+            "strict_nav_ps_hkd": "136.94",
+            "p_nav": "0.4579",
+            "discount_pct": "54.21"
+          },
+          {
+            "unlisted_mult_delta": 0,
+            "strict_nav_ps_hkd": "125.51",
+            "p_nav": "0.4995",
+            "discount_pct": "50.05"
+          },
+          {
+            "unlisted_mult_delta": -1,
+            "strict_nav_ps_hkd": "114.09",
+            "p_nav": "0.5496",
+            "discount_pct": "45.04"
+          },
+          {
+            "unlisted_mult_delta": -2,
+            "strict_nav_ps_hkd": "102.66",
+            "p_nav": "0.6107",
+            "discount_pct": "38.93"
+          }
+        ]
+      },
+      {
+        "listed_shock_pct": -10,
+        "cells": [
+          {
+            "unlisted_mult_delta": 1,
+            "strict_nav_ps_hkd": "130.97",
+            "p_nav": "0.4787",
+            "discount_pct": "52.13"
+          },
+          {
+            "unlisted_mult_delta": 0,
+            "strict_nav_ps_hkd": "119.55",
+            "p_nav": "0.5245",
+            "discount_pct": "47.55"
+          },
+          {
+            "unlisted_mult_delta": -1,
+            "strict_nav_ps_hkd": "108.12",
+            "p_nav": "0.5799",
+            "discount_pct": "42.01"
+          },
+          {
+            "unlisted_mult_delta": -2,
+            "strict_nav_ps_hkd": "96.70",
+            "p_nav": "0.6484",
+            "discount_pct": "35.16"
+          }
+        ]
+      },
+      {
+        "listed_shock_pct": -20,
+        "cells": [
+          {
+            "unlisted_mult_delta": 1,
+            "strict_nav_ps_hkd": "125.01",
+            "p_nav": "0.5016",
+            "discount_pct": "49.84"
+          },
+          {
+            "unlisted_mult_delta": 0,
+            "strict_nav_ps_hkd": "113.58",
+            "p_nav": "0.5520",
+            "discount_pct": "44.80"
+          },
+          {
+            "unlisted_mult_delta": -1,
+            "strict_nav_ps_hkd": "102.16",
+            "p_nav": "0.6138",
+            "discount_pct": "38.62"
+          },
+          {
+            "unlisted_mult_delta": -2,
+            "strict_nav_ps_hkd": "90.73",
+            "p_nav": "0.6911",
+            "discount_pct": "30.89"
+          }
+        ]
+      },
+      {
+        "listed_shock_pct": -30,
+        "cells": [
+          {
+            "unlisted_mult_delta": 1,
+            "strict_nav_ps_hkd": "119.04",
+            "p_nav": "0.5267",
+            "discount_pct": "47.33"
+          },
+          {
+            "unlisted_mult_delta": 0,
+            "strict_nav_ps_hkd": "107.61",
+            "p_nav": "0.5826",
+            "discount_pct": "41.74"
+          },
+          {
+            "unlisted_mult_delta": -1,
+            "strict_nav_ps_hkd": "96.19",
+            "p_nav": "0.6518",
+            "discount_pct": "34.82"
+          },
+          {
+            "unlisted_mult_delta": -2,
+            "strict_nav_ps_hkd": "84.76",
+            "p_nav": "0.7397",
+            "discount_pct": "26.03"
+          }
+        ]
+      }
+    ]
+  },
+  "module_c_global_peers": [
+    {
+      "ticker": "00001.HK",
+      "name": "长和 (CKHH)",
+      "market": "HKEX",
+      "close_1215": "62.70 HKD",
+      "pb": "0.4151",
+      "p_nav": "0.4995",
+      "nav_disc_pct": "50.05",
+      "roe_pct": "3.99 (TTM基) / 2.20 (25报)",
+      "div_yield_pct": "3.74 (税前) / 3.00 (通)",
+      "buyback": "2022–2026 零回购",
+      "source": "26IR / 25AR / 本研究第1–6章"
+    },
+    {
+      "ticker": "00019.HK",
+      "name": "太古股份 A (Swire)",
+      "market": "HKEX",
+      "close_1215": "104.10 HKD",
+      "pb": "0.5272 (A) / 0.4634 (总)",
+      "p_nav": "~0.50–0.55 (上市子已覆127.5%)",
+      "nav_disc_pct": "~45–50",
+      "roe_pct": "5.16 (经常) / 3.34 (呈报)",
+      "div_yield_pct": "3.84 (A股税前)",
+      "buyback": "2024–25 累计回购注销 57.0 亿",
+      "source": "太古 26IR/25AR/月报"
+    },
+    {
+      "ticker": "01113.HK",
+      "name": "长实集团 (CKA)",
+      "market": "HKEX",
+      "close_1215": "49.16 HKD",
+      "pb": "0.4301",
+      "p_nav": "N/A (净现金 219 亿)",
+      "nav_disc_pct": "~50+ (隐含)",
+      "roe_pct": "3.07 (经常) / 3.31 (呈报)",
+      "div_yield_pct": "3.66 (税前)",
+      "buyback": "2025–26H1 零回购（2021–24 曾回购）",
+      "source": "长实 26IR/25AR/月报"
+    },
+    {
+      "ticker": "00142.HK",
+      "name": "第一太平 (First Pac)",
+      "market": "HKEX",
+      "close_1215": "4.76 HKD",
+      "pb": "0.5854",
+      "p_nav": "0.7544 (vs 26H1 Adj NAV 6.31)",
+      "nav_disc_pct": "24.56",
+      "roe_pct": "16.44 (经常) / 12.86 (呈报)",
+      "div_yield_pct": "5.67 (税前)",
+      "buyback": "积极减债+高派息收敛折价",
+      "source": "第一太平 26IR/25AR/月报"
+    },
+    {
+      "ticker": "8058.T",
+      "name": "三菱商事",
+      "market": "TSE",
+      "close_1215": "5,078 JPY",
+      "pb": "~1.90",
+      "p_nav": ">1.00",
+      "nav_disc_pct": "溢价",
+      "roe_pct": "~12.4–13.2 (目标≥12%)",
+      "div_yield_pct": "~2.1–2.4",
+      "buyback": "1万亿日元回购注销(~11.5%股本)",
+      "source": "东证/公开行情与财报检索"
+    },
+    {
+      "ticker": "8001.T",
+      "name": "伊藤忠商事",
+      "market": "TSE",
+      "close_1215": "2,245 JPY",
+      "pb": "~2.27",
+      "p_nav": ">1.00",
+      "nav_disc_pct": "溢价",
+      "roe_pct": "~14.7",
+      "div_yield_pct": "~2.0",
+      "buyback": "年均 3,000 亿日元+回购+50%总回报",
+      "source": "东证/公开行情与财报检索"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "伯克希尔 B",
+      "market": "NYSE",
+      "close_1215": "554.25 USD",
+      "pb": "~1.55",
+      "p_nav": ">1.00",
+      "nav_disc_pct": "溢价",
+      "roe_pct": "~10.4–10.6",
+      "div_yield_pct": "0.00",
+      "buyback": "0分红但纪律化择机回购+高复利",
+      "source": "美股行情/Q3财报公开检索"
+    },
+    {
+      "ticker": "600064.SH",
+      "name": "南京高科",
+      "market": "SSE",
+      "close_1215": "7.25 CNY (锚7.14)",
+      "pb": "0.6084 (锚)",
+      "p_nav": "0.7200 (经济)",
+      "nav_disc_pct": "28.00",
+      "roe_pct": "5.64 (TTM)",
+      "div_yield_pct": "4.48",
+      "buyback": "十年零回购（30% 死板分红）",
+      "source": "子模块《南京高科》第6章"
+    },
+    {
+      "ticker": "600177.SH",
+      "name": "雅戈尔",
+      "market": "SSE",
+      "close_1215": "9.90 CNY (锚9.16)",
+      "pb": "0.9835 (锚)",
+      "p_nav": "1.1610 (溢价)",
+      "nav_disc_pct": "-16.13 (溢价)",
+      "roe_pct": "7.38 (TTM)",
+      "div_yield_pct": "4.80",
+      "buyback": "19-20注销+50%-82%高分红",
+      "source": "子模块《雅戈尔》第6章"
+    },
+    {
+      "ticker": "600208.SH",
+      "name": "衢州发展",
+      "market": "SSE",
+      "close_1215": "2.36 CNY (锚2.42)",
+      "pb": "~0.49",
+      "p_nav": "1.0400 (修正)",
+      "nav_disc_pct": "-4.00 (无折价)",
+      "roe_pct": "<1.0",
+      "div_yield_pct": "0.00",
+      "buyback": "无注销式回购，伪低PB",
+      "source": "子模块《衢州发展》第8章"
+    }
+  ],
+  "module_d_stress_test_2026q4_2029e": {
+    "pf_cash_pool_after_vf3_aud_prepay_m": "225780.12",
+    "cum_maturities_26h2_2028_m": "104529.00",
+    "cash_cover_2028_wall_x": "2.16",
+    "paths": {
+      "A1_base_hoard": {
+        "scenario": "A1 · 基准温和回落（零回购·囤现）",
+        "years": [
+          {
+            "year": 2027,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "23244.00",
+            "rep_npat_m": "23244.00",
+            "und_eps_hkd": "6.07",
+            "l2_steady_fcf_m": "20530.00",
+            "dps_hkd": "2.4200",
+            "sc_net_dps_hkd": "1.9360",
+            "div_paid_m": "9268.71",
+            "buyback_m": "0.00",
+            "div_cover_x": "2.21",
+            "bvps_hkd": "156.23",
+            "pf_consol_nd_pre_m": "9172.59",
+            "adj_nd_m": "84037.09",
+            "ffo_to_adj_nd_pct": "68.42"
+          },
+          {
+            "year": 2028,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "23941.32",
+            "rep_npat_m": "23941.32",
+            "und_eps_hkd": "6.25",
+            "l2_steady_fcf_m": "21145.90",
+            "dps_hkd": "2.4900",
+            "sc_net_dps_hkd": "1.9920",
+            "div_paid_m": "9536.81",
+            "buyback_m": "0.00",
+            "div_cover_x": "2.22",
+            "bvps_hkd": "159.99",
+            "pf_consol_nd_pre_m": "-2436.50",
+            "adj_nd_m": "72428.00",
+            "ffo_to_adj_nd_pct": "81.77"
+          },
+          {
+            "year": 2029,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "24659.56",
+            "rep_npat_m": "24659.56",
+            "und_eps_hkd": "6.44",
+            "l2_steady_fcf_m": "21780.28",
+            "dps_hkd": "2.5700",
+            "sc_net_dps_hkd": "2.0560",
+            "div_paid_m": "9843.21",
+            "buyback_m": "0.00",
+            "div_cover_x": "2.21",
+            "bvps_hkd": "163.86",
+            "pf_consol_nd_pre_m": "-14373.57",
+            "adj_nd_m": "60490.93",
+            "ffo_to_adj_nd_pct": "100.84"
+          }
+        ],
+        "end_2029_shares_change_pct": "0.00",
+        "end_2029_bvps_hkd": "163.86",
+        "end_2029_und_eps_hkd": "6.44"
+      },
+      "A2_base_buyback_2pct": {
+        "scenario": "A2 · 基准 + 2%自由增购率回购（2027-28各148.06亿）",
+        "years": [
+          {
+            "year": 2027,
+            "shares_end_m": "3593.91",
+            "und_npat_m": "22811.00",
+            "rep_npat_m": "22811.00",
+            "und_eps_hkd": "6.35",
+            "l2_steady_fcf_m": "20097.00",
+            "dps_hkd": "2.4200",
+            "sc_net_dps_hkd": "1.9360",
+            "div_paid_m": "8697.25",
+            "buyback_m": "14805.84",
+            "div_cover_x": "2.31",
+            "bvps_hkd": "162.41",
+            "pf_consol_nd_pre_m": "23839.97",
+            "adj_nd_m": "98704.47",
+            "ffo_to_adj_nd_pct": "57.82"
+          },
+          {
+            "year": 2028,
+            "shares_end_m": "3379.24",
+            "und_npat_m": "23495.33",
+            "rep_npat_m": "23495.33",
+            "und_eps_hkd": "6.95",
+            "l2_steady_fcf_m": "20699.91",
+            "dps_hkd": "2.4900",
+            "sc_net_dps_hkd": "1.9920",
+            "div_paid_m": "8414.30",
+            "buyback_m": "14805.84",
+            "div_cover_x": "2.46",
+            "bvps_hkd": "172.81",
+            "pf_consol_nd_pre_m": "26360.20",
+            "adj_nd_m": "101224.70",
+            "ffo_to_adj_nd_pct": "58.07"
+          },
+          {
+            "year": 2029,
+            "shares_end_m": "3379.24",
+            "und_npat_m": "24200.19",
+            "rep_npat_m": "24200.19",
+            "und_eps_hkd": "7.16",
+            "l2_steady_fcf_m": "21320.91",
+            "dps_hkd": "2.5700",
+            "sc_net_dps_hkd": "2.0560",
+            "div_paid_m": "8684.64",
+            "buyback_m": "0.00",
+            "div_cover_x": "2.46",
+            "bvps_hkd": "177.40",
+            "pf_consol_nd_pre_m": "13723.93",
+            "adj_nd_m": "88588.43",
+            "ffo_to_adj_nd_pct": "68.34"
+          }
+        ],
+        "end_2029_shares_change_pct": "-11.77",
+        "end_2029_bvps_hkd": "177.40",
+        "end_2029_und_eps_hkd": "7.16"
+      },
+      "B_macro_downside": {
+        "scenario": "B · 宏观下行（WTI $60+汇-10%+息-100bp+部分减值300亿）",
+        "years": [
+          {
+            "year": 2027,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "17444.00",
+            "rep_npat_m": "-12556.00",
+            "und_eps_hkd": "4.55",
+            "l2_steady_fcf_m": "14500.00",
+            "dps_hkd": "2.3500",
+            "sc_net_dps_hkd": "1.8800",
+            "div_paid_m": "9000.60",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.61",
+            "bvps_hkd": "146.95",
+            "pf_consol_nd_pre_m": "14934.48",
+            "adj_nd_m": "89798.98",
+            "ffo_to_adj_nd_pct": "54.01"
+          },
+          {
+            "year": 2028,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "17792.88",
+            "rep_npat_m": "17792.88",
+            "und_eps_hkd": "4.65",
+            "l2_steady_fcf_m": "14790.00",
+            "dps_hkd": "2.3500",
+            "sc_net_dps_hkd": "1.8800",
+            "div_paid_m": "9000.60",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.64",
+            "bvps_hkd": "149.24",
+            "pf_consol_nd_pre_m": "9145.08",
+            "adj_nd_m": "84009.58",
+            "ffo_to_adj_nd_pct": "58.89"
+          },
+          {
+            "year": 2029,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "18148.74",
+            "rep_npat_m": "18148.74",
+            "und_eps_hkd": "4.74",
+            "l2_steady_fcf_m": "15085.80",
+            "dps_hkd": "2.3500",
+            "sc_net_dps_hkd": "1.8800",
+            "div_paid_m": "9000.60",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.68",
+            "bvps_hkd": "151.63",
+            "pf_consol_nd_pre_m": "3059.88",
+            "adj_nd_m": "77924.38",
+            "ffo_to_adj_nd_pct": "64.75"
+          }
+        ],
+        "end_2029_shares_change_pct": "0.00",
+        "end_2029_bvps_hkd": "151.63",
+        "end_2029_und_eps_hkd": "4.74"
+      },
+      "C_extreme_tail": {
+        "scenario": "C · 极限双杀（WTI $50+港口-15%+全额核销电讯商誉866.83亿）",
+        "years": [
+          {
+            "year": 2027,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "13227.00",
+            "rep_npat_m": "-73456.00",
+            "und_eps_hkd": "3.45",
+            "l2_steady_fcf_m": "10800.00",
+            "dps_hkd": "2.0000",
+            "sc_net_dps_hkd": "1.6000",
+            "div_paid_m": "7660.09",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.41",
+            "bvps_hkd": "131.40",
+            "pf_consol_nd_pre_m": "17293.97",
+            "adj_nd_m": "92158.47",
+            "ffo_to_adj_nd_pct": "44.49"
+          },
+          {
+            "year": 2028,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "13227.00",
+            "rep_npat_m": "13227.00",
+            "und_eps_hkd": "3.45",
+            "l2_steady_fcf_m": "10800.00",
+            "dps_hkd": "2.0000",
+            "sc_net_dps_hkd": "1.6000",
+            "div_paid_m": "7660.09",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.41",
+            "bvps_hkd": "132.85",
+            "pf_consol_nd_pre_m": "14154.06",
+            "adj_nd_m": "89018.56",
+            "ffo_to_adj_nd_pct": "46.06"
+          },
+          {
+            "year": 2029,
+            "shares_end_m": "3830.04",
+            "und_npat_m": "13227.00",
+            "rep_npat_m": "13227.00",
+            "und_eps_hkd": "3.45",
+            "l2_steady_fcf_m": "10800.00",
+            "dps_hkd": "2.0000",
+            "sc_net_dps_hkd": "1.6000",
+            "div_paid_m": "7660.09",
+            "buyback_m": "0.00",
+            "div_cover_x": "1.41",
+            "bvps_hkd": "134.31",
+            "pf_consol_nd_pre_m": "11014.15",
+            "adj_nd_m": "85878.65",
+            "ffo_to_adj_nd_pct": "47.74"
+          }
+        ],
+        "end_2029_shares_change_pct": "0.00",
+        "end_2029_bvps_hkd": "134.31",
+        "end_2029_und_eps_hkd": "3.45"
+      }
+    },
+    "a2_vs_a1_2029_eps_accretion_pct": "11.18",
+    "a2_vs_a1_2029_bvps_accretion_pct": "8.26"
+  },
+  "module_e_monitors": [
+    {
+      "id": "M1",
+      "indicator": "月度股本变动（回购注销执行）",
+      "current": "3,830.04M 股，零库存股（4年零回购）",
+      "green": "单季回购注销≥3,000万股或2027-03宣布年度百亿回购计划",
+      "yellow": "仅口头重申研究资本配置",
+      "red": "2027-03继续零回购且零特别息，现金趴账超2,200亿"
+    },
+    {
+      "id": "M2",
+      "indicator": "2027-03 全年业绩会现金去向与并购 IRR",
+      "current": "VF3 £43亿(>95%)已上划总部等待裁决",
+      "green": "宣布免税回购/特别息，或收购受监管高ROE基建(IRR≥9%)",
+      "yellow": "小额提升常规DPS 3%-5%，余款观望",
+      "red": "高价溢价收购低ROE电讯/零售资产或长期存3%存款"
+    },
+    {
+      "id": "M3",
+      "indicator": "屈臣氏分拆上市进展与分派路径",
+      "current": "26-11-12重申探索机会，尚未作任何决定",
+      "green": "港股/双地IPO现金募资+引入基石且无港股通强制补税摩擦",
+      "yellow": "推迟至2027H2后",
+      "red": "欧洲单地上市+全额实物分派致港股通强卖及10%股价补税"
+    },
+    {
+      "id": "M4",
+      "indicator": "屈臣氏西欧 & 中国区单店同店与 Pre-EBITDA",
+      "current": "26H1西欧本币EBITDA -2%(黄灯)，中国+4.3%",
+      "green": "西欧本币EBITDA回正>=+2%且中国减亏/微利",
+      "yellow": "西欧0%至-3%",
+      "red": "西欧同店转负且EBITDA连续两季跌超-5%"
+    },
+    {
+      "id": "M5",
+      "indicator": "3GE ex-UK EBITDAaL-Capex 与 Wind Tre 商誉",
+      "current": "1H26 +9.8%(55.48亿)，Q3意毛利-1%",
+      "green": "意净客户服务毛利正增长+年化FCF稳于100亿+",
+      "yellow": "意总毛利-1%至-3%",
+      "red": "WACC>=8.5%叠加FCF跌破85亿触发Wind Tre大额商誉减值"
+    },
+    {
+      "id": "M6",
+      "indicator": "Cenovus 油价/裂解价差与派现门槛",
+      "current": "WTI~$75/Crack~$34，交割Athabasca后ND回~C$7.3B(50%派现)",
+      "green": "WTI>=65+Crack>=24且ND回落至C$6B以下重启75%-100%派现",
+      "yellow": "WTI 60-65 / Crack 20-24",
+      "red": "WTI<=60叠Crack<=24致长和份额盈利回撤>-40亿/年"
+    },
+    {
+      "id": "M7",
+      "indicator": "CKI/PAH UKPN 缺口与千亿现金再投资",
+      "current": "20.57亿/年缺口被1,005亿现金3%-4%存息覆盖70%-93%",
+      "green": "完成>=6%-8% ROE监管资产再部署",
+      "yellow": "吃息过渡（存息>=3.0%）",
+      "red": "降息至<=2.0%且无替代收购致基建盈利缺口扩大至>15亿/年"
+    },
+    {
+      "id": "M8",
+      "indicator": "巴拿马港口核销/仲裁与 BlackRock-TiL 交易",
+      "current": "年化损益<1.3%集团EBITDA，26H1未核销，BIT索赔>$15亿",
+      "green": "新安排引入中资战投获批落地或仲裁获实质现金赔付",
+      "yellow": "继续拉锯但其他港口吞吐+3%",
+      "red": "26年报大额撇账叠加欧美/拉美其他港口特许权仿效毁约"
+    },
+    {
+      "id": "M9",
+      "indicator": "集团综合净浮息头寸与英镑未对冲敞口",
+      "current": "备考净浮息现金+1,265~1,304亿；英镑净现金563亿",
+      "green": "降息周期锁定长端存单/适度还高息贷并有序结汇英镑",
+      "yellow": "被动随欧英降息损净息10-13亿",
+      "red": "英镑骤贬>=15%叠利率骤降150bp+致汇兑+利息双损>35亿"
+    },
+    {
+      "id": "M10",
+      "indicator": "公司治理、CCT 续签与港股通南向持股",
+      "current": "CCT 26-12-31到期，PwC外反41.89%，南向1.5705%",
+      "green": "CCT按公允上限续签、引入独立董事及股权激励绑定PB/FCF",
+      "yellow": "维持现有纯现金酌情花红体系",
+      "red": "出现非公允关联资产置换或2027 AGM外部反对率再度飙升"
+    }
+  ],
+  "checks": [
+    {
+      "name": "total_archived_primary_files_52",
+      "passed": true,
+      "detail": "actual=52"
+    },
+    {
+      "name": "mcap_exact",
+      "passed": true,
+      "detail": "240143.79"
+    },
+    {
+      "name": "hq_drag_1h26_exact",
+      "passed": true,
+      "detail": "2274"
+    },
+    {
+      "name": "hq_drag_ttm_exact",
+      "passed": true,
+      "detail": "-2616"
+    },
+    {
+      "name": "spectrum_net_ex_hthk",
+      "passed": true,
+      "detail": "1265"
+    },
+    {
+      "name": "debt_like_base_exact",
+      "passed": true,
+      "detail": "8013"
+    },
+    {
+      "name": "listed_total_base",
+      "passed": true,
+      "detail": "228524.08"
+    },
+    {
+      "name": "path_a_eq_path_b_net_debt",
+      "passed": true,
+      "detail": "58076.88 vs 58076.88"
+    },
+    {
+      "name": "other_6_listed_exact",
+      "passed": true,
+      "detail": "29265.03"
+    },
+    {
+      "name": "path_a_eq_b_optimistic",
+      "passed": true,
+      "detail": "A=585190.64, B=585190.64"
+    },
+    {
+      "name": "path_a_eq_b_base",
+      "passed": true,
+      "detail": "A=511476.03, B=511476.03"
+    },
+    {
+      "name": "path_a_eq_b_bear",
+      "passed": true,
+      "detail": "A=445686.46, B=445686.46"
+    },
+    {
+      "name": "path_a_eq_b_s1_stress",
+      "passed": true,
+      "detail": "A=412847.22, B=412847.22"
+    },
+    {
+      "name": "path_a_eq_b_s2_extreme",
+      "passed": true,
+      "detail": "A=341940.89, B=341940.89"
+    },
+    {
+      "name": "base_core_op_nav",
+      "passed": true,
+      "detail": "511476.03"
+    },
+    {
+      "name": "unlisted_base_gross_ev",
+      "passed": true,
+      "detail": "341028.83"
+    },
+    {
+      "name": "pf_cash_pool_exact",
+      "passed": true,
+      "detail": "225780.12"
+    },
+    {
+      "name": "a2_eps_accretion_positive",
+      "passed": true,
+      "detail": "11.18"
+    },
+    {
+      "name": "a2_bvps_accretion_positive",
+      "passed": true,
+      "detail": "8.26"
+    }
+  ],
+  "checks_passed": 19,
+  "checks_failed": 0
+}
