@@ -1,0 +1,1429 @@
+{
+  "meta": {
+    "company": "众安在线财产保险股份有限公司 (06060.HK)",
+    "chapter": "第 6 章：同业横比、SOTP、2026Q4–2029E 联合压测与双向反证",
+    "updated": "2026-12-17",
+    "frozen_anchor_date": "2026-12-16",
+    "fx_rates": {
+      "HKD_to_CNY": "0.85603",
+      "USD_to_CNY": "6.7061"
+    },
+    "share_capital": {
+      "total": 1684812900,
+      "h_shares": 1634812900,
+      "domestic_shares": 50000000
+    },
+    "disclaimer": "仅供投研参考，不构成投资建议；不设目标价、不分配主观概率。"
+  },
+  "new_archived_pdfs": [
+    {
+      "filename": "20260326_中国财险_2025全年业绩公告.pdf",
+      "bytes": 4478360,
+      "mib": "4.27",
+      "pages": 275,
+      "chars": 199171,
+      "sha256": "3c8fbd056072d2bf2abe3030969630e53012b3075bac46e8d1dc9fe2779d7b8a"
+    },
+    {
+      "filename": "20260828_中国财险_2026中期业绩公告.pdf",
+      "bytes": 1602206,
+      "mib": "1.53",
+      "pages": 83,
+      "chars": 57001,
+      "sha256": "5e2ec79b588b5e4c346a690dab7b1cef4c0c7e0ecb7f293a264eafaf479ab577"
+    },
+    {
+      "filename": "20261201_中国财险_2026年11月证券变动月报表.pdf",
+      "bytes": 447187,
+      "mib": "0.43",
+      "pages": 5,
+      "chars": 1645,
+      "sha256": "697041225430b960bbe1a789c2a872af2afaa19a9e5d02ec32ed9a2bcf924e12"
+    },
+    {
+      "filename": "20260330_中国再保险_2025全年业绩公告.pdf",
+      "bytes": 663842,
+      "mib": "0.63",
+      "pages": 74,
+      "chars": 51538,
+      "sha256": "c59ee6d4296927818a24274a5f5937e17f5e16c6bfff2bc9364584efd199740f"
+    },
+    {
+      "filename": "20260828_中国再保险_2026中期业绩公告.pdf",
+      "bytes": 608434,
+      "mib": "0.58",
+      "pages": 71,
+      "chars": 47702,
+      "sha256": "bff1792ddfa91dcb7a952c8ec4d9b4be20774f591e7167bb21b4107a61047df4"
+    },
+    {
+      "filename": "20261204_中国再保险_2026年11月证券变动月报表.pdf",
+      "bytes": 151812,
+      "mib": "0.14",
+      "pages": 11,
+      "chars": 3304,
+      "sha256": "d9b795c6982e7dc1944f15252a1b29d40f415037f72ecaab574fc361229d564a"
+    },
+    {
+      "filename": "20261203_中国平安_2026年11月证券变动月报表.pdf",
+      "bytes": 464376,
+      "mib": "0.44",
+      "pages": 6,
+      "chars": 2470,
+      "sha256": "06ec4f7a2eb67bc653d146f72f3de24bcc60dd043394452283c63f86b911db45"
+    },
+    {
+      "filename": "20260326_中国太保_2025全年业绩公告.pdf",
+      "bytes": 3605315,
+      "mib": "3.44",
+      "pages": 268,
+      "chars": 242763,
+      "sha256": "c9aa6a12c75d0dfbed417877a844be140a0e9a8995d53fc6bf4d2f21fe60a6e9"
+    },
+    {
+      "filename": "20260827_中国太保_2026中期业绩公告.pdf",
+      "bytes": 2266486,
+      "mib": "2.16",
+      "pages": 118,
+      "chars": 111712,
+      "sha256": "7e879ac67d1e07ddc069b8997e0a7378836e6a1b844e9bfddc7f5518e3df1ad2"
+    },
+    {
+      "filename": "20261203_中国太保_2026年11月证券变动月报表.pdf",
+      "bytes": 491032,
+      "mib": "0.47",
+      "pages": 6,
+      "chars": 2594,
+      "sha256": "04a5fb6aa6853e24dc3e54f7affd8790799241ab98051a11ac9042e75b582556"
+    },
+    {
+      "filename": "20260325_中国太平_2025全年业绩公告.pdf",
+      "bytes": 4008234,
+      "mib": "3.82",
+      "pages": 265,
+      "chars": 322978,
+      "sha256": "931839799bda78348019a8b77bd21f450770a880c492f1ef537246f54fc3d6be"
+    },
+    {
+      "filename": "20260825_中国太平_2026中期业绩公告.pdf",
+      "bytes": 1618256,
+      "mib": "1.54",
+      "pages": 97,
+      "chars": 110672,
+      "sha256": "b5a95b04f73d70ccff3ad0560e2a85786afe819aeeb6a7d7588c430fd958dd04"
+    },
+    {
+      "filename": "20261201_中国太平_2026年11月证券变动月报表.pdf",
+      "bytes": 126207,
+      "mib": "0.12",
+      "pages": 10,
+      "chars": 1884,
+      "sha256": "81aedae210ba95b13530f98b54d79b00d8853fc71c771bb2b149e2dfb6a63203"
+    },
+    {
+      "filename": "20260316_阳光保险_2025全年业绩公告.pdf",
+      "bytes": 872990,
+      "mib": "0.83",
+      "pages": 105,
+      "chars": 67374,
+      "sha256": "45b9f376a0d4778365402b134ae45aa676b0034c179bb9e8c1e0e191a2a8bd7f"
+    },
+    {
+      "filename": "20260828_阳光保险_2026中期业绩公告.pdf",
+      "bytes": 1637354,
+      "mib": "1.56",
+      "pages": 97,
+      "chars": 65335,
+      "sha256": "78ed2f49c48e07fc64abd218fd02b224c9d71f913fcea8d00290c3ea9f4db7c1"
+    },
+    {
+      "filename": "20261203_阳光保险_2026年11月证券变动月报表.pdf",
+      "bytes": 150088,
+      "mib": "0.14",
+      "pages": 11,
+      "chars": 3242,
+      "sha256": "e41763cc42ddc29e86cece2a8a7ebbb5ed76df34b5136be98a93726f65586ef7"
+    }
+  ],
+  "external_direct_links_gt_5mib": [
+    {
+      "name": "中国平安_2025全年业绩公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600953_c.pdf",
+      "note": "体积7.04MiB超5MiB红线，按AGENTS规范仅保留直链与核实摘录"
+    },
+    {
+      "name": "中国平安_2026中期业绩公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000762_c.pdf",
+      "note": "体积5.72MiB(重压5.15MiB)仍超5MiB红线，仅保留直链与核实摘录"
+    }
+  ],
+  "peer_comparison_20261216": [
+    {
+      "code": "06060.HK",
+      "name": "众安在线",
+      "ccy": "CNY",
+      "price_hkd": "8.040",
+      "price_cny": "6.8825",
+      "shares_m": "1684.81",
+      "mkt_cap_hkd_yi": "135.46",
+      "mkt_cap_cny_yi": "115.96",
+      "eq_26h1_m": "26939.492",
+      "bvps_in_ccy": "15.9896",
+      "pb_26h1": "0.4304",
+      "np_ttm_m": "1984.00",
+      "pe_ttm": "5.84",
+      "roe_ttm_pct": "7.36",
+      "roe_fy25_end_pct": "4.33",
+      "pc_cor_26h1_pct": "95.5",
+      "pc_cor_25fy_pct": "95.8",
+      "solvency_26h1_pct": "287.70",
+      "solvency_note": "26Q3财险290.35%(IRR BB)",
+      "dps_fy25_tot": "0",
+      "dps_ttm": "0",
+      "payout_fy25_pct": "0.00",
+      "div_yield_fy25_gross_pct": "0.00",
+      "div_yield_ttm_gross_pct": "0.00",
+      "div_yield_ttm_sc_net_pct": "0.00",
+      "implied_roe_ke10_g0_pct": "4.30",
+      "implied_roe_ke10_g2_pct": "5.44",
+      "roe_cushion_vs_g0_pct": "3.06",
+      "note": "纯互联网财险;常态校准ROE 4.46%(26Q3备考)/4.34%(26H1)"
+    },
+    {
+      "code": "02328.HK",
+      "name": "中国财险",
+      "ccy": "CNY",
+      "price_hkd": "16.460",
+      "price_cny": "14.0903",
+      "shares_m": "22242.77",
+      "mkt_cap_hkd_yi": "3661.16",
+      "mkt_cap_cny_yi": "3134.06",
+      "eq_26h1_m": "303688",
+      "bvps_in_ccy": "13.6533",
+      "pb_26h1": "1.0320",
+      "np_ttm_m": "48212.00",
+      "pe_ttm": "6.50",
+      "roe_ttm_pct": "15.88",
+      "roe_fy25_end_pct": "14.12",
+      "pc_cor_26h1_pct": "94.0",
+      "pc_cor_25fy_pct": "97.5",
+      "solvency_26h1_pct": "237.2",
+      "solvency_note": "核心213.8%",
+      "dps_fy25_tot": "0.68",
+      "dps_ttm": "0.78",
+      "payout_fy25_pct": "37.47",
+      "div_yield_fy25_gross_pct": "4.83",
+      "div_yield_ttm_gross_pct": "5.54",
+      "div_yield_ttm_sc_net_pct": "4.43",
+      "implied_roe_ke10_g0_pct": "10.32",
+      "implied_roe_ke10_g2_pct": "10.26",
+      "roe_cushion_vs_g0_pct": "5.56",
+      "note": "传统车险/非车险纯财险龙头"
+    },
+    {
+      "code": "01508.HK",
+      "name": "中国再保险",
+      "ccy": "CNY",
+      "price_hkd": "1.125",
+      "price_cny": "0.9630",
+      "shares_m": "42479.81",
+      "mkt_cap_hkd_yi": "477.90",
+      "mkt_cap_cny_yi": "409.09",
+      "eq_26h1_m": "112556.164",
+      "bvps_in_ccy": "2.6496",
+      "pb_26h1": "0.3635",
+      "np_ttm_m": "10714.39",
+      "pe_ttm": "3.82",
+      "roe_ttm_pct": "9.52",
+      "roe_fy25_end_pct": "8.91",
+      "pc_cor_26h1_pct": "95.19",
+      "pc_cor_25fy_pct": "99.17",
+      "solvency_26h1_pct": "185",
+      "solvency_note": "集团185%/中再产220%/大地287%",
+      "dps_fy25_tot": "0.0691",
+      "dps_ttm": "0.0691",
+      "payout_fy25_pct": "30.04",
+      "div_yield_fy25_gross_pct": "7.18",
+      "div_yield_ttm_gross_pct": "7.18",
+      "div_yield_ttm_sc_net_pct": "5.74",
+      "implied_roe_ke10_g0_pct": "3.63",
+      "implied_roe_ke10_g2_pct": "4.91",
+      "roe_cushion_vs_g0_pct": "5.88",
+      "note": "再保险+大地直保;大地26年起停新融信保"
+    },
+    {
+      "code": "02318.HK",
+      "name": "中国平安",
+      "ccy": "CNY",
+      "price_hkd": "49.620",
+      "price_cny": "42.4762",
+      "shares_m": "18107.64",
+      "mkt_cap_hkd_yi": "8985.01",
+      "mkt_cap_cny_yi": "7691.44",
+      "eq_26h1_m": "1028084",
+      "bvps_in_ccy": "56.7762",
+      "pb_26h1": "0.7481",
+      "np_ttm_m": "159316.00",
+      "pe_ttm": "4.83",
+      "roe_ttm_pct": "15.50",
+      "roe_fy25_end_pct": "13.47",
+      "pc_cor_26h1_pct": "95.1",
+      "pc_cor_25fy_pct": "96.8",
+      "solvency_26h1_pct": "198.1",
+      "solvency_note": "集团198.1%/平安产险228.5%",
+      "dps_fy25_tot": "2.70",
+      "dps_ttm": "2.73",
+      "payout_fy25_pct": "36.27",
+      "div_yield_fy25_gross_pct": "6.36",
+      "div_yield_ttm_gross_pct": "6.43",
+      "div_yield_ttm_sc_net_pct": "5.14",
+      "implied_roe_ke10_g0_pct": "7.48",
+      "implied_roe_ke10_g2_pct": "7.99",
+      "roe_cushion_vs_g0_pct": "8.02",
+      "note": "综合金融集团(寿险+产险+银行+资管)"
+    },
+    {
+      "code": "02601.HK",
+      "name": "中国太保",
+      "ccy": "CNY",
+      "price_hkd": "25.620",
+      "price_cny": "21.9315",
+      "shares_m": "9620.34",
+      "mkt_cap_hkd_yi": "2464.73",
+      "mkt_cap_cny_yi": "2109.88",
+      "eq_26h1_m": "319196",
+      "bvps_in_ccy": "33.1793",
+      "pb_26h1": "0.6610",
+      "np_ttm_m": "56395.00",
+      "pe_ttm": "3.74",
+      "roe_ttm_pct": "17.67",
+      "roe_fy25_end_pct": "17.71",
+      "pc_cor_26h1_pct": "95.0",
+      "pc_cor_25fy_pct": "97.5",
+      "solvency_26h1_pct": "255",
+      "solvency_note": "集团255%/太保产险240%",
+      "dps_fy25_tot": "1.15",
+      "dps_ttm": "1.57",
+      "payout_fy25_pct": "20.68",
+      "div_yield_fy25_gross_pct": "5.24",
+      "div_yield_ttm_gross_pct": "7.16",
+      "div_yield_ttm_sc_net_pct": "5.73",
+      "implied_roe_ke10_g0_pct": "6.61",
+      "implied_roe_ke10_g2_pct": "7.29",
+      "roe_cushion_vs_g0_pct": "11.06",
+      "note": "寿险+产险双轮;26H1首次派中期息0.42元"
+    },
+    {
+      "code": "00966.HK",
+      "name": "中国太平",
+      "ccy": "HKD",
+      "price_hkd": "16.020",
+      "price_cny": "13.7136",
+      "shares_m": "3594.02",
+      "mkt_cap_hkd_yi": "575.76",
+      "mkt_cap_cny_yi": "492.87",
+      "eq_26h1_m": "103637.75",
+      "bvps_in_ccy": "28.8362",
+      "pb_26h1": "0.5556",
+      "np_ttm_m": "33167.53",
+      "pe_ttm": "1.74",
+      "roe_ttm_pct": "32.00",
+      "roe_fy25_end_pct": "28.44",
+      "pc_cor_26h1_pct": "98.0",
+      "pc_cor_25fy_pct": "98.8",
+      "solvency_26h1_pct": "240",
+      "solvency_note": "太平财险240%/太平人寿215%",
+      "dps_fy25_tot": "1.23",
+      "dps_ttm": "1.23",
+      "payout_fy25_pct": "16.34",
+      "div_yield_fy25_gross_pct": "7.68",
+      "div_yield_ttm_gross_pct": "7.68",
+      "div_yield_ttm_sc_net_pct": "6.14",
+      "implied_roe_ke10_g0_pct": "5.56",
+      "implied_roe_ke10_g2_pct": "6.44",
+      "roe_cushion_vs_g0_pct": "26.45",
+      "note": "HKD报账红筹(港股通个人按非H股20%代扣);25FY含新税收政策一次性红利"
+    },
+    {
+      "code": "06963.HK",
+      "name": "阳光保险",
+      "ccy": "CNY",
+      "price_hkd": "3.220",
+      "price_cny": "2.7564",
+      "shares_m": "11501.52",
+      "mkt_cap_hkd_yi": "370.35",
+      "mkt_cap_cny_yi": "317.03",
+      "eq_26h1_m": "55337",
+      "bvps_in_ccy": "4.8113",
+      "pb_26h1": "0.5729",
+      "np_ttm_m": "7612.00",
+      "pe_ttm": "4.16",
+      "roe_ttm_pct": "13.76",
+      "roe_fy25_end_pct": "10.84",
+      "pc_cor_26h1_pct": "98.7",
+      "pc_cor_25fy_pct": "102.1",
+      "solvency_26h1_pct": "185",
+      "solvency_note": "集团185%/阳光财险241%",
+      "dps_fy25_tot": "0.19",
+      "dps_ttm": "0.19",
+      "payout_fy25_pct": "34.65",
+      "div_yield_fy25_gross_pct": "6.89",
+      "div_yield_ttm_gross_pct": "6.89",
+      "div_yield_ttm_sc_net_pct": "5.51",
+      "implied_roe_ke10_g0_pct": "5.73",
+      "implied_roe_ke10_g2_pct": "6.58",
+      "roe_cushion_vs_g0_pct": "8.03",
+      "note": "25FY保证险COR 129.0%拖累;26年停新融信保"
+    }
+  ],
+  "sotp_path_a_balance_sheet_nav": {
+    "opt": {
+      "start_26h1_eq_yi": "269.3949",
+      "q3_cas_delta_yi": "-7.1361",
+      "start_26q3_pf_eq_yi": "262.2588",
+      "adj_ch3_jv_prepay_yi": "1.75",
+      "adj_ch3_software_yi": "0.00",
+      "adj_ch2_l3_trust_yi": "0.00",
+      "adj_ch4_bund_bldg_yi": "0.00",
+      "adj_26q4td_fvtpl_buf_yi": "0.00",
+      "total_adj_yi": "1.75",
+      "econ_nav_yi": "264.01",
+      "econ_nav_ps_cny": "15.6699",
+      "econ_nav_ps_hkd": "18.31",
+      "p_to_nav": "0.4392",
+      "discount_pct": "56.08",
+      "memo_26h1_ex_q3q4_nav_yi": "271.14"
+    },
+    "base": {
+      "start_26h1_eq_yi": "269.3949",
+      "q3_cas_delta_yi": "-7.1361",
+      "start_26q3_pf_eq_yi": "262.2588",
+      "adj_ch3_jv_prepay_yi": "-13.04",
+      "adj_ch3_software_yi": "-3.15",
+      "adj_ch2_l3_trust_yi": "-1.19",
+      "adj_ch4_bund_bldg_yi": "-2.00",
+      "adj_26q4td_fvtpl_buf_yi": "-3.50",
+      "total_adj_yi": "-22.88",
+      "econ_nav_yi": "239.38",
+      "econ_nav_ps_cny": "14.2080",
+      "econ_nav_ps_hkd": "16.60",
+      "p_to_nav": "0.4844",
+      "discount_pct": "51.56",
+      "memo_26h1_ex_q3q4_nav_yi": "250.01"
+    },
+    "pess": {
+      "start_26h1_eq_yi": "269.3949",
+      "q3_cas_delta_yi": "-7.1361",
+      "start_26q3_pf_eq_yi": "262.2588",
+      "adj_ch3_jv_prepay_yi": "-31.52",
+      "adj_ch3_software_yi": "-6.30",
+      "adj_ch2_l3_trust_yi": "-2.96",
+      "adj_ch4_bund_bldg_yi": "-4.00",
+      "adj_26q4td_fvtpl_buf_yi": "-7.00",
+      "total_adj_yi": "-51.78",
+      "econ_nav_yi": "210.48",
+      "econ_nav_ps_cny": "12.4927",
+      "econ_nav_ps_hkd": "14.59",
+      "p_to_nav": "0.5509",
+      "discount_pct": "44.91",
+      "memo_26h1_ex_q3q4_nav_yi": "224.61"
+    },
+    "s1": {
+      "start_26h1_eq_yi": "269.3949",
+      "q3_cas_delta_yi": "-7.1361",
+      "start_26q3_pf_eq_yi": "262.2588",
+      "adj_ch3_jv_prepay_yi": "-31.52",
+      "adj_ch3_software_yi": "-6.30",
+      "adj_ch2_l3_trust_yi": "-3.56",
+      "adj_ch4_bund_bldg_yi": "-4.50",
+      "adj_26q4td_fvtpl_buf_yi": "-10.50",
+      "total_adj_yi": "-56.38",
+      "econ_nav_yi": "205.88",
+      "econ_nav_ps_cny": "12.2197",
+      "econ_nav_ps_hkd": "14.27",
+      "p_to_nav": "0.5632",
+      "discount_pct": "43.68",
+      "memo_26h1_ex_q3q4_nav_yi": "223.51"
+    },
+    "s2": {
+      "start_26h1_eq_yi": "269.3949",
+      "q3_cas_delta_yi": "-7.1361",
+      "start_26q3_pf_eq_yi": "262.2588",
+      "adj_ch3_jv_prepay_yi": "-44.62",
+      "adj_ch3_software_yi": "-6.30",
+      "adj_ch2_l3_trust_yi": "-4.74",
+      "adj_ch4_bund_bldg_yi": "-5.50",
+      "adj_26q4td_fvtpl_buf_yi": "-15.00",
+      "total_adj_yi": "-76.16",
+      "econ_nav_yi": "186.10",
+      "econ_nav_ps_cny": "11.0457",
+      "econ_nav_ps_hkd": "12.90",
+      "p_to_nav": "0.6231",
+      "discount_pct": "37.69",
+      "memo_26h1_ex_q3q4_nav_yi": "208.23"
+    }
+  },
+  "sotp_path_b_earnings_plus_excess_cap": {
+    "opt": {
+      "core_pbt_ex_assoc_yi": "31.42",
+      "core_ni_ex_assoc_yi": "22.94",
+      "core_roe_on_172_84_pct": "13.27",
+      "req_op_cap_yi": "172.84",
+      "excess_pool_yi": "76.22",
+      "op_val_locked_yi": "172.84",
+      "exc_val_locked_yi": "45.73",
+      "ch3_assoc_val_yi": "51.95",
+      "total_locked_yi": "270.52",
+      "ps_locked_hkd": "18.76",
+      "p_to_pathb_locked": "0.4286",
+      "op_val_unlocked_yi": "198.77",
+      "exc_val_unlocked_yi": "72.41",
+      "total_unlocked_yi": "323.13",
+      "ps_unlocked_hkd": "22.40",
+      "p_to_pathb_unlocked": "0.3589"
+    },
+    "base": {
+      "core_pbt_ex_assoc_yi": "16.70",
+      "core_ni_ex_assoc_yi": "11.86",
+      "core_roe_on_172_84_pct": "6.86",
+      "req_op_cap_yi": "172.84",
+      "excess_pool_yi": "72.72",
+      "op_val_locked_yi": "77.78",
+      "exc_val_locked_yi": "36.36",
+      "ch3_assoc_val_yi": "37.16",
+      "total_locked_yi": "151.30",
+      "ps_locked_hkd": "10.49",
+      "p_to_pathb_locked": "0.7664",
+      "op_val_unlocked_yi": "112.35",
+      "exc_val_unlocked_yi": "65.45",
+      "total_unlocked_yi": "214.95",
+      "ps_unlocked_hkd": "14.90",
+      "p_to_pathb_unlocked": "0.5394"
+    },
+    "pess": {
+      "core_pbt_ex_assoc_yi": "0.31",
+      "core_ni_ex_assoc_yi": "0.22",
+      "core_roe_on_172_84_pct": "0.13",
+      "req_op_cap_yi": "172.84",
+      "excess_pool_yi": "69.22",
+      "op_val_locked_yi": "60.49",
+      "exc_val_locked_yi": "31.15",
+      "ch3_assoc_val_yi": "18.68",
+      "total_locked_yi": "110.32",
+      "ps_locked_hkd": "7.65",
+      "p_to_pathb_locked": "1.0511",
+      "op_val_unlocked_yi": "77.78",
+      "exc_val_unlocked_yi": "58.84",
+      "total_unlocked_yi": "155.30",
+      "ps_unlocked_hkd": "10.77",
+      "p_to_pathb_unlocked": "0.7467"
+    },
+    "s1": {
+      "core_pbt_ex_assoc_yi": "0.31",
+      "core_ni_ex_assoc_yi": "0.22",
+      "core_roe_on_172_84_pct": "0.13",
+      "req_op_cap_yi": "172.84",
+      "excess_pool_yi": "65.72",
+      "op_val_locked_yi": "51.85",
+      "exc_val_locked_yi": "26.29",
+      "ch3_assoc_val_yi": "18.68",
+      "total_locked_yi": "96.82",
+      "ps_locked_hkd": "6.71",
+      "p_to_pathb_locked": "1.1977",
+      "op_val_unlocked_yi": "69.14",
+      "exc_val_unlocked_yi": "52.58",
+      "total_unlocked_yi": "140.39",
+      "ps_unlocked_hkd": "9.73",
+      "p_to_pathb_unlocked": "0.8260"
+    },
+    "s2": {
+      "core_pbt_ex_assoc_yi": "-3.50",
+      "core_ni_ex_assoc_yi": "-3.50",
+      "core_roe_on_172_84_pct": "-2.02",
+      "req_op_cap_yi": "172.84",
+      "excess_pool_yi": "61.22",
+      "op_val_locked_yi": "43.21",
+      "exc_val_locked_yi": "21.43",
+      "ch3_assoc_val_yi": "5.58",
+      "total_locked_yi": "70.22",
+      "ps_locked_hkd": "4.87",
+      "p_to_pathb_locked": "1.6514",
+      "op_val_unlocked_yi": "60.49",
+      "exc_val_unlocked_yi": "45.92",
+      "total_unlocked_yi": "111.99",
+      "ps_unlocked_hkd": "7.76",
+      "p_to_pathb_unlocked": "1.0354"
+    }
+  },
+  "reverse_engineering_and_matrices": {
+    "calibrated_group_matrix_isr340": [
+      {
+        "cor_pct": "94.0",
+        "uw_pbt_yi": "20.40",
+        "cells": [
+          {
+            "fin_net_yield_pct": "1.11",
+            "fin_pbt_yi": "3.33",
+            "group_pbt_yi": "18.33",
+            "group_ni_yi": "13.01",
+            "roe_on_26q3_pf_pct": "4.96",
+            "implied_pe": "8.91"
+          },
+          {
+            "fin_net_yield_pct": "2.32",
+            "fin_pbt_yi": "6.96",
+            "group_pbt_yi": "21.96",
+            "group_ni_yi": "15.59",
+            "roe_on_26q3_pf_pct": "5.95",
+            "implied_pe": "7.44"
+          },
+          {
+            "fin_net_yield_pct": "3.25",
+            "fin_pbt_yi": "9.75",
+            "group_pbt_yi": "24.75",
+            "group_ni_yi": "17.57",
+            "roe_on_26q3_pf_pct": "6.70",
+            "implied_pe": "6.60"
+          },
+          {
+            "fin_net_yield_pct": "4.97",
+            "fin_pbt_yi": "14.91",
+            "group_pbt_yi": "29.91",
+            "group_ni_yi": "21.24",
+            "roe_on_26q3_pf_pct": "8.10",
+            "implied_pe": "5.46"
+          }
+        ]
+      },
+      {
+        "cor_pct": "95.5",
+        "uw_pbt_yi": "15.30",
+        "cells": [
+          {
+            "fin_net_yield_pct": "1.11",
+            "fin_pbt_yi": "3.33",
+            "group_pbt_yi": "13.23",
+            "group_ni_yi": "9.39",
+            "roe_on_26q3_pf_pct": "3.58",
+            "implied_pe": "12.34"
+          },
+          {
+            "fin_net_yield_pct": "2.32",
+            "fin_pbt_yi": "6.96",
+            "group_pbt_yi": "16.86",
+            "group_ni_yi": "11.97",
+            "roe_on_26q3_pf_pct": "4.56",
+            "implied_pe": "9.69"
+          },
+          {
+            "fin_net_yield_pct": "3.25",
+            "fin_pbt_yi": "9.75",
+            "group_pbt_yi": "19.65",
+            "group_ni_yi": "13.95",
+            "roe_on_26q3_pf_pct": "5.32",
+            "implied_pe": "8.31"
+          },
+          {
+            "fin_net_yield_pct": "4.97",
+            "fin_pbt_yi": "14.91",
+            "group_pbt_yi": "24.81",
+            "group_ni_yi": "17.62",
+            "roe_on_26q3_pf_pct": "6.72",
+            "implied_pe": "6.58"
+          }
+        ]
+      },
+      {
+        "cor_pct": "96.42",
+        "uw_pbt_yi": "12.17",
+        "cells": [
+          {
+            "fin_net_yield_pct": "1.11",
+            "fin_pbt_yi": "3.33",
+            "group_pbt_yi": "10.10",
+            "group_ni_yi": "7.17",
+            "roe_on_26q3_pf_pct": "2.73",
+            "implied_pe": "16.17"
+          },
+          {
+            "fin_net_yield_pct": "2.32",
+            "fin_pbt_yi": "6.96",
+            "group_pbt_yi": "13.73",
+            "group_ni_yi": "9.75",
+            "roe_on_26q3_pf_pct": "3.72",
+            "implied_pe": "11.89"
+          },
+          {
+            "fin_net_yield_pct": "3.25",
+            "fin_pbt_yi": "9.75",
+            "group_pbt_yi": "16.52",
+            "group_ni_yi": "11.73",
+            "roe_on_26q3_pf_pct": "4.47",
+            "implied_pe": "9.88"
+          },
+          {
+            "fin_net_yield_pct": "4.97",
+            "fin_pbt_yi": "14.91",
+            "group_pbt_yi": "21.68",
+            "group_ni_yi": "15.39",
+            "roe_on_26q3_pf_pct": "5.87",
+            "implied_pe": "7.53"
+          }
+        ]
+      },
+      {
+        "cor_pct": "98.0",
+        "uw_pbt_yi": "6.80",
+        "cells": [
+          {
+            "fin_net_yield_pct": "1.11",
+            "fin_pbt_yi": "3.33",
+            "group_pbt_yi": "4.73",
+            "group_ni_yi": "3.36",
+            "roe_on_26q3_pf_pct": "1.28",
+            "implied_pe": "34.53"
+          },
+          {
+            "fin_net_yield_pct": "2.32",
+            "fin_pbt_yi": "6.96",
+            "group_pbt_yi": "8.36",
+            "group_ni_yi": "5.94",
+            "roe_on_26q3_pf_pct": "2.26",
+            "implied_pe": "19.54"
+          },
+          {
+            "fin_net_yield_pct": "3.25",
+            "fin_pbt_yi": "9.75",
+            "group_pbt_yi": "11.15",
+            "group_ni_yi": "7.92",
+            "roe_on_26q3_pf_pct": "3.02",
+            "implied_pe": "14.65"
+          },
+          {
+            "fin_net_yield_pct": "4.97",
+            "fin_pbt_yi": "14.91",
+            "group_pbt_yi": "16.31",
+            "group_ni_yi": "11.58",
+            "roe_on_26q3_pf_pct": "4.42",
+            "implied_pe": "10.01"
+          }
+        ]
+      },
+      {
+        "cor_pct": "99.0",
+        "uw_pbt_yi": "3.40",
+        "cells": [
+          {
+            "fin_net_yield_pct": "1.11",
+            "fin_pbt_yi": "3.33",
+            "group_pbt_yi": "1.33",
+            "group_ni_yi": "0.94",
+            "roe_on_26q3_pf_pct": "0.36",
+            "implied_pe": "122.80"
+          },
+          {
+            "fin_net_yield_pct": "2.32",
+            "fin_pbt_yi": "6.96",
+            "group_pbt_yi": "4.96",
+            "group_ni_yi": "3.52",
+            "roe_on_26q3_pf_pct": "1.34",
+            "implied_pe": "32.93"
+          },
+          {
+            "fin_net_yield_pct": "3.25",
+            "fin_pbt_yi": "9.75",
+            "group_pbt_yi": "7.75",
+            "group_ni_yi": "5.50",
+            "roe_on_26q3_pf_pct": "2.10",
+            "implied_pe": "21.07"
+          },
+          {
+            "fin_net_yield_pct": "4.97",
+            "fin_pbt_yi": "14.91",
+            "group_pbt_yi": "12.91",
+            "group_ni_yi": "9.17",
+            "roe_on_26q3_pf_pct": "3.50",
+            "implied_pe": "12.65"
+          }
+        ]
+      }
+    ],
+    "ex_zai_q3_pf_eq_yi": "220.69",
+    "pb_ex_zai_q3_pf": "0.5254",
+    "ex_all_jv_sw_q3_pf_eq_yi": "205.76",
+    "pb_ex_all_jv_sw_q3_pf": "0.5636",
+    "book_discount_q3_pf_yi": "146.30",
+    "econ_discount_vs_base_nav_yi": "123.42",
+    "ye26_bvps_pb_matrix": [
+      {
+        "deloitte_zai_imp_yi": "0",
+        "cells": [
+          {
+            "q4_mkt_shock_yi": "0",
+            "ye26_eq_yi": "265.26",
+            "ye26_bvps_cny": "15.74",
+            "ye26_pb": "0.4371"
+          },
+          {
+            "q4_mkt_shock_yi": "-3.50",
+            "ye26_eq_yi": "261.76",
+            "ye26_bvps_cny": "15.54",
+            "ye26_pb": "0.4430"
+          },
+          {
+            "q4_mkt_shock_yi": "-7.00",
+            "ye26_eq_yi": "258.26",
+            "ye26_bvps_cny": "15.33",
+            "ye26_pb": "0.4490"
+          },
+          {
+            "q4_mkt_shock_yi": "-12.00",
+            "ye26_eq_yi": "253.26",
+            "ye26_bvps_cny": "15.03",
+            "ye26_pb": "0.4579"
+          }
+        ]
+      },
+      {
+        "deloitte_zai_imp_yi": "-13.07",
+        "cells": [
+          {
+            "q4_mkt_shock_yi": "0",
+            "ye26_eq_yi": "252.19",
+            "ye26_bvps_cny": "14.97",
+            "ye26_pb": "0.4598"
+          },
+          {
+            "q4_mkt_shock_yi": "-3.50",
+            "ye26_eq_yi": "248.69",
+            "ye26_bvps_cny": "14.76",
+            "ye26_pb": "0.4663"
+          },
+          {
+            "q4_mkt_shock_yi": "-7.00",
+            "ye26_eq_yi": "245.19",
+            "ye26_bvps_cny": "14.55",
+            "ye26_pb": "0.4729"
+          },
+          {
+            "q4_mkt_shock_yi": "-12.00",
+            "ye26_eq_yi": "240.19",
+            "ye26_bvps_cny": "14.26",
+            "ye26_pb": "0.4828"
+          }
+        ]
+      },
+      {
+        "deloitte_zai_imp_yi": "-22.69",
+        "cells": [
+          {
+            "q4_mkt_shock_yi": "0",
+            "ye26_eq_yi": "242.57",
+            "ye26_bvps_cny": "14.40",
+            "ye26_pb": "0.4780"
+          },
+          {
+            "q4_mkt_shock_yi": "-3.50",
+            "ye26_eq_yi": "239.07",
+            "ye26_bvps_cny": "14.19",
+            "ye26_pb": "0.4850"
+          },
+          {
+            "q4_mkt_shock_yi": "-7.00",
+            "ye26_eq_yi": "235.57",
+            "ye26_bvps_cny": "13.98",
+            "ye26_pb": "0.4922"
+          },
+          {
+            "q4_mkt_shock_yi": "-12.00",
+            "ye26_eq_yi": "230.57",
+            "ye26_bvps_cny": "13.69",
+            "ye26_pb": "0.5029"
+          }
+        ]
+      },
+      {
+        "deloitte_zai_imp_yi": "-28.47",
+        "cells": [
+          {
+            "q4_mkt_shock_yi": "0",
+            "ye26_eq_yi": "236.79",
+            "ye26_bvps_cny": "14.05",
+            "ye26_pb": "0.4897"
+          },
+          {
+            "q4_mkt_shock_yi": "-3.50",
+            "ye26_eq_yi": "233.29",
+            "ye26_bvps_cny": "13.85",
+            "ye26_pb": "0.4971"
+          },
+          {
+            "q4_mkt_shock_yi": "-7.00",
+            "ye26_eq_yi": "229.79",
+            "ye26_bvps_cny": "13.64",
+            "ye26_pb": "0.5046"
+          },
+          {
+            "q4_mkt_shock_yi": "-12.00",
+            "ye26_eq_yi": "224.79",
+            "ye26_bvps_cny": "13.34",
+            "ye26_pb": "0.5158"
+          }
+        ]
+      }
+    ]
+  },
+  "stress_test_2026q4_2029e": {
+    "A1_base_zero_return": [
+      {
+        "year": "2026E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "11.70",
+        "reported_ni_yi": "7.07",
+        "end_equity_yi": "261.76",
+        "bvps_cny": "15.54",
+        "roe_reported_pct": "2.74",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "16.96",
+        "cas_ac_yi": "250.42",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "289.77"
+      },
+      {
+        "year": "2027E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "11.72",
+        "reported_ni_yi": "11.72",
+        "end_equity_yi": "273.48",
+        "bvps_cny": "16.23",
+        "roe_reported_pct": "4.38",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "26.92",
+        "cas_ac_yi": "261.21",
+        "cas_mc_yi": "88.15",
+        "solvency_pct": "296.33"
+      },
+      {
+        "year": "2028E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "13.02",
+        "reported_ni_yi": "13.02",
+        "end_equity_yi": "286.50",
+        "bvps_cny": "17.01",
+        "roe_reported_pct": "4.65",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "37.99",
+        "cas_ac_yi": "274.23",
+        "cas_mc_yi": "89.91",
+        "solvency_pct": "305.00"
+      },
+      {
+        "year": "2029E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "14.33",
+        "reported_ni_yi": "14.33",
+        "end_equity_yi": "300.83",
+        "bvps_cny": "17.86",
+        "roe_reported_pct": "4.88",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "50.17",
+        "cas_ac_yi": "288.56",
+        "cas_mc_yi": "91.71",
+        "solvency_pct": "314.65"
+      }
+    ],
+    "A2_base_payout_plus_buyback": [
+      {
+        "year": "2026E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "11.70",
+        "reported_ni_yi": "7.07",
+        "end_equity_yi": "261.76",
+        "bvps_cny": "15.54",
+        "roe_reported_pct": "2.74",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "16.96",
+        "cas_ac_yi": "250.42",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "289.77"
+      },
+      {
+        "year": "2027E",
+        "shares_m": "1521.35",
+        "recurring_ni_yi": "11.72",
+        "reported_ni_yi": "11.72",
+        "end_equity_yi": "258.71",
+        "bvps_cny": "17.01",
+        "roe_reported_pct": "4.50",
+        "dps_cny": "0.2311",
+        "dps_sc_net_hkd": "0.2160",
+        "buyback_yi": "11.25",
+        "parent_re_yi": "23.40",
+        "cas_ac_yi": "246.44",
+        "cas_mc_yi": "88.15",
+        "solvency_pct": "279.58"
+      },
+      {
+        "year": "2028E",
+        "shares_m": "1521.35",
+        "recurring_ni_yi": "12.75",
+        "reported_ni_yi": "12.75",
+        "end_equity_yi": "267.64",
+        "bvps_cny": "17.59",
+        "roe_reported_pct": "4.84",
+        "dps_cny": "0.2514",
+        "dps_sc_net_hkd": "0.2350",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "30.42",
+        "cas_ac_yi": "255.37",
+        "cas_mc_yi": "89.91",
+        "solvency_pct": "284.02"
+      },
+      {
+        "year": "2029E",
+        "shares_m": "1521.35",
+        "recurring_ni_yi": "13.98",
+        "reported_ni_yi": "13.98",
+        "end_equity_yi": "277.42",
+        "bvps_cny": "18.24",
+        "roe_reported_pct": "5.13",
+        "dps_cny": "0.2757",
+        "dps_sc_net_hkd": "0.2576",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "38.11",
+        "cas_ac_yi": "265.16",
+        "cas_mc_yi": "91.71",
+        "solvency_pct": "289.13"
+      }
+    ],
+    "B_downside_deloitte_ext_imp": [
+      {
+        "year": "2026E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "11.70",
+        "reported_ni_yi": "-13.96",
+        "end_equity_yi": "240.73",
+        "bvps_cny": "14.29",
+        "roe_reported_pct": "-5.64",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "11.96",
+        "cas_ac_yi": "237.41",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "274.71"
+      },
+      {
+        "year": "2027E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "3.91",
+        "reported_ni_yi": "3.91",
+        "end_equity_yi": "244.64",
+        "bvps_cny": "14.52",
+        "roe_reported_pct": "1.61",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "15.28",
+        "cas_ac_yi": "240.38",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "278.16"
+      },
+      {
+        "year": "2028E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "4.99",
+        "reported_ni_yi": "4.99",
+        "end_equity_yi": "249.63",
+        "bvps_cny": "14.82",
+        "roe_reported_pct": "2.02",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "19.52",
+        "cas_ac_yi": "245.37",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "283.93"
+      },
+      {
+        "year": "2029E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "6.14",
+        "reported_ni_yi": "6.14",
+        "end_equity_yi": "255.77",
+        "bvps_cny": "15.18",
+        "roe_reported_pct": "2.43",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "24.74",
+        "cas_ac_yi": "251.52",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "291.04"
+      }
+    ],
+    "C_extreme_tail_full_goodwill_wo": [
+      {
+        "year": "2026E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "11.70",
+        "reported_ni_yi": "-40.14",
+        "end_equity_yi": "214.55",
+        "bvps_cny": "12.73",
+        "roe_reported_pct": "-17.12",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "2.96",
+        "cas_ac_yi": "219.82",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "254.36"
+      },
+      {
+        "year": "2027E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "-3.04",
+        "reported_ni_yi": "-3.04",
+        "end_equity_yi": "211.51",
+        "bvps_cny": "12.55",
+        "roe_reported_pct": "-1.43",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "-0.09",
+        "cas_ac_yi": "215.84",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "249.76"
+      },
+      {
+        "year": "2028E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "-0.10",
+        "reported_ni_yi": "-0.10",
+        "end_equity_yi": "211.41",
+        "bvps_cny": "12.55",
+        "roe_reported_pct": "-0.05",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "-0.19",
+        "cas_ac_yi": "215.74",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "249.64"
+      },
+      {
+        "year": "2029E",
+        "shares_m": "1684.81",
+        "recurring_ni_yi": "0.99",
+        "reported_ni_yi": "0.99",
+        "end_equity_yi": "212.39",
+        "bvps_cny": "12.61",
+        "roe_reported_pct": "0.47",
+        "dps_cny": "0.0000",
+        "dps_sc_net_hkd": "0.0000",
+        "buyback_yi": "0.00",
+        "parent_re_yi": "0.65",
+        "cas_ac_yi": "216.73",
+        "cas_mc_yi": "86.42",
+        "solvency_pct": "250.79"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "新增同业PDF数量=16",
+      "lhs": "16",
+      "rhs": "16",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "全目录PDF总数量=68",
+      "lhs": "68",
+      "rhs": "68",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260326_中国财险_2025全年业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260828_中国财险_2026中期业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261201_中国财险_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260330_中国再保险_2025全年业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260828_中国再保险_2026中期业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261204_中国再保险_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261203_中国平安_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260326_中国太保_2025全年业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260827_中国太保_2026中期业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261203_中国太保_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260325_中国太平_2025全年业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260825_中国太平_2026中期业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261201_中国太平_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260316_阳光保险_2025全年业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20260828_阳光保险_2026中期业绩公告.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PDF体积<5MiB: 20261203_阳光保险_2026年11月证券变动月报表.pdf",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "众安总市值港元=135.4590亿",
+      "lhs": "135.4590",
+      "rhs": "135.4590",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "众安总市值人民币=115.9569亿",
+      "lhs": "115.9569",
+      "rhs": "115.9569",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "众安26H1_PB=0.4304",
+      "lhs": "0.4304",
+      "rhs": "0.4304",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "众安26Q3备考净资产=262.2588亿",
+      "lhs": "262.2588",
+      "rhs": "262.2588",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "众安在线TTM_NP校验=1984.00M",
+      "lhs": "1984.00",
+      "rhs": "1984.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "中国财险26H1_PB校验",
+      "lhs": "1.0320",
+      "rhs": "1.0320",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "中国再保险TTM_NP校验=10714.39M",
+      "lhs": "10714.39",
+      "rhs": "10714.39",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "中国平安TTM_NP校验=159316M",
+      "lhs": "159316.00",
+      "rhs": "159316.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "中国太保TTM_NP校验=56395M",
+      "lhs": "56395.00",
+      "rhs": "56395.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "中国太平TTM_NP校验=33167.53M_HKD",
+      "lhs": "33167.53",
+      "rhs": "33167.53",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "阳光保险TTM_NP校验=7612M",
+      "lhs": "7612.00",
+      "rhs": "7612.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "PathA_S2极限底部仍高于现价(115.96亿)",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PathB基准锁定态总值贴近现价区间(145~155亿)",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "极端情景C_2026E偿付能力仍守180%规划红线",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "极端情景C_2029E偿付能力仍守180%规划红线",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "A2(30%派息+10%回购)2029E_ROE高于A1",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "A2(30%派息+10%回购)2029E_BVPS高于A1",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "total": 35,
+    "passed": 35,
+    "failed": 0
+  }
+}
