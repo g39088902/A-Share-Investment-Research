@@ -1,0 +1,578 @@
+{
+  "meta": {
+    "company": "中国海洋石油有限公司 (600938.SH / 00883.HK / 80883.HK)",
+    "chapter": "第 6 章：统一风险清单、2026Q4–2029E 联合压力测试与双向反证检查",
+    "created_date": "2026-12-17",
+    "price_anchor_date": "2026-12-15",
+    "fx_anchor": {
+      "HKD_to_CNY": "0.85608",
+      "USD_to_CNY": "6.7066"
+    },
+    "mcap_anchor_yi": {
+      "A": "13973.81",
+      "H_CNY": "8691.27"
+    }
+  },
+  "scenarios_2026q4_2029e": {
+    "S1_Base_Regression": {
+      "name": "情景 I：基准回归（油价回归 $65 / 汇率稳 6.71 / 温和降 Capex / 45% 分红）",
+      "yearly": [
+        {
+          "year": "2026E(全)",
+          "brent_usd": "88.86(9M)/70(Q4)",
+          "fx": "6.7066",
+          "np_parent_yi": "1492.54",
+          "ocf_yi": "2534.03",
+          "capex_yi": "1170.00",
+          "true_fcfe_yi": "1356.48",
+          "div_declared_yi": "671.64",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2221.64",
+          "end_equity_yi": "8488.74",
+          "roe_pct": "18.13",
+          "h_pe_x": "5.82",
+          "h_dy_28tax_pct": "5.56",
+          "a_dy_pct": "4.81"
+        },
+        {
+          "year": "2027E",
+          "brent_usd": "65",
+          "fx": "6.7066",
+          "np_parent_yi": "1115.70",
+          "ocf_yi": "2095.69",
+          "capex_yi": "1150.00",
+          "true_fcfe_yi": "938.14",
+          "div_declared_yi": "502.06",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2657.71",
+          "end_equity_yi": "9102.37",
+          "roe_pct": "12.68",
+          "h_pe_x": "7.79",
+          "h_dy_28tax_pct": "4.16",
+          "a_dy_pct": "3.59",
+          "fcfe_div_cov_x": "1.87",
+          "net_cash_pct_h_mcap": "30.58"
+        },
+        {
+          "year": "2028E",
+          "brent_usd": "65",
+          "fx": "6.7066",
+          "np_parent_yi": "1136.62",
+          "ocf_yi": "2134.98",
+          "capex_yi": "1100.00",
+          "true_fcfe_yi": "1027.43",
+          "div_declared_yi": "511.48",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "3173.66",
+          "end_equity_yi": "9727.51",
+          "roe_pct": "12.07",
+          "h_pe_x": "7.65",
+          "h_dy_28tax_pct": "4.24",
+          "a_dy_pct": "3.66",
+          "fcfe_div_cov_x": "2.01",
+          "net_cash_pct_h_mcap": "36.52"
+        },
+        {
+          "year": "2029E",
+          "brent_usd": "65",
+          "fx": "6.7066",
+          "np_parent_yi": "1150.56",
+          "ocf_yi": "2161.18",
+          "capex_yi": "1100.00",
+          "true_fcfe_yi": "1053.63",
+          "div_declared_yi": "517.75",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "3709.54",
+          "end_equity_yi": "10360.32",
+          "roe_pct": "11.46",
+          "h_pe_x": "7.55",
+          "h_dy_28tax_pct": "4.29",
+          "a_dy_pct": "3.71",
+          "fcfe_div_cov_x": "2.03",
+          "net_cash_pct_h_mcap": "42.68"
+        }
+      ],
+      "summary_2029e_end": {
+        "end_net_cash_yi": "3709.54",
+        "end_equity_yi": "10360.32",
+        "net_cash_pct_of_cur_h_mcap": "42.68",
+        "h_pb_2029e": "0.84",
+        "a_pb_2029e": "1.35",
+        "shares_end_yi": "475.30"
+      }
+    },
+    "S2_Extreme_Stress_Rigid": {
+      "name": "情景 II：极端下行压测（$50 深跌 + 人民币升值至 6.30 + 刚性保供 Capex + 140.5 亿海外减值 + 45% 分红）",
+      "yearly": [
+        {
+          "year": "2026E(全)",
+          "brent_usd": "88.86(9M)/65(Q4)",
+          "fx": "6.60",
+          "np_parent_yi": "1453.32",
+          "ocf_yi": "2494.05",
+          "capex_yi": "1170.00",
+          "true_fcfe_yi": "1316.50",
+          "div_declared_yi": "653.99",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2199.31",
+          "end_equity_yi": "8421.39",
+          "roe_pct": "17.72",
+          "h_pe_x": "5.98",
+          "h_dy_28tax_pct": "5.42",
+          "a_dy_pct": "4.68"
+        },
+        {
+          "year": "2027E",
+          "brent_usd": "50",
+          "fx": "6.30",
+          "np_parent_yi": "487.02",
+          "ocf_yi": "1595.56",
+          "capex_yi": "1170.00",
+          "true_fcfe_yi": "418.01",
+          "div_declared_yi": "219.16",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2398.16",
+          "end_equity_yi": "8558.34",
+          "roe_pct": "5.74",
+          "h_pe_x": "17.85",
+          "h_dy_28tax_pct": "1.82",
+          "a_dy_pct": "1.57",
+          "fcfe_div_cov_x": "1.91",
+          "net_cash_pct_h_mcap": "27.59"
+        },
+        {
+          "year": "2028E",
+          "brent_usd": "50",
+          "fx": "6.30",
+          "np_parent_yi": "601.30",
+          "ocf_yi": "1587.55",
+          "capex_yi": "1150.00",
+          "true_fcfe_yi": "430.00",
+          "div_declared_yi": "270.58",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2557.57",
+          "end_equity_yi": "8889.05",
+          "roe_pct": "6.89",
+          "h_pe_x": "14.45",
+          "h_dy_28tax_pct": "2.24",
+          "a_dy_pct": "1.94",
+          "fcfe_div_cov_x": "1.59",
+          "net_cash_pct_h_mcap": "29.43"
+        },
+        {
+          "year": "2029E",
+          "brent_usd": "55",
+          "fx": "6.30",
+          "np_parent_yi": "748.90",
+          "ocf_yi": "1747.34",
+          "capex_yi": "1150.00",
+          "true_fcfe_yi": "589.79",
+          "div_declared_yi": "337.01",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2810.35",
+          "end_equity_yi": "9300.95",
+          "roe_pct": "8.23",
+          "h_pe_x": "11.61",
+          "h_dy_28tax_pct": "2.79",
+          "a_dy_pct": "2.41",
+          "fcfe_div_cov_x": "1.75",
+          "net_cash_pct_h_mcap": "32.34"
+        }
+      ],
+      "summary_2029e_end": {
+        "end_net_cash_yi": "2810.35",
+        "end_equity_yi": "9300.95",
+        "net_cash_pct_of_cur_h_mcap": "32.34",
+        "h_pb_2029e": "0.93",
+        "a_pb_2029e": "1.50",
+        "shares_end_yi": "475.30"
+      }
+    },
+    "S3_Downside_Capex_Cut": {
+      "name": "情景 III：深跌收缩防御（$50 深跌 + 汇率 6.71 + 主动压降 Capex 至 900 亿 + 产量微降 + 45% 分红）",
+      "yearly": [
+        {
+          "year": "2026E(全)",
+          "brent_usd": "88.86(9M)/65(Q4)",
+          "fx": "6.7066",
+          "np_parent_yi": "1460.76",
+          "ocf_yi": "2502.23",
+          "capex_yi": "1170.00",
+          "true_fcfe_yi": "1324.68",
+          "div_declared_yi": "657.34",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2204.14",
+          "end_equity_yi": "8471.26",
+          "roe_pct": "17.76",
+          "h_pe_x": "5.95",
+          "h_dy_28tax_pct": "5.45",
+          "a_dy_pct": "4.70"
+        },
+        {
+          "year": "2027E",
+          "brent_usd": "50",
+          "fx": "6.7066",
+          "np_parent_yi": "672.91",
+          "ocf_yi": "1640.39",
+          "capex_yi": "900.00",
+          "true_fcfe_yi": "732.84",
+          "div_declared_yi": "302.81",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2634.17",
+          "end_equity_yi": "8841.36",
+          "roe_pct": "7.77",
+          "h_pe_x": "12.92",
+          "h_dy_28tax_pct": "2.51",
+          "a_dy_pct": "2.17",
+          "fcfe_div_cov_x": "2.42",
+          "net_cash_pct_h_mcap": "30.31"
+        },
+        {
+          "year": "2028E",
+          "brent_usd": "50",
+          "fx": "6.7066",
+          "np_parent_yi": "668.65",
+          "ocf_yi": "1630.01",
+          "capex_yi": "900.00",
+          "true_fcfe_yi": "722.46",
+          "div_declared_yi": "300.89",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "3055.74",
+          "end_equity_yi": "9209.12",
+          "roe_pct": "7.41",
+          "h_pe_x": "13.00",
+          "h_dy_28tax_pct": "2.49",
+          "a_dy_pct": "2.15",
+          "fcfe_div_cov_x": "2.40",
+          "net_cash_pct_h_mcap": "35.16"
+        },
+        {
+          "year": "2029E",
+          "brent_usd": "55",
+          "fx": "6.7066",
+          "np_parent_yi": "790.04",
+          "ocf_yi": "1726.99",
+          "capex_yi": "900.00",
+          "true_fcfe_yi": "819.44",
+          "div_declared_yi": "355.52",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "3519.66",
+          "end_equity_yi": "9643.64",
+          "roe_pct": "8.38",
+          "h_pe_x": "11.00",
+          "h_dy_28tax_pct": "2.95",
+          "a_dy_pct": "2.54",
+          "fcfe_div_cov_x": "2.30",
+          "net_cash_pct_h_mcap": "40.50"
+        }
+      ],
+      "summary_2029e_end": {
+        "end_net_cash_yi": "3519.66",
+        "end_equity_yi": "9643.64",
+        "net_cash_pct_of_cur_h_mcap": "40.50",
+        "h_pb_2029e": "0.90",
+        "a_pb_2029e": "1.45",
+        "shares_end_yi": "475.30"
+      }
+    },
+    "S4_Upside_Capital_Opt": {
+      "name": "情景 IV：中高油价景气 + 优化配置（$80–$85 油价 + 汇率 6.85 + 满投 Capex + 50% 派息 + 年 200 亿 H 股回购）",
+      "yearly": [
+        {
+          "year": "2026E(全)",
+          "brent_usd": "88.86(9M)/80(Q4)",
+          "fx": "6.75",
+          "np_parent_yi": "1553.46",
+          "ocf_yi": "2595.28",
+          "capex_yi": "1170.00",
+          "true_fcfe_yi": "1417.73",
+          "div_declared_yi": "699.06",
+          "buyback_yi": "0.00",
+          "end_net_cash_yi": "2255.48",
+          "end_equity_yi": "8540.88",
+          "roe_pct": "18.81",
+          "h_pe_x": "5.59",
+          "h_dy_28tax_pct": "5.79",
+          "a_dy_pct": "5.00"
+        },
+        {
+          "year": "2027E",
+          "brent_usd": "85",
+          "fx": "6.85",
+          "np_parent_yi": "1648.98",
+          "ocf_yi": "2633.37",
+          "capex_yi": "1200.00",
+          "true_fcfe_yi": "1425.82",
+          "div_declared_yi": "824.49",
+          "buyback_yi": "200.00",
+          "end_net_cash_yi": "2656.81",
+          "end_equity_yi": "9208.04",
+          "roe_pct": "18.58",
+          "h_pe_x": "5.15",
+          "h_dy_28tax_pct": "6.99",
+          "a_dy_pct": "6.04",
+          "fcfe_div_cov_x": "1.73",
+          "net_cash_pct_h_mcap": "31.29"
+        },
+        {
+          "year": "2028E",
+          "brent_usd": "85",
+          "fx": "6.85",
+          "np_parent_yi": "1681.29",
+          "ocf_yi": "2684.14",
+          "capex_yi": "1220.00",
+          "true_fcfe_yi": "1456.59",
+          "div_declared_yi": "840.65",
+          "buyback_yi": "200.00",
+          "end_net_cash_yi": "3072.76",
+          "end_equity_yi": "9848.68",
+          "roe_pct": "17.65",
+          "h_pe_x": "4.93",
+          "h_dy_28tax_pct": "7.30",
+          "a_dy_pct": "6.31",
+          "fcfe_div_cov_x": "1.73",
+          "net_cash_pct_h_mcap": "37.06"
+        },
+        {
+          "year": "2029E",
+          "brent_usd": "80",
+          "fx": "6.85",
+          "np_parent_yi": "1584.60",
+          "ocf_yi": "2599.68",
+          "capex_yi": "1220.00",
+          "true_fcfe_yi": "1372.13",
+          "div_declared_yi": "792.30",
+          "buyback_yi": "200.00",
+          "end_net_cash_yi": "3452.59",
+          "end_equity_yi": "10440.98",
+          "roe_pct": "15.62",
+          "h_pe_x": "5.11",
+          "h_dy_28tax_pct": "7.05",
+          "a_dy_pct": "6.09",
+          "fcfe_div_cov_x": "1.73",
+          "net_cash_pct_h_mcap": "42.67"
+        }
+      ],
+      "summary_2029e_end": {
+        "end_net_cash_yi": "3452.59",
+        "end_equity_yi": "10440.98",
+        "net_cash_pct_of_cur_h_mcap": "42.67",
+        "h_pb_2029e": "0.77",
+        "a_pb_2029e": "1.25",
+        "shares_end_yi": "442.49"
+      }
+    }
+  },
+  "matrix_2027e_fx_x_brent": [
+    {
+      "brent_usd": "50",
+      "fx_cases": {
+        "6.30": {
+          "np_parent_yi": "590.23",
+          "true_fcfe_yi": "400.78",
+          "h_pe_x": "14.73",
+          "h_dy_28tax_pct": "2.20",
+          "a_dy_pct": "1.90"
+        },
+        "6.7066": {
+          "np_parent_yi": "681.43",
+          "true_fcfe_yi": "503.61",
+          "h_pe_x": "12.75",
+          "h_dy_28tax_pct": "2.54",
+          "a_dy_pct": "2.19"
+        },
+        "7.00": {
+          "np_parent_yi": "747.23",
+          "true_fcfe_yi": "577.81",
+          "h_pe_x": "11.63",
+          "h_dy_28tax_pct": "2.79",
+          "a_dy_pct": "2.41"
+        }
+      }
+    },
+    {
+      "brent_usd": "65",
+      "fx_cases": {
+        "6.30": {
+          "np_parent_yi": "998.17",
+          "true_fcfe_yi": "808.96",
+          "h_pe_x": "8.71",
+          "h_dy_28tax_pct": "3.72",
+          "a_dy_pct": "3.21"
+        },
+        "6.7066": {
+          "np_parent_yi": "1115.70",
+          "true_fcfe_yi": "938.14",
+          "h_pe_x": "7.79",
+          "h_dy_28tax_pct": "4.16",
+          "a_dy_pct": "3.59"
+        },
+        "7.00": {
+          "np_parent_yi": "1200.50",
+          "true_fcfe_yi": "1031.35",
+          "h_pe_x": "7.24",
+          "h_dy_28tax_pct": "4.48",
+          "a_dy_pct": "3.87"
+        }
+      }
+    },
+    {
+      "brent_usd": "85",
+      "fx_cases": {
+        "6.30": {
+          "np_parent_yi": "1450.51",
+          "true_fcfe_yi": "1261.58",
+          "h_pe_x": "5.99",
+          "h_dy_28tax_pct": "5.41",
+          "a_dy_pct": "4.67"
+        },
+        "6.7066": {
+          "np_parent_yi": "1597.23",
+          "true_fcfe_yi": "1419.96",
+          "h_pe_x": "5.44",
+          "h_dy_28tax_pct": "5.95",
+          "a_dy_pct": "5.14"
+        },
+        "7.00": {
+          "np_parent_yi": "1703.11",
+          "true_fcfe_yi": "1534.25",
+          "h_pe_x": "5.10",
+          "h_dy_28tax_pct": "6.35",
+          "a_dy_pct": "5.48"
+        }
+      }
+    }
+  ],
+  "verification": {
+    "total_checks": 25,
+    "passed": 25,
+    "failed": 0,
+    "details": [
+      {
+        "name": "Ch2_Calib_Brent50_Exact",
+        "passed": true,
+        "detail": "658.60"
+      },
+      {
+        "name": "Ch2_Calib_Brent80_Exact",
+        "passed": true,
+        "detail": "1434.68"
+      },
+      {
+        "name": "Ch3_Calib_OCF50_Exact",
+        "passed": true,
+        "detail": "1605.51"
+      },
+      {
+        "name": "Ch3_Calib_OCF80_Exact",
+        "passed": true,
+        "detail": "2382.06"
+      },
+      {
+        "name": "S2_Floor550_NetCash_Resilience",
+        "passed": true,
+        "detail": "2029E_after_550floor=2558.36"
+      },
+      {
+        "name": "S1_Base_Regression_Positive_NetCash_2029E",
+        "passed": true,
+        "detail": "2029E net cash=3709.54"
+      },
+      {
+        "name": "S1_Base_Regression_Positive_Equity_2029E",
+        "passed": true,
+        "detail": "2029E equity=10360.32"
+      },
+      {
+        "name": "S1_Base_Regression_2027E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.87x"
+      },
+      {
+        "name": "S1_Base_Regression_2028E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=2.01x"
+      },
+      {
+        "name": "S1_Base_Regression_2029E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=2.03x"
+      },
+      {
+        "name": "S2_Extreme_Stress_Rigid_Positive_NetCash_2029E",
+        "passed": true,
+        "detail": "2029E net cash=2810.35"
+      },
+      {
+        "name": "S2_Extreme_Stress_Rigid_Positive_Equity_2029E",
+        "passed": true,
+        "detail": "2029E equity=9300.95"
+      },
+      {
+        "name": "S2_Extreme_Stress_Rigid_2027E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.91x"
+      },
+      {
+        "name": "S2_Extreme_Stress_Rigid_2028E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.59x"
+      },
+      {
+        "name": "S2_Extreme_Stress_Rigid_2029E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.75x"
+      },
+      {
+        "name": "S3_Downside_Capex_Cut_Positive_NetCash_2029E",
+        "passed": true,
+        "detail": "2029E net cash=3519.66"
+      },
+      {
+        "name": "S3_Downside_Capex_Cut_Positive_Equity_2029E",
+        "passed": true,
+        "detail": "2029E equity=9643.64"
+      },
+      {
+        "name": "S3_Downside_Capex_Cut_2027E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=2.42x"
+      },
+      {
+        "name": "S3_Downside_Capex_Cut_2028E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=2.40x"
+      },
+      {
+        "name": "S3_Downside_Capex_Cut_2029E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=2.30x"
+      },
+      {
+        "name": "S4_Upside_Capital_Opt_Positive_NetCash_2029E",
+        "passed": true,
+        "detail": "2029E net cash=3452.59"
+      },
+      {
+        "name": "S4_Upside_Capital_Opt_Positive_Equity_2029E",
+        "passed": true,
+        "detail": "2029E equity=10440.98"
+      },
+      {
+        "name": "S4_Upside_Capital_Opt_2027E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.73x"
+      },
+      {
+        "name": "S4_Upside_Capital_Opt_2028E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.73x"
+      },
+      {
+        "name": "S4_Upside_Capital_Opt_2029E_FCFE_Covers_Div",
+        "passed": true,
+        "detail": "cov=1.73x"
+      }
+    ]
+  }
+}
