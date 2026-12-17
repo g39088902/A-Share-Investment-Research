@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "created_date": "2026-12-18",
+    "market_close_anchor_hk_a_jp": "2026-12-17",
+    "market_close_anchor_us": "2026-12-16",
+    "fx_rates_cny_per_unit": {
+      "HKD": "0.85635",
+      "USD": "6.7087",
+      "JPY_per_1": "0.041427",
+      "CNY": "1.0"
+    },
+    "note": "All figures extracted directly from archived HKEXnews/SSE/SEC EDGAR filings and official Suntory IR PDFs; monetary units follow each issuer's reporting unit before FX conversion in calc_ch4.py."
+  },
+  "peers": {
+    "dongpeng_605499_09980": {
+      "name": "东鹏饮料",
+      "tickers": ["605499.SH", "09980.HK"],
+      "reporting_ccy": "CNY",
+      "unit": "元",
+      "period_is": "TTM 26Q3 & TTM 26H1 (reported separately; EV/EBITDA uses TTM 26H1 since Q3 omits D&A)",
+      "bs_date": "2026-09-30",
+      "prices": {
+        "605499.SH_cny": "117.47",
+        "09980.HK_hkd": "100.000",
+        "close_date": "2026-12-17"
+      },
+      "shares": {
+        "as_of": "2026-11-30",
+        "a_total": "676016900",
+        "a_treasury": "7122551",
+        "a_ex_treasury": "668894349",
+        "h_total": "58182410",
+        "total_issued": "734199310",
+        "total_ex_treasury": "727076759",
+        "note": "Includes 2026-05 10-for-3 capitalization issue; A-share buyback 7,122,551 sh at RMB 1,038,719,867.57 cost (treasury stock)."
+      },
+      "bs_26q3_yuan": {
+        "cash": "14151581151.06",
+        "trading_fa": "6565903260.08",
+        "curr_debt_inv_due_1y": "1801777354.86",
+        "other_curr_assets_note": "723730940.08 (26H1 note shows large-denomination CDs 491.34M + prepaid taxes/other; exclude Q3 breakdown gap from conservative Cash C)",
+        "non_curr_debt_inv": "0",
+        "st_borrowings": "6272618462.67",
+        "curr_noncurr_liab": "17330824.76",
+        "lt_borrowings": "0",
+        "lease_liab_nc": "383824927.74",
+        "dividend_payable_unpaid": "174547230.00",
+        "parent_equity": "18555307923.52",
+        "nci": "41675815.55",
+        "total_equity": "18596983739.07"
+      },
+      "is_cf_yuan": {
+        "2025A": {
+          "rev": "20875273117.52",
+          "cogs": "11501224702.87",
+          "interest_exp": "101132296.96",
+          "pbt": "5584357268.07",
+          "np_parent": "4415263147.79",
+          "np_total": "4414018535.70",
+          "da": "495893108.41",
+          "ocf": "6174239867.75",
+          "capex_cash": "2269157969.98"
+        },
+        "2025H1": {
+          "rev": "10736627858.45",
+          "cogs": "5889414233.78",
+          "interest_exp": "50129868.35",
+          "pbt": "3001569475.41",
+          "np_parent": "2374750785.44",
+          "np_total": "2374514563.80",
+          "da": "231786409.99",
+          "ocf": "1740460562.79",
+          "capex_cash": "1012037422.78"
+        },
+        "2026H1": {
+          "rev": "12443036555.29",
+          "cogs": "6424974701.07",
+          "interest_exp": "45169719.31",
+          "pbt": "3626575873.79",
+          "np_parent": "2866801858.34",
+          "np_total": "2867192851.22",
+          "da": "308005872.53",
+          "ocf": "2492600974.20",
+          "capex_cash": "1135160762.65"
+        },
+        "9M25": {
+          "rev": "16843967895.35",
+          "cogs": "9235749335.40",
+          "interest_exp": "76782138.97",
+          "pbt": "4777777386.39",
+          "np_parent": "3760923286.24",
+          "np_total": "3759812719.14",
+          "ocf": "3132633683.92",
+          "capex_cash": "1706848431.37"
+        },
+        "9M26": {
+          "rev": "18596198469.61",
+          "cogs": "9768520648.12",
+          "interest_exp": "68051428.92",
+          "pbt": "5303549593.48",
+          "np_parent": "4144814697.59",
+          "np_total": "4145922845.88",
+          "ocf": "3541622524.80",
+          "capex_cash": "1428781783.60"
+        }
+      },
+      "dividends": {
+        "fy25_final_dps_cny_pre_split": "2.50",
+        "fy25_final_dps_cny_post_split": "1.92307692",
+        "h1_26_interim_dps_cny_post_split": "3.00",
+        "ttm_dps_cny_post_split": "4.92307692",
+        "fy25_paid_date": "2026-06-29",
+        "h1_26_h_paid_date": "2026-10-30",
+        "h_share_wht_connect_indiv": "0.20",
+        "a_share_wht_note": "0% after >1yr holding; 10% for 1m-1y; 20% <=1m"
+      },
+      "sources": [
+        "东鹏饮料_2025年报.pdf",
+        "东鹏饮料_2026半年报.pdf",
+        "东鹏饮料_2026年第三季度报告.pdf",
+        "东鹏饮料_2026年11月证券变动月报表.pdf",
+        "东鹏饮料_2025年末期股息更新公告.pdf",
+        "东鹏饮料_2026年中期股息公告.pdf",
+        "东鹏饮料_20261201_回购A股进展公告.pdf"
+      ]
+    },
+    "tingyi_00322": {
+      "name": "康师傅控股",
+      "tickers": ["00322.HK"],
+      "reporting_ccy": "CNY",
+      "unit": "千元",
+      "period_is": "TTM 26H1",
+      "bs_date": "2026-06-30",
+      "prices": {
+        "00322.HK_hkd": "13.210",
+        "close_date": "2026-12-17"
+      },
+      "shares": {
+        "as_of": "2026-11-30",
+        "total_issued": "5637786360",
+        "treasury": "0"
+      },
+      "bs_26h1_k": {
+        "cash_and_equiv_unrestricted": "15211840",
+        "pledged_bank_deposits_excl": "9878",
+        "st_time_deposits": "4677600",
+        "lt_time_deposits": "3770500",
+        "note_cash": "Cash+ST+LT time deposits ex-pledged = 23,659,940k (MD&A 23,669,818k includes 9,878k pledged)",
+        "st_borrowings": "11595000",
+        "lt_borrowings": "5798414",
+        "lease_c": "114563",
+        "lease_nc": "82004",
+        "dividend_payable_parent": "4500831",
+        "dividend_payable_nci_unpaid": "5926",
+        "dividend_payable_note": "Approved 2025 final+special RMB 4,500,831k paid 2026-07-08; NCI approved 650,983k minus paid 645,057k = 5,926k unpaid at 2026-06-30",
+        "parent_equity": "12908626",
+        "nci": "3323510",
+        "total_equity": "16232136"
+      },
+      "is_cf_k": {
+        "2025A": {
+          "rev": "79068022",
+          "gp": "27531704",
+          "fin_costs": "320816",
+          "pbt": "6965916",
+          "np_parent": "4500698",
+          "np_total": "5175852",
+          "da": "3630303",
+          "ebitda_reported": "10606522",
+          "ocf": "8201664",
+          "capex_cash_ppe_land": "3111623",
+          "capex_ppe": "3071183",
+          "capex_land": "40440",
+          "lease_prin": "194466"
+        },
+        "2025H1": {
+          "rev": "40092163",
+          "gp": "13815035",
+          "fin_costs": "161270",
+          "pbt": "3674826",
+          "np_parent": "2271116",
+          "np_total": "2688304",
+          "da": "1765243",
+          "ebitda_reported": "5450637",
+          "ocf": "3119263",
+          "capex_cash_ppe_land": "1562246",
+          "lease_prin": "99243"
+        },
+        "2026H1": {
+          "rev": "40544565",
+          "gp": "14507101",
+          "fin_costs": "157283",
+          "pbt": "3968391",
+          "np_parent": "2433042",
+          "np_total": "2889756",
+          "da": "1671207",
+          "ebitda_reported": "5644900",
+          "ocf": "3337215",
+          "capex_cash_ppe_land": "1068001",
+          "lease_prin": "92372"
+        }
+      },
+      "dividends": {
+        "fy25_final_dps_cny": "0.3992",
+        "fy25_special_dps_cny": "0.3992",
+        "fy25_total_dps_cny": "0.7984",
+        "h1_26_interim_dps_cny": "0",
+        "domicile": "Cayman Islands",
+        "hkex_withholding_declared": "不適用 (0%)",
+        "connect_indiv_wht": "0.20"
+      },
+      "sources": [
+        "00322_2025AR.pdf (HKEXnews 2026-04-27)",
+        "康师傅_2026中期报告.pdf",
+        "康师傅_2026年11月证券变动月报表.pdf",
+        "康师傅_2025年末期股息更新公告.pdf",
+        "康师傅_2025年特别末期股息更新公告.pdf"
+      ]
+    },
+    "upc_00220": {
+      "name": "统一企业中国",
+      "tickers": ["00220.HK"],
+      "reporting_ccy": "CNY",
+      "unit": "千元",
+      "period_is": "TTM 26H1 (with 9M26 unaudited profit growth cross-ref)",
+      "bs_date": "2026-06-30",
+      "prices": {
+        "00220.HK_hkd": "8.300",
+        "close_date": "2026-12-17"
+      },
+      "shares": {
+        "as_of": "2026-11-30",
+        "total_issued": "4319334000",
+        "treasury": "0"
+      },
+      "bs_26h1_k": {
+        "cash_and_equiv": "1609942",
+        "st_time_deposits": "5534977",
+        "lt_time_deposits": "5034665",
+        "fvtpl_low_risk_wmp": "1611737",
+        "note_cash": "Note 5.3.1 confirms FVTPL represents low-risk wealth management products from major mainland financial institutions.",
+        "st_borrowings": "2516099",
+        "lt_borrowings": "0",
+        "lease_c": "25351",
+        "lease_nc": "14489",
+        "dividend_payable_unpaid": "2050573",
+        "dividend_payable_note": "2025 final dividend 2,050,573k approved May 2026 and paid 2026-07-08; zero cash dividend paid in 26H1 CF.",
+        "parent_equity": "12952601",
+        "nci": "0",
+        "total_equity": "12952601"
+      },
+      "is_cf_k": {
+        "2025A": {
+          "rev": "31714309",
+          "gp": "10529208",
+          "fin_costs": "23536",
+          "pbt": "2750945",
+          "np_parent": "2050234",
+          "np_total": "2050234",
+          "da": "1088224",
+          "ocf": "3284365",
+          "capex_cash_ppe_intang": "1084518",
+          "capex_ppe": "1081359",
+          "capex_intang": "3159"
+        },
+        "2025H1": {
+          "rev": "17086589",
+          "gp": "5864808",
+          "fin_costs": "12111",
+          "pbt": "1778728",
+          "np_parent": "1286710",
+          "np_total": "1286710",
+          "da": "540907",
+          "ocf": "872009",
+          "capex_cash_ppe_intang": "627836"
+        },
+        "2026H1": {
+          "rev": "17320967",
+          "gp": "6065896",
+          "fin_costs": "9506",
+          "pbt": "1939391",
+          "np_parent": "1402353",
+          "np_total": "1402353",
+          "da": "553732",
+          "ocf": "926734",
+          "capex_cash_ppe_intang": "546629"
+        },
+        "9M26_unaudited_np_k": "2132075"
+      },
+      "dividends": {
+        "fy25_final_dps_cny": "0.4747",
+        "h1_26_interim_dps_cny": "0",
+        "domicile": "Cayman Islands",
+        "hkex_withholding_declared": "不適用 (0%)",
+        "connect_indiv_wht": "0.20"
+      },
+      "sources": [
+        "00220_2025AR.pdf (HKEXnews 2026-04-27)",
+        "统一企业中国_2026中期报告.pdf",
+        "统一企业中国_2026Q3未经审核财务资料.pdf",
+        "统一企业中国_2026年11月证券变动月报表.pdf",
+        "统一企业中国_2025年末期股息更新公告.pdf"
+      ]
+    },
+    "cr_beverage_02460": {
+      "name": "华润饮料",
+      "tickers": ["02460.HK"],
+      "reporting_ccy": "CNY",
+      "unit": "千元",
+      "period_is": "TTM 26H1",
+      "bs_date": "2026-06-30",
+      "prices": {
+        "02460.HK_hkd": "7.480",
+        "close_date": "2026-12-17"
+      },
+      "shares": {
+        "as_of": "2026-12-17",
+        "total_issued": "2388027400",
+        "pending_cancellation_buybacks": "6436400",
+        "ex_pending_cancel_shares": "2381591000",
+        "pending_buyback_cost_hkd": "47678161.30",
+        "shares_20260630": "2398196600",
+        "cancelled_20261126": "10169200",
+        "note": "Total issued 2,388,027,400 per 2026-12-17 NDD; additionally 6,436,400 shares repurchased Nov 5–Dec 17 pending cancellation (~HK$47.68M)."
+      },
+      "bs_26h1_k": {
+        "cash_and_equiv": "821923",
+        "st_fixed_deposits": "4846537",
+        "lt_fixed_deposits": "1406659",
+        "fvtpl": "250693",
+        "st_borrowings": "13422",
+        "lt_borrowings": "0",
+        "lease_c": "14748",
+        "lease_nc": "11087",
+        "due_to_shareholders_curr_div_unpaid": "605909",
+        "due_to_shareholders_noncurr_2027": "131579",
+        "note_due_to_sh": "Note 16(d): 606,744k FY25 final+special div paid 2026-08-28 + 131,579k legacy shareholder div payable in 2027.",
+        "parent_equity": "10567439",
+        "nci": "599383",
+        "total_equity": "11166822"
+      },
+      "is_cf_k": {
+        "2025A": {
+          "rev": "11002111",
+          "gp": "5025342",
+          "fin_costs": "1858",
+          "pbt": "1216080",
+          "np_parent": "985341",
+          "np_total": "1008473",
+          "da": "823918",
+          "ocf": "1511086",
+          "capex_cash_ppe_rou": "1495251",
+          "capex_ppe": "1412778",
+          "capex_rou": "82473"
+        },
+        "2025H1": {
+          "rev": "6205594",
+          "gp": "2896099",
+          "fin_costs": "1034",
+          "pbt": "1067784",
+          "np_parent": "805098",
+          "np_total": "823014",
+          "da": "365112",
+          "ocf": "2260034",
+          "capex_cash_ppe_rou": "621657"
+        },
+        "2026H1": {
+          "rev": "5455158",
+          "gp": "2596836",
+          "fin_costs": "600",
+          "pbt": "822082",
+          "np_parent": "592329",
+          "np_total": "607682",
+          "da": "407537",
+          "ocf": "670739",
+          "capex_cash_ppe_rou": "359651"
+        }
+      },
+      "dividends": {
+        "fy25_final_dps_cny": "0.088",
+        "fy25_special_dps_cny": "0.165",
+        "h1_26_interim_dps_cny": "0.087",
+        "ttm_dps_cny": "0.340",
+        "domicile": "Cayman Islands",
+        "hkex_withholding_declared": "不適用 (0%)",
+        "connect_indiv_wht": "0.20"
+      },
+      "sources": [
+        "华润饮料_2025年报.pdf",
+        "华润饮料_2026中报.pdf",
+        "华润饮料_20261217_翌日披露报表.pdf",
+        "华润饮料_2026年11月证券变动月报表.pdf",
+        "华润饮料_2025年末期股息更新公告.pdf",
+        "华润饮料_2025年特别股息更新公告.pdf",
+        "华润饮料_2026年中期股息公告.pdf"
+      ]
+    },
+    "ko_nyse": {
+      "name": "The Coca-Cola Company",
+      "tickers": ["KO.N"],
+      "reporting_ccy": "USD",
+      "unit": "USD million",
+      "period_is": "TTM 26Q3",
+      "bs_date": "2026-10-02",
+      "prices": {
+        "KO.N_usd": "93.14",
+        "close_date": "2026-12-16"
+      },
+      "shares": {
+        "as_of": "2026-10-26",
+        "outstanding": "4301902335"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": "13454",
+        "st_investments": "231",
+        "marketable_securities_note4": "2910",
+        "marketable_sec_breakdown": "Debt securities $2,350M + Equity securities $560M (Total cash+ST+mkt = 16,595M; cash+ST = 13,685M)",
+        "loans_and_notes_payable": "73",
+        "curr_lt_debt": "4923",
+        "lt_debt": "36623",
+        "operating_lease_liab_25ye_note10": "1722",
+        "equity_method_inv": "20710",
+        "irs_tax_deposit_m": "6000",
+        "dividend_payable_unpaid": "0",
+        "parent_equity": "37372",
+        "nci": "2161",
+        "total_equity": "39533"
+      },
+      "is_cf_m": {
+        "2025A": {
+          "rev": "47941",
+          "gp": "29544",
+          "oi": "13762",
+          "interest_exp": "1654",
+          "pbt": "15998",
+          "np_parent": "13107",
+          "np_total": "13137",
+          "da": "1050",
+          "ocf": "7408",
+          "capex": "2112",
+          "dividends_paid": "8779",
+          "buybacks": "746",
+          "dps": "2.04"
+        },
+        "9M25": {
+          "rev": "36119",
+          "gp": "22445",
+          "oi": "11921",
+          "interest_exp": "1223",
+          "pbt": "13036",
+          "np_parent": "10836",
+          "np_total": "10821",
+          "da": "814",
+          "ocf": "3652",
+          "capex": "1230",
+          "dividends_paid": "4391",
+          "buybacks": "644"
+        },
+        "9M26": {
+          "rev": "39232",
+          "gp": "24717",
+          "oi": "13496",
+          "interest_exp": "1098",
+          "pbt": "14919",
+          "np_parent": "12358",
+          "np_total": "12460",
+          "da": "783",
+          "ocf": "12471",
+          "capex": "1063",
+          "dividends_paid": "6842",
+          "buybacks": "900",
+          "dps": "1.59"
+        },
+        "q4_25_dps_est": "0.51",
+        "ttm_dps_est": "2.10"
+      },
+      "sources": [
+        "SEC EDGAR KO FY2025 10-K (Acc: 0000021344-26-000011)",
+        "SEC EDGAR KO 2026Q3 10-Q (Acc: 0000021344-26-000049)"
+      ]
+    },
+    "mnst_nasdaq": {
+      "name": "Monster Beverage Corporation",
+      "tickers": ["MNST.O"],
+      "reporting_ccy": "USD",
+      "unit": "USD thousand",
+      "period_is": "TTM 26Q3",
+      "bs_date": "2026-09-30",
+      "prices": {
+        "MNST.O_usd": "43.94",
+        "close_date": "2026-12-16"
+      },
+      "shares": {
+        "as_of": "2026-10-30",
+        "outstanding": "1957511922",
+        "note": "Post 2-for-1 stock split effective 2026-08-10"
+      },
+      "bs_26q3_k": {
+        "cash_and_equiv": "2148401",
+        "st_investments": "1555851",
+        "noncurr_investments": "927011",
+        "debt": "0",
+        "operating_lease_liab_q1_25_note": "53490",
+        "other_liabilities_noncurr_26q3": "146369",
+        "parent_equity": "9838915",
+        "nci": "0",
+        "total_equity": "9838915"
+      },
+      "is_cf_k": {
+        "2025A": {
+          "rev": "8294343",
+          "gp": "4632195",
+          "oi": "2419354",
+          "interest_other_net": "63175",
+          "pbt": "2482529",
+          "np_parent": "1905432",
+          "np_total": "1905432",
+          "da": "114441",
+          "ocf": "2098177",
+          "capex_ppe": "132275",
+          "capex_ppe_intang": "157529",
+          "buybacks": "103646",
+          "dividends_paid": "0"
+        },
+        "9M25": {
+          "rev": "6163290",
+          "gp": "3448862",
+          "oi": "1876720",
+          "interest_other_net": "37522",
+          "pbt": "1914242",
+          "np_parent": "1456242",
+          "np_total": "1456242",
+          "da": "82023",
+          "ocf": "1718762",
+          "capex_ppe": "104101",
+          "capex_ppe_intang": "123782",
+          "buybacks": "43921"
+        },
+        "9M26": {
+          "rev": "7453817",
+          "gp": "4113718",
+          "oi": "2189118",
+          "interest_other_net": "82776",
+          "pbt": "2271894",
+          "np_parent": "1722452",
+          "np_total": "1722452",
+          "da": "89887",
+          "ocf": "1670835",
+          "capex_ppe": "100642",
+          "capex_ppe_intang": "109984",
+          "buybacks": "234399"
+        }
+      },
+      "sources": [
+        "SEC EDGAR MNST FY2025 10-K (Acc: 0001628280-26-012699)",
+        "SEC EDGAR MNST 2026Q3 10-Q (Acc: 0001628280-26-038126)"
+      ]
+    },
+    "sbf_2587": {
+      "name": "Suntory Beverage & Food (三得利食品国际)",
+      "tickers": ["2587.T"],
+      "reporting_ccy": "JPY",
+      "unit": "JPY million",
+      "period_is": "TTM 26Q3",
+      "bs_date": "2026-09-30",
+      "prices": {
+        "2587.T_jpy": "5214.0",
+        "close_date": "2026-12-17"
+      },
+      "shares": {
+        "as_of": "2026-09-30",
+        "total_issued": "309000000",
+        "treasury": "341",
+        "ex_treasury": "308999659"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": "192400",
+        "bonds_and_borrowings_nc": "14582",
+        "bonds_and_borrowings_c": "462",
+        "other_fin_liab_c": "23666",
+        "other_fin_liab_nc": "57010",
+        "note_fin_liab": "Listed SBF 2587.T standalone (not parent Suntory Holdings); Other financial liabilities primarily IFRS 16 lease liabilities.",
+        "dividend_payable_note": "No separate unpaid interim dividend note on Sept 30; FY25 120 JPY/sh (60 interim + 60 year-end)",
+        "parent_equity": "1340541",
+        "nci": "120319",
+        "total_equity": "1460860"
+      },
+      "is_cf_m": {
+        "2025A": {
+          "rev": "1715438",
+          "gp": "641986",
+          "oi": "148739",
+          "fin_income": "2774",
+          "fin_costs": "4528",
+          "pbt": "146985",
+          "np_parent": "88723",
+          "np_total": "110118",
+          "da": "83610",
+          "ocf": "159307",
+          "capex_cash": "108300",
+          "dps_jpy": "120"
+        },
+        "9M25": {
+          "rev": "1278080",
+          "gp": "485865",
+          "oi": "126570",
+          "fin_costs": "3687",
+          "pbt": "124952",
+          "np_parent": "75365",
+          "np_total": "91727",
+          "da": "60210",
+          "ocf": "115700",
+          "capex_cash": "53200"
+        },
+        "9M26": {
+          "rev": "1403677",
+          "gp": "518363",
+          "oi": "130302",
+          "fin_costs": "2777",
+          "pbt": "129653",
+          "np_parent": "77026",
+          "np_total": "94227",
+          "da": "67709",
+          "ocf": "150300",
+          "capex_cash": "60200"
+        }
+      },
+      "sources": [
+        "Suntory Beverage & Food FY2025 Consolidated Financial Results (suntory.com/softdrink/ir)",
+        "Suntory Beverage & Food Q3 2026 Consolidated Financial Results (suntory.com/softdrink/ir)"
+      ]
+    }
+  }
+}
