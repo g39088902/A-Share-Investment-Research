@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="updated" content="2026-12-17">
+<meta name="description" content="图解中国海油的 A/H 价差、税后分红、油价与汇率敏感性、现金流压力测试和 2027 年跟踪要点。估值基准日为 2026 年 12 月 15 日。">
+<title>中国海油｜同一家公司，A 股为何贵六成？ · 投研总结与价值判断</title>
+<style>
+:root{
+  color-scheme:light;--ink:#082e43;--text:#1d3d4a;--sub:#536a74;--sea:#007a74;
+  --mint:#78e1cc;--shallows:#e5f4f0;--sand:#f6f2e6;--sun:#ffb34c;--rust:#a84a18;
+  --gold:#d87a34;--rule:#cededc;--white:#fffefa;--pad:clamp(20px,6vw,46px);
+  --num:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{background:#e2ebea;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font:clamp(16px,3.44vw,19px)/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}
+article{max-width:680px;margin:auto;background:var(--white);box-shadow:0 0 50px #1034440d}
+h1,h2,h3,p,ul,li,figure,figcaption,dl,dt,dd{margin:0;padding:0}
+h1,h2,h3,b,strong,th{font-weight:650;color:var(--ink)}
+h1,h2,h3{line-height:1.29;text-wrap:balance}
+h2{font-size:clamp(24px,5.26vw,34px);letter-spacing:-.036em;margin:11px 0 16px}
+h3{font-size:1.11em;letter-spacing:-.02em;margin-bottom:7px}
+p{text-wrap:pretty}
+p+p{margin-top:.74em}
+.n{font-family:var(--num);white-space:nowrap}
+.sub,.note,figcaption{font-size:.805em;line-height:1.62;color:var(--sub)}
+.note,figcaption{margin-top:12px}
+.teal{color:var(--sea)}
+.rust{color:var(--rust)}
+header{background:var(--sand)}
+.front{padding:calc(var(--pad)*.84) var(--pad) 0}
+.mast,.credit{display:flex;align-items:center;justify-content:space-between;font-size:.77em;font-weight:600;letter-spacing:.05em;color:var(--ink)}
+.mast{padding-bottom:13px;border-bottom:1px solid #9daea9}
+.brand{display:flex;align-items:center;gap:9px}
+.brand svg{width:2.14em;display:block}
+.front h1{font-size:clamp(50px,11.9vw,80px);font-weight:800;letter-spacing:-.055em;margin:24px 0 9px;line-height:1.09}
+.deck{font-size:clamp(19px,4.61vw,30px);font-weight:650;letter-spacing:-.035em;line-height:1.38;color:var(--ink)}
+.panorama{display:block;width:100%;height:auto;margin-top:.44em}
+.deep{background:var(--ink);color:#ecf6f5;--sub:#b6cfd4;--rule:#34566a;--sea:var(--mint);--rust:#ffbe7a}
+.deep :is(h2,h3,strong,b,th){color:white}
+.deep .teal{color:var(--mint)}
+.deep .rust{color:#ffbf72}
+.verdict{padding:0 var(--pad) calc(var(--pad)*1.08);margin-top:-1px}
+.asof{display:flex;justify-content:space-between;font-size:.76em;letter-spacing:.04em;color:var(--sub)}
+.quotes{display:grid;grid-template-columns:1.05fr 1fr;margin:16px 0 18px}
+.quote{display:grid;gap:2px;align-content:start}
+.quote+.quote{padding-left:13%;border-left:1px solid #456476}
+.qcode{font-size:.79em;color:#c2d6da;display:flex;align-items:baseline;gap:.58em}
+.qcode b{font-size:1.2em}
+.price{font-size:clamp(33px,7.85vw,53px);font-family:var(--num);line-height:1.2;font-weight:700;letter-spacing:-.032em}
+.price small{font-size:.38em;margin-left:.25em;font-weight:550;letter-spacing:0}
+.qual{font-size:.84em;line-height:1.65}
+.take{border-top:1px solid var(--rule);padding-top:16px;font-size:.98em;line-height:1.66}
+section,footer{padding:calc(var(--pad)*1.13) var(--pad)}
+section+section:not(.deep){border-top:1px solid var(--rule)}
+.chap{display:flex;gap:10px;align-items:center;color:var(--sea);font-size:.8em;font-weight:650;letter-spacing:.11em;line-height:1.25}
+.chap .n{font-size:1.13em;font-weight:750;letter-spacing:.03em}
+.chap:after{content:"";flex:1;border-top:1px solid var(--rule);margin-left:3px}
+.chap span+span{border-left:1px solid currentColor;padding-left:10px}
+.warm{background:#faf6ed}
+.cool{background:#eef7f5}
+figure{margin:1.2em 0}
+figure:last-child{margin-bottom:0}
+figcaption:first-child{margin:0 0 10px}
+.cap{display:flex;align-items:baseline;justify-content:space-between;gap:5px;margin:0 0 9px;font-size:.84em;line-height:1.55}
+.cap b{font-size:1.08em}
+.barline{display:grid;grid-template-columns:2.15em 1fr 3.8em 3.78em;align-items:center;gap:8px;font:600 .89em/1.9 var(--num)}
+.track{height:12px;background:#e7eeeb}
+.track i,.peerbar i,.stairs i{height:100%;display:block;width:var(--value);background:var(--bar,var(--sea))}
+.barline.ash{--bar:var(--gold);color:var(--rust)}
+.barline:not(.ash){color:var(--sea)}
+.barline .amt{text-align:right;font-size:1.04em}
+.barline .amt small{font-weight:500;font-size:.84em}.barline .yield{text-align:right;font-size:.92em;font-weight:550}
+.barset+.barset{margin-top:17px}
+.pull{display:flex;align-items:flex-start;gap:13px;padding:16px 18px;background:var(--shallows);color:#144c4a;font-size:.94em;line-height:1.64;margin-top:19px}
+.pull:before{content:"";align-self:stretch;border-left:3px solid var(--sea)}
+.pull b{color:#005e59}
+.explain{font-size:.94em;line-height:1.7}
+.rows{margin-top:1.12em}
+.rows>div{border-top:1px solid var(--rule);padding:1.04em 0}
+.rows>div:last-child{padding-bottom:0}
+.rows p,.smallcopy{font-size:.95em}
+.geo{display:grid;grid-template-columns:4.6em 1fr;gap:15px}
+.geo .metric{font-family:var(--num);font-size:1.23em;font-weight:700;letter-spacing:-.035em;color:var(--sea);line-height:1.28}
+.geo small{display:block;font-size:.73em;font-weight:600;margin-top:.34em;color:var(--sub)}
+.geo h3{font-size:1.03em}
+.geo p{font-size:.91em}
+.geo:last-child .metric{color:var(--rust)}
+.navbox{background:var(--ink);padding:20px 21px 19px;margin:22px 0 19px;color:white}
+.navbox figcaption:first-child{font-size:.9em;color:white;font-weight:600}
+.sums{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;text-align:center;padding:10px 0 15px}
+.sums strong{display:block;line-height:1.3;font:700 clamp(16px,4.68vw,30px)/1.23 var(--num);letter-spacing:-.03em}
+.sums small{display:block;font-size:.73em;color:var(--sub);margin-top:5px}
+.sums .op{color:#92b3bd;font-size:1.2em;margin-bottom:1.1em}
+.navbox .navout{border-top:1px solid var(--rule);padding-top:13px;font-size:.92em}
+.navout strong{font-size:1.23em;letter-spacing:-.02em}
+.cost{padding:18px 0;border-block:1px solid var(--rule)}
+.coststrip{height:19px;display:flex;margin-bottom:15px;gap:2px}
+.coststrip i,.key{background:var(--c)}
+.coststrip i{flex:var(--v)}
+.crow{display:flex;align-items:center;justify-content:space-between;font-size:.95em;line-height:1.84}
+.crow strong,.crow .n{font-family:var(--num)}
+.key{width:10px;height:10px;display:inline-block;margin-right:.62em}
+.crow.total{font-weight:650;color:var(--ink);border-top:1px solid var(--rule);margin-top:9px;padding-top:10px}
+.total b{font-size:1.42em;line-height:1.32}
+.pair{display:grid;grid-template-columns:1fr 1fr;position:relative;gap:1px;margin:16px 0 13px;background:var(--rule)}
+.pair>div{padding:13px 5px 15px;background:#e6f2ef;text-align:center;line-height:1.45}
+.pair>div+div{background:#f9eddd}
+.pair span{font-size:.77em;display:block}
+.pair b{font:700 clamp(22px,5.4vw,33px)/1.27 var(--num);letter-spacing:-.035em;display:block;margin-top:4px}
+.pair small{font-size:.56em;margin-left:3px;font-weight:550}
+.stairs{margin:1.4em 0}
+.stairs .rung{display:grid;grid-template-columns:4.1em 1fr;align-items:center;gap:12px;margin:.88em 0;line-height:1.35}
+.rung strong{font:650 1.2em/1.25 var(--num);letter-spacing:-.02em}
+.rung p{font-size:.88em}
+.rung .rail{background:#28495b;margin-top:7px;height:6px}
+.illust{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--rule);margin-top:22px;padding-top:19px}
+.illust svg{flex:0 0 23%;max-width:108px}
+.illust p{font-size:.91em}
+.peer{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em 5.8em;gap:7px;align-items:center;font-size:.855em;line-height:2.08;text-align:right;font-family:var(--num)}
+.peer>span:first-child{text-align:left}
+.peerbar{height:10px;--bar:#8ea7ac}
+.peer.top{color:var(--sea);font-weight:700}
+.peer.top .peerbar{--bar:var(--sea)}
+.peer.alt{color:var(--rust);font-weight:700}
+.peer.alt .peerbar{--bar:var(--gold)}
+.peer.benchmark .peerbar{--bar:var(--ink)}
+.peer.benchmark{color:var(--ink);font-weight:600}
+.peer.heading,.ticks{color:var(--sub);border-bottom:1px solid var(--rule);padding-bottom:6px;margin-bottom:7px}
+.peer.heading>span:nth-child(2){grid-column:2/4}
+.peer.heading>span:last-child{grid-column:4}
+.peer:last-child{border-bottom:1px solid var(--rule);padding-bottom:9px}
+.peer.heading span{font-size:.93em}.peer>span{white-space:nowrap}
+.vtag{display:inline-block;vertical-align:.09em;padding:.13em .38em;background:#fff0de;color:#92400f;font-size:.75em;line-height:1.45;font-weight:600;margin-right:.52em}
+.scenario{margin-top:1.5em}
+.scenario .intro{display:flex;justify-content:space-between;align-items:baseline;gap:6px;line-height:1.4}
+.scenario .intro strong{font-size:1.04em}
+.scenario .intro span{font-size:.9em;font-weight:600}
+.scenario .intro>strong>i{display:inline-block;min-width:1.6em;color:var(--sea);font:600 1em/1 Georgia,serif}
+.scenario>p{font-size:.89em;line-height:1.64;margin-top:6px}
+.scenario dl{display:grid;grid-template-columns:1fr .98fr 1.03fr;padding:12px 0 13px;border-bottom:1px solid var(--rule);gap:4px}
+.scenario dt{color:var(--sub);font-size:.75em;white-space:nowrap}
+.scenario dd{font:650 1.01em/1.55 var(--num);color:var(--ink);letter-spacing:-.025em;white-space:nowrap}
+.scenario dl>div:last-child{text-align:right}
+.scenario:last-of-type dl{border:0}
+.yields{margin:1em 0 1.28em}
+.yields svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--num)}
+.yields .sub{font-size:.8em}
+.qa{margin:24px 0 0}
+.qa>div{border-top:1px solid var(--rule);padding:16px 0}
+.qa>div:last-child{padding-bottom:0}
+.qa dt{font-weight:650;font-size:1.02em;color:var(--ink);margin-bottom:5px;line-height:1.47}
+.qa dd{font-size:.93em}
+.time{position:relative;border-left:1.5px solid #8fbeb9;margin:24px 0 0 6px;padding-left:23px}
+.when{position:relative;padding-bottom:22px}
+.when:last-child{padding-bottom:1px}
+.when:before{content:"";position:absolute;left:-30px;top:.38em;width:9px;height:9px;background:var(--white);border:2px solid var(--sea);border-radius:50%}
+.when h3{font-size:1.04em;line-height:1.45}
+.when p{font-size:.91em;line-height:1.64}
+.when p+p{margin-top:4px}
+.when p b{margin-right:.55em}
+.last{margin-top:22px;border-top:1px solid var(--rule);padding-top:18px}
+.fin{width:100%;display:block;height:auto}
+footer{padding-top:16px}
+footer h2{font-size:1.39em;margin:0 0 14px}
+footer .note{border-top:1px solid var(--rule);padding-top:18px;margin-top:21px;font-size:.76em}
+footer .credit{font-size:.73em;margin-top:19px;color:var(--mint);letter-spacing:.01em}
+a{color:inherit;text-decoration:underline;text-decoration-color:#79979f;text-underline-offset:4px}
+@media screen and (max-width:390px){
+  :root{--pad:5.3vw}
+  .navbox{padding:15px 13px}.sums{gap:4px}
+  .sums strong{font-size:4.93vw}.sums small{font-size:.69em}
+  .pair span{font-size:.74em}.peer{gap:5px;font-size:.81em}
+  .scenario dl{font-size:.93em}.scenario .intro{font-size:.94em}
+  .pull{padding:14px 13px;gap:10px}.geo{gap:11px}
+}
+@media screen and (max-width:350px){
+  body{font-size:15px}.front h1{font-size:45px}.deck{font-size:18px}
+  h2{font-size:21px}.quote+.quote{padding-left:10%}.qcode{gap:.28em}.qual{font-size:.79em}
+  .scenario dl{font-size:.86em}.peer{gap:4px}.geo{grid-template-columns:4.58em 1fr}
+  .mast,.asof{font-size:.71em}.scenario .intro{font-size:.89em}
+}
+@media print{
+  @page{size:A4;margin:13mm}
+  html{background:white}article{box-shadow:none;max-width:none}body{font-size:11pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  figure,.scenario,.geo,.when,.pull,.rows>div,.qa>div,.verdict,header,footer{break-inside:avoid}
+  h2,h3,.chap{break-after:avoid}section,footer{padding:22px}
+}
+</style>
+</head>
+<body>
+<article>
+<header>
+  <div class="front">
+    <div class="mast"><span class="brand"><svg viewBox="0 0 40 26" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 10A9 9 0 0 1 30 10Z" fill="#f59a3f"/>
+<path stroke="currentColor" stroke-width="3.1" d="M1 14q5-4 10 0t10 0t10 0t9 0M1 21q5-4 10 0t10 0t10 0t9 0"/></svg>能源研究　/　个股图解</span><time class="n" datetime="2026-12-17">2026.12.17</time></div>
+    <h1>中国海油</h1>
+    <p class="deck">同一家公司，A 股为何贵六成？</p>
+  </div>
+  <svg class="panorama" viewBox="0 0 600 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="日出时的海上钻井平台、补给船和远处的群山">
+<defs>
+<linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#f6f2e6"/><stop offset=".53" stop-color="#ffedc9"/><stop offset="1" stop-color="#ffca91"/></linearGradient>
+<linearGradient id="sol" x2="0" y2="1"><stop stop-color="#ffba4e"/><stop offset="1" stop-color="#fa6a39"/></linearGradient>
+<linearGradient id="swell" x2="0" y2="1"><stop stop-color="#439aa1"/><stop offset="1" stop-color="#0a4c66"/></linearGradient>
+</defs>
+<path fill="url(#dawn)" d="M0 0h600v212h-600Z"/>
+<circle cx="373" cy="139" r="111" fill="url(#sol)"/>
+<path fill="#fff6de" d="M0 94H113L92 91H52L32 86H0ZM0 108H75L149 105H0ZM445 75H600V66H558L533 71H501Z M475 84H593L553 81H503Z M190 131H333L311 128H284L275 125H236ZM0 135H88L54 130H0ZM540 105H600V101H575ZM461 122H600V120H520Z"/>
+<path fill="#f8d3a2" d="M0 149L39 142L91 147L121 143L153 147L170 144L224 148L174 149L130 151L72 149Z M477 142L529 136L565 139L575 135H600V145Z M0 81H86L42 77H0Z"/>
+<g transform="translate(105 49) scale(1)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(136 42) scale(0.7)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(151 60) scale(0.5)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(177 25) scale(0.47)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(81 65) scale(0.53)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(539 54) scale(0.4)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<g transform="translate(559 45) scale(0.6)">
+<path fill="#104964" d="M-13 -3Q-5 -4 0 0Q4 -7 13 -8Q5 -5 0 4Q-4 -1 -13 -3"/>
+</g>
+<path fill="#e0b08d" d="M0 185L72 165L119 175L157 167L209 182L251 177L300 187L435 188L481 177L510 180L585 155L600 152V213H0Z"/>
+<path fill="#8aadb0" d="M0 166L36 173L58 171L131 188L201 183L240 191L326 194L410 199L489 187L515 174L539 177L576 165L600 157V217H0Z"/>
+<path fill="#518d99" d="M0 181L39 185L56 181L96 192L123 190L193 201L314 203L413 202L475 192L499 194L546 179L575 176L600 182V215H0Z"/>
+<path fill="#1a6379" d="M0 193L55 195L81 199L100 196L167 203L231 202L260 211H0ZM465 202L537 194L570 189L600 189V210H450Z"/>
+<g transform="translate(36 205) scale(0.67)">
+<path fill="#104964" d="M-18 -13h36v8h-36Z"/>
+<path fill="#104964" d="M-13 -19h14v6h-14Z"/>
+<path fill="none" stroke="#104964" stroke-width="2" stroke-linejoin="round" d="M-12 0V-9M12 0V-9M-12 -14L-29 -32L-3 -17M1 -12L8 -46L14 -13M-11 -13V-30"/>
+</g>
+<g transform="translate(74 205) scale(0.4)">
+<path fill="#104964" d="M-18 -13h36v8h-36Z"/>
+<path fill="#104964" d="M-13 -19h14v6h-14Z"/>
+<path fill="none" stroke="#104964" stroke-width="2" stroke-linejoin="round" d="M-12 0V-9M12 0V-9M-12 -14L-29 -32L-3 -17M1 -12L8 -46L14 -13M-11 -13V-30"/>
+</g>
+<g transform="translate(558 208) scale(0.53)">
+<path fill="#104964" d="M-18 -13h36v8h-36Z"/>
+<path fill="#104964" d="M-13 -19h14v6h-14Z"/>
+<path fill="none" stroke="#104964" stroke-width="2" stroke-linejoin="round" d="M-12 0V-9M12 0V-9M-12 -14L-29 -32L-3 -17M1 -12L8 -46L14 -13M-11 -13V-30"/>
+</g>
+<path fill="url(#swell)" d="M0 205h600v79h-600Z"/>
+<path fill="#a1d4c7" d="M569 210l15 -1 -5 1ZM582 223l66 -1 -24 1ZM357 227l66 -1 -24 1ZM592 233l60 -1 -22 1ZM31 211l8 -1 -3 1ZM240 225l60 -1 -22 1ZM461 210l56 -1 -20 1ZM50 208l9 -1 -3 1ZM217 217l40 -1 -14 1ZM177 218l56 -1 -20 1ZM507 208l28 -1 -10 1ZM209 227l25 -1 -9 1ZM469 221l46 -1 -17 2ZM571 212l50 -1 -18 1ZM215 214l45 -1 -16 1ZM415 211l36 -1 -13 1ZM465 221l50 -1 -18 1ZM568 218l31 -1 -11 1ZM516 225l43 -1 -15 1ZM69 228l37 -1 -13 1ZM538 216l11 -1 -4 2ZM52 218l16 -1 -6 1ZM406 228l5 -1 -2 1ZM174 232l21 -1 -8 1ZM493 233l7 -1 -3 1ZM572 228l19 -1 -7 2ZM363 214l61 -1 -22 1ZM372 219l31 -1 -11 1ZM133 216l14 -1 -5 2ZM120 228l34 -1 -12 2ZM85 226l9 -1 -3 1ZM114 222l45 -1 -16 1ZM357 233l41 -1 -15 1ZM531 221l12 -1 -4 2ZM203 232l34 -1 -12 1ZM417 229l52 -1 -19 1ZM90 220l8 -1 -3 2ZM470 215l65 -1 -23 1ZM294 208l64 -1 -23 1ZM380 213l45 -1 -16 1ZM261 225l60 -1 -22 2ZM537 230l63 -1 -23 1ZM350 211l46 -1 -17 1ZM124 232l19 -1 -7 1ZM424 209l32 -1 -12 1ZM234 222l15 -1 -5 2ZM65 225l29 -1 -10 2ZM370 227l26 -1 -9 2ZM158 211l33 -1 -12 2ZM225 229l42 -1 -15 1ZM511 232l50 -1 -18 2ZM550 214l31 -1 -11 2ZM449 211l6 -1 -2 1ZM315 232l46 -1 -17 1ZM305 225l31 -1 -11 1ZM588 226l24 -1 -9 2ZM582 219l27 -1 -10 1ZM86 219l42 -1 -15 1ZM314 217l48 -1 -17 1ZM393 217l27 -1 -10 1ZM96 224l33 -1 -12 1ZM386 222l44 -1 -16 1ZM138 216l53 -1 -19 1ZM227 220l57 -1 -21 1ZM109 220l63 -1 -23 1ZM240 216l31 -1 -11 1ZM95 223l40 -1 -14 1ZM60 224l62 -1 -22 1ZM63 232l48 -1 -17 1ZM193 217l24 -1 -9 2ZM280 215l64 -1 -23 1ZM129 229l38 -1 -14 1ZM86 220l35 -1 -13 1ZM74 207l7 -1 -3 1ZM116 216l63 -1 -23 1ZM67 220l55 -1 -20 2ZM132 207l40 -1 -14 1ZM233 232l15 -1 -5 2ZM210 209l49 -1 -18 2ZM441 210l53 -1 -19 1Z"/>
+<path fill="#ffe7a9" d="M431 215l16 -1 -6 1ZM395 207l27 -1 -10 1ZM302 208l45 -1 -16 1ZM309 207l37 -1 -13 1ZM390 212l38 -1 -14 1ZM282 214l17 -1 -6 2ZM347 212l5 -1 -2 1ZM341 209l20 -1 -7 1ZM336 212l18 -1 -6 1ZM359 211l41 -1 -15 1ZM375 211l10 -1 -4 1ZM320 209l12 -1 -4 2ZM222 214l20 -1 -7 1ZM212 210l17 -1 -6 1ZM363 215l12 -1 -4 2ZM238 208l33 -1 -12 1ZM243 217l44 -1 -16 1ZM361 211l13 -1 -5 1ZM448 210l29 -1 -10 1ZM240 209l35 -1 -13 1ZM435 213l22 -1 -8 1ZM253 216l49 -1 -18 1ZM428 216l20 -1 -7 1ZM314 209l6 -1 -2 1ZM224 211l5 -1 -2 1ZM383 217l17 -1 -6 1ZM360 205l18 -1 -6 2ZM344 208l6 -1 -2 1ZM363 217l36 -1 -13 1ZM231 212l17 -1 -6 1ZM363 207l4 -1 -1 2ZM374 205l13 -1 -5 1ZM286 210l50 -1 -18 1ZM269 206l10 -1 -4 1ZM252 211l38 -1 -14 2ZM302 210l17 -1 -6 1ZM422 215l39 -1 -14 2ZM347 215l18 -1 -6 2ZM221 210l25 -1 -9 1ZM222 214l49 -1 -18 1ZM431 215l31 -1 -11 2ZM441 208l40 -1 -14 2ZM325 217l16 -1 -6 1ZM215 209l3 -1 -1 1Z"/>
+<path fill="#082e43" d="M282 169h12v61h-12Z"/>
+<path fill="#ffae42" d="M283 188h3v34h-3Z"/>
+<path fill="#104964" d="M281 209h14v4h-14Z"/>
+<path fill="#082e43" d="M280 219h16v7h-16Z"/>
+<path fill="#082e43" d="M343 169h12v61h-12Z"/>
+<path fill="#ffae42" d="M344 188h3v34h-3Z"/>
+<path fill="#104964" d="M342 209h14v4h-14Z"/>
+<path fill="#082e43" d="M341 219h16v7h-16Z"/>
+<path fill="#082e43" d="M406 169h12v61h-12Z"/>
+<path fill="#ffae42" d="M407 188h3v34h-3Z"/>
+<path fill="#104964" d="M405 209h14v4h-14Z"/>
+<path fill="#082e43" d="M404 219h16v7h-16Z"/>
+<path fill="#082e43" d="M463 169h12v61h-12Z"/>
+<path fill="#ffae42" d="M464 188h3v34h-3Z"/>
+<path fill="#104964" d="M462 209h14v4h-14Z"/>
+<path fill="#082e43" d="M461 219h16v7h-16Z"/>
+<path fill="none" stroke="#082e43" stroke-width="4" stroke-linejoin="round" d="M287 177l62 46m0 -46l-62 46M287 203h62"/>
+<path fill="none" stroke="#1a6379" stroke-width="1" stroke-linejoin="round" d="M287 178l62 46m0 -46l-62 46"/>
+<path fill="none" stroke="#082e43" stroke-width="4" stroke-linejoin="round" d="M348 177l62 46m0 -46l-62 46M348 203h62"/>
+<path fill="none" stroke="#1a6379" stroke-width="1" stroke-linejoin="round" d="M348 178l62 46m0 -46l-62 46"/>
+<path fill="none" stroke="#082e43" stroke-width="4" stroke-linejoin="round" d="M409 177l62 46m0 -46l-62 46M409 203h62"/>
+<path fill="none" stroke="#1a6379" stroke-width="1" stroke-linejoin="round" d="M409 178l62 46m0 -46l-62 46"/>
+<path fill="#104964" d="M313 171h3v53h-3Z"/>
+<path fill="#082e43" d="M318 171h3v53h-3Z"/>
+<path fill="#104964" d="M323 171h3v53h-3Z"/>
+<path fill="#104964" d="M365 171h3v53h-3Z"/>
+<path fill="#104964" d="M369 171h3v53h-3Z"/>
+<path fill="#104964" d="M373 171h3v53h-3Z"/>
+<path fill="#104964" d="M377 171h3v53h-3Z"/>
+<path fill="#082e43" d="M382 171h3v53h-3Z"/>
+<path fill="#082e43" d="M388 171h3v53h-3Z"/>
+<path fill="#082e43" d="M444 171h3v53h-3Z"/>
+<path fill="#082e43" d="M448 171h3v53h-3Z"/>
+<path fill="#104964" d="M453 171h3v53h-3Z"/>
+<path fill="none" stroke="#082e43" stroke-width="3" stroke-linejoin="round" d="M263 164L291 197H463L496 166M288 217H471"/>
+<path fill="none" stroke="#1a6379" stroke-width="0.75" stroke-linejoin="round" d="M371 139L396.688 124.125M371 139L345.312 124.125M371 124.125L393.875 109.25M371 124.125L348.125 109.25M371 109.25L391.062 94.375M371 109.25L350.938 94.375M371 94.375L388.25 79.5M371 94.375L353.75 79.5M371 79.5L385.438 64.625M371 79.5L356.562 64.625M371 64.625L382.625 49.75M371 64.625L359.375 49.75M371 49.75L379.812 34.875M371 49.75L362.188 34.875M371 34.875L377 20M371 34.875L365 20"/>
+<path fill="none" stroke="#082e43" stroke-width="1.6" stroke-linejoin="round" d="M342.5 139L396.688 124.125H345.312L399.5 139M345.312 124.125L393.875 109.25H348.125L396.688 124.125M348.125 109.25L391.062 94.375H350.938L393.875 109.25M350.938 94.375L388.25 79.5H353.75L391.062 94.375M353.75 79.5L385.438 64.625H356.562L388.25 79.5M356.562 64.625L382.625 49.75H359.375L385.438 64.625M359.375 49.75L379.812 34.875H362.188L382.625 49.75M362.188 34.875L377 20H365L379.812 34.875"/>
+<path fill="none" stroke="#082e43" stroke-width="3.2" stroke-linejoin="round" d="M342.5 139L365.0 20h12L399.5 139"/>
+<path fill="#082e43" d="M363.0 17h16v5h-16Z"/>
+<path fill="#082e43" d="M369.5 20h3v119h-3Z"/>
+<path fill="none" stroke="#f6843d" stroke-width="1.2" stroke-linejoin="round" d="M374.4 20V139"/>
+<path fill="none" stroke="#082e43" stroke-width="1.5" stroke-linejoin="round" d="M366 19V7M375 19V12M351 111L325 141M394 109L413 134"/>
+<circle cx="366" cy="7" r="2" fill="#f6843d"/>
+<path fill="#082e43" d="M360 24h22v3h-22Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M360 24v-5h22M360 21.5h22M365 24v-5M370 24v-5M375 24v-5M380 24v-5"/>
+<path fill="#082e43" d="M356 52h30v3h-30Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M356 52v-5h30M356 49.5h30M361 52v-5M366 52v-5M371 52v-5M376 52v-5M381 52v-5M386 52v-5"/>
+<path fill="#082e43" d="M348 95h47v3h-47Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M348 95v-5h47M348 92.5h47M353 95v-5M358 95v-5M363 95v-5M368 95v-5M373 95v-5M378 95v-5M383 95v-5M388 95v-5M393 95v-5"/>
+<path fill="#082e43" d="M343 121h56v3h-56Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M343 121v-5h56M343 118.5h56M348 121v-5M353 121v-5M358 121v-5M363 121v-5M368 121v-5M373 121v-5M378 121v-5M383 121v-5M388 121v-5M393 121v-5M398 121v-5"/>
+<path fill="#f6843d" d="M355 68h11v21h-11Z"/>
+<path fill="#082e43" d="M355 68h3v21h-3Z"/>
+<path fill="#104964" d="M342 124h57v16h-57Z"/>
+<path fill="#ffae42" d="M344 126h52v3h-52Z"/>
+<g transform="translate(310 137) scale(1 1)">
+<path fill="#082e43" d="M-4 -14h9v16h-9Z"/>
+<path fill="#082e43" d="M-9 -4h19v5h-19Z"/>
+<path fill="#082e43" d="M-9 -11V-20H4L14 -22H26V-11Z"/>
+<path fill="#f6843d" d="M14 -21h12v7h-12Z"/>
+<path fill="#ffe7a9" d="M-7 -19h7v4h-7Z"/>
+<path fill="none" stroke="#082e43" stroke-width="2" stroke-linejoin="round" d="M-8 -16L4 -39L20 -20M4 -39V-16"/>
+<g transform="translate(-6 -15) rotate(29)">
+<path fill="none" stroke="#082e43" stroke-width="1.5" stroke-linejoin="round" d="M0 0L-10 -5H-151v6H-12L0 0M-8.88 1l-4.44 -6l-4.44 6M-17.76 1l-4.44 -6l-4.44 6M-26.65 1l-4.44 -6l-4.44 6M-35.53 1l-4.44 -6l-4.44 6M-44.41 1l-4.44 -6l-4.44 6M-53.29 1l-4.44 -6l-4.44 6M-62.18 1l-4.44 -6l-4.44 6M-71.06 1l-4.44 -6l-4.44 6M-79.94 1l-4.44 -6l-4.44 6M-88.82 1l-4.44 -6l-4.44 6M-97.71 1l-4.44 -6l-4.44 6M-106.59 1l-4.44 -6l-4.44 6M-115.47 1l-4.44 -6l-4.44 6M-124.35 1l-4.44 -6l-4.44 6M-133.24 1l-4.44 -6l-4.44 6M-142.12 1l-4.44 -6l-4.44 6"/>
+<path fill="none" stroke="#f6843d" stroke-width="0.85" stroke-linejoin="round" d="M-12 -3.4H-151"/>
+<path fill="#082e43" d="M-153 -6h5v9h-5Z"/>
+</g>
+<path fill="none" stroke="#082e43" stroke-width="0.88" stroke-linejoin="round" d="M4 -39L-138.1 -92.2L18 -21M4 -39L-96.65 -69.27"/>
+<path fill="none" stroke="#082e43" stroke-width="0.74" stroke-linejoin="round" d="M-138.1 -88.2v36m2 -36v36"/>
+<path fill="#082e43" d="M-139 -53h4v5h-4Z"/>
+<path fill="none" stroke="#082e43" stroke-width="1.2" stroke-linejoin="round" d="M-137.1 -49.2v4q-4 3 -4 0"/>
+</g>
+<g transform="translate(449 129) scale(-1 1)">
+<path fill="#082e43" d="M-4 -14h9v16h-9Z"/>
+<path fill="#082e43" d="M-9 -4h19v5h-19Z"/>
+<path fill="#082e43" d="M-9 -11V-20H4L14 -22H26V-11Z"/>
+<path fill="#f6843d" d="M14 -21h12v7h-12Z"/>
+<path fill="#ffe7a9" d="M-7 -19h7v4h-7Z"/>
+<path fill="none" stroke="#082e43" stroke-width="2" stroke-linejoin="round" d="M-8 -16L4 -39L20 -20M4 -39V-16"/>
+<g transform="translate(-6 -15) rotate(42)">
+<path fill="none" stroke="#082e43" stroke-width="1.5" stroke-linejoin="round" d="M0 0L-10 -5H-106v6H-12L0 0M-6.24 1l-3.12 -6l-3.12 6M-12.47 1l-3.12 -6l-3.12 6M-18.71 1l-3.12 -6l-3.12 6M-24.94 1l-3.12 -6l-3.12 6M-31.18 1l-3.12 -6l-3.12 6M-37.41 1l-3.12 -6l-3.12 6M-43.65 1l-3.12 -6l-3.12 6M-49.88 1l-3.12 -6l-3.12 6M-56.12 1l-3.12 -6l-3.12 6M-62.35 1l-3.12 -6l-3.12 6M-68.59 1l-3.12 -6l-3.12 6M-74.82 1l-3.12 -6l-3.12 6M-81.06 1l-3.12 -6l-3.12 6M-87.29 1l-3.12 -6l-3.12 6M-93.53 1l-3.12 -6l-3.12 6M-99.76 1l-3.12 -6l-3.12 6"/>
+<path fill="none" stroke="#f6843d" stroke-width="0.85" stroke-linejoin="round" d="M-12 -3.4H-106"/>
+<path fill="#082e43" d="M-108 -6h5v9h-5Z"/>
+</g>
+<path fill="none" stroke="#082e43" stroke-width="0.88" stroke-linejoin="round" d="M4 -39L-84.8 -89.9L18 -21M4 -39L-59.34 -67.59"/>
+<path fill="none" stroke="#082e43" stroke-width="0.74" stroke-linejoin="round" d="M-84.8 -85.9v36m2 -36v36"/>
+<path fill="#082e43" d="M-86 -51h4v5h-4Z"/>
+<path fill="none" stroke="#082e43" stroke-width="1.2" stroke-linejoin="round" d="M-83.8 -46.9v4q-4 3 -4 0"/>
+</g>
+<path fill="none" stroke="#082e43" stroke-width="1.45" stroke-linejoin="round" d="M280 145V87m-4 8h8m-10 6h12m-10 6h8"/>
+<circle cx="280" cy="87" r="1.7" fill="#f6843d"/>
+<path fill="none" stroke="#082e43" stroke-width="1.45" stroke-linejoin="round" d="M415 145V98m-4 8h8m-10 6h12m-10 6h8"/>
+<circle cx="415" cy="98" r="1.7" fill="#f6843d"/>
+<path fill="none" stroke="#082e43" stroke-width="1.45" stroke-linejoin="round" d="M481 145V81m-4 8h8m-10 6h12m-10 6h8"/>
+<circle cx="481" cy="81" r="1.7" fill="#f6843d"/>
+<path fill="#ffe7a9" d="M262 128h40v27h-40Z"/>
+<path fill="#104964" d="M262 128h10v27h-10Z"/>
+<path fill="#082e43" d="M261 127h42v2h-42Z"/>
+<path fill="#082e43" d="M275 131h4v4h-4Z"/>
+<path fill="#1a6379" d="M275 138h4v3h-4Z"/>
+<path fill="#082e43" d="M282 131h4v4h-4Z"/>
+<path fill="#1a6379" d="M282 138h4v3h-4Z"/>
+<path fill="#082e43" d="M289 131h4v4h-4Z"/>
+<path fill="#1a6379" d="M289 138h4v3h-4Z"/>
+<path fill="#faf1cc" d="M273 113h27v14h-27Z"/>
+<path fill="#104964" d="M273 113h7v14h-7Z"/>
+<path fill="#082e43" d="M272 112h29v2h-29Z"/>
+<path fill="#082e43" d="M283 116h4v4h-4Z"/>
+<path fill="#082e43" d="M290 116h4v4h-4Z"/>
+<path fill="#082e43" d="M250 140h67v4h-67Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M250 140v-5h67M250 137.5h67M255 140v-5M260 140v-5M265 140v-5M270 140v-5M275 140v-5M280 140v-5M285 140v-5M290 140v-5M295 140v-5M300 140v-5M305 140v-5M310 140v-5M315 140v-5"/>
+<path fill="#082e43" d="M266 111h39v3h-39Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M266 111v-5h39M266 108.5h39M271 111v-5M276 111v-5M281 111v-5M286 111v-5M291 111v-5M296 111v-5M301 111v-5"/>
+<path fill="#1a6379" d="M302 134h21v22h-21Z"/>
+<path fill="#f6843d" d="M323 138h46v19h-46Z"/>
+<path fill="#104964" d="M323 138h12v19h-12Z"/>
+<path fill="#082e43" d="M322 137h48v2h-48Z"/>
+<path fill="#082e43" d="M338 141h4v4h-4Z"/>
+<path fill="#1a6379" d="M338 148h4v3h-4Z"/>
+<path fill="#082e43" d="M345 141h4v4h-4Z"/>
+<path fill="#1a6379" d="M345 148h4v3h-4Z"/>
+<path fill="#082e43" d="M352 141h4v4h-4Z"/>
+<path fill="#1a6379" d="M352 148h4v3h-4Z"/>
+<path fill="#082e43" d="M359 141h4v4h-4Z"/>
+<path fill="#1a6379" d="M359 148h4v3h-4Z"/>
+<path fill="#ffe7a9" d="M399 126h43v31h-43Z"/>
+<path fill="#104964" d="M399 126h11v31h-11Z"/>
+<path fill="#082e43" d="M398 125h45v2h-45Z"/>
+<path fill="#082e43" d="M413 129h4v4h-4Z"/>
+<path fill="#1a6379" d="M413 136h4v3h-4Z"/>
+<path fill="#082e43" d="M420 129h4v4h-4Z"/>
+<path fill="#1a6379" d="M420 136h4v3h-4Z"/>
+<path fill="#082e43" d="M427 129h4v4h-4Z"/>
+<path fill="#1a6379" d="M427 136h4v3h-4Z"/>
+<path fill="#082e43" d="M434 129h4v4h-4Z"/>
+<path fill="#1a6379" d="M434 136h4v3h-4Z"/>
+<path fill="#f6843d" d="M411 112h24v14h-24Z"/>
+<path fill="#104964" d="M411 112h6v14h-6Z"/>
+<path fill="#082e43" d="M410 111h26v2h-26Z"/>
+<path fill="#082e43" d="M420 115h4v4h-4Z"/>
+<path fill="#082e43" d="M427 115h4v4h-4Z"/>
+<path fill="#1a6379" d="M444 134h37v20h-37Z"/>
+<path fill="#104964" d="M444 134h10v20h-10Z"/>
+<path fill="#082e43" d="M443 133h39v2h-39Z"/>
+<path fill="#082e43" d="M457 137h4v4h-4Z"/>
+<path fill="#1a6379" d="M457 144h4v3h-4Z"/>
+<path fill="#082e43" d="M464 137h4v4h-4Z"/>
+<path fill="#1a6379" d="M464 144h4v3h-4Z"/>
+<path fill="#082e43" d="M471 137h4v4h-4Z"/>
+<path fill="#1a6379" d="M471 144h4v3h-4Z"/>
+<path fill="#f6843d" d="M440 146h52v9h-52Z"/>
+<path fill="#082e43" d="M483 112h8v34h-8Z"/>
+<path fill="#f6843d" d="M484 115h4v8h-4Z"/>
+<path fill="#082e43" d="M226 145H273L257 158H242Z"/>
+<path fill="#104964" d="M222 143h56v3h-56Z"/>
+<path fill="none" stroke="#104964" stroke-width="1" stroke-linejoin="round" d="M226 143L222 139M278 143L282 139"/>
+<path fill="#1a6379" d="M270 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M270 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M281 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M281 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M292 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M292 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M303 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M303 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M314 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M314 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M325 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M325 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M336 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M336 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M347 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M347 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M358 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M358 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M369 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M369 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M380 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M380 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M391 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M391 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M402 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M402 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M413 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M413 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M424 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M424 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M435 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M435 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M446 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M446 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M457 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M457 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M468 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M468 156h2v14h-2Z"/>
+<path fill="#1a6379" d="M479 155h6v16h-6Z"/>
+<path fill="#ffae42" d="M479 156h2v14h-2Z"/>
+<path fill="#f6843d" d="M256 160h8v12h-8Z"/>
+<path fill="#f6843d" d="M311 160h8v12h-8Z"/>
+<path fill="#f6843d" d="M352 160h8v12h-8Z"/>
+<path fill="#f6843d" d="M400 160h8v12h-8Z"/>
+<path fill="#f6843d" d="M443 160h8v12h-8Z"/>
+<path fill="#082e43" d="M244 154h259v5h-259Z"/>
+<path fill="#ffae42" d="M245 154h257v1h-257Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M245 154v-6h255M245 151.0h255M250 154v-6M255 154v-6M260 154v-6M265 154v-6M270 154v-6M275 154v-6M280 154v-6M285 154v-6M290 154v-6M295 154v-6M300 154v-6M305 154v-6M310 154v-6M315 154v-6M320 154v-6M325 154v-6M330 154v-6M335 154v-6M340 154v-6M345 154v-6M350 154v-6M355 154v-6M360 154v-6M365 154v-6M370 154v-6M375 154v-6M380 154v-6M385 154v-6M390 154v-6M395 154v-6M400 154v-6M405 154v-6M410 154v-6M415 154v-6M420 154v-6M425 154v-6M430 154v-6M435 154v-6M440 154v-6M445 154v-6M450 154v-6M455 154v-6M460 154v-6M465 154v-6M470 154v-6M475 154v-6M480 154v-6M485 154v-6M490 154v-6M495 154v-6M500 154v-6"/>
+<path fill="#082e43" d="M244 172h259v5h-259Z"/>
+<path fill="#ffae42" d="M245 172h257v1h-257Z"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M245 172v-6h255M245 169.0h255M250 172v-6M255 172v-6M260 172v-6M265 172v-6M270 172v-6M275 172v-6M280 172v-6M285 172v-6M290 172v-6M295 172v-6M300 172v-6M305 172v-6M310 172v-6M315 172v-6M320 172v-6M325 172v-6M330 172v-6M335 172v-6M340 172v-6M345 172v-6M350 172v-6M355 172v-6M360 172v-6M365 172v-6M370 172v-6M375 172v-6M380 172v-6M385 172v-6M390 172v-6M395 172v-6M400 172v-6M405 172v-6M410 172v-6M415 172v-6M420 172v-6M425 172v-6M430 172v-6M435 172v-6M440 172v-6M445 172v-6M450 172v-6M455 172v-6M460 172v-6M465 172v-6M470 172v-6M475 172v-6M480 172v-6M485 172v-6M490 172v-6M495 172v-6M500 172v-6"/>
+<path fill="none" stroke="#082e43" stroke-width="3.5" stroke-linejoin="round" d="M252 158l23 14 27 -14 26 14 26 -14 28 14 28 -14 28 14 28 -14 25 14M268 176l21 11h177l22 -11"/>
+<path fill="#104964" d="M254 177h239v3h-239Z"/>
+<path fill="#f6843d" d="M265 181h18l-4 6h-10z"/>
+<path fill="#f6843d" d="M435 181h18l-4 6h-10z"/>
+<path fill="#f6843d" d="M455 181h18l-4 6h-10z"/>
+<path fill="none" stroke="#082e43" stroke-width="2" stroke-linejoin="round" d="M491 154L503 165L473 188L490 199L465 216"/>
+<path fill="none" stroke="#082e43" stroke-width="0.95" stroke-linejoin="round" d="M491 151L506 165L477 188L494 199L465 219"/>
+<path fill="#082e43" d="M273 224H491L475 227H502L461 231L389 235L417 241L265 238L314 234L250 231L301 229Z"/>
+<path fill="#1a6379" d="M376 241l30 -1 -11 1ZM288 239l11 -1 -4 1ZM332 231l35 -1 -13 2ZM398 245l25 -1 -9 2ZM319 231l41 -1 -15 1ZM350 230l47 -1 -17 1ZM326 229l43 -1 -15 1ZM327 230l35 -1 -13 1ZM413 242l30 -1 -11 1ZM409 230l11 -1 -4 2ZM302 230l30 -1 -11 1ZM403 234l44 -1 -16 1ZM361 226l6 -1 -2 1ZM282 226l42 -1 -15 1ZM372 241l11 -1 -4 1ZM373 238l36 -1 -13 2ZM307 244l39 -1 -14 1ZM349 241l46 -1 -17 2ZM424 236l45 -1 -16 1ZM429 226l22 -1 -8 1ZM299 228l40 -1 -14 2ZM350 235l8 -1 -3 1ZM323 246l44 -1 -16 2ZM408 243l34 -1 -12 1ZM299 226l16 -1 -6 1ZM370 235l8 -1 -3 2ZM296 225l31 -1 -11 1ZM307 244l22 -1 -8 1ZM438 227l46 -1 -17 1ZM457 233l32 -1 -12 1ZM303 240l40 -1 -14 1ZM386 246l32 -1 -12 2ZM360 245l41 -1 -15 1ZM358 238l22 -1 -8 1ZM431 231l25 -1 -9 2ZM396 227l47 -1 -17 2ZM321 243l10 -1 -4 2ZM306 230l9 -1 -3 1ZM318 236l35 -1 -13 2ZM323 227l20 -1 -7 1ZM345 242l45 -1 -16 2ZM323 226l32 -1 -12 2ZM294 237l30 -1 -11 2ZM407 230l26 -1 -9 1ZM385 240l6 -1 -2 2ZM408 240l31 -1 -11 2ZM303 243l7 -1 -3 1ZM424 228l24 -1 -9 1ZM371 244l32 -1 -12 1ZM448 241l26 -1 -9 1ZM428 235l13 -1 -5 1ZM387 233l29 -1 -10 2ZM338 241l46 -1 -17 1ZM438 236l46 -1 -17 2ZM333 230l36 -1 -13 2ZM329 228l23 -1 -8 1Z"/>
+<path fill="#ffc775" d="M362 232l50 -1 -18 2ZM339 231l17 -1 -6 2ZM312 237l20 -1 -7 1ZM330 237l22 -1 -8 1ZM399 231l44 -1 -16 1ZM343 230l56 -1 -20 1ZM361 242l46 -1 -17 1ZM306 229l46 -1 -17 2ZM288 225l15 -1 -5 1ZM318 247l17 -1 -6 2ZM288 227l24 -1 -9 1ZM280 240l23 -1 -8 1ZM374 229l28 -1 -10 2ZM333 225l54 -1 -19 1ZM379 248l38 -1 -14 1ZM300 242l12 -1 -4 1ZM404 244l50 -1 -18 1ZM336 246l29 -1 -10 1ZM330 248l18 -1 -6 1ZM350 232l21 -1 -8 1ZM340 232l56 -1 -20 1ZM296 239l51 -1 -18 2ZM311 234l40 -1 -14 1ZM283 240l46 -1 -17 2ZM312 239l13 -1 -5 1ZM281 227l15 -1 -5 1ZM322 242l12 -1 -4 2ZM380 230l20 -1 -7 2ZM355 241l22 -1 -8 1ZM319 226l42 -1 -15 1ZM325 231l51 -1 -18 2ZM402 236l35 -1 -13 1ZM380 229l23 -1 -8 1ZM388 231l46 -1 -17 2ZM334 237l37 -1 -13 1Z"/>
+<g transform="translate(85 199)">
+<path fill="#082e43" d="M-15 20H42L48 15H83L103 10L93 24L80 29H0L-10 27Z"/>
+<path fill="#f6843d" d="M-10 24H90L82 29H0Z"/>
+<path fill="#104964" d="M27 13h36v7h-36Z"/>
+<path fill="#ffe7a9" d="M45 1h22v15h-22Z"/>
+<path fill="#082e43" d="M42 0h31v4h-31Z"/>
+<path fill="#104964" d="M48 5h17v3h-17Z"/>
+<path fill="#f6843d" d="M35 7h6v11h-6Z"/>
+<path fill="#082e43" d="M36 5h4v3h-4Z"/>
+<path fill="none" stroke="#082e43" stroke-width="1.6" stroke-linejoin="round" d="M51 0V-14M49 -10H56M58 0V-8M36 3V-7M-8 19V10M71 15V9H97"/>
+<path fill="none" stroke="#082e43" stroke-width="0.68" stroke-linejoin="round" d="M-8 20v-5h43M-8 17.5h43M-3 20v-5M2 20v-5M7 20v-5M12 20v-5M17 20v-5M22 20v-5M27 20v-5M32 20v-5"/>
+<circle cx="6" cy="22" r="1.6" fill="#ffe7a9"/>
+<circle cx="17" cy="22" r="1.6" fill="#ffe7a9"/>
+<circle cx="25" cy="22" r="1.6" fill="#ffe7a9"/>
+<circle cx="73" cy="22" r="1.6" fill="#ffe7a9"/>
+<circle cx="85" cy="22" r="1.6" fill="#ffe7a9"/>
+</g>
+<path fill="#ffe7a9" d="M0 234L72 229L110 231L177 227L214 231L140 232L98 235Z"/>
+<path fill="#70b7b4" d="M574 234l14 -1 -5 1ZM502 237l44 -1 -16 2ZM356 235l22 -1 -8 2ZM254 253l24 -1 -9 1ZM271 246l28 -1 -10 1ZM349 242l20 -1 -7 1ZM202 254l44 -1 -16 2ZM412 237l51 -1 -18 1ZM83 241l29 -1 -10 2ZM445 259l9 -1 -3 2ZM314 258l25 -1 -9 1ZM378 237l42 -1 -15 1ZM554 244l11 -1 -4 1ZM497 257l46 -1 -17 1ZM313 254l42 -1 -15 1ZM124 253l28 -1 -10 1ZM466 234l55 -1 -20 2ZM438 241l57 -1 -21 1ZM347 242l42 -1 -15 2ZM381 233l47 -1 -17 1ZM332 258l42 -1 -15 1ZM291 258l14 -1 -5 1ZM52 241l56 -1 -20 1ZM599 241l12 -1 -4 1ZM509 258l25 -1 -9 2ZM203 250l30 -1 -11 1ZM121 244l54 -1 -19 1ZM49 242l15 -1 -5 1ZM69 255l13 -1 -5 1ZM27 246l38 -1 -14 1ZM120 252l28 -1 -10 1ZM449 255l48 -1 -17 1ZM296 245l36 -1 -13 1ZM536 252l35 -1 -13 2ZM183 245l33 -1 -12 1ZM27 246l50 -1 -18 1ZM495 251l19 -1 -7 1ZM241 234l36 -1 -13 2ZM154 242l9 -1 -3 1ZM98 245l37 -1 -13 2ZM41 249l59 -1 -21 1ZM455 242l54 -1 -19 2ZM509 254l59 -1 -21 1ZM193 241l19 -1 -7 2ZM441 258l38 -1 -14 1ZM459 251l22 -1 -8 1ZM160 257l19 -1 -7 1ZM225 235l23 -1 -8 1ZM448 242l15 -1 -5 1ZM348 246l38 -1 -14 2ZM35 236l21 -1 -8 1ZM559 253l58 -1 -21 1ZM599 244l49 -1 -18 1ZM60 254l24 -1 -9 2ZM138 248l29 -1 -10 2ZM168 258l24 -1 -9 2ZM105 239l41 -1 -15 1ZM103 242l11 -1 -4 1ZM25 259l26 -1 -9 1ZM396 256l58 -1 -21 1ZM563 249l41 -1 -15 2ZM416 255l35 -1 -13 1ZM591 236l16 -1 -6 2ZM234 241l39 -1 -14 1ZM439 257l25 -1 -9 1ZM412 255l51 -1 -18 1ZM349 250l21 -1 -8 1ZM587 243l40 -1 -14 1ZM4 239l30 -1 -11 1ZM378 250l41 -1 -15 1ZM565 239l29 -1 -10 1Z"/>
+<path fill="#104964" d="M0 234Q57 248 146 241T316 245Q412 249 454 240Q520 233 600 242V284H0Z"/>
+<path fill="#25728a" d="M242 256l31 -1 -11 1ZM254 246l30 -1 -11 1ZM351 251l44 -1 -16 1ZM22 243l16 -1 -6 1ZM300 247l49 -1 -18 1ZM519 244l46 -1 -17 1ZM291 251l22 -1 -8 1ZM194 251l13 -1 -5 2ZM140 254l23 -1 -8 1ZM107 249l34 -1 -12 1ZM403 248l40 -1 -14 1ZM547 249l38 -1 -14 2ZM401 250l31 -1 -11 1ZM328 253l34 -1 -12 1ZM194 246l53 -1 -19 1ZM546 243l19 -1 -7 2ZM441 253l25 -1 -9 1ZM470 254l24 -1 -9 2ZM354 247l21 -1 -8 1ZM520 246l23 -1 -8 1ZM324 244l43 -1 -15 2ZM122 254l49 -1 -18 2ZM297 255l13 -1 -5 1ZM92 246l15 -1 -5 1ZM474 247l53 -1 -19 1ZM111 249l54 -1 -19 1ZM55 242l15 -1 -5 1ZM163 246l44 -1 -16 2ZM381 244l22 -1 -8 1ZM462 244l44 -1 -16 1ZM483 242l43 -1 -15 1ZM391 249l18 -1 -6 1ZM249 249l53 -1 -19 1ZM375 244l37 -1 -13 1ZM96 248l48 -1 -17 2ZM364 244l56 -1 -20 1ZM270 243l40 -1 -14 1ZM51 254l20 -1 -7 1ZM530 252l43 -1 -15 1ZM161 242l45 -1 -16 1ZM490 245l35 -1 -13 2Z"/>
+<path fill="#082e43" d="M0 252Q52 258 109 253T218 254T340 258T475 253T600 251V284H0Z"/>
+<path fill="#15465a" d="M333 259l25 -1 -9 1ZM548 259l37 -1 -13 1ZM471 261l27 -1 -10 1ZM9 261l14 -1 -5 1ZM485 264l43 -1 -15 1ZM490 264l8 -1 -3 1ZM321 262l55 -1 -20 2ZM397 260l27 -1 -10 1ZM230 264l41 -1 -15 1ZM313 261l29 -1 -10 1ZM156 257l18 -1 -6 1ZM554 264l49 -1 -18 1ZM561 262l44 -1 -16 1ZM88 256l42 -1 -15 1ZM277 260l19 -1 -7 1ZM172 263l34 -1 -12 1ZM148 259l53 -1 -19 1ZM77 256l48 -1 -17 1ZM90 262l11 -1 -4 2ZM394 264l16 -1 -6 1Z"/>
+</svg>
+  <div class="verdict deep">
+    <div class="asof"><span>2026 年 12 月 15 日收盘</span><span>人民币 / 股</span></div>
+    <div class="quotes">
+      <div class="quote">
+        <div class="qcode"><b>港股</b><span class="n">00883.HK</span></div>
+        <div class="price teal">18.29<small>元</small></div>
+        <div class="qual">收盘 21.360 港元</div>
+        <div class="qual teal">原文判断 · 明显偏低</div>
+      </div>
+      <div class="quote">
+        <div class="qcode"><b>A 股</b><span class="n">600938.SH</span></div>
+        <div class="price rust">29.40<small>元</small></div>
+        <div class="qual">比港股贵 60.78%</div>
+        <div class="qual rust">原文判断 · 中性偏高</div>
+      </div>
+    </div>
+    <p class="take">港股流通股更多，红利税和美国的证券投资限制也可能压低估值。<b>同样的钱，按当天价格买港股能多拿约六成股份，扣完税也能多收分红。</b></p>
+  </div>
+</header>
+<main>
+<section>
+  <div class="chap"><span class="n">01</span><span>税后分红</span></div>
+  <h2>同样投 1 万元，分红差多少？</h2>
+  <p>按近 12 个月的分红算，港股税后多收 <b class="n">63 元</b>。若国际油价（布伦特）从 2026 年前三季度平均每桶约 89 美元回落到 65 美元，按原报告的基准测算，2027 年港股可多收 <b class="n">57 元</b>。</p>
+  <figure aria-label="每万元本金的税后分红对比">
+    <div class="barset">
+      <div class="cap"><b>近 12 个月</b><span class="sub">按历史派息折算</span></div>
+      <div class="barline"><span>港股</span><div class="track"><i style="--value:100%"></i></div><span class="amt">502 <small>元</small></span><span class="yield">5.02%</span></div>
+      <div class="barline ash"><span>A 股</span><div class="track"><i style="--value:87.45%"></i></div><span class="amt">439 <small>元</small></span><span class="yield">4.39%</span></div>
+    </div>
+    <div class="barset">
+      <div class="cap"><b>油价每桶 65 美元</b><span class="sub">2027 年基准测算</span></div>
+      <div class="barline"><span>港股</span><div class="track"><i style="--value:82.87%"></i></div><span class="amt">416 <small>元</small></span><span class="yield">4.16%</span></div>
+      <div class="barline ash"><span>A 股</span><div class="track"><i style="--value:71.51%"></i></div><span class="amt">359 <small>元</small></span><span class="yield">3.59%</span></div>
+    </div>
+    <figcaption>股息率就是每股分红除以股价。按此比例折算，未扣交易和换汇费用，也未考虑整手限制。A 股近 12 个月按实际派息算为 4.39%，若统一用基准日汇率折算则为 4.34%。</figcaption>
+  </figure>
+  <h3>港股扣掉 28%，为什么还有优势？</h3>
+  <p class="explain">沿用原文的内地个人口径，港股通每 100 元股息先扣 10%，余下 90 元再扣 20%，到手 72 元。A 股持有超过一年，按免税算。</p>
+  <div class="pull"><p>在每股分红和汇率相同的条件下，A 股只要贵过 <b>38.89%</b>（1 ÷ 0.72 − 1），港股的税后股息率就更高。当天价差是 <b>60.78%</b>。</p></div>
+  <p class="note">文中港股指港币柜台 00883.HK。人民币柜台 80883.HK 当日收盘 18.31 元，报告记录其近 20 日平均每天仅成交 84 万元，当时尚未纳入港股通。</p>
+</section>
+<section class="warm">
+  <div class="chap"><span class="n">02</span><span>油田与估值</span></div>
+  <h2>一股海油，背后有什么？</h2>
+  <p>中国海油主要靠找油、打井、卖原油和天然气赚钱。它没有庞大的炼化和加油站业务来缓冲波动，油价起落会更直接地传到利润上。</p>
+  <div class="rows">
+    <div class="geo"><div><div class="metric">75.5%</div><small>储量现值占比</small></div><div><h3>国内油气田贡献大部分价值</h3><p>渤海、南海等是主力。天然气多按长期合同定价，气价相对稳定，能在油价下跌时支撑收入。</p></div></div>
+    <div class="geo"><div><div class="metric">27.8%</div><small>在建工程占比</small></div><div><h3>新增产量看南美深水项目</h3><p>南美在建工程约 455 亿元。海油持有圭亚那 Stabroek 区块 25% 权益，巴西也有多个深水项目。</p></div></div>
+    <div class="geo"><div><div class="metric">4.5%</div><small>产量占比</small></div><div><h3>加拿大油砂占用资金多</h3><p>加拿大占公司油气资产约 15%，贡献的产量却只有约 4.5%。英国北海的高税负和俄气项目的制裁风险也影响海外回报。</p></div></div>
+  </div>
+  <figure class="navbox deep">
+    <figcaption>把已探明储量和净现金折算到每股</figcaption>
+    <div class="sums">
+      <div><strong>7,678.23</strong><small>储量现值</small></div><span class="op">+</span>
+      <div><strong>2,242.43</strong><small>净现金</small></div><span class="op">=</span>
+      <div><strong class="teal">9,920.66</strong><small>合计 / 亿元</small></div>
+    </div>
+    <div class="navout">除以 475.30 亿股，约为 <strong class="teal n">20.87 元 / 股</strong>。<br>港股比这个参考值低约 12%，A 股高约 41%。</div>
+    <figcaption>储量现值是把 2025 年末已探明储量未来能带来的净现金，按每年 10% 的折现率换算到当时。净现金取 2026 年三季末，已扣应付股利。</figcaption>
+  </figure>
+  <p class="explain"><b>20.87 元只是估值参照。</b>油价、开发成本和开采进度都会改变这笔钱的现值，股价也可能跌到它以下。</p>
+  <p class="explain"><b>储量需要持续补充。</b>按当年产量算，全部储量能采约 10 年，加拿大油砂能采约 26 年，国内和海外常规原油分别约 8.42 年和 8.31 年。只算新发现和提高采收率，过去五年平均每采出 100 桶，补回约 101 桶。2025 年有 95% 的储量由公司自行评估。</p>
+</section>
+<section>
+  <div class="chap"><span class="n">03</span><span>利润从哪里来</span></div>
+  <h2>油价涨 1 美元，能多赚多少？</h2>
+  <p>先看成本。2026 年上半年，公司披露的每桶主要成本是 <b>29.70 美元</b>，其中还没算勘探费和石油特别收益金。</p>
+  <figure class="cost">
+    <figcaption class="cap"><b>按财报逐项还原成本</b><span>美元 / 桶油当量</span></figcaption>
+    <div class="coststrip" aria-hidden="true"><i style="--c:#0b5564;--v:29.59"></i><i style="--c:#26a895;--v:3.6"></i><i style="--c:#ea9946;--v:2.9"></i></div>
+    <div class="crow"><span><i class="key" style="--c:#0b5564"></i>重算的主要成本</span><strong>29.59</strong></div>
+    <div class="crow"><span><i class="key" style="--c:#26a895"></i>石油特别收益金</span><strong>+ 3.60</strong></div>
+    <div class="crow"><span><i class="key" style="--c:#ea9946"></i>勘探费用</span><strong>+ 2.90</strong></div>
+    <div class="crow total"><span>税前总成本</span><b class="n teal">36.09</b></div>
+    <figcaption>原报告按利润表重算，主要成本比公司披露数低 0.11 美元。桶油当量把原油和天然气折算为同一能量单位。</figcaption>
+  </figure>
+  <h3>油价越高，每涨 1 美元留下的越少</h3>
+  <p class="explain">国内原油实际售价超过每桶 65 美元，超出部分分五档缴纳特别收益金，税率从 20% 升到 40%。每月单算，低价月份不能抵回高价月份已缴的部分。</p>
+  <figure>
+    <figcaption class="cap"><b>布伦特每涨 1 美元，全年净利润增量</b></figcaption>
+    <div class="pair">
+      <div><span>油价低于 66.1 美元</span><b class="teal">+28.05<small>亿元</small></b></div>
+      <div><span>油价高于 86.5 美元</span><b class="rust">+20.05<small>亿元</small></b></div>
+    </div>
+    <figcaption>原文模型按 1 美元兑 6.7066 元人民币测算。公司卖油价格与布伦特基准价有差异，触发点也不同。高价区间里，每涨 1 美元带来的净利润少约 28.5%。</figcaption>
+  </figure>
+  <h3>人民币升值，为什么两地股东都受影响？</h3>
+  <p class="explain">油价跟着美元走，国内的人工、租船等支出主要用人民币付。人民币升值 5%，模型估计全年净利润会少 <b class="rust n">7.3%–7.9%</b>。半年报附注中的 0.29% 只反映部分外币项目的账面影响。</p>
+  <p class="note">港股还涉及换汇成本。比较两地回报时，要先统一计价货币，避免把同一次汇率变化在盈利和股价中重复计算。</p>
+</section>
+<section class="deep">
+  <div class="chap"><span class="n">04</span><span>现金与分红</span></div>
+  <h2>油价跌到哪儿，分红会吃紧？</h2>
+  <p>关键在于公司要分多少钱。<b>分掉利润的 45%</b>，赚少了就少分。若每年都要拿出 <b>550 亿元</b>，低油价时就可能要动用存款。</p>
+  <figure class="stairs">
+    <figcaption class="cap"><b>各项收支打平所需的布伦特油价</b><span>美元 / 桶</span></figcaption>
+    <div class="rung"><strong>26.52</strong><div><p>会计利润不亏损</p><div class="rail"><i style="--value:44.2%;--bar:#92b9c4"></i></div></div></div>
+    <div class="rung"><strong>34.48</strong><div><p>经营现金流覆盖当年投资</p><div class="rail"><i style="--value:57.47%;--bar:#92b9c4"></i></div></div></div>
+    <div class="rung"><strong class="teal">41.47</strong><div><p>付完投资等开支，再分利润的 45%</p><div class="rail"><i style="--value:69.12%"></i></div></div></div>
+    <div class="rung"><strong class="rust">54.34</strong><div><p>付完投资等开支，再固定分 550 亿元</p><div class="rail"><i style="--value:90.57%;--bar:#ffb764"></i></div></div></div>
+    <figcaption>假设美元兑人民币为 6.7066，年资本开支为 1,170 亿元。后两项还计入利息、租赁等现金收支。固定分 550 亿元仅用于压力测试，公司没有承诺这个金额。</figcaption>
+  </figure>
+  <div class="illust">
+    <svg viewBox="0 0 110 115" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<circle cx="55" cy="53" r="47" fill="#133f54"/>
+<circle cx="54" cy="21" r="9" fill="#ffb764"/>
+<g stroke="#ffb764" stroke-width="2.4"><path d="M54 6V0M38 21H22M69 21H87M44 10l-6-6M64 11l7-7"/></g>
+<g stroke="#c9f1e6" stroke-width="2.2"><path d="M43 33h23M43 37h23M49 37L38 76M60 37L71 76M38 75l25-22-14-13M70 75L46 53l14-14M42 55h24"/></g>
+<path d="M30 74h48l8 8-9 11H32l-9-11Z" fill="#ffb764"/><path d="M24 82h61l-9 11H33Z" fill="#cd6337"/>
+<path d="M7 92q8-8 16 0t16 0t16 0t16 0t16 0t16 0v22H7Z" fill="#082e43"/>
+<path d="M7 92q8-8 16 0t16 0t16 0t16 0t16 0t16 0M23 103q8-8 16 0t16 0t16 0t16 0" stroke="#78e1cc" stroke-width="3"/></svg>
+    <p><b>看现金，要扣掉迟早得付的钱。</b>2026 年上半年经营现金流约 1,416 亿元，其中约 111 亿元来自应交税费增加。原文估算，2025 年扣完投资、利息和租赁等后，股东可用的自由现金约 <b class="teal">945–960 亿元</b>。</p>
+  </div>
+</section>
+<section>
+  <div class="chap"><span class="n">05</span><span>全球油企对比</span></div>
+  <h2>港股便宜，价差就会消失吗？</h2>
+  <p>市盈率表示市场愿意为过去一年每 1 元利润付多少钱。中国海油和美国康菲石油都以开采为主，前者港股市盈率是 <b class="teal n">6.24 倍</b>，后者是 <b class="n">12.59 倍</b>。</p>
+  <figure aria-label="八家油企按近十二个月市盈率升序排列，中国海油按两地股价分别计算">
+    <div class="peer heading"><span>公司</span><span>市盈率 / 倍</span><span>净资产收益率</span></div>
+    <div class="peer top"><span>中国海油港股</span><div class="peerbar"><i style="--value:41.60%"></i></div><span>6.24</span><span>16.43%</span></div>
+    <div class="peer "><span>中国石油港股</span><div class="peerbar"><i style="--value:51.60%"></i></div><span>7.74</span><span>11.35%</span></div>
+    <div class="peer "><span>道达尔</span><div class="peerbar"><i style="--value:52.00%"></i></div><span>7.80</span><span>16.89%</span></div>
+    <div class="peer "><span>壳牌</span><div class="peerbar"><i style="--value:52.47%"></i></div><span>7.87</span><span>16.48%</span></div>
+    <div class="peer alt"><span>中国海油 A 股</span><div class="peerbar"><i style="--value:66.93%"></i></div><span>10.04</span><span>16.43%</span></div>
+    <div class="peer "><span>中国石化港股</span><div class="peerbar"><i style="--value:75.80%"></i></div><span>11.37</span><span>4.85%</span></div>
+    <div class="peer benchmark"><span>康菲石油</span><div class="peerbar"><i style="--value:83.93%"></i></div><span>12.59</span><span>17.51%</span></div>
+    <div class="peer "><span>雪佛龙</span><div class="peerbar"><i style="--value:93.00%"></i></div><span>13.95</span><span>13.88%</span></div>
+    <div class="peer "><span>埃克森美孚</span><div class="peerbar"><i style="--value:98.13%"></i></div><span>14.72</span><span>15.28%</span></div>
+    <figcaption>净资产收益率衡量每 100 元股东权益能赚多少利润。按基准日股价，每 1 元账面净资产，海油港股卖 1.03 元，A 股卖 1.65 元。</figcaption>
+  </figure>
+  <div class="rows">
+    <div>
+      <h3>买家不同，流通股数量也不同</h3>
+      <p>港股的自由流通股数约为 A 股的 5 倍。原文把红利税和美国投资限制也列为折价因素。自 A 股上市以来，1,099 个共同交易日的溢价中位数为 <b>62.46%</b>，比这次的 60.78% 还高。</p>
+    </div>
+    <div>
+      <h3>集团增持，和公司回购有何区别？</h3>
+      <p>集团增持花了 20.10 亿元，其中 93.53% 买了港股，股份只是换了主人。上市公司回购并注销则会减少总股数，让剩余股东分享更多每股收益。</p>
+      <p>康菲石油靠回购向股东返还资金，回购金额约占市值的 4.42%。海油同期回购为零，2026 年 6 月的股东大会也没有续提 10% 回购授权。</p>
+    </div>
+    <div>
+      <h3>现金越积越多，也会拖低回报</h3>
+      <p>海油 2026 年上半年银行存款年利率为 <b>1.65%</b>，长期美元债平均票息为 <b>5.03%</b>。两者币种和期限不同，但大量资金长期闲置会拖低净资产收益率。原文基准情景下，这项指标从近期的 16.4% 降至 2029 年的 11.5%。</p>
+    </div>
+  </div>
+  <div class="pull"><p><b>同一片油田，三家合伙人。</b>海油、雪佛龙和埃克森美孚共同开发圭亚那油田。把债务和现金也算进去，海油按港股价格计算的企业价值为年度息税折旧摊销前利润的 <b>2.35 倍</b>，另两家分别为 6.26 和 7.25 倍。这是整家公司的估值，无法单独给油田定价。</p></div>
+</section>
+<section class="cool">
+  <div class="chap"><span class="n">06</span><span>2027—2029 年情景测算</span></div>
+  <h2>未来三年，分红可能差多少？</h2>
+  <p>把股价固定在报告基准日，只改变油价、汇率、开支和分红政策。四种情景下，港股税后股息率最低 <b class="rust">1.82%</b>，最高 <b class="teal">7.30%</b>。</p>
+  <figure class="yields">
+    <figcaption class="cap"><b>港股通个人税后股息率</b><span>单位为 %</span></figcaption>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" role="img" aria-label="2027、2028、2029 年港股税后股息率走势。基准为 4.16%、4.24%、4.29%。多重压力为 1.82%、2.24%、2.79%。缩投资为 2.51%、2.49%、2.95%。高油价为 6.99%、7.30%、7.05%。">
+<g font-size="16" font-weight="500" text-anchor="middle" fill="#47616c">
+<path stroke="#b3cfca" stroke-dasharray="3 4" d="M132 17V226"/><text x="132" y="251">2027 年</text>
+<path stroke="#b3cfca" stroke-dasharray="3 4" d="M280 17V226"/><text x="280" y="251">2028 年</text>
+<path stroke="#b3cfca" stroke-dasharray="3 4" d="M426 17V226"/><text x="426" y="251">2029 年</text>
+</g><path d="M0 229H460" stroke="#b3cfca"/>
+<g fill="#00746b" font-size="17" font-weight="600"><text x="0" y="50.3">Ⅳ  高油价</text>
+<polyline points="132,45.3 280,36 426,43.5" fill="none" stroke="#00746b" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="132" cy="45.3" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="132" y="34.3" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">6.99</text>
+<circle cx="280" cy="36" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="280" y="25" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">7.30</text>
+<circle cx="426" cy="43.5" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="426" y="32.5" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">7.05</text>
+</g>
+<g fill="#154d70" font-size="17" font-weight="600"><text x="0" y="135.2">Ⅰ  基准</text>
+<polyline points="132,130.2 280,127.8 426,126.3" fill="none" stroke="#154d70" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="132" cy="130.2" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="132" y="119.2" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">4.16</text>
+<circle cx="280" cy="127.8" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="280" y="116.8" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">4.24</text>
+<circle cx="426" cy="126.3" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="426" y="115.3" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">4.29</text>
+</g>
+<g fill="#705a3e" font-size="17" font-weight="600"><text x="0" y="177.7">Ⅲ  缩投资</text>
+<polyline points="132,179.7 280,180.3 426,166.5" fill="none" stroke="#705a3e" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="132" cy="179.7" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="132" y="168.7" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">2.51</text>
+<circle cx="280" cy="180.3" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="280" y="169.3" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">2.49</text>
+<circle cx="426" cy="166.5" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="426" y="155.5" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">2.95</text>
+</g>
+<g fill="#ad481b" font-size="17" font-weight="600"><text x="0" y="208.4">Ⅱ  多重压力</text>
+<polyline points="132,200.4 280,187.8 426,171.3" fill="none" stroke="#ad481b" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="132" cy="200.4" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="132" y="222.4" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">1.82</text>
+<circle cx="280" cy="187.8" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="280" y="211.8" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">2.24</text>
+<circle cx="426" cy="171.3" r="4.6" stroke="#eef7f5" stroke-width="1.25"/><text x="426" y="195.3" stroke="#eef7f5" stroke-width="6" paint-order="stroke" text-anchor="middle">2.79</text>
+</g>
+</svg>
+    <figcaption>港股股息率按基准日股价、28% 红利税计算。下方是三年内的利润和自由现金流范围，金额单位为人民币亿元。</figcaption>
+  </figure>
+  <div class="scenario">
+    <div class="intro"><strong><i>Ⅰ</i>油价温和回落</strong><span class="teal">每桶 65 美元</span></div>
+    <p>汇率约 6.71，年投资从 1,150 亿降至 1,100 亿，按利润的 45% 分红，不回购。A 股股息率为 3.59%–3.71%。</p>
+    <dl><div><dt>年归母净利润</dt><dd>1,116–1,151</dd></div><div><dt>年自由现金流</dt><dd>938–1,054</dd></div><div><dt>2029 年末净现金</dt><dd>3,710</dd></div></dl>
+  </div>
+  <div class="scenario">
+    <div class="intro"><strong><i>Ⅱ</i>多重压力叠加</strong><span class="rust">每桶 50–55 美元</span></div>
+    <p>汇率降至 6.30，年投资仍有 1,150–1,170 亿，另计 140.5 亿海外减值，派息率 45%。A 股股息率为 1.57%–2.41%。</p>
+    <dl><div><dt>年归母净利润</dt><dd>487–749</dd></div><div><dt>年自由现金流</dt><dd>418–590</dd></div><div><dt>2029 年末净现金</dt><dd>2,810</dd></div></dl>
+  </div>
+  <div class="scenario">
+    <div class="intro"><strong><i>Ⅲ</i>低油价下压缩投资</strong><span>每桶 50–55 美元</span></div>
+    <p>汇率约 6.71，年投资降至 900 亿，产量略减，派息率 45%。A 股股息率为 2.15%–2.54%。</p>
+    <dl><div><dt>年归母净利润</dt><dd>669–790</dd></div><div><dt>年自由现金流</dt><dd>722–819</dd></div><div><dt>2029 年末净现金</dt><dd>3,520</dd></div></dl>
+  </div>
+  <div class="scenario">
+    <div class="intro"><strong><i>Ⅳ</i>高油价加回购</strong><span class="teal">每桶 80–85 美元</span></div>
+    <p>汇率 6.85，年投资 1,200–1,220 亿，派息率升至 50%，另假设每年花 200 亿元回购港股并注销。A 股股息率为 6.04%–6.30%。</p>
+    <dl><div><dt>年归母净利润</dt><dd>1,585–1,681</dd></div><div><dt>年自由现金流</dt><dd>1,372–1,457</dd></div><div><dt>2029 年末净现金</dt><dd>3,453</dd></div></dl>
+  </div>
+  <div class="pull"><p><b>派息率相同，分到的钱仍可能变少。</b>情景Ⅱ的 2027 年，约 418 亿元自由现金能覆盖按利润的 45% 分出的 219 亿元。若坚持分 550 亿元，就要从存款里补约 132 亿元。</p></div>
+  <p class="note">情景只用来比较假设，未给出发生概率。2027 财年之后的派息率和回购计划都未确定。汇率为每美元对应的人民币金额。</p>
+</section>
+<section>
+  <div class="chap"><span class="n">07</span><span>风险与跟踪</span></div>
+  <h2>哪些风险会真正影响股东？</h2>
+  <p><b>首先看油价、汇率和投资支出。</b>国内与南美主力原油没有用期货锁定售价。若油价下跌、人民币同时升值，收入承压，国内保供和打井开支却很难同步下降。原文估算每年维持生产仍需投入 <b class="n">780–860 亿元</b>。</p>
+  <p><b>再看现金怎么用，以及海外资产会减值多少。</b>如果持续不回购，低息存款可能长期压低回报。2026 年三季度已计提 <b class="rust n">72.40 亿元</b>资产减值，具体涉及哪些项目仍待年报确认。</p>
+  <dl class="qa">
+    <div><dt>拆油井很快要付 1,210 亿元吗？</dt><dd>这笔预计负债分多年结算。2025 年实际支出 5.73 亿元，另有 81.22 亿元专项存款。未来老油田集中退役时，支出可能上升。</dd></div>
+    <div><dt>大量关联交易意味着资金被占用吗？</dt><dd>2026 年上半年，海油对关联方的商业应付款净额约 203 亿元，相当于供应商先垫了钱。集团财务公司近 373 亿元存款的收益和安全性仍要单独看。</dd></div>
+    <div><dt>海外项目受限，会马上还不起美元债吗？</dt><dd>报告列出的境外美元现金为 84.85 亿美元，长期美元债本金为 72.43 亿美元，2026–2027 年无本金到期。海外项目减值会拖累利润，计提当期通常没有同额现金流出。</dd></div>
+  </dl>
+</section>
+<section class="warm">
+  <div class="chap"><span class="n">08</span><span>2027 年观察日历</span></div>
+  <h2>哪些新信息会改变判断？</h2>
+  <p class="explain">以下是原文设定的观察窗口和判断标准，具体披露时间以公司公告为准。</p>
+  <div class="time">
+    <div class="when">
+      <h3>1 月中下旬　年度经营策略</h3>
+      <p><b class="teal">改善</b>净产量目标至少 8.1 亿桶油当量，资本开支预算控制在 1,050–1,150 亿元。</p>
+      <p><b class="rust">警惕</b>产量目标低于 8 亿桶，预算反而突破 1,250 亿元。</p>
+    </div>
+    <div class="when">
+      <h3>3 月下旬　2026 年年报</h3>
+      <p><b class="teal">改善</b>披露三季度减值明细。剔除估算修正后，全年新增储量能补足开采量。</p>
+      <p><b class="rust">警惕</b>再增逾 100 亿元减值，或核心储量替代率跌破 85%。</p>
+      <p><span class="vtag">待确认</span>重点看俄气项目 91.45 亿元股东贷款、尼克森 143.22 亿元商誉的减值测试。</p>
+    </div>
+    <div class="when">
+      <h3>5–6 月及年底　股东大会和分红规划</h3>
+      <p><b class="teal">改善</b>恢复 10% 港股回购授权并开始注销，或 2028–2030 年派息率提高到至少 50%。</p>
+      <p><b class="rust">警惕</b>继续不回购，或下调目前覆盖至 2027 财年的至少 45% 派息承诺。</p>
+    </div>
+    <div class="when">
+      <h3>持续观察　油价、汇率和两地价差</h3>
+      <p><b class="teal">价差收窄</b>若 A 股溢价回到 38% 附近，两地税后股息率就很接近。</p>
+      <p><b class="rust">双重压力</b>若布伦特连续两个季度低于 55 美元，同时每美元兑人民币跌破 6.35，需重新评估盈利。</p>
+    </div>
+  </div>
+</section>
+</main>
+<svg class="fin" viewBox="0 0 600 52" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="52" fill="#faf6ed"/>
+  <circle cx="467" cy="38" r="33" fill="#ffac4c"/>
+  <path d="M0 16q57-6 118 7t125 2t150-2t117 1t102-4v32H0Z" fill="#61a9a6"/>
+  <path d="M0 34q46 3 126-6t119 1t149 6t104-7t105 0v24H0Z" fill="#176479"/>
+  <path d="M0 36q40-6 123 3t161-1t120 1t113-1t90 1v14H0Z" fill="#082e43"/>
+</svg>
+<footer class="deep">
+  <h2>原报告如何权衡两地股票？</h2>
+  <p class="smallcopy"><strong class="teal">分红靠经营现金流。</strong>按原文的每桶 65 美元基准情景，2027 年港股税后股息率约 4.16%，A 股约 3.59%。油价再跌，能分到的钱也会减少。</p>
+  <p class="smallcopy"><strong class="rust">价差可能长期存在。</strong>原报告更看好港股的收息价值，倾向分批配置，为油价回落留出余量。对 A 股则倾向观望，等溢价收窄到 38%–45% 再评估。</p>
+  <div class="note">
+    <p>据<a href="中国海油_投研总结与价值判断_20261217.md">《中国海油投研总结与价值判断》</a>及<a href="README.md">六章研究底稿</a>整理。财报截至 2026 年三季度，估值按 2026 年 12 月 15 日收盘价。1 港元兑 0.85608 元人民币，1 美元兑 6.7066 元人民币。除特别注明外，金额均以人民币计。</p>
+    <p>本文保留原报告的判断和假设，不提供实时行情。条件测算不代表未来收益，不设目标价。仅供研究参考，不构成投资建议。</p>
+  </div>
+  <div class="credit"><span class="brand"><svg viewBox="0 0 40 26" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 10A9 9 0 0 1 30 10Z" fill="#f59a3f"/>
+<path stroke="currentColor" stroke-width="3.1" d="M1 14q5-4 10 0t10 0t10 0t9 0M1 21q5-4 10 0t10 0t10 0t9 0"/></svg>中国海油　/　投研图解</span><time datetime="2026-12-17" class="n">2026.12.17</time></div>
+</footer>
+</article>
+</body>
+</html>
