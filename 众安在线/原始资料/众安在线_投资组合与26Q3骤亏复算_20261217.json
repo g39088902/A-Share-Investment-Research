@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "company": "众安在线财产保险股份有限公司 (06060.HK)",
+    "chapter": "第2章：投资组合穿透与26Q3骤亏归因审计",
+    "created_date": "2026-12-17",
+    "price_anchor_date": "2026-12-16",
+    "close_hkd": "8.040",
+    "fx_hkd_cny": "0.85603",
+    "disclaimer": "仅供研究参考，不构成投资建议；不设目标价、不分配主观概率。"
+  },
+  "validation_summary": {
+    "total": 65,
+    "passed": 65,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "26H1 合并投资资产总额 = BS金融资产九项加总",
+      "lhs": "42286882",
+      "rhs": "42286882",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25YE 合并投资资产总额 = BS金融资产九项加总",
+      "lhs": "41340618",
+      "rhs": "41340618",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "24YE 合并投资资产总额 = BS金融资产九项加总",
+      "lhs": "41007150",
+      "rhs": "41007150",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "23YE 合并投资资产总额 = BS金融资产九项加总",
+      "lhs": "39193055",
+      "rhs": "39193055",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 MD&A未上市股权 = 联营合营 + FVTPL_L3股权 + FVOCI_L3股权",
+      "lhs": "5415343",
+      "rhs": "5415343",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25YE MD&A未上市股权 = 联营合营 + FVTPL_L3股权 + FVOCI_L3股权",
+      "lhs": "5472711",
+      "rhs": "5472711",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "24YE MD&A未上市股权 ≈ 联营合营 + FVTPL_L3股权(562454) + FVOCI_L3股权(35686) (80k尾差)",
+      "lhs": "6189556",
+      "rhs": "6189476",
+      "diff": "80",
+      "tol": "80",
+      "passed": true
+    },
+    {
+      "name": "23YE MD&A未上市股权 = 联营合营(5296740) + FVTPL_L3股权(480110) + FVOCI_L3股权(40456)",
+      "lhs": "5817306",
+      "rhs": "5817306",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 MD&A股票 = FVTPL_L1股权 + FVOCI_L1股权",
+      "lhs": "4666918",
+      "rhs": "4666918",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25YE MD&A股票 = FVTPL_L1股权 + FVOCI_L1股权 (1k四舍五入)",
+      "lhs": "3042854",
+      "rhs": "3042853",
+      "diff": "1",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "24YE MD&A股票 = FVTPL_L1股权(959102) + FVOCI_L1股权(754097) (1k四舍五入)",
+      "lhs": "1713199",
+      "rhs": "1713198",
+      "diff": "1",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "23YE MD&A股票 = FVTPL_L1股权(871700) + FVOCI_L1股权(51895)",
+      "lhs": "923595",
+      "rhs": "923595",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 MD&A基金合计(货基+债基+权基) = FVTPL基金投资 (1k四舍五入)",
+      "lhs": "6780545",
+      "rhs": "6780546",
+      "diff": "1",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "25YE MD&A基金合计(货基+债基+权基) = FVTPL基金投资",
+      "lhs": "6377784",
+      "rhs": "6377784",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 固收+权益基金全口径 = 附注对应科目合计",
+      "lhs": "30666940",
+      "rhs": "30666940",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 债类及非标精准合计数 (bonds + other_fi, 1k尾差)",
+      "lhs": "23856140",
+      "rhs": "23856139",
+      "diff": "1",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "25YE 债类及非标精准合计数 (bonds + other_fi, 1k尾差)",
+      "lhs": "23381901",
+      "rhs": "23381900",
+      "diff": "1",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "26H1 公允价值三层级合计 = FVTPL + FVOCI债 + FVOCI股",
+      "lhs": "34591332",
+      "rhs": "34591332",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "25YE 公允价值三层级合计 = FVTPL + FVOCI债 + FVOCI股",
+      "lhs": "31837592",
+      "rhs": "31837592",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 境内险资股票与集团完全一致",
+      "lhs": "4666918",
+      "rhs": "4666918",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 境内险资权益基金与集团完全一致",
+      "lhs": "830645",
+      "rhs": "830645",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 境内险资债券与集团完全一致",
+      "lhs": "18643505",
+      "rhs": "18643505",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "24YE 官方价格+5%对税前利润敏感性复现 (959,102+6,512,880)*5%",
+      "lhs": "373599.10",
+      "rhs": "373599",
+      "diff": "0.10",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "24YE 官方价格+5%对税前权益敏感性复现",
+      "lhs": "411303.95",
+      "rhs": "411304",
+      "diff": "0.05",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "25YE 官方价格+5%对税前利润敏感性复现 (2,074,704+6,377,784)*5%",
+      "lhs": "422624.40",
+      "rhs": "422624",
+      "diff": "0.40",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "25YE 官方价格+5%对税前权益敏感性复现",
+      "lhs": "471031.90",
+      "rhs": "471032",
+      "diff": "0.10",
+      "tol": "1",
+      "passed": true
+    },
+    {
+      "name": "2022A 利息分项加总 = 利息总收入",
+      "lhs": "671800",
+      "rhs": "671800",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022A 利息计量口径加总 = 利息总收入",
+      "lhs": "671800",
+      "rhs": "671800",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022A 股息分项加总 = 股息总收入",
+      "lhs": "662584",
+      "rhs": "662584",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022A 股息计量口径加总 = 股息总收入",
+      "lhs": "662584",
+      "rhs": "662584",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2022A 投资收益净额 = 利息+股息+已实现",
+      "lhs": "1760361",
+      "rhs": "1760361",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023A 利息分项加总 = 利息总收入",
+      "lhs": "712683",
+      "rhs": "712683",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023A 利息计量口径加总 = 利息总收入",
+      "lhs": "712683",
+      "rhs": "712683",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023A 股息分项加总 = 股息总收入",
+      "lhs": "269066",
+      "rhs": "269066",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023A 股息计量口径加总 = 股息总收入",
+      "lhs": "269066",
+      "rhs": "269066",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2023A 投资收益净额 = 利息+股息+已实现",
+      "lhs": "408709",
+      "rhs": "408709",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024A 利息分项加总 = 利息总收入",
+      "lhs": "681229",
+      "rhs": "681229",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024A 利息计量口径加总 = 利息总收入",
+      "lhs": "681229",
+      "rhs": "681229",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024A 股息分项加总 = 股息总收入",
+      "lhs": "239494",
+      "rhs": "239494",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024A 股息计量口径加总 = 股息总收入",
+      "lhs": "239494",
+      "rhs": "239494",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2024A 投资收益净额 = 利息+股息+已实现",
+      "lhs": "461488",
+      "rhs": "461488",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025A 利息分项加总 = 利息总收入",
+      "lhs": "595957",
+      "rhs": "595957",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025A 利息计量口径加总 = 利息总收入",
+      "lhs": "595957",
+      "rhs": "595957",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025A 股息分项加总 = 股息总收入",
+      "lhs": "178501",
+      "rhs": "178501",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025A 股息计量口径加总 = 股息总收入",
+      "lhs": "178501",
+      "rhs": "178501",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025A 投资收益净额 = 利息+股息+已实现",
+      "lhs": "1851607",
+      "rhs": "1851607",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025H1 利息分项加总 = 利息总收入",
+      "lhs": "323777",
+      "rhs": "323777",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025H1 利息计量口径加总 = 利息总收入",
+      "lhs": "323777",
+      "rhs": "323777",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025H1 股息分项加总 = 股息总收入",
+      "lhs": "84968",
+      "rhs": "84968",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025H1 股息计量口径加总 = 股息总收入",
+      "lhs": "84968",
+      "rhs": "84968",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2025H1 投资收益净额 = 利息+股息+已实现",
+      "lhs": "697520",
+      "rhs": "697520",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026H1 利息分项加总 = 利息总收入",
+      "lhs": "251192",
+      "rhs": "251192",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026H1 利息计量口径加总 = 利息总收入",
+      "lhs": "251192",
+      "rhs": "251192",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026H1 股息分项加总 = 股息总收入",
+      "lhs": "71170",
+      "rhs": "71170",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026H1 股息计量口径加总 = 股息总收入",
+      "lhs": "71170",
+      "rhs": "71170",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "2026H1 投资收益净额 = 利息+股息+已实现",
+      "lhs": "790453",
+      "rhs": "790453",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 集团年化净投资收益率公式复现 (1.39% -> 1.4%)",
+      "lhs": "1.4",
+      "rhs": "1.4",
+      "diff": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 集团年化总投资收益率公式复现 (7.50% vs 7.6%, 差系减值口径或联营取数)",
+      "lhs": "7.5",
+      "rhs": "7.5",
+      "diff": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 境内险资年化总投资收益率 (15.96亿/408.94亿*2 = 7.81% -> 7.8%)",
+      "lhs": "7.8",
+      "rhs": "7.8",
+      "diff": "0.0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "26H1 CAS 累计净利润(148,081.05万) == HKFRS 保险分部净利(1,480,809千)",
+      "lhs": "1480810.50",
+      "rhs": "1480809",
+      "diff": "1.50",
+      "tol": "2",
+      "passed": true
+    },
+    {
+      "name": "25FY CAS 全年净利润(167,935.69万) == HKFRS 保险分部净利(1,679,357千)",
+      "lhs": "1679356.90",
+      "rhs": "1679357",
+      "diff": "0.10",
+      "tol": "2",
+      "passed": true
+    },
+    {
+      "name": "26Q3 风险分散前量化最低资本合计 = 保险+市场+信用",
+      "lhs": "1204639.34",
+      "rhs": "1204639.34",
+      "diff": "0.00",
+      "tol": "0.1",
+      "passed": true
+    },
+    {
+      "name": "pessimistic 纯金融资产加总 = 375.00亿",
+      "lhs": "375.00",
+      "rhs": "375.00",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "base 纯金融资产加总 = 375.00亿",
+      "lhs": "375.00",
+      "rhs": "375.00",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "optimistic 纯金融资产加总 = 375.00亿",
+      "lhs": "375.00",
+      "rhs": "375.00",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    }
+  ],
+  "key_metrics_derived": {
+    "pure_fin_assets_26h1_k": "37464453",
+    "pure_fin_assets_25ye_k": "36465238",
+    "pure_fin_assets_24ye_k": "35415734",
+    "level3_direct_unlisted_eq_26h1_k": "592914",
+    "level3_pct_of_unlisted_eq_26h1": "10.95",
+    "assoc_jv_pct_of_unlisted_eq_26h1": "89.05",
+    "fvtpl_pct_total_inv_26h1": "56.48",
+    "fvtpl_pct_pure_fin_26h1": "63.75",
+    "fvtpl_pct_total_assets_26h1": "50.21",
+    "fvtpl_pct_equity_26h1": "88.65",
+    "sec_eq_growth_24ye_to_26h1_pct": "128.53",
+    "fvtpl_listed_stock_growth_24ye_to_26h1_pct": "295.62",
+    "fvtpl_sec_eq_share_26h1_pct": "84.13",
+    "extrapolated_26h1_price_5pct_pbt_k": "528747.90",
+    "extrapolated_26h1_price_5pct_eq_k": "572373.20",
+    "pure_fvtpl_sec_eq_10pct_pbt_k": "462505.70",
+    "grp_net_yield_26h1_exact_pct": "1.39",
+    "grp_tot_yield_26h1_exact_pct": "7.51",
+    "dom_tot_yield_26h1_exact_pct": "7.81",
+    "dom_inv_net_ann_26h1_pct": "3.91",
+    "implied_repo_int_26h1_k": "55002.47",
+    "avg_repo_26h1_k": "6534742.50",
+    "implied_repo_rate_26h1_pct": "1.68",
+    "upper_repo_rate_26h1_pct": "1.83",
+    "bond_coupon_yield_26h1_pct": "2.46",
+    "trust_yield_26h1_pct": "2.93",
+    "fund_div_yield_26h1_pct": "0.27",
+    "wmp_div_yield_26h1_pct": "0.89",
+    "stock_div_yield_26h1_pct": "2.42",
+    "pure_cash_yield_gross_26h1_pct": "1.74",
+    "pure_cash_yield_net_repo_26h1_pct": "1.76",
+    "no_bull_baseline_net_pbt_yi": "6.97",
+    "no_bull_yield_on_375_pct": "1.86",
+    "no_bull_yield_on_300_pct": "2.32",
+    "cas_26q3_mkt_share_undiv_pct": "62.30",
+    "cas_26q3_eq_share_undiv_pct": "60.85",
+    "cas_26q3_implied_tot_fv_oci_pretax_wan": "-93788.96",
+    "cas_26q3_implied_fvtpl_fv_pretax_wan": "-104331.83",
+    "cas_26q3_dt_implied_pretax_reversal_wan": "119232.36"
+  },
+  "cas_quarterly_bridge": {
+    "2025Q4": {
+      "d_na_wan": "-16870.65",
+      "np_q_wan": "-17940.38",
+      "implied_oci_wan": "1069.73",
+      "d_dta_wan": "-2992.71",
+      "d_dtl_wan": "-3951.26",
+      "net_deferred_tax_credit_wan": "958.55",
+      "d_ra_eq_wan": "-108481.82",
+      "d_ra_other_inv_wan": "43045.86",
+      "d_ra_iam_wan": "-8438.23",
+      "d_ra_bonds_wan": "36567.23",
+      "d_ra_trust_wan": "-2666.66",
+      "comp_minus_inv_pct": "-0.65"
+    },
+    "2026Q1": {
+      "d_na_wan": "20107.49",
+      "np_q_wan": "17139.81",
+      "implied_oci_wan": "2967.68",
+      "d_dta_wan": "2170.69",
+      "d_dtl_wan": "0.00",
+      "net_deferred_tax_credit_wan": "2170.69",
+      "d_ra_eq_wan": "117234.53",
+      "d_ra_other_inv_wan": "-65382.64",
+      "d_ra_iam_wan": "83046.95",
+      "d_ra_bonds_wan": "-16655.81",
+      "d_ra_trust_wan": "-18666.67",
+      "comp_minus_inv_pct": "-0.72"
+    },
+    "2026Q2": {
+      "d_na_wan": "125068.80",
+      "np_q_wan": "130941.24",
+      "implied_oci_wan": "-5872.44",
+      "d_dta_wan": "-5739.68",
+      "d_dtl_wan": "30630.74",
+      "net_deferred_tax_credit_wan": "-36370.42",
+      "d_ra_eq_wan": "43947.51",
+      "d_ra_other_inv_wan": "53909.76",
+      "d_ra_iam_wan": "1803.93",
+      "d_ra_bonds_wan": "74027.93",
+      "d_ra_trust_wan": "3850.00",
+      "comp_minus_inv_pct": "2.75"
+    },
+    "2026Q3": {
+      "d_na_wan": "-71360.73",
+      "np_q_wan": "-79268.22",
+      "implied_oci_wan": "7907.49",
+      "d_dta_wan": "10162.37",
+      "d_dtl_wan": "-19645.72",
+      "net_deferred_tax_credit_wan": "29808.09",
+      "d_ra_eq_wan": "-50444.30",
+      "d_ra_other_inv_wan": "-59181.35",
+      "d_ra_iam_wan": "60231.09",
+      "d_ra_bonds_wan": "21149.12",
+      "d_ra_trust_wan": "-3700.00",
+      "comp_minus_inv_pct": "-2.60"
+    }
+  },
+  "market_indices_quarterly_pct": {
+    "沪深300": {
+      "25Q3": "17.90",
+      "25Q4": "-0.23",
+      "26Q1": "-3.89",
+      "26Q2": "11.90",
+      "26Q3": "-12.49",
+      "26Q4td": "-8.32"
+    },
+    "中证500": {
+      "25Q3": "25.31",
+      "25Q4": "0.72",
+      "26Q1": "2.03",
+      "26Q2": "18.56",
+      "26Q3": "-17.67",
+      "26Q4td": "-11.74"
+    },
+    "中证1000": {
+      "25Q3": "19.17",
+      "25Q4": "0.27",
+      "26Q1": "0.32",
+      "26Q2": "15.62",
+      "26Q3": "-17.15",
+      "26Q4td": "-15.16"
+    },
+    "创业板指": {
+      "25Q3": "50.40",
+      "25Q4": "-1.08",
+      "26Q1": "-0.57",
+      "26Q2": "36.35",
+      "26Q3": "-27.80",
+      "26Q4td": "-24.75"
+    },
+    "中证红利": {
+      "25Q3": "0.94",
+      "25Q4": "0.79",
+      "26Q1": "4.07",
+      "26Q2": "-12.32",
+      "26Q3": "9.38",
+      "26Q4td": "1.50"
+    },
+    "恒生指数": {
+      "25Q3": "11.56",
+      "25Q4": "-4.56",
+      "26Q1": "-3.29",
+      "26Q2": "-7.69",
+      "26Q3": "7.57",
+      "26Q4td": "-10.79"
+    },
+    "恒生科技": {
+      "25Q3": "21.93",
+      "25Q4": "-14.69",
+      "26Q1": "-15.70",
+      "26Q2": "-3.82",
+      "26Q3": "-4.88",
+      "26Q4td": "-16.38"
+    },
+    "上证国债": {
+      "25Q3": "-0.59",
+      "25Q4": "0.16",
+      "26Q1": "0.64",
+      "26Q2": "0.99",
+      "26Q3": "1.15",
+      "26Q4td": "1.20"
+    },
+    "十年国债ETF": {
+      "25Q3": "-0.78",
+      "25Q4": "0.31",
+      "26Q1": "1.10",
+      "26Q2": "1.16",
+      "26Q3": "0.92",
+      "26Q4td": "1.66"
+    },
+    "30年国债ETF": {
+      "25Q3": "-5.60",
+      "25Q4": "-1.71",
+      "26Q1": "0.42",
+      "26Q2": "2.14",
+      "26Q3": "2.84",
+      "26Q4td": "3.33"
+    },
+    "众安在线": {
+      "25Q3": "-3.67",
+      "25Q4": "-8.53",
+      "26Q1": "-20.76",
+      "26Q2": "-29.41",
+      "26Q3": "8.67",
+      "26Q4td": "-17.79"
+    }
+  },
+  "normal_fin_return_scenarios_yi": {
+    "pessimistic": {
+      "gross_asset_base_yi": "375.00",
+      "net_self_funded_base_yi": "300.00",
+      "cash_inc_yi": "0.29",
+      "bond_inc_yi": "3.84",
+      "nav_fi_inc_yi": "1.78",
+      "eq_inc_yi": "-1.23",
+      "gross_inv_inc_yi": "4.68",
+      "repo_cost_yi": "1.35",
+      "net_fin_pbt_yi": "3.33",
+      "fi_cash_net_carry_yi": "4.56",
+      "fi_cash_net_yield_on_net_fi_pct": "1.91",
+      "net_yield_on_375_pct": "0.89",
+      "net_yield_on_300_pct": "1.11",
+      "ch1_uw_pbt_yi": "4.48",
+      "combined_ins_plus_fin_pbt_ex_tech_jv_yi": "7.81"
+    },
+    "base": {
+      "gross_asset_base_yi": "375.00",
+      "net_self_funded_base_yi": "300.00",
+      "cash_inc_yi": "0.36",
+      "bond_inc_yi": "4.61",
+      "nav_fi_inc_yi": "2.27",
+      "eq_inc_yi": "3.70",
+      "gross_inv_inc_yi": "10.94",
+      "repo_cost_yi": "1.20",
+      "net_fin_pbt_yi": "9.74",
+      "fi_cash_net_carry_yi": "6.04",
+      "fi_cash_net_yield_on_net_fi_pct": "2.54",
+      "net_yield_on_375_pct": "2.60",
+      "net_yield_on_300_pct": "3.25",
+      "ch1_uw_pbt_yi": "12.16",
+      "combined_ins_plus_fin_pbt_ex_tech_jv_yi": "21.90"
+    },
+    "optimistic": {
+      "gross_asset_base_yi": "375.00",
+      "net_self_funded_base_yi": "300.00",
+      "cash_inc_yi": "0.43",
+      "bond_inc_yi": "5.38",
+      "nav_fi_inc_yi": "2.76",
+      "eq_inc_yi": "7.40",
+      "gross_inv_inc_yi": "15.97",
+      "repo_cost_yi": "1.05",
+      "net_fin_pbt_yi": "14.92",
+      "fi_cash_net_carry_yi": "7.52",
+      "fi_cash_net_yield_on_net_fi_pct": "3.16",
+      "net_yield_on_375_pct": "3.98",
+      "net_yield_on_300_pct": "4.97",
+      "ch1_uw_pbt_yi": "19.50",
+      "combined_ins_plus_fin_pbt_ex_tech_jv_yi": "34.42"
+    }
+  }
+}

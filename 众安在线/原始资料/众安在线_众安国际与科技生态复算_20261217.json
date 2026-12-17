@@ -1,0 +1,938 @@
+{
+  "meta": {
+    "title": "众安在线（06060.HK）第3章：众安国际与科技生态真实估值及商誉审计复算底稿",
+    "date": "2026-12-17",
+    "anchor_date": "2026-12-16",
+    "close_hkd": "8.040",
+    "hkd_rmb": "0.85603",
+    "usd_rmb": "6.7061",
+    "shares_total": "1684812900",
+    "mcap_hkd_bn": "135.4590",
+    "mcap_rmb_bn": "115.9569",
+    "bvps_26h1_rmb": "15.9896"
+  },
+  "new_archived_pdfs": [
+    {
+      "file": "20260320_ZFin_2025全年业绩公告.pdf",
+      "bytes": 788833,
+      "mib": "0.7523",
+      "pages": 41,
+      "chars": 34504,
+      "sha256": "29bcb72168ca71e76349d866b1ce7841095be318f0b15a16dd2aa6dcc111ad80"
+    },
+    {
+      "file": "20260430_ZFin_2025年度报告.pdf",
+      "bytes": 2269692,
+      "mib": "2.1645",
+      "pages": 164,
+      "chars": 129930,
+      "sha256": "920975591e444f59ac63928211b7ce2a6511318b7c817387d16259c4a5ed769e"
+    },
+    {
+      "file": "20260721_ZFin_私有化联合公告.pdf",
+      "bytes": 528668,
+      "mib": "0.5042",
+      "pages": 28,
+      "chars": 21070,
+      "sha256": "6139bfa05cf788b87b72cfdc8a3aee0bcecb1cf4082d087cd10a7d1091a6a1cb"
+    },
+    {
+      "file": "20260831_ZFin_2026中期业绩公告.pdf",
+      "bytes": 1086780,
+      "mib": "1.0364",
+      "pages": 52,
+      "chars": 44082,
+      "sha256": "e5aaef03e93c707c55a4cbaf3674173ec1da961d5c2980a7bdf7abcf3dbb669b"
+    },
+    {
+      "file": "20261130_ZFin_延迟寄发私有化计划文件公告.pdf",
+      "bytes": 228689,
+      "mib": "0.2181",
+      "pages": 3,
+      "chars": 1732,
+      "sha256": "c37bc0250fafe8664b5d30ce1cfbfa131f819187afaa100a8f38666eb2d5e275"
+    },
+    {
+      "file": "2026_ZABank_2025监管披露报表.pdf",
+      "bytes": 1221756,
+      "mib": "1.1652",
+      "pages": 71,
+      "chars": 170201,
+      "sha256": "400a152f553111e01317644759b5e83a106e1b85bb7c892c75ea7673d2a32a85"
+    },
+    {
+      "file": "2026_ZABank_2026H1中期财务披露报表.pdf",
+      "bytes": 328301,
+      "mib": "0.3131",
+      "pages": 14,
+      "chars": 22141,
+      "sha256": "c41e9ca1ff684ba9f1b31264d4ff04bbd054a67052d5a51bde726efb09560546"
+    },
+    {
+      "file": "2026_ZABank_2026H1监管披露报表.pdf",
+      "bytes": 833951,
+      "mib": "0.7953",
+      "pages": 41,
+      "chars": 76903,
+      "sha256": "529ea0c91da92669ec946bf2d80539e430ebbb17ed70a0b1594aaa43e3a77367"
+    }
+  ],
+  "za_global_4rounds_solve": {
+    "S_t1_2308": "2880000000",
+    "S_t4_2402": "3005461601",
+    "S_t5_2408_pre2508": "3128231873",
+    "S_t6_post2508": "3272908276",
+    "val100_2408_usd_bn": "9.1278",
+    "val100_2508_pre_usd_bn": "13.2168",
+    "val100_2508_post_usd_bn": "13.8280",
+    "za4343_2408_rmb_bn": "26.5843",
+    "za4343_2508_pre_rmb_bn": "38.4933",
+    "za4343_2508_gap_vs_26h1_book_bn": "1.0980"
+  },
+  "zfin_mirror_and_priv": {
+    "zfin_25ye_zaglobal_hkd_k": "2004134",
+    "zfin_25ye_chongqing_microloan_hkd_k": "234521",
+    "zfin_26h1_zaglobal_est_hkd_k": "1974423",
+    "zfin_26h1_zaglobal_est_rmb_k": "1690165",
+    "zhongan_26h1_zaglobal_rmb_k": "3959131",
+    "dual_book_gap_26h1_rmb_k": "2268966",
+    "zfin_priv_cancel_hkd": "6.60",
+    "zfin_priv_total_val_hkd_bn": "2.8799",
+    "zfin_priv_scheme_cash_hkd_bn": "1.0192",
+    "zfin_net_fin_ex_prop_tax_hkd_k": "473825",
+    "zfin_zao_81m_dec16_hkd_k": "651240.000"
+  },
+  "viu_sensitivity_matrix": {
+    "wacc_12.5pct": {
+      "cf_100pct": {
+        "viu_rmb_bn": "45.53",
+        "impairment_vs_3959_rmb_bn": "0.00",
+        "bvps_hit_rmb": "0.00"
+      },
+      "cf_85pct": {
+        "viu_rmb_bn": "38.70",
+        "impairment_vs_3959_rmb_bn": "-0.89",
+        "bvps_hit_rmb": "-0.05"
+      },
+      "cf_70pct": {
+        "viu_rmb_bn": "31.87",
+        "impairment_vs_3959_rmb_bn": "-7.72",
+        "bvps_hit_rmb": "-0.46"
+      }
+    },
+    "wacc_14.0pct": {
+      "cf_100pct": {
+        "viu_rmb_bn": "39.59",
+        "impairment_vs_3959_rmb_bn": "0.00",
+        "bvps_hit_rmb": "0.00"
+      },
+      "cf_85pct": {
+        "viu_rmb_bn": "33.65",
+        "impairment_vs_3959_rmb_bn": "-5.94",
+        "bvps_hit_rmb": "-0.35"
+      },
+      "cf_70pct": {
+        "viu_rmb_bn": "27.71",
+        "impairment_vs_3959_rmb_bn": "-11.88",
+        "bvps_hit_rmb": "-0.70"
+      }
+    },
+    "wacc_15.5pct": {
+      "cf_100pct": {
+        "viu_rmb_bn": "35.02",
+        "impairment_vs_3959_rmb_bn": "-4.57",
+        "bvps_hit_rmb": "-0.27"
+      },
+      "cf_85pct": {
+        "viu_rmb_bn": "29.77",
+        "impairment_vs_3959_rmb_bn": "-9.82",
+        "bvps_hit_rmb": "-0.58"
+      },
+      "cf_70pct": {
+        "viu_rmb_bn": "24.52",
+        "impairment_vs_3959_rmb_bn": "-15.08",
+        "bvps_hit_rmb": "-0.89"
+      }
+    }
+  },
+  "chapter3_three_scenario_valuation": {
+    "pessimistic": {
+      "za_international_val_bn": "13.10",
+      "za_international_diff_vs_4157_bn": "-28.47",
+      "other_associates_val_bn": "5.58",
+      "other_associates_diff_vs_863_bn": "-3.05",
+      "total_assoc_jv_plus_prepay_sotp_bn": "18.68",
+      "total_assoc_diff_vs_5020_bn": "-31.52",
+      "software_intangibles_haircut_bn": "-6.30",
+      "combined_nav_adj_vs_26h1_bn": "-37.82",
+      "combined_nav_adj_per_share_rmb": "-2.24",
+      "assoc_jv_annual_pnl_bn": "-1.60",
+      "tech_hq_residual_annual_drag_bn": "-7.50",
+      "total_ch3_pretax_pnl_bn": "-9.10"
+    },
+    "base": {
+      "za_international_val_bn": "28.50",
+      "za_international_diff_vs_4157_bn": "-13.07",
+      "other_associates_val_bn": "8.66",
+      "other_associates_diff_vs_863_bn": "0.03",
+      "total_assoc_jv_plus_prepay_sotp_bn": "37.16",
+      "total_assoc_diff_vs_5020_bn": "-13.04",
+      "software_intangibles_haircut_bn": "-3.15",
+      "combined_nav_adj_vs_26h1_bn": "-16.19",
+      "combined_nav_adj_per_share_rmb": "-0.96",
+      "assoc_jv_annual_pnl_bn": "-0.20",
+      "tech_hq_residual_annual_drag_bn": "-5.20",
+      "total_ch3_pretax_pnl_bn": "-5.40"
+    },
+    "optimistic": {
+      "za_international_val_bn": "40.47",
+      "za_international_diff_vs_4157_bn": "-1.10",
+      "other_associates_val_bn": "11.48",
+      "other_associates_diff_vs_863_bn": "2.85",
+      "total_assoc_jv_plus_prepay_sotp_bn": "51.95",
+      "total_assoc_diff_vs_5020_bn": "1.75",
+      "software_intangibles_haircut_bn": "0.00",
+      "combined_nav_adj_vs_26h1_bn": "1.75",
+      "combined_nav_adj_per_share_rmb": "0.10",
+      "assoc_jv_annual_pnl_bn": "0.95",
+      "tech_hq_residual_annual_drag_bn": "-3.00",
+      "total_ch3_pretax_pnl_bn": "-2.05"
+    }
+  },
+  "checks": [
+    {
+      "name": "file_exists_and_under_5MiB_20260320_ZFin_2025全年业绩公告.pdf",
+      "lhs": 788833,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=41, chars=34504"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_20260430_ZFin_2025年度报告.pdf",
+      "lhs": 2269692,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=164, chars=129930"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_20260721_ZFin_私有化联合公告.pdf",
+      "lhs": 528668,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=28, chars=21070"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_20260831_ZFin_2026中期业绩公告.pdf",
+      "lhs": 1086780,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=52, chars=44082"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_20261130_ZFin_延迟寄发私有化计划文件公告.pdf",
+      "lhs": 228689,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=3, chars=1732"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_2026_ZABank_2025监管披露报表.pdf",
+      "lhs": 1221756,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=71, chars=170201"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_2026_ZABank_2026H1中期财务披露报表.pdf",
+      "lhs": 328301,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=14, chars=22141"
+    },
+    {
+      "name": "file_exists_and_under_5MiB_2026_ZABank_2026H1监管披露报表.pdf",
+      "lhs": 833951,
+      "rhs": "<5242880",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": "pages=41, chars=76903"
+    },
+    {
+      "name": "mcap_hkd",
+      "lhs": "135.45895716",
+      "rhs": "135.45895716",
+      "diff": "0E-8",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "mcap_rmb",
+      "lhs": "115.9569310976748",
+      "rhs": "115.95693110",
+      "diff": "2.3252E-9",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "pb_26h1",
+      "lhs": "0.4304347353605435469978424241",
+      "rhs": "0.4304",
+      "diff": "0.0000347353605435469978424241",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "assoc_26h1_sum",
+      "lhs": "4822429",
+      "rhs": "4822429",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "assoc_26h1_ex_zaglobal",
+      "lhs": "863298",
+      "rhs": "863298",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "deconsolidation_gain_2023",
+      "lhs": "3784211",
+      "rhs": "3784211",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_23ye_roll",
+      "lhs": "4794761",
+      "rhs": "4794761",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_23ye_nav_plus_gw",
+      "lhs": "4794761",
+      "rhs": "4794761",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_24ye_roll",
+      "lhs": "4870675",
+      "rhs": "4870675",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_24ye_nav_plus_gw",
+      "lhs": "4870675",
+      "rhs": "4870675",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_25ye_roll",
+      "lhs": "4037243",
+      "rhs": "4037243",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_25ye_nav_plus_gw",
+      "lhs": "4037243",
+      "rhs": "4037243",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_25ye_gw_ratio",
+      "lhs": "0.7053033468631935209250471176",
+      "rhs": "0.7053",
+      "diff": "0.0000033468631935209250471176",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_26h1_roll",
+      "lhs": "3959131",
+      "rhs": "3959131",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "cf_26h1_assoc_payment",
+      "lhs": "207843",
+      "rhs": "207843",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "cf_26h1_assoc_payment_diff",
+      "lhs": "1",
+      "rhs": "1",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_true_exposure_26h1",
+      "lhs": "4156979",
+      "rhs": "4156979",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_commit_usd",
+      "lhs": "57.21658085",
+      "rhs": "57.2166",
+      "diff": "0.00001915",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zaglobal_commit_rmb_frozen",
+      "lhs": "383700.112838185",
+      "rhs": "383700.11",
+      "diff": "0.002838185",
+      "tol": "0.1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_25ye_note17_split",
+      "lhs": "2238655",
+      "rhs": "2238655",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_25ye_zaglobal_recon",
+      "lhs": "2004134",
+      "rhs": "2004134",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_26h1_zaglobal_est_match",
+      "lhs": "236026",
+      "rhs": "236026",
+      "diff": "0",
+      "tol": "1000",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "dual_book_gap_26h1",
+      "lhs": "2268965.67931",
+      "rhs": "2268966",
+      "diff": "0.32069",
+      "tol": "10",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_priv_cash_max",
+      "lhs": "1019231",
+      "rhs": "1019231",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_priv_disc_25ye",
+      "lhs": "0.7212758267071748141551140988",
+      "rhs": "0.7213",
+      "diff": "0.0000241732928251858448859012",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_priv_disc_26h1",
+      "lhs": "0.7106451720987544915738812473",
+      "rhs": "0.7106",
+      "diff": "0.0000451720987544915738812473",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zfin_net_fin_ex_prop_tax",
+      "lhs": "473825",
+      "rhs": "473825",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "S_t5_exact",
+      "lhs": "3128231873",
+      "rhs": "3128231873",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "S_t6_exact",
+      "lhs": "3272908276",
+      "rhs": "3272908276",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "ratio_2408_investors",
+      "lhs": "0.03527688594713068445230306622",
+      "rhs": "0.0353",
+      "diff": "0.00002311405286931554769693378",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "ratio_2508_za_post",
+      "lhs": "0.4576219790291183827847670486",
+      "rhs": "0.4576",
+      "diff": "0.0000219790291183827847670486",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "ratio_2508_zfin_post",
+      "lhs": "0.4170890363060697030056335132",
+      "rhs": "0.4171",
+      "diff": "0.0000109636939302969943664868",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "ratio_2508_investors_post",
+      "lhs": "0.03371749822908877633330901205",
+      "rhs": "0.0337",
+      "diff": "0.00001749822908877633330901205",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "px_2408_drop_vs_2308",
+      "lhs": "-0.5578977160651941019995438620",
+      "rhs": "-0.5579",
+      "diff": "0.0000022839348058980004561380",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "px_2508_disc_vs_adj",
+      "lhs": "-0.3484965304548959136468774094",
+      "rhs": "-0.3485",
+      "diff": "0.0000034695451040863531225906",
+      "tol": "0.0002",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "za4343_2408_rmb",
+      "lhs": "26.58431567529783025794586542",
+      "rhs": "26.5843",
+      "diff": "0.00001567529783025794586542",
+      "tol": "0.001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "za4343_2508_pre_rmb",
+      "lhs": "38.49333192161843466275",
+      "rhs": "38.4933",
+      "diff": "0.00003192161843466275",
+      "tol": "0.001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "za4343_2508_gap_vs_26h1_book",
+      "lhs": "1.09797807838156533725",
+      "rhs": "1.0980",
+      "diff": "0.00002192161843466275",
+      "tol": "0.001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_2024_np_recon",
+      "lhs": "-232203",
+      "rhs": "-232203",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_2025_np_recon",
+      "lhs": "17276",
+      "rhs": "17276",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_2026H1_np_recon",
+      "lhs": "70610",
+      "rhs": "70610",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_tot_inc",
+      "lhs": "891707",
+      "rhs": "891707",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_tot_inc",
+      "lhs": "578200",
+      "rhs": "578200",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_cir",
+      "lhs": "0.7770971855104871891776110314",
+      "rhs": "0.7771",
+      "diff": "0.0000028144895128108223889686",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_cir",
+      "lhs": "0.7681425112417848495330335524",
+      "rhs": "0.7681",
+      "diff": "0.0000425112417848495330335524",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_cr1_default_ratio",
+      "lhs": "0.09466422429584294118914725341",
+      "rhs": "0.0947",
+      "diff": "0.00003577570415705881085274659",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_cr1_default_ratio",
+      "lhs": "0.09034300930176474676583489956",
+      "rhs": "0.0903",
+      "diff": "0.00004300930176474676583489956",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_cr1_cov",
+      "lhs": "0.5477296223306303104707136626",
+      "rhs": "0.5477",
+      "diff": "0.0000296223306303104707136626",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_geo_impaired_ratio",
+      "lhs": "0.07965042482996196329621983634",
+      "rhs": "0.0797",
+      "diff": "0.00004957517003803670378016366",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_geo_impaired_ratio",
+      "lhs": "0.07592712671886963244262061741",
+      "rhs": "0.0759",
+      "diff": "0.00002712671886963244262061741",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_overdue_ratio",
+      "lhs": "0.06936482136963459107747034268",
+      "rhs": "0.0694",
+      "diff": "0.00003517863036540892252965732",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_24_casa",
+      "lhs": "0.3498543306514310174523828400",
+      "rhs": "0.3499",
+      "diff": "0.0000456693485689825476171600",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_casa",
+      "lhs": "0.5026323955728013197783748372",
+      "rhs": "0.5026",
+      "diff": "0.0000323955728013197783748372",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_26h1_casa",
+      "lhs": "0.5975500399771363344608056957",
+      "rhs": "0.5976",
+      "diff": "0.0000499600228636655391943043",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zab_25_zati_recharge_pct",
+      "lhs": "0.4042035203472724307771346272",
+      "rhs": "0.4042",
+      "diff": "0.0000035203472724307771346272",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zag_25_rest_np_hkd",
+      "lhs": "-243283",
+      "rhs": "-243283",
+      "diff": "0",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "za_share_26h1_rest_rmb",
+      "lhs": "-64143",
+      "rhs": "-64143",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "full_26h1_rest_rmb",
+      "lhs": "-147692.8390513469951646327423",
+      "rhs": "-147692.84",
+      "diff": "0.0009486530048353672577",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "zalife_100_26h1_isr",
+      "lhs": "-57881.64862997927699746718858",
+      "rhs": "-57881.65",
+      "diff": "0.00137002072300253281142",
+      "tol": "1",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "gw_writeoff_bvps",
+      "lhs": "1.690087368158209140017861924",
+      "rhs": "1.6901",
+      "diff": "0.000012631841790859982138076",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "pb_ex_zaglobal_gw",
+      "lhs": "0.4813086425108920961392554569",
+      "rhs": "0.4813",
+      "diff": "0.0000086425108920961392554569",
+      "tol": "0.0001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "tech_26h1_other_inc_yoy",
+      "lhs": "1.118267692815286075985683649",
+      "rhs": "1.1183",
+      "diff": "0.000032307184713924014316351",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "group_26h1_svc_inc_yoy",
+      "lhs": "-0.2730571641929805094124033193",
+      "rhs": "-0.2731",
+      "diff": "0.0000428358070194905875966807",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "group_25a_svc_inc_yoy",
+      "lhs": "-0.3627737961785044021513231645",
+      "rhs": "-0.3628",
+      "diff": "0.0000262038214955978486768355",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "group_26h1_other_inc_elim_yoy",
+      "lhs": "1.334689945969393287956979644",
+      "rhs": "1.3347",
+      "diff": "0.000010054030606712043020356",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "solvency_26_tech_cap_inc",
+      "lhs": "0.597701149425287356321839080",
+      "rhs": "0.5977",
+      "diff": "0.000001149425287356321839080",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "solvency_27_tech_cap_inc",
+      "lhs": "0.703296703296703296703296703",
+      "rhs": "0.7033",
+      "diff": "0.000003296703296703296703297",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "rd_cap_rate_25a",
+      "lhs": "0.2733677852348993288590604027",
+      "rhs": "0.2734",
+      "diff": "0.0000322147651006711409395973",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "rd_cap_rate_26h1",
+      "lhs": "0.2502532894736842105263157895",
+      "rhs": "0.2503",
+      "diff": "0.0000467105263157894736842105",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "sw_nbv_26h1_recon",
+      "lhs": "629829",
+      "rhs": "629829",
+      "diff": "0",
+      "tol": "0",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "unrec_tax_loss_26h1_rate",
+      "lhs": "0.1497584357045360759292765768",
+      "rhs": "0.1498",
+      "diff": "0.0000415642954639240707234232",
+      "tol": "0.0005",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "recon_25fy_pbt_exact",
+      "lhs": "15.06239",
+      "rhs": "15.06239",
+      "diff": "0.00000",
+      "tol": "0.001",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "recon_26h1_pbt_exact",
+      "lhs": "20.38026",
+      "rhs": "20.38026",
+      "diff": "0.00000",
+      "tol": "0.001",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "summary": {
+    "total": 81,
+    "passed": 81,
+    "failed": 0
+  }
+}
