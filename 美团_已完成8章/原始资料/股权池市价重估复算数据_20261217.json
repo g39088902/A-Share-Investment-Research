@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "title": "美团（03690.HK）股权池市价重估与 SOTP/Reverse DCF 更新",
+    "as_of_date": "2026-12-17",
+    "quote_type": "intraday_2026_12_17 (HK 15m delayed ~13:35 CST; SH real-time 13:50:33 CST; FX 13:49 CST)",
+    "source": "Tencent Finance qt.gtimg.cn (same feed as Chapter 6) + 2026-11-30 HKEX Monthly Return",
+    "decimal_precision": "decimal.Decimal",
+    "total_checks": 16,
+    "failed_checks": 0
+  },
+  "market_anchors_20261217": {
+    "fx_hkdcny": 0.8569,
+    "fx_usdcny": 6.7153,
+    "fx_usdhkd": 7.8332,
+    "fx_timestamps": {
+      "whHKDCNY": "2026-12-17 13:49:19",
+      "whUSDCNY": "2026-12-17 13:49:11",
+      "whUSDHKD": "2026-12-17 13:49:19"
+    },
+    "price_03690_hkd": 68.2,
+    "prev_close_03690_hkd_1216": 68.95,
+    "price_83690_cny": 58.5,
+    "price_02015_hkd": 43.88,
+    "price_02513_hkd": 457.0,
+    "price_688836_cny": 753.0,
+    "quote_timestamps": {
+      "03690.HK": "2026/12/17 13:35:34",
+      "83690.HK": "2026/12/17 13:35:34",
+      "02015.HK": "2026/12/17 13:35:33",
+      "02513.HK": "2026/12/17 13:35:32",
+      "688836.SH": "2026-12-17 13:50:33"
+    },
+    "basic_shares": 6175513961,
+    "class_a_shares": 579152986,
+    "class_b_shares": 5596360975,
+    "pending_cancel_shares": 2924800,
+    "effective_shares_ex_pending_cancel": 6172589161,
+    "potential_dilutive_shares": 191671858,
+    "diluted_shares": 6367185819,
+    "h_basic_yi_per_hkd": 52.91798,
+    "h_diluted_yi_per_hkd": 54.56042,
+    "basic_mktcap_hkd_yi": 4211.7,
+    "basic_mktcap_cny_yi": 3609.01,
+    "diluted_mktcap_hkd_yi": 4342.42,
+    "diluted_mktcap_cny_yi": 3721.02
+  },
+  "listed_holdings_mtm_20261217": {
+    "li_auto_02015": {
+      "entity": "Inspired Elite Investments Limited (Offshore Cayman)",
+      "shares": 258171601,
+      "close_1203_hkd": 44.88,
+      "live_1217_hkd": 43.88,
+      "gross_mv_1203_cny_yi": 98.52,
+      "gross_mv_1217_cny_yi": 97.07,
+      "delta_vs_1203_cny_yi": -1.45,
+      "vs_26q3_book_140_14_yi": -43.07,
+      "lockup_status": "Free-floating"
+    },
+    "zai_02513": {
+      "entity": "Tianjin Sankuai (PRC Onshore)",
+      "shares": 17217310,
+      "ownership_pct": 3.5311,
+      "close_1203_hkd": 353.0,
+      "live_1217_hkd": 457.0,
+      "gross_mv_1203_cny_yi": 51.68,
+      "gross_mv_1217_cny_yi": 67.42,
+      "delta_vs_1203_cny_yi": 15.74,
+      "vs_26q3_book_est_95_24_yi": -27.82,
+      "lockup_expiry": "2027-01-08"
+    },
+    "unitree_688836": {
+      "entity": "Hanhai Information Technology (Shanghai) (PRC Onshore)",
+      "shares": 27706770,
+      "ownership_pct_post_ipo": 6.8502,
+      "close_1203_cny": 745.0,
+      "live_1217_cny": 753.0,
+      "gross_mv_1203_cny_yi": 206.42,
+      "gross_mv_1217_cny_yi": 208.63,
+      "delta_vs_1203_cny_yi": 2.21,
+      "vs_26q3_book_124_79_yi": 83.84,
+      "lockup_expiry": "2027-08-19 (12m + 2yr >= BVPS floor)"
+    },
+    "listed_3_total_gross_mv_1203_cny_yi": 356.61,
+    "listed_3_total_gross_mv_1217_cny_yi": 373.13,
+    "listed_3_delta_vs_1203_cny_yi": 16.52
+  },
+  "equity_pool_scenarios_20261217": {
+    "bear": {
+      "li_auto_gross_yi": 97.07,
+      "li_auto_block_disc_pct": 20.0,
+      "li_auto_net_yi": 77.66,
+      "unlisted_assoc_net_yi": 0.0,
+      "associates_total_net_yi": 77.66,
+      "zai_gross_yi": 67.42,
+      "zai_dlom_pct": 25.0,
+      "zai_pretax_yi": 50.57,
+      "zai_onshore_tax_yi": 11.39,
+      "zai_net_yi": 39.18,
+      "unitree_gross_yi": 208.63,
+      "unitree_dlom_pct": 35.0,
+      "unitree_pretax_yi": 135.61,
+      "unitree_onshore_tax_yi": 32.65,
+      "unitree_net_yi": 102.96,
+      "zai_plus_unitree_net_yi": 142.13,
+      "residual_fvoci_net_yi": 16.44,
+      "fvtpl_net_yi": 155.68,
+      "other_resid_haircut_pct": 45.0,
+      "other_pool_total_net_yi": 172.12,
+      "modeled_onshore_tax_yi": 44.04,
+      "total_realizable_nav_yi": 391.92,
+      "delta_vs_20261203_yi": 8.79,
+      "vs_26q3_book_678_42_pct": 57.77,
+      "total_realizable_per_basic_cny": 6.35,
+      "total_realizable_per_basic_hkd": 7.41,
+      "total_realizable_per_diluted_cny": 6.16,
+      "total_realizable_per_diluted_hkd": 7.18
+    },
+    "base": {
+      "li_auto_gross_yi": 97.07,
+      "li_auto_block_disc_pct": 10.0,
+      "li_auto_net_yi": 87.37,
+      "unlisted_assoc_net_yi": 1.59,
+      "associates_total_net_yi": 88.96,
+      "zai_gross_yi": 67.42,
+      "zai_dlom_pct": 15.0,
+      "zai_pretax_yi": 57.31,
+      "zai_onshore_tax_yi": 13.08,
+      "zai_net_yi": 44.23,
+      "unitree_gross_yi": 208.63,
+      "unitree_dlom_pct": 25.0,
+      "unitree_pretax_yi": 156.47,
+      "unitree_onshore_tax_yi": 37.87,
+      "unitree_net_yi": 118.61,
+      "zai_plus_unitree_net_yi": 162.84,
+      "residual_fvoci_net_yi": 20.92,
+      "fvtpl_net_yi": 198.14,
+      "other_resid_haircut_pct": 30.0,
+      "other_pool_total_net_yi": 219.07,
+      "modeled_onshore_tax_yi": 50.95,
+      "total_realizable_nav_yi": 470.86,
+      "delta_vs_20261203_yi": 9.99,
+      "vs_26q3_book_678_42_pct": 69.41,
+      "total_realizable_per_basic_cny": 7.62,
+      "total_realizable_per_basic_hkd": 8.9,
+      "total_realizable_per_diluted_cny": 7.4,
+      "total_realizable_per_diluted_hkd": 8.63
+    },
+    "bull": {
+      "li_auto_gross_yi": 97.07,
+      "li_auto_block_disc_pct": 0.0,
+      "li_auto_net_yi": 97.07,
+      "unlisted_assoc_net_yi": 2.65,
+      "associates_total_net_yi": 99.72,
+      "zai_gross_yi": 67.42,
+      "zai_dlom_pct": 10.0,
+      "zai_pretax_yi": 60.68,
+      "zai_onshore_tax_yi": 13.92,
+      "zai_net_yi": 46.76,
+      "unitree_gross_yi": 208.63,
+      "unitree_dlom_pct": 15.0,
+      "unitree_pretax_yi": 177.34,
+      "unitree_onshore_tax_yi": 43.08,
+      "unitree_net_yi": 134.25,
+      "zai_plus_unitree_net_yi": 181.01,
+      "residual_fvoci_net_yi": 25.41,
+      "fvtpl_net_yi": 240.6,
+      "other_resid_haircut_pct": 15.0,
+      "other_pool_total_net_yi": 266.01,
+      "modeled_onshore_tax_yi": 57.0,
+      "total_realizable_nav_yi": 546.75,
+      "delta_vs_20261203_yi": 10.6,
+      "vs_26q3_book_678_42_pct": 80.59,
+      "total_realizable_per_basic_cny": 8.85,
+      "total_realizable_per_basic_hkd": 10.33,
+      "total_realizable_per_diluted_cny": 8.59,
+      "total_realizable_per_diluted_hkd": 10.02
+    }
+  },
+  "dtl_non_double_counting_note": "Onshore 25% CIT modeled inside Zhipu & Unitree realizable NAV (Base 50.95亿 vs 26Q3 BS net DTL 42.51亿); balance sheet DTL is NOT deducted a second time.",
+  "sotp_and_cross_check_20261217": {
+    "scenarios": {
+      "bear": {
+        "path_a": {
+          "operating_ev_yi": 752.6,
+          "net_cash_tier3_post_dingdong_yi": 546.42,
+          "revalued_eq_pool_yi": 391.92,
+          "excess_assets_yi": 938.34,
+          "total_equity_value_cny_yi": 1690.94,
+          "total_equity_value_hkd_yi": 1973.32,
+          "per_basic_share_cny": 27.38,
+          "per_basic_share_hkd": 31.95,
+          "per_diluted_share_cny": 26.56,
+          "per_diluted_share_hkd": 30.99,
+          "vs_live_03690_basic_pct": -53.15,
+          "vs_live_03690_diluted_pct": -54.56
+        },
+        "path_b": {
+          "grp_ex_sbc_steady_np_yi": 63.83,
+          "operating_ev_yi": 638.25,
+          "excess_assets_yi": 938.34,
+          "total_equity_value_cny_yi": 1576.59,
+          "total_equity_value_hkd_yi": 1839.87,
+          "per_basic_share_cny": 25.53,
+          "per_basic_share_hkd": 29.79,
+          "per_diluted_share_cny": 24.76,
+          "per_diluted_share_hkd": 28.9,
+          "divergence_vs_path_a_pct": -6.76
+        }
+      },
+      "base": {
+        "path_a": {
+          "operating_ev_yi": 2860.13,
+          "net_cash_tier3_post_dingdong_yi": 513.65,
+          "revalued_eq_pool_yi": 470.86,
+          "excess_assets_yi": 984.51,
+          "total_equity_value_cny_yi": 3844.64,
+          "total_equity_value_hkd_yi": 4486.68,
+          "per_basic_share_cny": 62.26,
+          "per_basic_share_hkd": 72.65,
+          "per_diluted_share_cny": 60.38,
+          "per_diluted_share_hkd": 70.47,
+          "vs_live_03690_basic_pct": 6.53,
+          "vs_live_03690_diluted_pct": 3.32
+        },
+        "path_b": {
+          "grp_ex_sbc_steady_np_yi": 241.75,
+          "operating_ev_yi": 2780.13,
+          "excess_assets_yi": 984.51,
+          "total_equity_value_cny_yi": 3764.64,
+          "total_equity_value_hkd_yi": 4393.32,
+          "per_basic_share_cny": 60.96,
+          "per_basic_share_hkd": 71.14,
+          "per_diluted_share_cny": 59.13,
+          "per_diluted_share_hkd": 69.0,
+          "divergence_vs_path_a_pct": -2.08
+        }
+      },
+      "bull": {
+        "path_a": {
+          "operating_ev_yi": 5482.8,
+          "net_cash_tier3_post_dingdong_yi": 521.29,
+          "revalued_eq_pool_yi": 546.75,
+          "excess_assets_yi": 1068.04,
+          "total_equity_value_cny_yi": 6550.84,
+          "total_equity_value_hkd_yi": 7644.81,
+          "per_basic_share_cny": 106.08,
+          "per_basic_share_hkd": 123.79,
+          "per_diluted_share_cny": 102.88,
+          "per_diluted_share_hkd": 120.07,
+          "vs_live_03690_basic_pct": 81.51,
+          "vs_live_03690_diluted_pct": 76.05
+        },
+        "path_b": {
+          "grp_ex_sbc_steady_np_yi": 399.9,
+          "operating_ev_yi": 5598.6,
+          "excess_assets_yi": 1068.04,
+          "total_equity_value_cny_yi": 6666.64,
+          "total_equity_value_hkd_yi": 7779.95,
+          "per_basic_share_cny": 107.95,
+          "per_basic_share_hkd": 125.98,
+          "per_diluted_share_cny": 104.7,
+          "per_diluted_share_hkd": 122.19,
+          "divergence_vs_path_a_pct": 1.77
+        }
+      }
+    },
+    "net_cash_3tier_sensitivity_path_a": {
+      "tier1_776.47": {
+        "bear": {
+          "net_cash_post_dd_yi": 771.47,
+          "total_equity_cny_yi": 1915.99,
+          "per_basic_hkd": 36.21,
+          "per_diluted_hkd": 35.12
+        },
+        "base": {
+          "net_cash_post_dd_yi": 738.7,
+          "total_equity_cny_yi": 4069.69,
+          "per_basic_hkd": 76.91,
+          "per_diluted_hkd": 74.59
+        },
+        "bull": {
+          "net_cash_post_dd_yi": 746.34,
+          "total_equity_cny_yi": 6775.89,
+          "per_basic_hkd": 128.05,
+          "per_diluted_hkd": 124.19
+        }
+      },
+      "tier2_632.29": {
+        "bear": {
+          "net_cash_post_dd_yi": 627.29,
+          "total_equity_cny_yi": 1771.81,
+          "per_basic_hkd": 33.48,
+          "per_diluted_hkd": 32.47
+        },
+        "base": {
+          "net_cash_post_dd_yi": 594.52,
+          "total_equity_cny_yi": 3925.51,
+          "per_basic_hkd": 74.18,
+          "per_diluted_hkd": 71.95
+        },
+        "bull": {
+          "net_cash_post_dd_yi": 602.16,
+          "total_equity_cny_yi": 6631.71,
+          "per_basic_hkd": 125.32,
+          "per_diluted_hkd": 121.55
+        }
+      },
+      "tier3_551.42_base": {
+        "bear": {
+          "net_cash_post_dd_yi": 546.42,
+          "total_equity_cny_yi": 1690.94,
+          "per_basic_hkd": 31.95,
+          "per_diluted_hkd": 30.99
+        },
+        "base": {
+          "net_cash_post_dd_yi": 513.65,
+          "total_equity_cny_yi": 3844.64,
+          "per_basic_hkd": 72.65,
+          "per_diluted_hkd": 70.47
+        },
+        "bull": {
+          "net_cash_post_dd_yi": 521.29,
+          "total_equity_cny_yi": 6550.84,
+          "per_basic_hkd": 123.79,
+          "per_diluted_hkd": 120.07
+        }
+      }
+    },
+    "bridge_base_path_a_1203_to_1217": {
+      "base_path_a_20261203_hkd": 73.03,
+      "eq_pool_mtm_cny_yi": 9.99,
+      "step1_eq_pool_mtm_hkd_ps": 0.19,
+      "step2_fx_hkdcny_translation_hkd_ps": -0.57,
+      "step3_share_count_change_hkd_ps": -0.0001,
+      "base_path_a_20261217_hkd": 72.65,
+      "net_change_hkd_ps": -0.38
+    }
+  },
+  "reverse_valuation_at_live_68_20_hkd": {
+    "basic_6175_51m": [
+      {
+        "pe_mult": 10.0,
+        "implied_op_ev_yi": 2624.5,
+        "implied_ex_sbc_np_yi": 262.45,
+        "implied_clc_op_yi": 497.66,
+        "implied_clc_opm_at_3000yi_pct": 16.59,
+        "share_basis": "basic_6175.51M"
+      },
+      {
+        "pe_mult": 11.5,
+        "implied_op_ev_yi": 2624.5,
+        "implied_ex_sbc_np_yi": 228.22,
+        "implied_clc_op_yi": 458.53,
+        "implied_clc_opm_at_3000yi_pct": 15.28,
+        "share_basis": "basic_6175.51M"
+      },
+      {
+        "pe_mult": 13.0,
+        "implied_op_ev_yi": 2624.5,
+        "implied_ex_sbc_np_yi": 201.88,
+        "implied_clc_op_yi": 428.44,
+        "implied_clc_opm_at_3000yi_pct": 14.28,
+        "share_basis": "basic_6175.51M"
+      }
+    ],
+    "diluted_6367_19m_at_11_5x": {
+      "pe_mult": 11.5,
+      "implied_op_ev_yi": 2736.51,
+      "implied_ex_sbc_np_yi": 237.96,
+      "implied_clc_op_yi": 469.67,
+      "implied_clc_opm_at_3000yi_pct": 15.66,
+      "share_basis": "diluted_6367.19M"
+    },
+    "sensitivity_3x3_at_11_5x_basic": [
+      {
+        "net_cash_tier": "tier1_776.47",
+        "bear": {
+          "implied_op_ev_yi": 2478.39,
+          "implied_ex_sbc_np_yi": 215.51,
+          "implied_clc_op_yi": 444.01,
+          "implied_clc_opm_at_3000yi_pct": 14.8
+        },
+        "base": {
+          "implied_op_ev_yi": 2399.45,
+          "implied_ex_sbc_np_yi": 208.65,
+          "implied_clc_op_yi": 436.17,
+          "implied_clc_opm_at_3000yi_pct": 14.54
+        },
+        "bull": {
+          "implied_op_ev_yi": 2323.56,
+          "implied_ex_sbc_np_yi": 202.05,
+          "implied_clc_op_yi": 428.63,
+          "implied_clc_opm_at_3000yi_pct": 14.29
+        }
+      },
+      {
+        "net_cash_tier": "tier2_632.29",
+        "bear": {
+          "implied_op_ev_yi": 2622.57,
+          "implied_ex_sbc_np_yi": 228.05,
+          "implied_clc_op_yi": 458.34,
+          "implied_clc_opm_at_3000yi_pct": 15.28
+        },
+        "base": {
+          "implied_op_ev_yi": 2543.63,
+          "implied_ex_sbc_np_yi": 221.18,
+          "implied_clc_op_yi": 450.5,
+          "implied_clc_opm_at_3000yi_pct": 15.02
+        },
+        "bull": {
+          "implied_op_ev_yi": 2467.74,
+          "implied_ex_sbc_np_yi": 214.59,
+          "implied_clc_op_yi": 442.96,
+          "implied_clc_opm_at_3000yi_pct": 14.77
+        }
+      },
+      {
+        "net_cash_tier": "tier3_551.42_base",
+        "bear": {
+          "implied_op_ev_yi": 2703.44,
+          "implied_ex_sbc_np_yi": 235.08,
+          "implied_clc_op_yi": 466.38,
+          "implied_clc_opm_at_3000yi_pct": 15.55
+        },
+        "base": {
+          "implied_op_ev_yi": 2624.5,
+          "implied_ex_sbc_np_yi": 228.22,
+          "implied_clc_op_yi": 458.53,
+          "implied_clc_opm_at_3000yi_pct": 15.28
+        },
+        "bull": {
+          "implied_op_ev_yi": 2548.61,
+          "implied_ex_sbc_np_yi": 221.62,
+          "implied_clc_op_yi": 450.99,
+          "implied_clc_opm_at_3000yi_pct": 15.03
+        }
+      }
+    ]
+  },
+  "reconciliation_checks": [
+    {
+      "name": "basic_shares_sum_A_plus_B",
+      "lhs": 6175513961.0,
+      "rhs": 6175513961.0,
+      "diff": 0.0,
+      "tol": 0.0,
+      "unit": "shares",
+      "status": "PASS"
+    },
+    {
+      "name": "diluted_shares_identity",
+      "lhs": 6367185819.0,
+      "rhs": 6367185819.0,
+      "diff": 0.0,
+      "tol": 0.0,
+      "unit": "shares",
+      "status": "PASS"
+    },
+    {
+      "name": "basic_mktcap_hkd_yi",
+      "lhs": 4211.700521402,
+      "rhs": 4211.7,
+      "diff": 0.000521402,
+      "tol": 0.01,
+      "unit": "HKD_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "basic_mktcap_cny_yi",
+      "lhs": 3609.006176789374,
+      "rhs": 3609.01,
+      "diff": 0.0038232106262,
+      "tol": 0.01,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "li_auto_gross_mv_cny_yi",
+      "lhs": 97.07451506075972,
+      "rhs": 97.07,
+      "diff": 0.00451506075972,
+      "tol": 0.01,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "zhipu_gross_mv_cny_yi",
+      "lhs": 67.42355413123,
+      "rhs": 67.42,
+      "diff": 0.00355413123,
+      "tol": 0.01,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "unitree_gross_mv_cny_yi",
+      "lhs": 208.6319781,
+      "rhs": 208.63,
+      "diff": 0.0019781,
+      "tol": 0.01,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "listed_3_gross_mv_sum_yi",
+      "lhs": 373.13004729198974,
+      "rhs": 373.13004729198974,
+      "diff": 0.0,
+      "tol": 0.0001,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "26q3_book_pool_sum_yi",
+      "lhs": 678.42,
+      "rhs": 678.42,
+      "diff": 0.0,
+      "tol": 0.0,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "base_eq_pool_vs_ch6_delta",
+      "lhs": 9.986586994592873,
+      "rhs": 9.99,
+      "diff": 0.003413005407127,
+      "tol": 0.02,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "base_path_a_op_ev_unchanged",
+      "lhs": 2860.125,
+      "rhs": 2860.125,
+      "diff": 0.0,
+      "tol": 0.001,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    },
+    {
+      "name": "base_path_b_vs_path_a_tol_15pct",
+      "lhs": 2.08,
+      "rhs": 15.0,
+      "diff": 12.92,
+      "tol": 15.0,
+      "unit": "pct_bound",
+      "status": "PASS"
+    },
+    {
+      "name": "bear_path_b_vs_path_a_tol_15pct",
+      "lhs": 6.76,
+      "rhs": 15.0,
+      "diff": 8.24,
+      "tol": 15.0,
+      "unit": "pct_bound",
+      "status": "PASS"
+    },
+    {
+      "name": "bull_path_b_vs_path_a_tol_15pct",
+      "lhs": 1.77,
+      "rhs": 15.0,
+      "diff": 13.23,
+      "tol": 15.0,
+      "unit": "pct_bound",
+      "status": "PASS"
+    },
+    {
+      "name": "bridge_sum_closure_hkd",
+      "lhs": 72.65271898267903,
+      "rhs": 72.65271898267903,
+      "diff": 0.0,
+      "tol": 0.0001,
+      "unit": "HKD_ps",
+      "status": "PASS"
+    },
+    {
+      "name": "reverse_dcf_ev_plus_excess_eq_mktcap",
+      "lhs": 3609.0100669945928,
+      "rhs": 3609.006176789374,
+      "diff": 0.003890205219073,
+      "tol": 0.02,
+      "unit": "CNY_yi",
+      "status": "PASS"
+    }
+  ]
+}
