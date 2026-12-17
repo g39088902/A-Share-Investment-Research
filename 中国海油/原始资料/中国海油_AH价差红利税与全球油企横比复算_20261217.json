@@ -1,0 +1,1307 @@
+{
+  "meta": {
+    "title": "中国海油第 4 章：A/H 价差机制、红筹 28% 红利税摩擦与全球油企横比复算数据",
+    "created_date": "2026-12-17",
+    "price_anchor_date": "2026-12-15",
+    "fx_rates": {
+      "HKD_to_CNY": "0.85608",
+      "USD_to_CNY": "6.7066"
+    },
+    "disclaimer": "仅供研究参考，不构成投资建议；不设目标价、不分配主观概率。"
+  },
+  "module_a_ah_spread_and_liquidity": {
+    "ah_premium_three_majors": [
+      {
+        "name": "中国海油",
+        "days": 1099,
+        "start_date": "2022-04-21",
+        "end_date": "2026-12-15",
+        "min_pct": "40.58",
+        "min_date": "2025-09-05",
+        "p10_pct": "50.82",
+        "p25_pct": "55.82",
+        "median_pct": "62.46",
+        "mean_pct": "63.82",
+        "p75_pct": "70.87",
+        "p90_pct": "77.60",
+        "max_pct": "112.35",
+        "max_date": "2022-06-14",
+        "anchor_20261215_pct": "60.78",
+        "anchor_percentile_rank_pct": "43.40",
+        "h_to_a_discount_pct": "37.80"
+      },
+      {
+        "name": "中国石油",
+        "days": 1099,
+        "start_date": "2022-04-21",
+        "end_date": "2026-12-15",
+        "min_pct": "14.86",
+        "min_date": "2026-06-01",
+        "p10_pct": "24.91",
+        "p25_pct": "34.43",
+        "median_pct": "48.42",
+        "mean_pct": "46.08",
+        "p75_pct": "55.78",
+        "p90_pct": "64.70",
+        "max_pct": "80.45",
+        "max_date": "2022-09-09",
+        "anchor_20261215_pct": "54.26",
+        "anchor_percentile_rank_pct": "69.79",
+        "h_to_a_discount_pct": "35.17"
+      },
+      {
+        "name": "中国石化",
+        "days": 1099,
+        "start_date": "2022-04-21",
+        "end_date": "2026-12-15",
+        "min_pct": "22.47",
+        "min_date": "2023-02-01",
+        "p10_pct": "31.34",
+        "p25_pct": "36.82",
+        "median_pct": "44.10",
+        "mean_pct": "44.04",
+        "p75_pct": "51.59",
+        "p90_pct": "56.32",
+        "max_pct": "65.15",
+        "max_date": "2024-11-26",
+        "anchor_20261215_pct": "48.60",
+        "anchor_percentile_rank_pct": "65.51",
+        "h_to_a_discount_pct": "32.70"
+      }
+    ],
+    "cnooc_share_float": {
+      "total_shares": 47529953984,
+      "a_shares": 2990000000,
+      "a_pct_of_total": "6.29",
+      "h_shares": 44539953984,
+      "h_pct_of_total": "93.71",
+      "group_a_shares": 3892120,
+      "group_h_shares": 29614941273,
+      "group_total_shares": 29618833393,
+      "group_total_pct": "62.3161",
+      "a_free_float_shares": 2986107880,
+      "a_free_float_pct_of_a": "99.87",
+      "h_free_float_shares": 14925012711,
+      "h_free_float_pct_of_h": "33.51",
+      "hkex_gl121_26_h_min_float_pct": "5.00",
+      "h_float_buffer_above_min_shares": 12698015011,
+      "h_to_a_free_float_ratio_x": "5.00"
+    },
+    "liquidity_20d_to_20261215": {
+      "600938.SH": {
+        "n_days": 20,
+        "from_date": "2026-11-18",
+        "to_date": "2026-12-15",
+        "avg_vol_shares_m": "42.2805",
+        "approx_avg_turnover_cny_m": "1271.83"
+      },
+      "00883.HK": {
+        "n_days": 20,
+        "from_date": "2026-11-18",
+        "to_date": "2026-12-15",
+        "avg_vol_shares_m": "61.9675",
+        "approx_avg_turnover_cny_m": "1132.91"
+      },
+      "80883.HK": {
+        "n_days": 20,
+        "from_date": "2026-11-18",
+        "to_date": "2026-12-15",
+        "avg_vol_shares_m": "0.0466",
+        "approx_avg_turnover_cny_m": "0.84"
+      },
+      "80883_turnover_pct_of_00883": "0.0741",
+      "80883_20261215_close_cny": "18.310",
+      "80883_vs_00883_spread_pct": "0.13"
+    },
+    "group_buyin_202604_to_1209": {
+      "total_cny": "2010359210.11",
+      "h_cny": "1880355699.71",
+      "h_share_of_amt_pct": "93.53",
+      "h_avg_price_cny": "17.64",
+      "a_cny": "130003510.40",
+      "a_share_of_amt_pct": "6.47",
+      "a_avg_price_cny": "33.40",
+      "realized_a_over_h_prem_pct": "89.34"
+    }
+  },
+  "module_b_redchip_28pct_tax_and_fx": {
+    "statutory_tax_decomposition": {
+      "red_chip_1st_layer_corp_wht_pct": "10.00",
+      "stock_connect_2nd_layer_iit_on_net_pct": "20.00",
+      "effective_stock_connect_ind_tax_pct": "28.00",
+      "retention_sc_ind": "0.72",
+      "petrochina_sinopec_sc_ind_tax_pct": "20.00",
+      "petrochina_sinopec_retention": "0.80"
+    },
+    "indifference_and_decomposition": {
+      "cnooc_pure_div_indiff_prem_pct": "38.89",
+      "petrochina_sinopec_pure_div_indiff_prem_pct": "25.00",
+      "cnooc_extra_tax_gap_vs_h_pct": "11.11",
+      "cnooc_20261215_ah_prem_pct": "60.78",
+      "tax_share_of_ah_prem_linear_pct": "63.98",
+      "tax_share_of_ah_prem_log_pct": "69.18",
+      "cnooc_ex_tax_residual_prem_pct": "15.76",
+      "petrochina_ex_20tax_residual_prem_pct": "23.41",
+      "sinopec_ex_20tax_residual_prem_pct": "18.88"
+    },
+    "channels": [
+      {
+        "id": "A_gt1y",
+        "label": "A 股个人/公募 (>1 年)",
+        "market": "A",
+        "tax_pct": "0",
+        "retention": "1.00"
+      },
+      {
+        "id": "A_1m_1y",
+        "label": "A 股个人 (1 月-1 年)",
+        "market": "A",
+        "tax_pct": "10",
+        "retention": "0.90"
+      },
+      {
+        "id": "A_le1m",
+        "label": "A 股个人 (<=1 个月)",
+        "market": "A",
+        "tax_pct": "20",
+        "retention": "0.80"
+      },
+      {
+        "id": "H_sc_ind",
+        "label": "港股通个人/公募 (红筹 28%)",
+        "market": "H",
+        "tax_pct": "28",
+        "retention": "0.72"
+      },
+      {
+        "id": "H_sc_corp12m",
+        "label": "港股通内地企业 >=12M / 香港直投过户代理人",
+        "market": "H",
+        "tax_pct": "10",
+        "retention": "0.90"
+      },
+      {
+        "id": "H_hk_reg_ind",
+        "label": "香港名册实名个人 / 证照完备境内实名企业",
+        "market": "H",
+        "tax_pct": "0",
+        "retention": "1.00"
+      }
+    ],
+    "premium_x_channel_matrix_ttm_yield_pct": [
+      {
+        "ah_premium_pct": "25.00",
+        "a_implied_price_cny": "22.86",
+        "channels": {
+          "A_gt1y": "5.58",
+          "A_1m_1y": "5.02",
+          "A_le1m": "4.46",
+          "H_sc_ind": "5.02",
+          "H_sc_corp12m": "6.28",
+          "H_hk_reg_ind": "6.98"
+        },
+        "h_sc_ind_minus_a_gt1y_bps": "-56"
+      },
+      {
+        "ah_premium_pct": "38.89",
+        "a_implied_price_cny": "25.40",
+        "channels": {
+          "A_gt1y": "5.02",
+          "A_1m_1y": "4.52",
+          "A_le1m": "4.02",
+          "H_sc_ind": "5.02",
+          "H_sc_corp12m": "6.28",
+          "H_hk_reg_ind": "6.98"
+        },
+        "h_sc_ind_minus_a_gt1y_bps": "0"
+      },
+      {
+        "ah_premium_pct": "50.00",
+        "a_implied_price_cny": "27.43",
+        "channels": {
+          "A_gt1y": "4.65",
+          "A_1m_1y": "4.19",
+          "A_le1m": "3.72",
+          "H_sc_ind": "5.02",
+          "H_sc_corp12m": "6.28",
+          "H_hk_reg_ind": "6.98"
+        },
+        "h_sc_ind_minus_a_gt1y_bps": "37"
+      },
+      {
+        "ah_premium_pct": "60.78",
+        "a_implied_price_cny": "29.40",
+        "channels": {
+          "A_gt1y": "4.34",
+          "A_1m_1y": "3.90",
+          "A_le1m": "3.47",
+          "H_sc_ind": "5.02",
+          "H_sc_corp12m": "6.28",
+          "H_hk_reg_ind": "6.98"
+        },
+        "h_sc_ind_minus_a_gt1y_bps": "68"
+      },
+      {
+        "ah_premium_pct": "80.00",
+        "a_implied_price_cny": "32.91",
+        "channels": {
+          "A_gt1y": "3.88",
+          "A_1m_1y": "3.49",
+          "A_le1m": "3.10",
+          "H_sc_ind": "5.02",
+          "H_sc_corp12m": "6.28",
+          "H_hk_reg_ind": "6.98"
+        },
+        "h_sc_ind_minus_a_gt1y_bps": "114"
+      }
+    ],
+    "brent_conditional_yield_45pct_payout": [
+      {
+        "brent_usd": "60",
+        "cond_np_yi": "939.02",
+        "dps_45pct_cny": "0.8890",
+        "yield_a_gt1y_pct": "3.02",
+        "yield_h_pretax_pct": "4.86",
+        "yield_h_sc_corp10_pct": "4.38",
+        "yield_h_sc_ind28_pct": "3.50",
+        "spread_h28_over_a_bps": "48"
+      },
+      {
+        "brent_usd": "68.20",
+        "cond_np_yi": "1160.69",
+        "dps_45pct_cny": "1.0989",
+        "yield_a_gt1y_pct": "3.74",
+        "yield_h_pretax_pct": "6.01",
+        "yield_h_sc_corp10_pct": "5.41",
+        "yield_h_sc_ind28_pct": "4.33",
+        "spread_h28_over_a_bps": "59"
+      },
+      {
+        "brent_usd": "80",
+        "cond_np_yi": "1431.95",
+        "dps_45pct_cny": "1.3557",
+        "yield_a_gt1y_pct": "4.61",
+        "yield_h_pretax_pct": "7.41",
+        "yield_h_sc_corp10_pct": "6.67",
+        "yield_h_sc_ind28_pct": "5.34",
+        "spread_h28_over_a_bps": "73"
+      },
+      {
+        "brent_usd": "85",
+        "cond_np_yi": "1538.57",
+        "dps_45pct_cny": "1.4567",
+        "yield_a_gt1y_pct": "4.95",
+        "yield_h_pretax_pct": "7.97",
+        "yield_h_sc_corp10_pct": "7.17",
+        "yield_h_sc_ind28_pct": "5.74",
+        "spread_h28_over_a_bps": "78"
+      }
+    ],
+    "compounding_5y_cgt_dilution": [
+      {
+        "price_growth_pct": "0.0",
+        "h_pretax_cagr_pct": "6.98",
+        "h_28tax_cagr_pct": "5.02",
+        "a_gt1y_cagr_pct": "4.34",
+        "h_effective_tax_share_of_total_return_pct": "28.00",
+        "wealth_5y_h_28tax": "1.2776",
+        "wealth_5y_a_gt1y": "1.2366",
+        "h_minus_a_5y_excess_pp": "4.11"
+      },
+      {
+        "price_growth_pct": "5.0",
+        "h_pretax_cagr_pct": "11.98",
+        "h_28tax_cagr_pct": "10.02",
+        "a_gt1y_cagr_pct": "9.34",
+        "h_effective_tax_share_of_total_return_pct": "16.31",
+        "wealth_5y_h_28tax": "1.6122",
+        "wealth_5y_a_gt1y": "1.5627",
+        "h_minus_a_5y_excess_pp": "4.95"
+      },
+      {
+        "price_growth_pct": "8.0",
+        "h_pretax_cagr_pct": "14.98",
+        "h_28tax_cagr_pct": "13.02",
+        "a_gt1y_cagr_pct": "12.34",
+        "h_effective_tax_share_of_total_return_pct": "13.04",
+        "wealth_5y_h_28tax": "1.8443",
+        "wealth_5y_a_gt1y": "1.7891",
+        "h_minus_a_5y_excess_pp": "5.51"
+      }
+    ],
+    "buyback_shift_indifference_curve": [
+      {
+        "buyback_share_of_payout_pct": "0",
+        "blended_sc_ind_tax_pct": "28.00",
+        "blended_retention_pct": "72.00",
+        "indifference_ah_premium_pct": "38.89"
+      },
+      {
+        "buyback_share_of_payout_pct": "25",
+        "blended_sc_ind_tax_pct": "21.00",
+        "blended_retention_pct": "79.00",
+        "indifference_ah_premium_pct": "26.58"
+      },
+      {
+        "buyback_share_of_payout_pct": "50",
+        "blended_sc_ind_tax_pct": "14.00",
+        "blended_retention_pct": "86.00",
+        "indifference_ah_premium_pct": "16.28"
+      },
+      {
+        "buyback_share_of_payout_pct": "75",
+        "blended_sc_ind_tax_pct": "7.00",
+        "blended_retention_pct": "93.00",
+        "indifference_ah_premium_pct": "7.53"
+      },
+      {
+        "buyback_share_of_payout_pct": "100",
+        "blended_sc_ind_tax_pct": "0.00",
+        "blended_retention_pct": "100.00",
+        "indifference_ah_premium_pct": "0.00"
+      }
+    ],
+    "dual_fx_passthrough": {
+      "fx_move_description": "人民币兑美元及港元同步升值 5%（汇率乘数 0.9500×，港币联系汇率 7.75–7.85 锚定美元）",
+      "fundamental_cny_np_impact_ch2_pct": "-7.32% 至 -7.92%（Ch 2 已核，中枢 -7.62%）",
+      "implied_usd_hkd_np_impact_mid_pct": "-2.76",
+      "implied_stock_connect_rmb_total_translation_pct": "-7.62%（净利港元缩水 -2.76% + HKD/CNY 折算 -5.00% ≈ A 股本币盈利冲击）",
+      "key_conclusion": "由于港元联汇绑定美元，HKD/CNY 并非独立“额外风险”，而是与中海油美元桶油收入敞口高度同源的镜像通道：人民币升值时 H 股港元净利抗跌（仅约 -2.76%），港股通人民币净值承担与 A 股相同的 ~-7.6% 基本面汇率冲击。"
+    }
+  },
+  "module_c_capital_allocation_and_buyback": {
+    "ipo_vs_dividends_and_buybacks": {
+      "a_ipo_gross_m": "32292.00",
+      "a_ipo_net_m": "32099.09",
+      "dividends_2023_2025_m": "170114",
+      "buybacks_2022_m": "623",
+      "buybacks_2024_m": "661",
+      "buybacks_2025_m": "0",
+      "buybacks_2026_ytd_to_1215_m": "0",
+      "buybacks_to_23_25_div_pct": "0.75",
+      "sinopec_22_25_est_buybacks_m": "9938.2",
+      "sinopec_9m26_disclosed_buybacks_cny_m": "1014.69"
+    },
+    "deposit_drag_params": {
+      "deposit_rate_pretax_pct": "1.65",
+      "etr_9m26_pct": "25.51",
+      "deposit_rate_aftertax_pct": "1.229",
+      "h_buyback_price_cny": "18.2859",
+      "h_buyback_pb_26q3_x": "1.0257",
+      "h_10pct_agm_mandate_shares": 4453995398,
+      "h_10pct_agm_mandate_cny_yi": "814.45"
+    },
+    "buyback_deployment_simulations": [
+      {
+        "cash_deployed_yi": "200.00",
+        "shares_cancelled_m": "1093.74",
+        "pct_of_total_shares_cancelled": "2.30",
+        "pct_of_h_shares_cancelled": "2.46",
+        "post_group_stake_pct": "63.78",
+        "post_h_public_float_pct": "31.84",
+        "above_5pct_hkex_floor": true,
+        "lost_deposit_aftertax_m": "245.8",
+        "new_eps_cny": "2.9930",
+        "eps_accretion_pct": "2.17",
+        "dps_accretion_same_payout_pct": "2.17",
+        "new_bvps_cny": "17.8168",
+        "bvps_impact_pct": "-0.061",
+        "new_roe_pct": "16.80",
+        "roe_uplift_pp": "0.37",
+        "equal_special_div_gross_cny_per_sh": "0.4208",
+        "equal_special_div_sc_ind_net_cny_per_sh": "0.3030",
+        "sc_ind_tax_leakage_avoided_yi": "56.00"
+      },
+      {
+        "cash_deployed_yi": "500.00",
+        "shares_cancelled_m": "2734.35",
+        "pct_of_total_shares_cancelled": "5.75",
+        "pct_of_h_shares_cancelled": "6.14",
+        "post_group_stake_pct": "66.12",
+        "post_h_public_float_pct": "29.16",
+        "above_5pct_hkex_floor": true,
+        "lost_deposit_aftertax_m": "614.5",
+        "new_eps_cny": "3.0944",
+        "eps_accretion_pct": "5.64",
+        "dps_accretion_same_payout_pct": "5.64",
+        "new_bvps_cny": "17.7996",
+        "bvps_impact_pct": "-0.157",
+        "new_roe_pct": "17.38",
+        "roe_uplift_pp": "0.95",
+        "equal_special_div_gross_cny_per_sh": "1.0520",
+        "equal_special_div_sc_ind_net_cny_per_sh": "0.7574",
+        "sc_ind_tax_leakage_avoided_yi": "140.00"
+      },
+      {
+        "cash_deployed_yi": "814.45",
+        "shares_cancelled_m": "4454.00",
+        "pct_of_total_shares_cancelled": "9.37",
+        "pct_of_h_shares_cancelled": "10.00",
+        "post_group_stake_pct": "68.76",
+        "post_h_public_float_pct": "26.12",
+        "above_5pct_hkex_floor": true,
+        "lost_deposit_aftertax_m": "1001.0",
+        "new_eps_cny": "3.2089",
+        "eps_accretion_pct": "9.55",
+        "dps_accretion_same_payout_pct": "9.55",
+        "new_bvps_cny": "17.7802",
+        "bvps_impact_pct": "-0.266",
+        "new_roe_pct": "18.05",
+        "roe_uplift_pp": "1.62",
+        "equal_special_div_gross_cny_per_sh": "1.7136",
+        "equal_special_div_sc_ind_net_cny_per_sh": "1.2338",
+        "sc_ind_tax_leakage_avoided_yi": "228.05"
+      },
+      {
+        "cash_deployed_yi": "1000.00",
+        "shares_cancelled_m": "5468.70",
+        "pct_of_total_shares_cancelled": "11.51",
+        "pct_of_h_shares_cancelled": "12.28",
+        "post_group_stake_pct": "70.42",
+        "post_h_public_float_pct": "24.20",
+        "above_5pct_hkex_floor": true,
+        "lost_deposit_aftertax_m": "1229.1",
+        "new_eps_cny": "3.2809",
+        "eps_accretion_pct": "12.00",
+        "dps_accretion_same_payout_pct": "12.00",
+        "new_bvps_cny": "17.7680",
+        "bvps_impact_pct": "-0.334",
+        "new_roe_pct": "18.47",
+        "roe_uplift_pp": "2.03",
+        "equal_special_div_gross_cny_per_sh": "2.1039",
+        "equal_special_div_sc_ind_net_cny_per_sh": "1.5148",
+        "sc_ind_tax_leakage_avoided_yi": "280.00"
+      }
+    ]
+  },
+  "module_d_global_8peer_valuation": {
+    "valuation_matrix": [
+      {
+        "key": "CNOOC_H",
+        "name": "中国海油 (H股锚)",
+        "price_usd_equiv": "2.73",
+        "mcap_usd_b": "129.59",
+        "ev_usd_b": "96.53",
+        "net_debt_usd_b": "-33.44",
+        "nd_to_ttm_ebitda_x": "-0.81",
+        "pb_26q3_x": "1.03",
+        "pe_fy25_x": "7.12",
+        "pe_ttm_x": "6.24",
+        "ev_to_fy25_ebitda_x": "2.57",
+        "ev_to_ttm_ebitda_x": "2.35",
+        "ev_to_1p_usd_boe": "12.42",
+        "ev_to_daily_prod_usd_boed": "44447",
+        "rp_2025_yrs": "10.00",
+        "upstream_share_fy25_pct": "100.0",
+        "upstream_share_9m26_pct": "100.0",
+        "roe_ttm_pct": "16.43",
+        "fcf_yield_ttm_pct": "13.97",
+        "div_yield_ttm_pct": "6.98",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "6.98",
+        "note": "全股本按 21.360 HKD 计价；EV 沿用第 1/3 章扣应付股利净现金 2,242.43 亿"
+      },
+      {
+        "key": "CNOOC_A",
+        "name": "中国海油 (A股锚)",
+        "price_usd_equiv": "4.38",
+        "mcap_usd_b": "208.36",
+        "ev_usd_b": "175.30",
+        "net_debt_usd_b": "-33.44",
+        "nd_to_ttm_ebitda_x": "-0.81",
+        "pb_26q3_x": "1.65",
+        "pe_fy25_x": "11.45",
+        "pe_ttm_x": "10.04",
+        "ev_to_fy25_ebitda_x": "4.66",
+        "ev_to_ttm_ebitda_x": "4.26",
+        "ev_to_1p_usd_boe": "22.55",
+        "ev_to_daily_prod_usd_boed": "80715",
+        "rp_2025_yrs": "10.00",
+        "upstream_share_fy25_pct": "100.0",
+        "upstream_share_9m26_pct": "100.0",
+        "roe_ttm_pct": "16.43",
+        "fcf_yield_ttm_pct": "8.69",
+        "div_yield_ttm_pct": "4.34",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "4.34",
+        "note": "全股本按 29.40 CNY 计价"
+      },
+      {
+        "key": "CNOOC_BLEND",
+        "name": "中国海油 (A+H合计市值)",
+        "price_usd_equiv": "2.83",
+        "mcap_usd_b": "134.55",
+        "ev_usd_b": "101.48",
+        "net_debt_usd_b": "-33.44",
+        "nd_to_ttm_ebitda_x": "-0.81",
+        "pb_26q3_x": "1.06",
+        "pe_fy25_x": "7.39",
+        "pe_ttm_x": "6.48",
+        "ev_to_fy25_ebitda_x": "2.70",
+        "ev_to_ttm_ebitda_x": "2.47",
+        "ev_to_1p_usd_boe": "13.06",
+        "ev_to_daily_prod_usd_boed": "46729",
+        "rp_2025_yrs": "10.00",
+        "upstream_share_fy25_pct": "100.0",
+        "upstream_share_9m26_pct": "100.0",
+        "roe_ttm_pct": "16.43",
+        "fcf_yield_ttm_pct": "13.46",
+        "div_yield_ttm_pct": "6.72",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "6.72",
+        "note": "A/H 加权真实合并市值 9,023.72 亿元"
+      },
+      {
+        "key": "PTR_H",
+        "name": "中国石油 (H股锚)",
+        "price_usd_equiv": "1.17",
+        "mcap_usd_b": "213.88",
+        "ev_usd_b": "259.77",
+        "net_debt_usd_b": "14.02",
+        "nd_to_ttm_ebitda_x": "0.18",
+        "pb_26q3_x": "0.88",
+        "pe_fy25_x": "9.12",
+        "pe_ttm_x": "7.74",
+        "ev_to_fy25_ebitda_x": "3.54",
+        "ev_to_ttm_ebitda_x": "3.30",
+        "ev_to_1p_usd_boe": "14.07",
+        "ev_to_daily_prod_usd_boed": "51488",
+        "rp_2025_yrs": "10.02",
+        "upstream_share_fy25_pct": "62.1",
+        "upstream_share_9m26_pct": "73.0",
+        "roe_ttm_pct": "11.35",
+        "fcf_yield_ttm_pct": "11.74",
+        "div_yield_ttm_pct": "6.51",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "6.51",
+        "note": "全股本按 9.155 HKD 计价"
+      },
+      {
+        "key": "PTR_A",
+        "name": "中国石油 (A股锚)",
+        "price_usd_equiv": "1.80",
+        "mcap_usd_b": "329.93",
+        "ev_usd_b": "375.82",
+        "net_debt_usd_b": "14.02",
+        "nd_to_ttm_ebitda_x": "0.18",
+        "pb_26q3_x": "1.36",
+        "pe_fy25_x": "14.07",
+        "pe_ttm_x": "11.94",
+        "ev_to_fy25_ebitda_x": "5.12",
+        "ev_to_ttm_ebitda_x": "4.77",
+        "ev_to_1p_usd_boe": "20.36",
+        "ev_to_daily_prod_usd_boed": "74490",
+        "rp_2025_yrs": "10.02",
+        "upstream_share_fy25_pct": "62.1",
+        "upstream_share_9m26_pct": "73.0",
+        "roe_ttm_pct": "11.35",
+        "fcf_yield_ttm_pct": "7.61",
+        "div_yield_ttm_pct": "4.22",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "4.22",
+        "note": "全股本按 12.09 CNY 计价"
+      },
+      {
+        "key": "PTR_BLEND",
+        "name": "中国石油 (A+H合计)",
+        "price_usd_equiv": "1.73",
+        "mcap_usd_b": "316.55",
+        "ev_usd_b": "362.44",
+        "net_debt_usd_b": "14.02",
+        "nd_to_ttm_ebitda_x": "0.18",
+        "pb_26q3_x": "1.30",
+        "pe_fy25_x": "13.49",
+        "pe_ttm_x": "11.46",
+        "ev_to_fy25_ebitda_x": "4.94",
+        "ev_to_ttm_ebitda_x": "4.60",
+        "ev_to_1p_usd_boe": "19.64",
+        "ev_to_daily_prod_usd_boed": "71839",
+        "rp_2025_yrs": "10.02",
+        "upstream_share_fy25_pct": "62.1",
+        "upstream_share_9m26_pct": "73.0",
+        "roe_ttm_pct": "11.35",
+        "fcf_yield_ttm_pct": "7.93",
+        "div_yield_ttm_pct": "4.40",
+        "buyback_yield_ttm_pct": "0.00",
+        "total_sh_yield_ttm_pct": "4.40",
+        "note": "A/H 加权真实市值 21,231.02 亿元"
+      },
+      {
+        "key": "SIN_H",
+        "name": "中国石化 (H股锚)",
+        "price_usd_equiv": "0.57",
+        "mcap_usd_b": "68.80",
+        "ev_usd_b": "141.93",
+        "net_debt_usd_b": "48.68",
+        "nd_to_ttm_ebitda_x": "1.56",
+        "pb_26q3_x": "0.55",
+        "pe_fy25_x": "14.21",
+        "pe_ttm_x": "11.37",
+        "ev_to_fy25_ebitda_x": "5.01",
+        "ev_to_ttm_ebitda_x": "4.55",
+        "ev_to_1p_usd_boe": "37.89",
+        "ev_to_daily_prod_usd_boed": "98167",
+        "rp_2025_yrs": "7.13",
+        "upstream_share_fy25_pct": "93.7",
+        "upstream_share_9m26_pct": "68.7",
+        "roe_ttm_pct": "4.85",
+        "fcf_yield_ttm_pct": "16.73",
+        "div_yield_ttm_pct": "5.68",
+        "buyback_yield_ttm_pct": "0.34",
+        "total_sh_yield_ttm_pct": "6.01",
+        "note": "全股本按 4.465 HKD 计价；回购采用 FY25 实付 15.54 亿作保守代理（9M26 已购 10.15 亿且 Q4 持续）"
+      },
+      {
+        "key": "SIN_A",
+        "name": "中国石化 (A股锚)",
+        "price_usd_equiv": "0.85",
+        "mcap_usd_b": "102.24",
+        "ev_usd_b": "175.37",
+        "net_debt_usd_b": "48.68",
+        "nd_to_ttm_ebitda_x": "1.56",
+        "pb_26q3_x": "0.82",
+        "pe_fy25_x": "21.11",
+        "pe_ttm_x": "16.90",
+        "ev_to_fy25_ebitda_x": "6.18",
+        "ev_to_ttm_ebitda_x": "5.62",
+        "ev_to_1p_usd_boe": "46.82",
+        "ev_to_daily_prod_usd_boed": "121292",
+        "rp_2025_yrs": "7.13",
+        "upstream_share_fy25_pct": "93.7",
+        "upstream_share_9m26_pct": "68.7",
+        "roe_ttm_pct": "4.85",
+        "fcf_yield_ttm_pct": "11.26",
+        "div_yield_ttm_pct": "3.82",
+        "buyback_yield_ttm_pct": "0.23",
+        "total_sh_yield_ttm_pct": "4.05",
+        "note": "全股本按 5.68 CNY 计价"
+      },
+      {
+        "key": "SIN_BLEND",
+        "name": "中国石化 (A+H合计)",
+        "price_usd_equiv": "0.79",
+        "mcap_usd_b": "95.68",
+        "ev_usd_b": "168.81",
+        "net_debt_usd_b": "48.68",
+        "nd_to_ttm_ebitda_x": "1.56",
+        "pb_26q3_x": "0.77",
+        "pe_fy25_x": "19.76",
+        "pe_ttm_x": "15.81",
+        "ev_to_fy25_ebitda_x": "5.95",
+        "ev_to_ttm_ebitda_x": "5.41",
+        "ev_to_1p_usd_boe": "45.07",
+        "ev_to_daily_prod_usd_boed": "116757",
+        "rp_2025_yrs": "7.13",
+        "upstream_share_fy25_pct": "93.7",
+        "upstream_share_9m26_pct": "68.7",
+        "roe_ttm_pct": "4.85",
+        "fcf_yield_ttm_pct": "12.03",
+        "div_yield_ttm_pct": "4.08",
+        "buyback_yield_ttm_pct": "0.24",
+        "total_sh_yield_ttm_pct": "4.32",
+        "note": "A/H 加权真实市值 6,416.81 亿元"
+      },
+      {
+        "key": "COP",
+        "name": "康菲石油 (COP)",
+        "price_usd_equiv": "123.04",
+        "mcap_usd_b": "145.47",
+        "ev_usd_b": "158.81",
+        "net_debt_usd_b": "13.33",
+        "nd_to_ttm_ebitda_x": "0.44",
+        "pb_26q3_x": "2.20",
+        "pe_fy25_x": "18.21",
+        "pe_ttm_x": "12.59",
+        "ev_to_fy25_ebitda_x": "6.35",
+        "ev_to_ttm_ebitda_x": "5.24",
+        "ev_to_1p_usd_boe": "20.79",
+        "ev_to_daily_prod_usd_boed": "69205",
+        "rp_2025_yrs": "8.81",
+        "upstream_share_fy25_pct": "100.0",
+        "upstream_share_9m26_pct": "100.0",
+        "roe_ttm_pct": "17.51",
+        "fcf_yield_ttm_pct": "7.64",
+        "div_yield_ttm_pct": "2.82",
+        "buyback_yield_ttm_pct": "4.42",
+        "total_sh_yield_ttm_pct": "7.24",
+        "note": "100% 纯上游；债务含融资租赁，另附 2025 末经营租赁 $950M"
+      },
+      {
+        "key": "XOM",
+        "name": "埃克森美孚 (XOM)",
+        "price_usd_equiv": "146.63",
+        "mcap_usd_b": "598.14",
+        "ev_usd_b": "626.96",
+        "net_debt_usd_b": "22.10",
+        "nd_to_ttm_ebitda_x": "0.26",
+        "pb_26q3_x": "2.25",
+        "pe_fy25_x": "20.74",
+        "pe_ttm_x": "14.72",
+        "ev_to_fy25_ebitda_x": "9.24",
+        "ev_to_ttm_ebitda_x": "7.25",
+        "ev_to_1p_usd_boe": "32.47",
+        "ev_to_daily_prod_usd_boed": "134882",
+        "rp_2025_yrs": "11.17",
+        "upstream_share_fy25_pct": "74.0",
+        "upstream_share_9m26_pct": "60.8",
+        "roe_ttm_pct": "15.28",
+        "fcf_yield_ttm_pct": "7.18",
+        "div_yield_ttm_pct": "2.89",
+        "buyback_yield_ttm_pct": "3.43",
+        "total_sh_yield_ttm_pct": "6.31",
+        "note": "债务含融资租赁，另附 2025 末经营租赁 $6,834M；圭亚那 Stabroek 45% 作业方"
+      },
+      {
+        "key": "CVX",
+        "name": "雪佛龙 (CVX)",
+        "price_usd_equiv": "191.42",
+        "mcap_usd_b": "376.22",
+        "ev_usd_b": "402.60",
+        "net_debt_usd_b": "20.73",
+        "nd_to_ttm_ebitda_x": "0.32",
+        "pb_26q3_x": "1.94",
+        "pe_fy25_x": "30.59",
+        "pe_ttm_x": "13.95",
+        "ev_to_fy25_ebitda_x": "9.80",
+        "ev_to_ttm_ebitda_x": "6.26",
+        "ev_to_1p_usd_boe": "38.01",
+        "ev_to_daily_prod_usd_boed": "100903",
+        "rp_2025_yrs": "7.79",
+        "upstream_share_fy25_pct": "104.3",
+        "upstream_share_9m26_pct": "73.5",
+        "roe_ttm_pct": "13.88",
+        "fcf_yield_ttm_pct": "9.06",
+        "div_yield_ttm_pct": "3.70",
+        "buyback_yield_ttm_pct": "2.94",
+        "total_sh_yield_ttm_pct": "6.64",
+        "note": "2025-07-18 并表 Hess 含圭亚那 30%；债务含融资租赁，另附 2025 末经营租赁 $5,985M"
+      },
+      {
+        "key": "SHEL",
+        "name": "壳牌 (SHEL)",
+        "price_usd_equiv": "44.94",
+        "mcap_usd_b": "257.48",
+        "ev_usd_b": "298.21",
+        "net_debt_usd_b": "39.65",
+        "nd_to_ttm_ebitda_x": "0.50",
+        "pb_26q3_x": "1.30",
+        "pe_fy25_x": "14.44",
+        "pe_ttm_x": "7.87",
+        "ev_to_fy25_ebitda_x": "4.99",
+        "ev_to_ttm_ebitda_x": "3.74",
+        "ev_to_1p_usd_boe": "36.71",
+        "ev_to_daily_prod_usd_boed": "112152",
+        "rp_2025_yrs": "7.95",
+        "upstream_share_fy25_pct": "82.2",
+        "upstream_share_9m26_pct": "60.2",
+        "roe_ttm_pct": "16.48",
+        "fcf_yield_ttm_pct": "13.83",
+        "div_yield_ttm_pct": "3.30",
+        "buyback_yield_ttm_pct": "4.97",
+        "total_sh_yield_ttm_pct": "8.26",
+        "note": "1 ADS=2 普通股，股本取 26Q3 期末 ARC 增发后 5,729.50M 股（含信托）；上游比例为 Upstream+Integrated Gas；Adj EBITDA TTM $73.99B"
+      },
+      {
+        "key": "TTE",
+        "name": "道达尔 (TTE)",
+        "price_usd_equiv": "79.23",
+        "mcap_usd_b": "174.84",
+        "ev_usd_b": "204.29",
+        "net_debt_usd_b": "25.19",
+        "nd_to_ttm_ebitda_x": "0.45",
+        "pb_26q3_x": "1.32",
+        "pe_fy25_x": "13.32",
+        "pe_ttm_x": "7.80",
+        "ev_to_fy25_ebitda_x": "5.17",
+        "ev_to_ttm_ebitda_x": "3.69",
+        "ev_to_1p_usd_boe": "18.21",
+        "ev_to_daily_prod_usd_boed": "81938",
+        "rp_2025_yrs": "12.15",
+        "upstream_share_fy25_pct": "67.7",
+        "upstream_share_9m26_pct": "56.7",
+        "roe_ttm_pct": "16.89",
+        "fcf_yield_ttm_pct": "12.94",
+        "div_yield_ttm_pct": "4.88",
+        "buyback_yield_ttm_pct": "3.03",
+        "total_sh_yield_ttm_pct": "7.91",
+        "note": "NYSE 已于 2025-12-08 转为 1:1 普通股；EV 扣 cash $34.21B + 流动金融资产 $3.60B；Adj EBITDA TTM $53.61B；上游含 E&P+ILNG"
+      }
+    ],
+    "guyana_stabroek_3way": [
+      {
+        "company": "中国海油 (H股锚)",
+        "guyana_stabroek_wi": "25%",
+        "role": "非作业纯上游参股",
+        "ev_to_ttm_ebitda_x": "2.35",
+        "ev_to_1p_usd_boe": "12.42",
+        "ev_to_daily_prod_usd_boed": "44447",
+        "pe_ttm_x": "6.24",
+        "pb_26q3_x": "1.03",
+        "total_sh_yield_ttm_pct": "6.98"
+      },
+      {
+        "company": "雪佛龙 (CVX)",
+        "guyana_stabroek_wi": "30%",
+        "role": "非作业一体化并表(2025-07收购Hess)",
+        "ev_to_ttm_ebitda_x": "6.26",
+        "ev_to_1p_usd_boe": "38.01",
+        "ev_to_daily_prod_usd_boed": "100903",
+        "pe_ttm_x": "13.95",
+        "pb_26q3_x": "1.94",
+        "total_sh_yield_ttm_pct": "6.64"
+      },
+      {
+        "company": "埃克森美孚 (XOM)",
+        "guyana_stabroek_wi": "45%",
+        "role": "作业方一体化龙头",
+        "ev_to_ttm_ebitda_x": "7.25",
+        "ev_to_1p_usd_boe": "32.47",
+        "ev_to_daily_prod_usd_boed": "134882",
+        "pe_ttm_x": "14.72",
+        "pb_26q3_x": "2.25",
+        "total_sh_yield_ttm_pct": "6.31"
+      }
+    ],
+    "ex_downstream_implied_upstream": [
+      {
+        "company": "中国海油 (H股锚)",
+        "ev_h_usd_b": "96.53",
+        "non_ep_fy25_ebit_usd_b": "0.00",
+        "implied_upstream_ev_at_6x_non_ep_usd_b": "96.53",
+        "ep_1p_mmboe": "7773.1",
+        "implied_upstream_ev_per_1p_usd_boe": "12.42",
+        "ep_fy25_ebit_usd_b": "25.29",
+        "implied_upstream_ev_to_fy25_ebit_x": "3.82"
+      },
+      {
+        "company": "中国石油 (H股锚)",
+        "ev_h_usd_b": "259.77",
+        "non_ep_fy25_ebit_usd_b": "12.40",
+        "implied_upstream_ev_at_6x_non_ep_usd_b": "185.36",
+        "ep_1p_mmboe": "18457",
+        "implied_upstream_ev_per_1p_usd_boe": "10.04",
+        "ep_fy25_ebit_usd_b": "20.29",
+        "implied_upstream_ev_to_fy25_ebit_x": "9.14"
+      },
+      {
+        "company": "中国石化 (H股锚)",
+        "ev_h_usd_b": "141.93",
+        "non_ep_fy25_ebit_usd_b": "0.46",
+        "implied_upstream_ev_at_6x_non_ep_usd_b": "139.18",
+        "ep_1p_mmboe": "3745.5",
+        "implied_upstream_ev_per_1p_usd_boe": "37.16",
+        "ep_fy25_ebit_usd_b": "6.79",
+        "implied_upstream_ev_to_fy25_ebit_x": "20.50"
+      }
+    ],
+    "cnooc_h_discount_decomposition": {
+      "cnooc_h_vs_cop_pe_discount_pct": "-50.44",
+      "cnooc_h_vs_cop_ev_ebitda_discount_pct": "-55.15",
+      "cnooc_h_vs_4majors_avg_pe_x": "11.09",
+      "cnooc_h_vs_4majors_pe_discount_pct": "-43.71",
+      "cnooc_h_vs_4majors_avg_ev_ebitda_x": "5.24",
+      "cnooc_h_vs_4majors_ev_ebitda_discount_pct": "-55.11",
+      "cnooc_h_vs_4majors_avg_ev_1p_usd_boe": "31.35",
+      "cnooc_h_vs_4majors_avg_tot_sh_yield_pct": "7.28",
+      "multiplicative_bridge_h_vs_cop_pe": {
+        "h_to_a_hongkong_and_tax_discount_pct": "-37.85",
+        "a_to_cop_country_soe_and_cycle_discount_pct": "-20.25",
+        "combined_h_to_cop_pe_discount_pct": "-50.44"
+      }
+    }
+  },
+  "verification": {
+    "total": 67,
+    "passed": 67,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "A+H 总股本闭合",
+        "calc": "47529953984",
+        "expected": "47529953984",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "海油集团合计持股%",
+        "calc": "62.31614152828884001134571770",
+        "expected": "62.3161",
+        "diff": "0.00004152828884001134571770",
+        "passed": true
+      },
+      {
+        "name": "集团增持总额闭合(元)",
+        "calc": "2010359210.11",
+        "expected": "2010359210.11",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "中海油 12-15 A/H 溢价率",
+        "calc": "60.78",
+        "expected": "60.78",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "中石油 12-15 A/H 溢价率",
+        "calc": "54.26",
+        "expected": "54.26",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "中石化 12-15 A/H 溢价率",
+        "calc": "48.60",
+        "expected": "48.60",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "80883 人民币柜台日均成交占 00883 不足 0.1%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "红筹两层综合税率%",
+        "calc": "28.00",
+        "expected": "28.00",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "红筹28%税纯股息无差异A/H溢价%",
+        "calc": "38.88888888888888888888888890",
+        "expected": "38.89",
+        "diff": "0.00111111111111111111111110",
+        "passed": true
+      },
+      {
+        "name": "纯H股20%税无差异A/H溢价%",
+        "calc": "25.00",
+        "expected": "25.00",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "线性税务解释占比%",
+        "calc": "63.98303535519725055756645097",
+        "expected": "63.98",
+        "diff": "0.00303535519725055756645097",
+        "passed": true
+      },
+      {
+        "name": "23-25三年累计现金分红闭合(M)",
+        "calc": "170114",
+        "expected": "170114",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "10% H股一般性回购授权上限(亿元)",
+        "calc": "814.4517549094612992",
+        "expected": "814.45",
+        "diff": "0.0017549094612992",
+        "passed": true
+      },
+      {
+        "name": "1,000亿全额回购H股后公众持股仍远高于5%红线",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "10% H股回购EPS增厚 > +9.5%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "Ch1 CNOOC H EV 亿元一致性",
+        "calc": "6473.845026214612992",
+        "expected": "6473.85",
+        "diff": "0.004973785387008",
+        "passed": true
+      },
+      {
+        "name": "Ch1 CNOOC A EV 亿元一致性",
+        "calc": "11756.386471296",
+        "expected": "11756.39",
+        "diff": "0.003528704",
+        "passed": true
+      },
+      {
+        "name": "CNOOC H vs COP PE 乘性分解闭合",
+        "calc": "-50.43685464654487688641779191",
+        "expected": "-50.43685464654487688641779190",
+        "diff": "1E-26",
+        "passed": true
+      },
+      {
+        "name": "剥离非上游(6x EBIT)后中海油H隐含EV/FY25 EBIT显著低于中石油H",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "CNOOC H市值(亿美元)",
+        "calc": "129.59",
+        "expected": "129.592789192735514269525542",
+        "diff": "0.002789192735514269525542",
+        "passed": true
+      },
+      {
+        "name": "CNOOC H EV/EBITDA(TTM)",
+        "calc": "2.35",
+        "expected": "2.348165393370504317042561063",
+        "diff": "0.001834606629495682957438937",
+        "passed": true
+      },
+      {
+        "name": "中海油 H TTM 股息率%(税前)",
+        "calc": "6.98",
+        "expected": "6.98",
+        "diff": "0.00",
+        "passed": true
+      },
+      {
+        "name": "中海油 H TTM ROE%",
+        "calc": "16.43",
+        "expected": "16.43122509866122849751694707",
+        "diff": "0.00122509866122849751694707",
+        "passed": true
+      },
+      {
+        "name": "COP TTM EBITDA 核验(M$)",
+        "calc": "30282",
+        "expected": "30282",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "XOM TTM EBITDA 核验(M$)",
+        "calc": "86504",
+        "expected": "86504",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "CVX TTM EBITDA 核验(M$)",
+        "calc": "64262",
+        "expected": "64262",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "SHEL TTM Accounting EBITDA 核验(M$)",
+        "calc": "79831",
+        "expected": "79831",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "TTE TTM Accounting EBITDA 核验(M$)",
+        "calc": "55396",
+        "expected": "55396",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "中石油 TTM EBITDA 核验(M CNY)",
+        "calc": "528618",
+        "expected": "528618",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "中石化 TTM EBITDA 核验(M CNY)",
+        "calc": "209124",
+        "expected": "209124",
+        "diff": "0",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (H股锚) EV > 0",
+        "detail": "96.53",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (H股锚) 总股东回报=股息率+回购率",
+        "detail": "6.98+0.00 vs 6.98",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (A股锚) EV > 0",
+        "detail": "175.30",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (A股锚) 总股东回报=股息率+回购率",
+        "detail": "4.34+0.00 vs 4.34",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (A+H合计市值) EV > 0",
+        "detail": "101.48",
+        "passed": true
+      },
+      {
+        "name": "中国海油 (A+H合计市值) 总股东回报=股息率+回购率",
+        "detail": "6.72+0.00 vs 6.72",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (H股锚) EV > 0",
+        "detail": "259.77",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (H股锚) 总股东回报=股息率+回购率",
+        "detail": "6.51+0.00 vs 6.51",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (A股锚) EV > 0",
+        "detail": "375.82",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (A股锚) 总股东回报=股息率+回购率",
+        "detail": "4.22+0.00 vs 4.22",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (A+H合计) EV > 0",
+        "detail": "362.44",
+        "passed": true
+      },
+      {
+        "name": "中国石油 (A+H合计) 总股东回报=股息率+回购率",
+        "detail": "4.40+0.00 vs 4.40",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (H股锚) EV > 0",
+        "detail": "141.93",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (H股锚) 总股东回报=股息率+回购率",
+        "detail": "5.68+0.34 vs 6.01",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (A股锚) EV > 0",
+        "detail": "175.37",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (A股锚) 总股东回报=股息率+回购率",
+        "detail": "3.82+0.23 vs 4.05",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (A+H合计) EV > 0",
+        "detail": "168.81",
+        "passed": true
+      },
+      {
+        "name": "中国石化 (A+H合计) 总股东回报=股息率+回购率",
+        "detail": "4.08+0.24 vs 4.32",
+        "passed": true
+      },
+      {
+        "name": "康菲石油 (COP) EV > 0",
+        "detail": "158.81",
+        "passed": true
+      },
+      {
+        "name": "康菲石油 (COP) 总股东回报=股息率+回购率",
+        "detail": "2.82+4.42 vs 7.24",
+        "passed": true
+      },
+      {
+        "name": "埃克森美孚 (XOM) EV > 0",
+        "detail": "626.96",
+        "passed": true
+      },
+      {
+        "name": "埃克森美孚 (XOM) 总股东回报=股息率+回购率",
+        "detail": "2.89+3.43 vs 6.31",
+        "passed": true
+      },
+      {
+        "name": "雪佛龙 (CVX) EV > 0",
+        "detail": "402.60",
+        "passed": true
+      },
+      {
+        "name": "雪佛龙 (CVX) 总股东回报=股息率+回购率",
+        "detail": "3.70+2.94 vs 6.64",
+        "passed": true
+      },
+      {
+        "name": "壳牌 (SHEL) EV > 0",
+        "detail": "298.21",
+        "passed": true
+      },
+      {
+        "name": "壳牌 (SHEL) 总股东回报=股息率+回购率",
+        "detail": "3.30+4.97 vs 8.26",
+        "passed": true
+      },
+      {
+        "name": "道达尔 (TTE) EV > 0",
+        "detail": "204.29",
+        "passed": true
+      },
+      {
+        "name": "道达尔 (TTE) 总股东回报=股息率+回购率",
+        "detail": "4.88+3.03 vs 7.91",
+        "passed": true
+      },
+      {
+        "name": "回购200.00亿ROE净提升",
+        "detail": "0.37",
+        "passed": true
+      },
+      {
+        "name": "回购500.00亿ROE净提升",
+        "detail": "0.95",
+        "passed": true
+      },
+      {
+        "name": "回购814.45亿ROE净提升",
+        "detail": "1.62",
+        "passed": true
+      },
+      {
+        "name": "回购1000.00亿ROE净提升",
+        "detail": "2.03",
+        "passed": true
+      },
+      {
+        "name": "溢价25.00%矩阵 H10% > H28%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "溢价38.89%矩阵 H10% > H28%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "溢价50.00%矩阵 H10% > H28%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "溢价60.78%矩阵 H10% > H28%",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "name": "溢价80.00%矩阵 H10% > H28%",
+        "detail": "",
+        "passed": true
+      }
+    ]
+  }
+}

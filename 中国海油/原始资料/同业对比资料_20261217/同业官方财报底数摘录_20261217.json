@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "title": "第 4 章全球油企同业对比官方财报与市场底数摘录（2026-12-15 冻结锚）",
+    "created_date": "2026-12-17",
+    "price_anchor_date": "2026-12-15",
+    "fx_rates": {
+      "HKD_to_CNY": "0.85608",
+      "USD_to_CNY": "6.7066"
+    },
+    "methodology_note": "所有财务数据均直接摘自各公司 2025 年报（20-F/10-K/A+H 年报）及 2026 年三季报（10-Q/6-K/A 股三季报）；US GAAP（XOM/CVX/COP）与 IFRS（中海油/中石油/中石化/SHEL/TTE）采用统一口径：Accounting EBITDA = Pre-tax Income + Interest Expense + DD&A（SHEL/TTE 官方 Adjusted EBITDA 同步列示备考）；债务口径按 IFRS 含全部租赁负债、US GAAP 含融资租赁负债（2025 末经营租赁负债另行附注标明，不做武断调整）。仅供研究参考，不构成投资建议。"
+  },
+  "market_quotes_20261215": {
+    "600938.SH": {"currency": "CNY", "close": "29.40", "source": "腾讯行情日线 / 第 1-3 章统一冻结锚"},
+    "00883.HK": {"currency": "HKD", "close": "21.360", "source": "腾讯行情日线 / 第 1-3 章统一冻结锚"},
+    "80883.HK": {"currency": "CNY", "close": "18.30", "source": "腾讯行情日线（2026-12-15 人民币柜台收盘）"},
+    "601857.SH": {"currency": "CNY", "close": "12.09", "source": "腾讯行情日线 / Qt 实时快照核验"},
+    "00857.HK": {"currency": "HKD", "close": "9.155", "source": "腾讯行情日线 / Qt 实时快照核验"},
+    "600028.SH": {"currency": "CNY", "close": "5.68", "source": "腾讯行情日线 / Qt 实时快照核验"},
+    "00386.HK": {"currency": "HKD", "close": "4.465", "source": "腾讯行情日线 / Qt 实时快照核验"},
+    "XOM.N": {"currency": "USD", "close": "146.63", "source": "Yahoo Finance chart API & 腾讯美股 qt"},
+    "CVX.N": {"currency": "USD", "close": "191.42", "source": "Yahoo Finance chart API & 腾讯美股 qt"},
+    "COP.N": {"currency": "USD", "close": "123.04", "source": "Yahoo Finance chart API & 腾讯美股 qt"},
+    "SHEL.N": {"currency": "USD", "close": "89.88", "adr_ratio_ord_per_ads": 2, "ordinary_equiv_usd": "44.94", "source": "Yahoo Finance chart API & 腾讯美股 qt"},
+    "TTE.N": {"currency": "USD", "close": "79.23", "adr_ratio_ord_per_share": 1, "note": "2025-12-08 起纽交所挂牌已转为 1:1 普通股", "source": "Yahoo Finance chart API & 腾讯美股 qt"}
+  },
+  "peers": {
+    "CNOOC": {
+      "name": "中国海油",
+      "tickers": {"A": "600938.SH", "H": "00883.HK", "H_RMB": "80883.HK"},
+      "standard": "CAS (与第 1-3 章保持一致)",
+      "reporting_currency": "CNY",
+      "red_chip_28pct_sc_ind_tax": true,
+      "shares": {
+        "total": 47529953984,
+        "a_shares": 2990000000,
+        "h_shares": 44539953984,
+        "as_of": "2026-11-30",
+        "source": "HKEX 2026-11 月报表（HKEX-GL121-26）"
+      },
+      "bs_26q3_m": {
+        "cash_and_deposits": 329505,
+        "trading_fa": 6826,
+        "total_debt_incl_lease": 66704,
+        "dividends_payable": 38558,
+        "net_cash_ex_div_payable": 224243,
+        "parent_equity": 847344,
+        "nci": 2501,
+        "source": "2026Q3 报告 + 第 3 章复算"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 398220, "pbt": 169639, "int_exp": 2666, "dda": 79771, "ebitda": 252076, "np_parent": 122082, "ocf": 209042, "capex_cf": 111555, "true_fcfe_cf": 96031, "div_paid_parent": 60432, "buybacks": 0},
+        "9M26": {"rev": 355574, "pbt": 160034, "int_exp": 1603, "dda_h1": 42385, "np_parent": 119118, "ocf": 199586, "capex_cf": 81699},
+        "9M25": {"rev": 312503, "pbt": 139129, "int_exp": 1953, "dda_h1": 39318, "np_parent": 101971, "ocf": 162293, "capex_cf": 77793},
+        "TTM_26Q3": {"rev": 441291, "pbt": 190544, "int_exp": 2316, "dda_h1_ttm": 82838, "dda_pro_rata_est": 83533, "ebitda_h1_ttm_dda": 275698, "np_parent": 139229, "ocf": 236879, "capex_cf": 115461, "buybacks": 0},
+        "source": "2025 年报 p.123、2026Q3 报告 p.10 及第 3 章复算"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "7773.1",
+        "fy25_prod_mmboe": "777.3",
+        "ttm_26q3_prod_mmboe": "792.7",
+        "ttm_daily_kboed": "2171.78",
+        "rp_2025_yrs": "10.00",
+        "upstream_pct": "100.0",
+        "guyana_stabroek_wi_pct": "25.0",
+        "sec_pv10_2025_m": 767823
+      },
+      "dividends": {
+        "fy25_declared_hkd": "1.28",
+        "ttm_declared_hkd": "1.49",
+        "ttm_a_actual_cny": "1.29205"
+      }
+    },
+    "PETROCHINA": {
+      "name": "中国石油",
+      "tickers": {"A": "601857.SH", "H": "00857.HK"},
+      "standard": "IFRS",
+      "reporting_currency": "CNY",
+      "red_chip_28pct_sc_ind_tax": false,
+      "shares": {
+        "total": 183020977818,
+        "a_shares": 161922077818,
+        "h_shares": 21098900000,
+        "as_of": "2026-09-30",
+        "source": "中国石油 2026Q3 报告"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 263862,
+        "td_3m_1y": 41704,
+        "td_gt_1y": 6096,
+        "narrow_cash_plus_td": 311662,
+        "st_debt": 63086,
+        "lt_debt": 178771,
+        "lease_curr": 15107,
+        "lease_noncurr": 148751,
+        "total_debt_incl_lease": 405715,
+        "net_debt_incl_lease": 94053,
+        "parent_equity": 1632057,
+        "nci": 213695,
+        "source": "中国石油 2026Q3 报告 p.20（IFRS）"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 2864469, "op_profit": 219241, "pbt": 226165, "int_exp": 17567, "dda": 248125, "ebitda": 491857, "np_parent": 157318, "ocf": 412510, "capex_cf": 292789, "capex_mgmt": 269089, "div_paid_parent": 86020, "buybacks": 0, "ep_op_profit_ifrs": 136065},
+        "9M26": {"rev": 2321064, "op_profit": 208340, "pbt": 217188, "int_exp": 12916, "dda": 182664, "ebitda": 412768, "np_parent": 155776, "ocf": 373539, "capex_cf": 159463, "lease_repaid": 13393, "ep_op_profit_ifrs": 152023},
+        "9M25_restated": {"rev": 2169063, "op_profit": 176959, "pbt": 183074, "int_exp": 13795, "dda": 179138, "ebitda": 376007, "np_parent": 127833, "ocf": 343366, "capex_cf": 177932, "lease_repaid": 8725},
+        "source": "中国石油 2025 年报 p.7/p.200、2026Q3 报告 p.19/p.21-22"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "18457",
+        "1p_note": "合并 18,236 + 权益法合营联营 221 = 18,457 mmboe；SEC PV-10 合并+联营合营 1,375,165 M CNY",
+        "fy25_prod_mmboe": "1841.9",
+        "9m26_prod_mmboe": "1376.8",
+        "9m25_prod_mmboe": "1377.2",
+        "ttm_26q3_prod_mmboe": "1841.5",
+        "ep_op_pct_fy25": "62.06",
+        "ep_op_pct_9m26": "72.97"
+      },
+      "dividends": {
+        "fy25_dps_cny": "0.47",
+        "25h2_final_cny": "0.25",
+        "26h1_interim_cny": "0.26",
+        "ttm_dps_cny": "0.51"
+      }
+    },
+    "SINOPEC": {
+      "name": "中国石化",
+      "tickers": {"A": "600028.SH", "H": "00386.HK"},
+      "standard": "IFRS",
+      "reporting_currency": "CNY",
+      "red_chip_28pct_sc_ind_tax": false,
+      "shares": {
+        "total": 120714479172,
+        "a_shares": 97038656572,
+        "h_shares": 23675822600,
+        "as_of": "2026-09-30",
+        "note": "含 09-30 已购未注销 H 股 32.318M 股（10-12 月继续回购，至 12-16 未注销达 111.656M 股）",
+        "source": "中国石化 2026Q3 报告 p.9 及回购翌日披露报表"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 142442,
+        "td": 75026,
+        "total_cash_td": 217468,
+        "st_debt": 106741,
+        "group_st_debt": 12421,
+        "lt_debt": 231683,
+        "group_lt_debt": 16944,
+        "lease_curr": 20053,
+        "lease_noncurr": 156111,
+        "total_debt_incl_lease": 543953,
+        "net_debt_incl_lease": 326485,
+        "parent_equity": 836349,
+        "nci": 163986,
+        "source": "中国石化 2026Q3 报告 p.27-28（IFRS）"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 2783583, "op_income": 48608, "pbt": 43744, "int_exp": 19247, "dda": 127171, "ebitda": 190162, "np_parent": 32476, "ocf": 162496, "capex_cf": 133625, "div_paid_parent": 27636, "buybacks_cf": 1554, "ep_op_income_ifrs": 45531},
+        "9M26": {"rev": 2206296, "op_income": 58484, "pbt": 58566, "int_exp": 14245, "dda": 96760, "ebitda": 169571, "np_parent": 40167, "ocf": 161994, "capex_cf": 87081, "lease_repaid": 14785, "ep_op_income_ifrs": 40159, "buybacks_9m26_disclosed_a_cny": "500.017", "buybacks_9m26_disclosed_h_hkd": "601.199"},
+        "9M25": {"rev": 2113441, "op_income": 46691, "pbt": 43178, "int_exp": 14533, "dda": 92898, "ebitda": 150609, "np_parent": 32065, "ocf": 114782, "capex_cf": 88200, "lease_repaid": 12771},
+        "buybacks_2022_2025_audit": {
+          "2022_a_cny_m": "1888.16", "2022_h_hkd_m": "2499.26",
+          "2023_a_cny_m": "816.01", "2023_h_hkd_m": "1646.39",
+          "2024_a_cny_m": "816.00", "2024_h_hkd_m": "1436.27", "cf_2024_m": 2131,
+          "2025_a_cny_m": "500.00", "2025_h_hkd_m": "1152.83", "cf_2025_m": 1554
+        },
+        "source": "中国石化 2025 年报（p.148/p.174）、2026 半年报 p.155、2026Q3 报告 p.25-30"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "3745.5",
+        "1p_note": "合并+权益法（2,074 M bbl 原油 + 10,029 Bcf 天然气 ÷ 6）；SEC PV-10 = 350,322 M CNY",
+        "fy25_prod_mmboe": "525.28",
+        "9m26_prod_mmboe": "396.93",
+        "9m25_prod_mmboe": "394.48",
+        "ttm_26q3_prod_mmboe": "527.73",
+        "ep_op_pct_fy25": "93.67",
+        "ep_op_pct_9m26": "68.67"
+      },
+      "dividends": {
+        "fy25_dps_cny": "0.200",
+        "25h2_final_cny": "0.112",
+        "26h1_interim_cny": "0.105",
+        "ttm_dps_cny": "0.217"
+      }
+    },
+    "COP": {
+      "name": "康菲石油 (ConocoPhillips)",
+      "tickers": {"NYSE": "COP"},
+      "standard": "US GAAP",
+      "reporting_currency": "USD",
+      "shares": {
+        "outstanding": 1182335057,
+        "as_of": "2026-09-30",
+        "source": "COP 2026Q3 10-Q"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 7765,
+        "st_inv": 2164,
+        "total_cash_st_inv": 9929,
+        "st_debt": 878,
+        "lt_debt": 22384,
+        "total_debt_incl_fin_lease": 23262,
+        "net_debt_ex_op_lease": 13333,
+        "op_lease_25ye_note": 950,
+        "parent_equity": 65991,
+        "nci": 0,
+        "source": "COP 2026Q3 10-Q p.4 & 2025 10-K"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 58944, "pbt": 12656, "int_exp": 855, "dda": 11500, "ebitda": 25011, "np_parent": 7988, "ocf": 19796, "capex_cf": 12553, "div_paid": 3995, "buybacks": 5018},
+        "9M26": {"rev": 54357, "pbt": 15427, "int_exp": 522, "dda": 8894, "ebitda": 24843, "np_parent": 10115, "ocf": 18924, "capex_cf": 9105, "div_paid": 3064, "buybacks": 5407},
+        "9M25": {"rev": 45552, "pbt": 10411, "int_exp": 660, "dda": 8501, "ebitda": 19572, "np_parent": 6546, "ocf": 15478, "capex_cf": 9530, "div_paid": 2957, "buybacks": 3996},
+        "source": "COP 2025 10-K & 2026Q3 10-Q"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "7637",
+        "fy25_prod_kboed": "2375",
+        "fy25_prod_mmboe": "867",
+        "9m26_prod_kboed": "2286",
+        "9m25_prod_kboed": "2393",
+        "upstream_pct": "100.0"
+      }
+    },
+    "XOM": {
+      "name": "埃克森美孚 (ExxonMobil)",
+      "tickers": {"NYSE": "XOM"},
+      "standard": "US GAAP",
+      "reporting_currency": "USD",
+      "shares": {
+        "outstanding": 4079222444,
+        "as_of": "2026-09-30",
+        "source": "XOM 2026Q3 10-Q (CIK 0002115436)"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 12153,
+        "st_debt": 4523,
+        "lt_debt": 29727,
+        "total_debt_incl_fin_lease": 34250,
+        "net_debt_ex_op_lease": 22097,
+        "op_lease_25ye_note": 6834,
+        "parent_equity": 265789,
+        "nci": 6731,
+        "source": "XOM 2026Q3 10-Q p.5 & MD&A p.34"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 332238, "pbt": 41268, "int_exp": 603, "dda": 25993, "ebitda": 67864, "np_parent": 28844, "ocf": 51970, "capex_cf": 28358, "div_paid_parent": 17231, "buybacks": 20273, "upstream_earnings": 21354},
+        "9M26": {"rev": 314319, "pbt": 47627, "int_exp": 705, "dda": 22263, "ebitda": 70595, "np_parent": 34121, "ocf": 57910, "capex_cf": 20175, "div_paid_parent": 12897, "buybacks": 15110, "upstream_earnings": 20752},
+        "9M25": {"rev": 249930, "pbt": 33237, "int_exp": 440, "dda": 18278, "ebitda": 51955, "np_parent": 22343, "ocf": 39291, "capex_cf": 20908, "div_paid_parent": 12865, "buybacks": 14894},
+        "source": "XOM 2025 10-K (CIK 0000034088) & 2026Q3 10-Q (CIK 0002115436)"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "19311",
+        "fy25_prod_kboed": "4736",
+        "9m26_prod_kboed": "4534",
+        "9m25_prod_kboed": "4651",
+        "upstream_pct_fy25_corp_np": "74.0",
+        "upstream_pct_9m26_corp_np": "60.8",
+        "guyana_stabroek_wi_pct": "45.0"
+      }
+    },
+    "CVX": {
+      "name": "雪佛龙 (Chevron)",
+      "tickers": {"NYSE": "CVX"},
+      "standard": "US GAAP",
+      "reporting_currency": "USD",
+      "shares": {
+        "outstanding": 1965421686,
+        "as_of": "2026-09-30",
+        "source": "CVX 2026Q3 10-Q"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 12804,
+        "st_debt": 731,
+        "lt_debt": 32803,
+        "total_debt_incl_fin_lease": 33534,
+        "net_debt_ex_op_lease": 20730,
+        "op_lease_25ye_note": 5985,
+        "parent_equity": 194327,
+        "nci": 5650,
+        "source": "CVX 2026Q3 10-Q & 2025 10-K"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 189031, "pbt": 19743, "int_exp": 1217, "dda": 20132, "ebitda": 41092, "np_parent": 12299, "ocf": 33939, "capex_cf": 17347, "div_paid_parent": 12751, "buybacks_gross": 12079, "upstream_earnings": 12822},
+        "9M26": {"rev": 186460, "pbt": 34255, "int_exp": 1001, "dda": 18162, "ebitda": 53418, "np_parent": 24206, "ocf": 41161, "capex_cf": 12612, "div_paid_parent": 10512, "buybacks_gross": 8077, "upstream_earnings": 17789},
+        "9M25": {"rev": 142158, "pbt": 15144, "int_exp": 856, "dda": 14248, "ebitda": 30248, "np_parent": 9529, "ocf": 23150, "capex_cf": 12083, "div_paid_parent": 9347, "buybacks_gross": 9081},
+        "source": "CVX 2025 10-K & 2026Q3 10-Q（含 2025-07-18 并表 Hess；Gross Repurchase 取 PaymentsForRepurchaseOfCommonStock，9M26 净库藏股采购 $6,708M）"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "10591",
+        "fy25_prod_kboed": "3723",
+        "9m26_prod_kboed": "3970",
+        "9m25_prod_kboed": "3614",
+        "upstream_pct_fy25_corp_np": "104.3",
+        "upstream_pct_9m26_corp_np": "73.5",
+        "guyana_stabroek_wi_pct": "30.0"
+      }
+    },
+    "SHEL": {
+      "name": "壳牌 (Shell)",
+      "tickers": {"NYSE_ADR": "SHEL"},
+      "standard": "IFRS",
+      "reporting_currency": "USD",
+      "shares": {
+        "issued_ordinary_26q3": 5729497530,
+        "q3_basic_weighted_avg_m": "5604.0",
+        "note": "2026-09-02 因收购 ARC Resources 新发 228,003,843 股普通股，使期末已发行普通股增至 5,729,497,530 股（约含员工信托约 6.4M-28.8M 股）；按 26Q3 期末已发行全数口径计总市值更具一致性（同期 Q4 仍持续回购中）",
+        "source": "SHEL 2026Q3 6-K Ex.99.2 Note 4 & Note 8"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 36425,
+        "debt_curr": 8941,
+        "debt_noncurr": 67134,
+        "total_debt_incl_lease": 76075,
+        "net_debt_raw": 39650,
+        "net_debt_shell_def": 39733,
+        "parent_equity": 198435,
+        "nci": 1078,
+        "source": "SHEL 2026Q3 6-K Ex.99.2"
+      },
+      "income_cf_m": {
+        "FY25": {"rev": 266886, "pbt": 29756, "int_exp": 4671, "dda": 25299, "ebitda": 59726, "adj_ebitda": 56135, "np_parent": 17837, "ocf": 42863, "cash_capex": 20915, "div_paid_parent": 8472, "buybacks": 13879, "up_ig_adj_earnings": 15466, "tot_seg_adj_earnings": 18813},
+        "9M26": {"rev": 257203, "pbt": 43068, "int_exp": 3755, "dda": 18336, "ebitda": 65159, "adj_ebitda": 61187, "np_parent": 28573, "ocf": 48538, "cash_capex": 16361, "div_paid_parent": 6416, "buybacks": 9366, "up_ig_adj_earnings": 16598, "tot_seg_adj_earnings": 27567},
+        "9M25": {"rev": 202793, "pbt": 22858, "int_exp": 3478, "dda": 18718, "ebitda": 45054, "adj_ebitda": 43336, "np_parent": 13703, "ocf": 33425, "cash_capex": 14899, "div_paid_parent": 6403, "buybacks": 10454},
+        "source": "SHEL 2025 20-F & 2026Q3 6-K Ex.99.2"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "8123",
+        "fy25_prod_kboed": "2800",
+        "9m26_prod_kboed": "2593",
+        "9m25_prod_kboed": "2781",
+        "up_ig_pct_fy25": "82.2",
+        "up_ig_pct_9m26": "60.2"
+      }
+    },
+    "TTE": {
+      "name": "道达尔能源 (TotalEnergies)",
+      "tickers": {"NYSE": "TTE"},
+      "standard": "IFRS",
+      "reporting_currency": "USD",
+      "shares": {
+        "issued": 2281656714,
+        "treasury": 74975030,
+        "outstanding": 2206681684,
+        "as_of": "2026-09-30",
+        "source": "TTE 2026Q3 6-K Ex.99.1（2025-12-08 起 NYSE 挂牌 1:1 普通股）"
+      },
+      "bs_26q3_m": {
+        "cash_and_equiv": 34208,
+        "current_fin_assets": 3595,
+        "current_fin_assets_net_debt_def": 3327,
+        "debt_curr": 13901,
+        "debt_noncurr": 49090,
+        "total_debt_incl_lease": 62991,
+        "net_debt_incl_lease_gross_cur_fa": 25456,
+        "tte_reported_net_debt_incl_lease": 22565,
+        "tte_reported_net_debt_ex_lease": 13792,
+        "parent_equity": 132698,
+        "nci": 4268,
+        "source": "TTE 2026Q3 6-K Ex.99.1（净负债差异 2,891M 源于 TTE 定义另扣 2,510M 非流动金融资产等）"
+      },
+      "income_cf_m": {
+        "FY25": {"rev_ex_excise": 182344, "pbt": 22449, "int_exp": 3182, "dda_cf": 13847, "ebitda": 39478, "adj_ebitda": 40555, "np_parent": 13127, "ocf": 27343, "capex_cf_ppe_intang": 16953, "organic_inv": 16812, "div_paid_parent": 8121, "buybacks": 7714, "ep_ilng_adj_noi": 12508, "tot_seg_adj_noi": 18474},
+        "9M26": {"rev_ex_excise": 168472, "pbt": 31792, "int_exp": 2429, "dda_cf": 11588, "ebitda": 45809, "adj_ebitda": 43540, "np_parent": 19511, "ocf": 29609, "capex_cf_ppe_intang": 13302, "organic_inv": 14133, "div_paid_parent": 6372, "buybacks": 3791, "ep_ilng_adj_noi": 12974, "tot_seg_adj_noi": 22883},
+        "9M25": {"rev_ex_excise": 136419, "pbt": 17691, "int_exp": 2349, "dda_cf": 9851, "ebitda": 29891, "adj_ebitda": 30489, "np_parent": 10221, "ocf": 16872, "capex_cf_ppe_intang": 12800, "organic_inv": 12794, "div_paid_parent": 5961, "buybacks": 6208},
+        "source": "TTE 2025 20-F & 2026Q3 6-K Ex.99.1"
+      },
+      "reserves_prod": {
+        "1p_2025_mmboe": "11218",
+        "fy25_prod_kboed": "2530",
+        "9m26_prod_kboed": "2474",
+        "9m25_prod_kboed": "2523",
+        "ep_ilng_pct_fy25": "67.7",
+        "ep_ilng_pct_9m26": "56.7"
+      }
+    }
+  }
+}
