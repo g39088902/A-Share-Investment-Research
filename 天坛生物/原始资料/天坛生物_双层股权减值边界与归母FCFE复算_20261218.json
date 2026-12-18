@@ -1,0 +1,1651 @@
+{
+  "meta": {
+    "company": "天坛生物",
+    "code": "600161.SH",
+    "chapter": "Chapter 3 - 双层股权穿透（成都蓉生/天坛西安）、减值边界与真实归母 FCFE 审计",
+    "date": "2026-12-18",
+    "precision": "Decimal(28)",
+    "setup_ch1_ch2_cross_check": "0.00 discrepancy",
+    "disclaimer": "仅供基本面与会计结构研究参考，不构成投资建议，不设目标价、不赋主观概率。"
+  },
+  "module1_equity_funnel": {
+    "chengdu_rongsheng_ownership": {
+      "tiantan_pct": "74.0050",
+      "wuhan_inst_pct": "10.7608",
+      "shanghai_inst_pct": "9.5926",
+      "lanzhou_inst_pct": "5.6416",
+      "minority_total_pct": "25.9950",
+      "all_cnbg_affiliates": true,
+      "june_2021_inj_yi": "25.4000",
+      "june_2021_post_money_val_yi": "171.0000"
+    },
+    "rongsheng_history": {
+      "FY21": {
+        "rev": "4099041200",
+        "np": "1112269700",
+        "ocf": "1016126600",
+        "mi_np": "308186192.30",
+        "mi_div_decl": "25995000.00",
+        "mi_eq": "2195061020.83",
+        "implied_total_div_decl": "100000014.52",
+        "implied_parent_div_decl": "74005014.52"
+      },
+      "FY22": {
+        "rev": "4246253200",
+        "np": "1261922100",
+        "ocf": "1185297600",
+        "mi_np": "327240040.36",
+        "mi_div_decl": "33793500.00",
+        "mi_eq": "2488507561.19",
+        "implied_total_div_decl": "130000018.87",
+        "implied_parent_div_decl": "96206518.87"
+      },
+      "FY23": {
+        "rev": "5165390400",
+        "np": "1636809500",
+        "ocf": "2508097000",
+        "mi_np": "425249238.02",
+        "mi_div_decl": "25995000.00",
+        "mi_eq": "2887761799.21",
+        "implied_total_div_decl": "100000014.52",
+        "implied_parent_div_decl": "74005014.52"
+      },
+      "FY24": {
+        "rev": "6016819700",
+        "np": "2282520100",
+        "ocf": "941349300",
+        "mi_np": "593022244.77",
+        "mi_div_decl": "103980000.00",
+        "mi_eq": "3381598868.25",
+        "implied_total_div_decl": "400000058.06",
+        "implied_parent_div_decl": "296020058.06"
+      },
+      "FY25": {
+        "rev": "6149615900",
+        "np": "1626050100",
+        "ocf": "471710600",
+        "mi_np": "425503354.26",
+        "mi_div_decl": "212269503.11",
+        "mi_eq": "3615766116.64",
+        "implied_total_div_decl": "816578318.61",
+        "implied_parent_div_decl": "604308815.50"
+      },
+      "26H1": {
+        "rev": "2586111886.12",
+        "np": "490629435.71",
+        "ocf": "342342991.25",
+        "mi_np": "132300612.13",
+        "mi_div_decl": "64987500.00",
+        "mi_eq": "3683079228.78",
+        "implied_total_div_decl": "250000036.29",
+        "implied_parent_div_decl": "185012536.29"
+      }
+    },
+    "xian_history": {
+      "FY22": {
+        "assets": "199972400",
+        "liab": "109795800",
+        "na": "90176600",
+        "np_post_acq_mi": "-6498853.74",
+        "mi_eq": "49520855.11"
+      },
+      "FY23": {
+        "assets": "230275600",
+        "liab": "213369300",
+        "na": "16906300",
+        "np": "-73270500",
+        "mi_np": "-26599986.63",
+        "mi_eq": "22920868.48"
+      },
+      "FY24": {
+        "assets": "243919830.10",
+        "liab": "312815193.98",
+        "na": "-68895363.88",
+        "np": "-85801500",
+        "mi_np": "-31149208.81",
+        "mi_eq": "-8228340.33"
+      },
+      "FY25": {
+        "assets": "236236390.99",
+        "liab": "378014361.54",
+        "na": "-141777970.55",
+        "np": "-72882600",
+        "mi_np": "-26459155.76",
+        "mi_eq": "-34687496.09"
+      },
+      "26H1": {
+        "assets": "233830279.07",
+        "liab": "421462724.55",
+        "na": "-187632445.48",
+        "np": "-45854474.93",
+        "mi_np": "-16646916.87",
+        "mi_eq": "-51334412.95"
+      }
+    },
+    "parent_statements": {
+      "FY21": {
+        "cash": "20.0421",
+        "lt_eq": "35.8533",
+        "other_rec": "15054.7968",
+        "undist": "4.2522",
+        "eq": "53.8870",
+        "np": "0.3055",
+        "inv_inc": "0.8601",
+        "div_cf_in": "0.8002",
+        "mgmt": "0.9108",
+        "fin_exp": "-0.2854"
+      },
+      "FY22": {
+        "cash": "19.7557",
+        "lt_eq": "37.2961",
+        "other_rec": "19695.0901",
+        "undist": "3.4022",
+        "eq": "53.0952",
+        "np": "0.5815",
+        "inv_inc": "1.2499",
+        "div_cf_in": "1.2259",
+        "mgmt": "0.8127",
+        "fin_exp": "-0.0593"
+      },
+      "FY23": {
+        "cash": "32.9642",
+        "lt_eq": "37.2961",
+        "other_rec": "11157.4701",
+        "undist": "2.0286",
+        "eq": "52.5020",
+        "np": "0.2325",
+        "inv_inc": "1.1122",
+        "div_cf_in": "1.0990",
+        "mgmt": "0.9636",
+        "fin_exp": "0.0065"
+      },
+      "FY24": {
+        "cash": "13.7013",
+        "lt_eq": "37.2961",
+        "other_rec": "0.7441",
+        "undist": "2.6620",
+        "eq": "52.6391",
+        "np": "2.6088",
+        "inv_inc": "3.3532",
+        "div_cf_in": "3.2133",
+        "mgmt": "0.8755",
+        "fin_exp": "-0.0477"
+      },
+      "FY25": {
+        "cash": "10.4304",
+        "lt_eq": "37.2961",
+        "other_rec": "0.7441",
+        "undist": "2.5073",
+        "eq": "53.0165",
+        "np": "5.3208",
+        "inv_inc": "6.1326",
+        "div_cf_in": "6.3533",
+        "mgmt": "0.9672",
+        "fin_exp": "-0.0869"
+      },
+      "26Q1": {
+        "cash": "10.3917",
+        "lt_eq": "37.2961",
+        "other_rec": "2.5782",
+        "undist": "2.3829",
+        "eq": "52.8937",
+        "np": "-0.1390",
+        "inv_inc": "0.0288",
+        "div_cf_in": "0.2929",
+        "mgmt": "0.2341",
+        "fin_exp": "-0.0364"
+      },
+      "26H1": {
+        "cash": "14.5540",
+        "lt_eq": "37.2961",
+        "other_rec": "13753.7083",
+        "undist": "3.1265",
+        "eq": "53.6404",
+        "np": "1.5646",
+        "inv_inc": "1.9086",
+        "div_cf_in": "1.0590",
+        "mgmt": "0.4597",
+        "fin_exp": "-0.0616"
+      },
+      "26Q3": {
+        "cash": "11.0735",
+        "lt_eq": "37.2961",
+        "other_rec": "17857.1250",
+        "undist": "0.9561",
+        "eq": "51.4701",
+        "np": "1.3716",
+        "inv_inc": "1.9381",
+        "div_cf_in": "1.0832",
+        "mgmt": "0.7092",
+        "fin_exp": "-0.0734"
+      }
+    },
+    "parent_div_rec_26q3_yi": "1.1102",
+    "parent_undist_26q3_yi": "0.9561",
+    "dividend_pass_through_scenarios": {
+      "0.10元/股(低档)": {
+        "dps": "0.10",
+        "parent_payout_yi": "1.98",
+        "req_parent_np_yi": "2.20",
+        "req_rs_div_to_parent_yi": "2.85",
+        "req_rs_total_div_yi": "3.85",
+        "leak_to_minority_yi": "1.00",
+        "total_group_cash_out_yi": "2.98"
+      },
+      "0.15元/股(TTM基准)": {
+        "dps": "0.15",
+        "parent_payout_yi": "2.97",
+        "req_parent_np_yi": "3.30",
+        "req_rs_div_to_parent_yi": "3.95",
+        "req_rs_total_div_yi": "5.33",
+        "leak_to_minority_yi": "1.39",
+        "total_group_cash_out_yi": "4.35"
+      },
+      "0.20元/股(FY25基准)": {
+        "dps": "0.20",
+        "parent_payout_yi": "3.95",
+        "req_parent_np_yi": "4.39",
+        "req_rs_div_to_parent_yi": "5.04",
+        "req_rs_total_div_yi": "6.82",
+        "leak_to_minority_yi": "1.77",
+        "total_group_cash_out_yi": "5.73"
+      }
+    },
+    "minority_div_cf_yi": {
+      "FY21": "0.2808",
+      "FY22": "0.8919",
+      "FY23": "0.2821",
+      "FY24": "1.0536",
+      "FY25": "2.1227",
+      "26H1": "0.2599",
+      "9M26": "0.7287"
+    },
+    "div_payable_yi": {
+      "21YE": "0.0000",
+      "22YE": "1.0083",
+      "23YE": "1.0265",
+      "24YE": "1.0595",
+      "25YE": "1.0900",
+      "26H1": "2.4835",
+      "26Q3": "1.1126"
+    }
+  },
+  "module2_credit_and_bills": {
+    "indirect_ocf_bridge": {
+      "FY21": {
+        "np_yi": "10.6881",
+        "non_cash_yi": "1.6563",
+        "ocf_ex_wc_yi": "12.3445",
+        "inv_chg_yi": "0.3096",
+        "rec_chg_yi": "-3.5121",
+        "pay_chg_yi": "0.6615",
+        "wc_chg_yi": "-2.5410",
+        "ocf_yi": "9.8035"
+      },
+      "FY22": {
+        "np_yi": "12.0483",
+        "non_cash_yi": "1.5629",
+        "ocf_ex_wc_yi": "13.6113",
+        "inv_chg_yi": "-1.8150",
+        "rec_chg_yi": "-2.2105",
+        "pay_chg_yi": "1.6742",
+        "wc_chg_yi": "-2.3512",
+        "ocf_yi": "11.2600"
+      },
+      "FY23": {
+        "np_yi": "15.0946",
+        "non_cash_yi": "2.7051",
+        "ocf_ex_wc_yi": "17.7997",
+        "inv_chg_yi": "-5.1444",
+        "rec_chg_yi": "10.2947",
+        "pay_chg_yi": "0.9857",
+        "wc_chg_yi": "6.1361",
+        "ocf_yi": "23.9358"
+      },
+      "FY24": {
+        "np_yi": "21.1226",
+        "non_cash_yi": "3.7357",
+        "ocf_ex_wc_yi": "24.8584",
+        "inv_chg_yi": "-5.7984",
+        "rec_chg_yi": "-4.7312",
+        "pay_chg_yi": "-6.1310",
+        "wc_chg_yi": "-16.6606",
+        "ocf_yi": "8.1978"
+      },
+      "FY25": {
+        "np_yi": "14.8988",
+        "non_cash_yi": "5.0991",
+        "ocf_ex_wc_yi": "19.9979",
+        "inv_chg_yi": "-1.7204",
+        "rec_chg_yi": "-13.7567",
+        "pay_chg_yi": "-1.1334",
+        "wc_chg_yi": "-16.6104",
+        "ocf_yi": "3.3875"
+      },
+      "25H1": {
+        "np_yi": "8.6580",
+        "non_cash_yi": "2.3557",
+        "ocf_ex_wc_yi": "11.0137",
+        "inv_chg_yi": "-0.4063",
+        "rec_chg_yi": "-13.4091",
+        "pay_chg_yi": "0.7827",
+        "wc_chg_yi": "-13.0327",
+        "ocf_yi": "-2.0190"
+      },
+      "26H1": {
+        "np_yi": "4.1456",
+        "non_cash_yi": "2.4954",
+        "ocf_ex_wc_yi": "6.6410",
+        "inv_chg_yi": "-1.2173",
+        "rec_chg_yi": "-3.8723",
+        "pay_chg_yi": "1.3421",
+        "wc_chg_yi": "-3.7475",
+        "ocf_yi": "2.8936"
+      }
+    },
+    "bills_and_ar_yi": {
+      "24YE": {
+        "notes_rec": "9.1001",
+        "ar_net": "2.0300",
+        "rec_fin": "0.0770",
+        "un_derec_notes": "0.8322",
+        "derec_fin_notes": "0.0000",
+        "st_borrow_disc": "0.0000"
+      },
+      "25YE": {
+        "notes_rec": "3.7032",
+        "ar_net": "13.8629",
+        "rec_fin": "4.4527",
+        "un_derec_notes": "1.0368",
+        "derec_fin_notes": "4.9907",
+        "st_borrow_disc": "0.7712"
+      },
+      "26H1": {
+        "notes_rec": "2.7303",
+        "ar_net": "15.4570",
+        "rec_fin": "5.4239",
+        "un_derec_notes": "0.8604",
+        "derec_fin_notes": "2.8036",
+        "st_borrow_disc": "0.6980"
+      },
+      "26Q3": {
+        "notes_rec": "2.3523",
+        "ar_net": "14.7688",
+        "rec_fin": "5.1355",
+        "un_derec_notes": null,
+        "derec_fin_notes": null,
+        "st_borrow_disc": "0.0056"
+      }
+    },
+    "ar_26h1_1y_share_pct": "99.96",
+    "rel_ar_share_25ye_pct": "7.47",
+    "rel_ar_share_26h1_pct": "9.63",
+    "top5_ar_share_pct": {
+      "24YE": "56.93",
+      "25YE": "47.69",
+      "26H1": "36.36"
+    },
+    "debt_restructuring_gain_clarification": {
+      "FY24_yi": "0.2460",
+      "25H1_yi": "0.0784",
+      "FY25_yi": "0.0784",
+      "26H1_yi": "0.0000",
+      "note": "26H1 p.118列示之783.92万元为上期(25H1)发生额，26H1本期债务重组收益为0。"
+    }
+  },
+  "module3_impairment_and_rd": {
+    "goodwill_and_cg_tests": [
+      {
+        "name": "武汉中原瑞德",
+        "gw_orig": "444212702.46",
+        "gw_imp": "0",
+        "b24": "914637727.41",
+        "r24": "941000000.00",
+        "wacc24": "12.80%",
+        "b25": "861006562.21",
+        "r25": "869000000.00",
+        "wacc25": "12.92%",
+        "g25": "336.43%->7.21%",
+        "headroom24_wan": "2636.23",
+        "headroom24_pct": "2.88",
+        "headroom25_wan": "799.34",
+        "headroom25_pct": "0.93"
+      },
+      {
+        "name": "国药贵州",
+        "gw_orig": "93987046.86",
+        "gw_imp": "0",
+        "b24": "391166249.94",
+        "r24": "424390000.00",
+        "wacc24": "9.55%",
+        "b25": "411800759.58",
+        "r25": "420000000.00",
+        "wacc25": "9.83%",
+        "g25": "5.90%->4.54%",
+        "headroom24_wan": "3322.38",
+        "headroom24_pct": "8.49",
+        "headroom25_wan": "819.92",
+        "headroom25_pct": "1.99"
+      },
+      {
+        "name": "国药西安(资产组)",
+        "gw_orig": "45990521.12",
+        "gw_imp": "45990521.12",
+        "b24": "362413139.79",
+        "r24": "290000000.00",
+        "wacc24": "11.04%",
+        "b25": "223018500.00",
+        "r25": "229000000.00",
+        "wacc25": "11.40%",
+        "g25": "4347.33%->3.66%",
+        "headroom24_wan": "-7241.31",
+        "headroom24_pct": "-19.98",
+        "headroom25_wan": "598.15",
+        "headroom25_pct": "2.68"
+      },
+      {
+        "name": "西吉兰生浆站",
+        "gw_orig": "12073107.89",
+        "gw_imp": "0",
+        "b24": "49390153.83",
+        "r24": "51800000.00",
+        "wacc24": "10.64%",
+        "b25": "42905747.76",
+        "r25": "44700000.00",
+        "wacc25": "10.78%",
+        "g25": "5.94%->3.30%",
+        "headroom24_wan": "240.98",
+        "headroom24_pct": "4.88",
+        "headroom25_wan": "179.43",
+        "headroom25_pct": "4.18"
+      },
+      {
+        "name": "十堰郧阳浆站",
+        "gw_orig": "8999707.56",
+        "gw_imp": "0",
+        "b24": "65539166.85",
+        "r24": "121650000.00",
+        "wacc24": "10.97%",
+        "b25": "50435105.80",
+        "r25": "135170000.00",
+        "wacc25": "11.34%",
+        "g25": "8.29%->5.00%",
+        "headroom24_wan": "5611.08",
+        "headroom24_pct": "85.61",
+        "headroom25_wan": "8473.49",
+        "headroom25_pct": "168.01"
+      },
+      {
+        "name": "武穴武生浆站",
+        "gw_orig": "7413279.23",
+        "gw_imp": "0",
+        "b24": "24698067.44",
+        "r24": "24910000.00",
+        "wacc24": "10.97%",
+        "b25": "40363571.81",
+        "r25": "40920000.00",
+        "wacc25": "11.34%",
+        "g25": "8.38%->4.55%",
+        "headroom24_wan": "21.19",
+        "headroom24_pct": "0.86",
+        "headroom25_wan": "55.64",
+        "headroom25_pct": "1.38"
+      },
+      {
+        "name": "郧西武生浆站",
+        "gw_orig": "3922385.64",
+        "gw_imp": "0",
+        "b24": "29233248.16",
+        "r24": "40280000.00",
+        "wacc24": "10.97%",
+        "b25": "20708760.67",
+        "r25": "30270000.00",
+        "wacc25": "11.34%",
+        "g25": "5.76%->4.76%",
+        "headroom24_wan": "1104.68",
+        "headroom24_pct": "37.79",
+        "headroom25_wan": "956.12",
+        "headroom25_pct": "46.17"
+      },
+      {
+        "name": "山阴蓉生浆站",
+        "gw_orig": "1538701.85",
+        "gw_imp": "0",
+        "b24": "7751931.74",
+        "r24": "8770000.00",
+        "wacc24": "9.82%",
+        "b25": "7199598.65",
+        "r25": "7472500.00",
+        "wacc25": "10.29%",
+        "g25": "-1.51%->0%",
+        "headroom24_wan": "101.81",
+        "headroom24_pct": "13.13",
+        "headroom25_wan": "27.29",
+        "headroom25_pct": "3.79"
+      }
+    ],
+    "ruide_dcf_sensitivity": [
+      {
+        "fcf_realization": "100.00%",
+        "cells": {
+          "11.92%(-100bp)": {
+            "rec_yi": "9.42",
+            "gw_imp_yi": "0.00",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "0.00"
+          },
+          "12.92%(基准)": {
+            "rec_yi": "8.69",
+            "gw_imp_yi": "0.00",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "0.00"
+          },
+          "13.92%(+100bp)": {
+            "rec_yi": "8.07",
+            "gw_imp_yi": "0.54",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "0.54"
+          }
+        }
+      },
+      {
+        "fcf_realization": "85.00%",
+        "cells": {
+          "11.92%(-100bp)": {
+            "rec_yi": "8.01",
+            "gw_imp_yi": "0.60",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "0.60"
+          },
+          "12.92%(基准)": {
+            "rec_yi": "7.39",
+            "gw_imp_yi": "1.22",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "1.22"
+          },
+          "13.92%(+100bp)": {
+            "rec_yi": "6.86",
+            "gw_imp_yi": "1.75",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "1.75"
+          }
+        }
+      },
+      {
+        "fcf_realization": "70.00%",
+        "cells": {
+          "11.92%(-100bp)": {
+            "rec_yi": "6.59",
+            "gw_imp_yi": "2.02",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "2.02"
+          },
+          "12.92%(基准)": {
+            "rec_yi": "6.08",
+            "gw_imp_yi": "2.53",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "2.53"
+          },
+          "13.92%(+100bp)": {
+            "rec_yi": "5.65",
+            "gw_imp_yi": "2.96",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "2.96"
+          }
+        }
+      },
+      {
+        "fcf_realization": "55.00%",
+        "cells": {
+          "11.92%(-100bp)": {
+            "rec_yi": "5.18",
+            "gw_imp_yi": "3.43",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "3.43"
+          },
+          "12.92%(基准)": {
+            "rec_yi": "4.78",
+            "gw_imp_yi": "3.83",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "3.83"
+          },
+          "13.92%(+100bp)": {
+            "rec_yi": "4.44",
+            "gw_imp_yi": "4.17",
+            "cg_extra_imp_yi": "0.00",
+            "total_imp_yi": "4.17"
+          }
+        }
+      }
+    ],
+    "combined_impairment_scenarios": {
+      "乐观": {
+        "ruide_gw_pretax_yi": "0.00",
+        "guizhou_gw_pretax_yi": "0.00",
+        "xian_cg_pretax_yi": "0.00",
+        "inv_pretax_yi": "0.15",
+        "dev_pretax_yi": "0.00",
+        "total_pretax_yi": "0.15",
+        "tax_shield_yi": "0.02",
+        "total_after_tax_yi": "0.13",
+        "parent_impact_yi": "0.09",
+        "pct_of_26q3_eq": "0.08",
+        "adj_eq_yi": "118.62",
+        "adj_bvps": "5.9988",
+        "adj_pb_at_11_11": "1.8520"
+      },
+      "基准": {
+        "ruide_gw_pretax_yi": "0.50",
+        "guizhou_gw_pretax_yi": "0.20",
+        "xian_cg_pretax_yi": "0.40",
+        "inv_pretax_yi": "0.35",
+        "dev_pretax_yi": "0.66",
+        "total_pretax_yi": "2.11",
+        "tax_shield_yi": "0.15",
+        "total_after_tax_yi": "1.96",
+        "parent_impact_yi": "1.41",
+        "pct_of_26q3_eq": "1.19",
+        "adj_eq_yi": "117.31",
+        "adj_bvps": "5.9324",
+        "adj_pb_at_11_11": "1.8728"
+      },
+      "压力": {
+        "ruide_gw_pretax_yi": "2.50",
+        "guizhou_gw_pretax_yi": "0.45",
+        "xian_cg_pretax_yi": "0.80",
+        "inv_pretax_yi": "0.75",
+        "dev_pretax_yi": "1.32",
+        "total_pretax_yi": "5.82",
+        "tax_shield_yi": "0.31",
+        "total_after_tax_yi": "5.51",
+        "parent_impact_yi": "3.99",
+        "pct_of_26q3_eq": "3.37",
+        "adj_eq_yi": "114.72",
+        "adj_bvps": "5.8016",
+        "adj_pb_at_11_11": "1.9150"
+      },
+      "极端": {
+        "ruide_gw_pretax_yi": "4.44",
+        "guizhou_gw_pretax_yi": "0.94",
+        "xian_cg_pretax_yi": "1.20",
+        "inv_pretax_yi": "1.40",
+        "dev_pretax_yi": "1.82",
+        "total_pretax_yi": "9.80",
+        "tax_shield_yi": "0.48",
+        "total_after_tax_yi": "9.32",
+        "parent_impact_yi": "6.77",
+        "pct_of_26q3_eq": "5.71",
+        "adj_eq_yi": "111.94",
+        "adj_bvps": "5.6611",
+        "adj_pb_at_11_11": "1.9625"
+      }
+    },
+    "rd_full_expensing_restatement": {
+      "FY24": {
+        "reported_np_parent_yi": "15.4916",
+        "cap_rd_yi": "1.9240",
+        "drag_gross_yi": "1.2103",
+        "drag_net_amort_yi": "1.0090",
+        "np_adj_gross_yi": "14.2813",
+        "np_adj_net_yi": "14.4826",
+        "implied_pe_gross": "15.38",
+        "implied_pe_net": "15.17"
+      },
+      "FY25": {
+        "reported_np_parent_yi": "10.9084",
+        "cap_rd_yi": "2.0607",
+        "drag_gross_yi": "1.2963",
+        "drag_net_amort_yi": "1.0443",
+        "np_adj_gross_yi": "9.6121",
+        "np_adj_net_yi": "9.8641",
+        "implied_pe_gross": "22.86",
+        "implied_pe_net": "22.27"
+      },
+      "26H1": {
+        "reported_np_parent_yi": "2.9891",
+        "cap_rd_yi": "0.7964",
+        "drag_gross_yi": "0.5010",
+        "drag_net_amort_yi": "0.3653",
+        "np_adj_gross_yi": "2.4881",
+        "np_adj_net_yi": "2.6238",
+        "implied_pe_gross": "N/A",
+        "implied_pe_net": "N/A"
+      },
+      "TTM_est": {
+        "reported_np_parent_yi": "7.0014",
+        "cap_rd_yi": "1.9880",
+        "drag_gross_yi": "1.2505",
+        "drag_net_amort_yi": "0.9863",
+        "np_adj_gross_yi": "5.7509",
+        "np_adj_net_yi": "6.0151",
+        "implied_pe_gross": "38.20",
+        "implied_pe_net": "36.52"
+      }
+    }
+  },
+  "module4_finance_co_and_cash_waterfall": {
+    "fin_co_deposits": {
+      "FY23": {
+        "begin_yi": "20.8898",
+        "end_yi": "21.8654",
+        "share_pct": "48.00",
+        "int_wan": "4324.86",
+        "implied_yield_pct": "2.02"
+      },
+      "FY24": {
+        "begin_yi": "21.8654",
+        "end_yi": "16.2245",
+        "share_pct": "60.41",
+        "int_wan": "4691.80",
+        "implied_yield_pct": "2.46"
+      },
+      "FY25": {
+        "begin_yi": "16.2245",
+        "end_note_yi": "17.1306",
+        "end_notice_excl_int_yi": "16.8700",
+        "accrued_diff_wan": "2605.79",
+        "max_daily_yi": "19.8934",
+        "share_pct": "86.04",
+        "int_wan": "1884.35",
+        "implied_yield_pct": "1.13"
+      },
+      "26H1": {
+        "end_yi": "20.1518",
+        "share_pct": "92.96",
+        "int_wan": "991.54",
+        "implied_yield_ann_pct": "1.06"
+      },
+      "9M26": {
+        "end_yi": "16.7806",
+        "max_daily_yi": "22.0694",
+        "share_pct": "88.26",
+        "new_cap_yi": "35.00"
+      }
+    },
+    "sinopharm_fin_co_health_26q3": {
+      "assets_yi": "496.7619",
+      "liab_yi": "454.9665",
+      "equity_yi": "41.7955",
+      "deposits_absorbed_yi": "440.6036",
+      "loans_issued_yi": "167.8660",
+      "loan_to_deposit_pct": "38.10",
+      "car_26h1_pct": "16.16",
+      "liquidity_26h1_pct": "58.03",
+      "ext_debt_pct": "0.00"
+    },
+    "cash_waterfall_26q3_yi": {
+      "tier1_book_cash": "19.0137",
+      "less_restricted_and_td": "5.2852",
+      "cash_and_equiv": "13.7285",
+      "less_unspent_ipo_26h1": "1.1796",
+      "less_total_debt": "0.7925",
+      "tier2_consol_net_cash_incl_td": "17.0416",
+      "tier2_consol_free_liq_net_cash": "11.7564",
+      "tier3_attr_net_cash_setup_anchor": "15.1419",
+      "tier3_attr_net_cash_ex_div_payable": "14.3185",
+      "tier4_parent_cash_ex_raised_debt": "9.7336",
+      "tier4_parent_undist_profit": "0.9561"
+    }
+  },
+  "module5_look_through_fcfe": {
+    "historical_fcfe": {
+      "FY21": {
+        "ocf_yi": "9.8035",
+        "capex_yi": "11.3170",
+        "lease_cf_yi": "0.4003",
+        "consol_fcf_ex_lease_yi": "-1.9138",
+        "mi_div_paid_yi": "0.2808",
+        "fcfe_cash_paid_basis_yi": "-2.1946",
+        "fcfe_equity_attr_basis_yi": "-1.3608",
+        "parent_div_paid_yi": "1.5016"
+      },
+      "FY22": {
+        "ocf_yi": "11.2600",
+        "capex_yi": "13.5402",
+        "lease_cf_yi": "0.2530",
+        "consol_fcf_ex_lease_yi": "-2.5332",
+        "mi_div_paid_yi": "0.8919",
+        "fcfe_cash_paid_basis_yi": "-3.4251",
+        "fcfe_equity_attr_basis_yi": "-1.8524",
+        "parent_div_paid_yi": "1.5327"
+      },
+      "FY23": {
+        "ocf_yi": "23.9358",
+        "capex_yi": "10.7754",
+        "lease_cf_yi": "0.1960",
+        "consol_fcf_ex_lease_yi": "12.9644",
+        "mi_div_paid_yi": "0.2821",
+        "fcfe_cash_paid_basis_yi": "12.6823",
+        "fcfe_equity_attr_basis_yi": "9.5326",
+        "parent_div_paid_yi": "1.0749"
+      },
+      "FY24": {
+        "ocf_yi": "8.1978",
+        "capex_yi": "10.6741",
+        "lease_cf_yi": "0.1776",
+        "consol_fcf_ex_lease_yi": "-2.6539",
+        "mi_div_paid_yi": "1.0536",
+        "fcfe_cash_paid_basis_yi": "-3.7075",
+        "fcfe_equity_attr_basis_yi": "-1.9464",
+        "parent_div_paid_yi": "2.7133"
+      },
+      "FY25": {
+        "ocf_yi": "3.3875",
+        "capex_yi": "6.0553",
+        "lease_cf_yi": "0.2249",
+        "consol_fcf_ex_lease_yi": "-2.8927",
+        "mi_div_paid_yi": "2.1227",
+        "fcfe_cash_paid_basis_yi": "-5.0154",
+        "fcfe_equity_attr_basis_yi": "-2.1179",
+        "parent_div_paid_yi": "4.9434"
+      },
+      "26H1": {
+        "ocf_yi": "2.8936",
+        "capex_yi": "3.4162",
+        "lease_cf_yi": "0.0783",
+        "consol_fcf_ex_lease_yi": "-0.6009",
+        "mi_div_paid_yi": "0.2599",
+        "fcfe_cash_paid_basis_yi": "-0.8608",
+        "fcfe_equity_attr_basis_yi": "-0.4333",
+        "parent_div_paid_yi": "0.0000"
+      },
+      "9M26": {
+        "ocf_yi": "4.1016",
+        "capex_yi": "4.6441",
+        "lease_cf_yi": "0.1809",
+        "consol_fcf_ex_lease_yi": "-0.7233",
+        "mi_div_paid_yi": "0.7287",
+        "fcfe_cash_paid_basis_yi": "-1.4521",
+        "fcfe_equity_attr_basis_yi": "-0.5213",
+        "parent_div_paid_yi": "2.9661"
+      },
+      "TTM": {
+        "ocf_yi": "6.3202",
+        "capex_yi": "6.1941",
+        "lease_cf_yi": "0.2185",
+        "consol_fcf_ex_lease_yi": "-0.0924",
+        "mi_div_paid_yi": "0.7287",
+        "fcfe_cash_paid_basis_yi": "-0.8211",
+        "fcfe_equity_attr_basis_yi": "-0.0672",
+        "parent_div_paid_yi": "2.9661"
+      }
+    },
+    "cum_21_to_9m26_yi": {
+      "cum_ocf": "60.69",
+      "cum_capex": "57.01",
+      "cum_lease": "1.43",
+      "cum_mi_div_paid": "5.36",
+      "cum_fcfe_paid_basis": "-3.11",
+      "cum_parent_div_paid": "14.73"
+    },
+    "forward_2027_2029_scenarios": {
+      "S1_承压延续": {
+        "2027E_consol_fcf_yi": "1.78",
+        "2027E_attr_fcfe_yi": "1.15",
+        "2027E_cov_015": "0.39",
+        "steady_consol_fcf_yi": "4.78",
+        "steady_attr_fcfe_yi": "3.37",
+        "steady_cov_015": "1.14",
+        "steady_cov_020": "0.85",
+        "steady_fcfe_yield_pct": "1.53"
+      },
+      "S2_基准修复": {
+        "2027E_consol_fcf_yi": "5.78",
+        "2027E_attr_fcfe_yi": "4.11",
+        "2027E_cov_015": "1.39",
+        "steady_consol_fcf_yi": "9.98",
+        "steady_attr_fcfe_yi": "7.22",
+        "steady_cov_015": "2.43",
+        "steady_cov_020": "1.82",
+        "steady_fcfe_yield_pct": "3.29"
+      },
+      "S3_放量去库": {
+        "2027E_consol_fcf_yi": "9.28",
+        "2027E_attr_fcfe_yi": "6.70",
+        "2027E_cov_015": "2.26",
+        "steady_consol_fcf_yi": "13.98",
+        "steady_attr_fcfe_yi": "10.18",
+        "steady_cov_015": "3.43",
+        "steady_cov_020": "2.57",
+        "steady_fcfe_yield_pct": "4.63"
+      }
+    }
+  },
+  "assertions": {
+    "total": 94,
+    "failed": 0,
+    "items": [
+      {
+        "name": "sync_mcap_yi",
+        "lhs": "219.6860",
+        "rhs": "219.6860",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_eq_26q3_yi",
+        "lhs": "118.7134",
+        "rhs": "118.7134",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_bvps_26q3",
+        "lhs": "6.0036",
+        "rhs": "6.0036",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_pb_26q3",
+        "lhs": "1.8506",
+        "rhs": "1.8506",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_rev",
+        "lhs": "55.5506",
+        "rhs": "55.5506",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_np_parent",
+        "lhs": "7.0014",
+        "rhs": "7.0014",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_np_kfe",
+        "lhs": "6.8879",
+        "rhs": "6.8879",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_np_total",
+        "lhs": "9.6329",
+        "rhs": "9.6329",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "rs_cap_pre_sum",
+        "lhs": "436534200",
+        "rhs": "436534200",
+        "diff": "0",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_pct_pre_tiantan",
+        "lhs": "69.47",
+        "rhs": "69.47",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_cap_post_sum",
+        "lhs": "512687899",
+        "rhs": "512687899",
+        "diff": "0",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_new_reg_check",
+        "lhs": "2540000014.9664",
+        "rhs": "2540000000",
+        "diff": "14.9664",
+        "tol": "50",
+        "passed": true
+      },
+      {
+        "name": "rs_pct_post_tiantan_4dp",
+        "lhs": "74.0050",
+        "rhs": "74.0050",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "rs_minority_pct_check",
+        "lhs": "25.9950",
+        "rhs": "25.9950",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "rs_pct_post_sum",
+        "lhs": "100.0000000000000000000000000",
+        "rhs": "100.0000",
+        "diff": "0E-25",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_roll_FY21",
+        "lhs": "2195061020.83",
+        "rhs": "2195061020.83",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_roll_FY22",
+        "lhs": "2488507561.19",
+        "rhs": "2488507561.19",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_roll_FY23",
+        "lhs": "2887761799.21",
+        "rhs": "2887761799.21",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_roll_FY24",
+        "lhs": "3381598868.25",
+        "rhs": "3381598868.25",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_roll_FY25",
+        "lhs": "3615766116.64",
+        "rhs": "3615766116.64",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_21_22",
+        "lhs": "2488507561.19",
+        "rhs": "2488507561.19",
+        "diff": "0.00",
+        "tol": "1.00",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_22_23",
+        "lhs": "2887761799.21",
+        "rhs": "2887761799.21",
+        "diff": "0.00",
+        "tol": "1.00",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_23_24",
+        "lhs": "3381767975.39",
+        "rhs": "3381598868.25",
+        "diff": "169107.14",
+        "tol": "5000000",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_24_25",
+        "lhs": "3594832719.40",
+        "rhs": "3615766116.64",
+        "diff": "20933397.24",
+        "tol": "30000000",
+        "passed": true
+      },
+      {
+        "name": "rs_mi_eq_25_26h1",
+        "lhs": "3683079228.77",
+        "rhs": "3683079228.78",
+        "diff": "0.01",
+        "tol": "1.00",
+        "passed": true
+      },
+      {
+        "name": "rs_26h1_tot_decl_250m",
+        "lhs": "250000036.29",
+        "rhs": "250000000.00",
+        "diff": "36.29",
+        "tol": "5000",
+        "passed": true
+      },
+      {
+        "name": "parent_div_vs_rs_mi_FY21",
+        "lhs": "74005000.00",
+        "rhs": "74004999.99999999999999999999",
+        "diff": "1E-20",
+        "tol": "20000",
+        "passed": true
+      },
+      {
+        "name": "parent_div_vs_rs_mi_FY22",
+        "lhs": "96206500.00",
+        "rhs": "96206499.99999999999999999999",
+        "diff": "1E-20",
+        "tol": "20000",
+        "passed": true
+      },
+      {
+        "name": "parent_div_vs_rs_mi_FY23",
+        "lhs": "74005000.00",
+        "rhs": "74004999.99999999999999999999",
+        "diff": "1E-20",
+        "tol": "20000",
+        "passed": true
+      },
+      {
+        "name": "parent_div_vs_rs_mi_FY24",
+        "lhs": "296020000.00",
+        "rhs": "296020000.0000000000000000000",
+        "diff": "0E-19",
+        "tol": "20000",
+        "passed": true
+      },
+      {
+        "name": "parent_div_25_exact",
+        "lhs": "592040000.00",
+        "rhs": "592040000.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_div_vs_rs_mi_26H1",
+        "lhs": "185025000.00",
+        "rhs": "185012500.0000000000000000000",
+        "diff": "12500.0000000000000000000",
+        "tol": "20000",
+        "passed": true
+      },
+      {
+        "name": "sub_div_payable_26h1_reconcile",
+        "lhs": "149481238.78",
+        "rhs": "149481238.78",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "sub_div_26h1_roll_diff",
+        "lhs": "-1482941.91",
+        "rhs": "-1482941.91",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "q3_mi_div_paid",
+        "lhs": "46884397.64",
+        "rhs": "46884397.64",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "xian_own_sum",
+        "lhs": "1.000000",
+        "rhs": "1.000000",
+        "diff": "0.000000",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "xian_na_26h1",
+        "lhs": "-187632445.48",
+        "rhs": "-187632445.48",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "xian_mi_np_26h1",
+        "lhs": "-16646916.87",
+        "rhs": "-16646916.87",
+        "diff": "0.00",
+        "tol": "1.00",
+        "passed": true
+      },
+      {
+        "name": "xian_mi_eq_roll_26h1",
+        "lhs": "-51334412.96",
+        "rhs": "-51334412.95",
+        "diff": "0.01",
+        "tol": "0.10",
+        "passed": true
+      },
+      {
+        "name": "parent_undist_fy25",
+        "lhs": "250731534.93",
+        "rhs": "250731534.93",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_undist_26q1",
+        "lhs": "238289616.665",
+        "rhs": "238289616.66",
+        "diff": "0.005",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_undist_26h1",
+        "lhs": "312645686.82",
+        "rhs": "312645686.82",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_undist_26q3_exact",
+        "lhs": "95608570.21",
+        "rhs": "95608570.21",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_div_rec_26h1_60pct",
+        "lhs": "111015000.0",
+        "rhs": "111015000.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_other_rec_ex_div_26h1",
+        "lhs": "26522083.33",
+        "rhs": "26522083.33",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "parent_other_rec_ex_div_26q3",
+        "lhs": "67556249.99",
+        "rhs": "67556249.99",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "div_pass_020_leak_check",
+        "detail": "0.20元/股需蓉生向少数股东同步漏出>1.5亿",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_FY21",
+        "lhs": "980350195.00",
+        "rhs": "980350195.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_FY22",
+        "lhs": "1126002190.03",
+        "rhs": "1126002190.03",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_FY23",
+        "lhs": "2393576031.26",
+        "rhs": "2393576031.26",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_FY24",
+        "lhs": "819780705.09",
+        "rhs": "819780705.09",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_FY25",
+        "lhs": "338746658.63",
+        "rhs": "338746658.63",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_25H1",
+        "lhs": "-201904550.12",
+        "rhs": "-201904550.12",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "indirect_ocf_26H1",
+        "lhs": "289356515.18",
+        "rhs": "289356515.18",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "sync_rec_total_24YE",
+        "lhs": "11.2071",
+        "rhs": "11.2071",
+        "diff": "0.0000",
+        "tol": "0.0002",
+        "passed": true
+      },
+      {
+        "name": "sync_rec_total_25YE",
+        "lhs": "22.0188",
+        "rhs": "22.0188",
+        "diff": "0.0000",
+        "tol": "0.0002",
+        "passed": true
+      },
+      {
+        "name": "sync_rec_total_26H1",
+        "lhs": "23.6112",
+        "rhs": "23.6112",
+        "diff": "0.0000",
+        "tol": "0.0002",
+        "passed": true
+      },
+      {
+        "name": "sync_rec_total_26Q3",
+        "lhs": "22.2566",
+        "rhs": "22.2566",
+        "diff": "0.0000",
+        "tol": "0.0002",
+        "passed": true
+      },
+      {
+        "name": "ar_26h1_gross",
+        "lhs": "1627144354.53",
+        "rhs": "1627144354.53",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ar_26h1_net",
+        "lhs": "1545701029.28",
+        "rhs": "1545701029.28",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ar_26h1_1y_pct",
+        "lhs": "99.96",
+        "rhs": "99.96",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rel_ar_share_25ye",
+        "lhs": "7.47",
+        "rhs": "7.47",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "rel_ar_share_26h1",
+        "lhs": "9.63",
+        "rhs": "9.63",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "gw_orig_sum",
+        "lhs": "618137452.61",
+        "rhs": "618137452.61",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "gw_net_sum",
+        "lhs": "572146931.49",
+        "rhs": "572146931.49",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "gw_cg_book_25_sum",
+        "lhs": "1657438606.48",
+        "rhs": "1657438606.48",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "gw_cg_rec_25_sum",
+        "lhs": "1776532500.00",
+        "rhs": "1776532500.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ruide_headroom_25",
+        "lhs": "799.34",
+        "rhs": "799.34",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ruide_headroom_25_pct",
+        "lhs": "0.93",
+        "rhs": "0.93",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "guizhou_headroom_25",
+        "lhs": "819.92",
+        "rhs": "819.92",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "xian_headroom_25",
+        "lhs": "598.15",
+        "rhs": "598.15",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ruide_alpha100_base_imp",
+        "lhs": "0.00",
+        "rhs": "0.00",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ruide_alpha85_base_imp",
+        "lhs": "1.22",
+        "rhs": "1.22",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "inv_26h1_raw_net",
+        "lhs": "1394050773.57",
+        "rhs": "1394050773.57",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "inv_26h1_wip_net",
+        "lhs": "1669623718.38",
+        "rhs": "1669623718.38",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "inv_26h1_fg_net",
+        "lhs": "1057301232.88",
+        "rhs": "1057301232.88",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "imp_scen_extreme_check",
+        "detail": "极端三雷合并归母侵蚀>6.5亿",
+        "passed": true
+      },
+      {
+        "name": "ttm_cap_rd_sum",
+        "lhs": "1.9880",
+        "rhs": "1.9880",
+        "diff": "0.0000",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "ttm_rd_restated_pe_check",
+        "detail": "全费用化还原TTM PE突破36x",
+        "passed": true
+      },
+      {
+        "name": "fin_co_roll_FY23",
+        "lhs": "2186540204.55",
+        "rhs": "2186540204.55",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "fin_co_roll_FY24",
+        "lhs": "1622446572.71",
+        "rhs": "1622446572.71",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "fin_co_roll_FY25",
+        "lhs": "1713057118.53",
+        "rhs": "1713057118.53",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "fin_co_25_accrued_int_diff",
+        "lhs": "26057918.53",
+        "rhs": "26057918.53",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "fin_co_yield_drop",
+        "detail": "财务公司存款隐含年化由2.46%降至1.06%",
+        "passed": true
+      },
+      {
+        "name": "q3_cash_eq_diff",
+        "lhs": "1372852284.52",
+        "rhs": "1372852284.52",
+        "diff": "0.00",
+        "tol": "0.01",
+        "passed": true
+      },
+      {
+        "name": "q3_tot_debt_check",
+        "lhs": "0.7925",
+        "rhs": "0.7925",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_q3_consol_net_cash",
+        "lhs": "17.0416",
+        "rhs": "17.0416",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_q3_free_liq_cash",
+        "lhs": "11.7564",
+        "rhs": "11.7564",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_q3_attr_net_cash",
+        "lhs": "15.1419",
+        "rhs": "15.1419",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_ocf",
+        "lhs": "6.3202",
+        "rhs": "6.3202",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "sync_ttm_capex",
+        "lhs": "6.1941",
+        "rhs": "6.1941",
+        "diff": "0.0000",
+        "tol": "0.0001",
+        "passed": true
+      },
+      {
+        "name": "cum_fcfe_vs_div_deficit",
+        "detail": "2021-9M26重资产扩产期累计归母FCFE低于累计派现，实靠2021定增33.31亿撑腰",
+        "passed": true
+      },
+      {
+        "name": "fwd_s1_insufficient_for_020",
+        "detail": "S1稳态归母FCFE无法覆盖0.20元/股派息",
+        "passed": true
+      },
+      {
+        "name": "fwd_s2_covers_020",
+        "detail": "S2稳态Capex回落后可覆盖0.20元/股派息",
+        "passed": true
+      }
+    ]
+  }
+}
