@@ -1,0 +1,1321 @@
+{
+  "meta": {
+    "title": "农夫山泉（09633.HK）第 6 章统一风险清单与 2026H2-2029E 联合压测 Decimal 复算底稿",
+    "generated_at": "2026-12-18",
+    "precision": "decimal.Decimal(28)",
+    "model_architecture": "Bottom-up 5-Segment Revenue & OPM -> Unalloc & Cash Yield -> ETR -> OCF -> True FCFE -> No-Double-Count Net Cash C & IFRS Equity Roll-forward",
+    "checks_passed": 45,
+    "checks_total": 45,
+    "failed": 0
+  },
+  "frozen_anchors": {
+    "valuation_date": "2026-12-17",
+    "close_hkd": "48.40",
+    "fx_hkd_cny": "0.85635",
+    "fx_usd_cny": "6.7087",
+    "close_cny": "41.44734000",
+    "shares_total_yi": "112.4647",
+    "mcap_hkd_yi": "5443.29",
+    "mcap_cny_yi": "4661.36",
+    "eq_26h1_yi": "371.66",
+    "net_cash_C_26h1_yi": "212.09",
+    "div_fy25_declared_yi": "111.34",
+    "ev_C_yi": "4449.27",
+    "ttm_rev_yi": "566.49",
+    "ttm_np_yi": "171.33",
+    "ttm_true_fcfe_yi": "149.01",
+    "fx_cash_26h1_yi": "50.94",
+    "fx_shock_5pct_pbt_yi": "-2.55",
+    "fx_shock_5pct_np_yi": "-1.93",
+    "pet_10pct_cogs_pct_rev": "1.1051",
+    "pet_10pct_27e_pbt_yi": "7.33",
+    "xmax_phase1_wan": "22705.16",
+    "xmax_phase2_wan": "51886.09"
+  },
+  "scenarios": {
+    "I": {
+      "name": "情景 I：基准退坡（茶饮稳健降档 + 水类微修 + Capex 退坡）",
+      "rows": [
+        {
+          "year": "2026E(全)",
+          "rev_yi": "602.07",
+          "tea_rev_yi": "271.61",
+          "water_rev_yi": "191.85",
+          "tea_opm_pct": "48.50",
+          "water_opm_pct": "33.99",
+          "pbt_yi": "235.37",
+          "np_yi": "178.25",
+          "npm_pct": "29.61",
+          "ocf_yi": "217.71",
+          "capex_yi": "70.00",
+          "fcf_op_yi": "146.41",
+          "true_fcfe_yi": "150.70",
+          "div_declared_yi": "124.78",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "291.78",
+          "end_equity_yi": "461.04",
+          "fcfe_div_cov_x": "1.21",
+          "roe_avg_pct": "37.76",
+          "eps_cny": "1.5850",
+          "dps_cny": "1.1095",
+          "pe_at_anchor_x": "26.15",
+          "div_yield_pretax_pct": "2.68",
+          "div_yield_post20_pct": "2.14",
+          "public_float_pct": "15.8440",
+          "h2_details": {
+            "rev_26h2": "304.89",
+            "np_26h2": "89.38",
+            "ocf_26h2": "110.59",
+            "capex_26h2": "31.80",
+            "true_fcfe_26h2": "79.68"
+          }
+        },
+        {
+          "year": "2027E",
+          "rev_yi": "663.06",
+          "tea_rev_yi": "312.35",
+          "water_rev_yi": "199.53",
+          "tea_opm_pct": "47.50",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "258.61",
+          "np_yi": "195.90",
+          "npm_pct": "29.54",
+          "ocf_yi": "238.43",
+          "capex_yi": "60.00",
+          "fcf_op_yi": "177.08",
+          "true_fcfe_yi": "180.55",
+          "div_declared_yi": "137.13",
+          "div_paid_in_yr_yi": "124.78",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "347.55",
+          "end_equity_yi": "532.16",
+          "fcfe_div_cov_x": "1.32",
+          "roe_avg_pct": "39.45",
+          "eps_cny": "1.7419",
+          "dps_cny": "1.2193",
+          "pe_at_anchor_x": "23.79",
+          "div_yield_pretax_pct": "2.94",
+          "div_yield_post20_pct": "2.35",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2028E",
+          "rev_yi": "717.06",
+          "tea_rev_yi": "346.71",
+          "water_rev_yi": "207.51",
+          "tea_opm_pct": "47.00",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "279.71",
+          "np_yi": "211.88",
+          "npm_pct": "29.55",
+          "ocf_yi": "254.57",
+          "capex_yi": "52.00",
+          "fcf_op_yi": "201.22",
+          "true_fcfe_yi": "205.53",
+          "div_declared_yi": "148.32",
+          "div_paid_in_yr_yi": "137.13",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "415.95",
+          "end_equity_yi": "606.92",
+          "fcfe_div_cov_x": "1.39",
+          "roe_avg_pct": "37.20",
+          "eps_cny": "1.8840",
+          "dps_cny": "1.3188",
+          "pe_at_anchor_x": "22.00",
+          "div_yield_pretax_pct": "3.18",
+          "div_yield_post20_pct": "2.55",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2029E",
+          "rev_yi": "767.05",
+          "tea_rev_yi": "377.92",
+          "water_rev_yi": "213.73",
+          "tea_opm_pct": "47.00",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "301.02",
+          "np_yi": "228.02",
+          "npm_pct": "29.73",
+          "ocf_yi": "269.66",
+          "capex_yi": "50.00",
+          "fcf_op_yi": "218.31",
+          "true_fcfe_yi": "223.67",
+          "div_declared_yi": "159.62",
+          "div_paid_in_yr_yi": "148.32",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "491.31",
+          "end_equity_yi": "686.63",
+          "fcfe_div_cov_x": "1.40",
+          "roe_avg_pct": "35.26",
+          "eps_cny": "2.0275",
+          "dps_cny": "1.4193",
+          "pe_at_anchor_x": "20.44",
+          "div_yield_pretax_pct": "3.42",
+          "div_yield_post20_pct": "2.74",
+          "public_float_pct": "15.8440"
+        }
+      ]
+    },
+    "II": {
+      "name": "情景 II：竞争换挡 + PET 通胀 + 高 Capex 延续",
+      "rows": [
+        {
+          "year": "2026E(全)",
+          "rev_yi": "588.07",
+          "tea_rev_yi": "263.56",
+          "water_rev_yi": "189.07",
+          "tea_opm_pct": "47.65",
+          "water_opm_pct": "33.30",
+          "pbt_yi": "224.35",
+          "np_yi": "169.91",
+          "npm_pct": "28.89",
+          "ocf_yi": "205.32",
+          "capex_yi": "72.00",
+          "fcf_op_yi": "132.01",
+          "true_fcfe_yi": "136.31",
+          "div_declared_yi": "118.94",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "277.38",
+          "end_equity_yi": "452.70",
+          "fcfe_div_cov_x": "1.15",
+          "roe_avg_pct": "36.32",
+          "eps_cny": "1.5108",
+          "dps_cny": "1.0575",
+          "pe_at_anchor_x": "27.43",
+          "div_yield_pretax_pct": "2.55",
+          "div_yield_post20_pct": "2.04",
+          "public_float_pct": "15.8440",
+          "h2_details": {
+            "rev_26h2": "290.89",
+            "np_26h2": "81.04",
+            "ocf_26h2": "98.20",
+            "capex_26h2": "33.80",
+            "true_fcfe_26h2": "65.29"
+          }
+        },
+        {
+          "year": "2027E",
+          "rev_yi": "618.76",
+          "tea_rev_yi": "284.64",
+          "water_rev_yi": "190.96",
+          "tea_opm_pct": "45.00",
+          "water_opm_pct": "32.00",
+          "pbt_yi": "223.04",
+          "np_yi": "168.95",
+          "npm_pct": "27.30",
+          "ocf_yi": "203.71",
+          "capex_yi": "74.00",
+          "fcf_op_yi": "128.36",
+          "true_fcfe_yi": "131.60",
+          "div_declared_yi": "118.26",
+          "div_paid_in_yr_yi": "118.94",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "290.05",
+          "end_equity_yi": "502.71",
+          "fcfe_div_cov_x": "1.11",
+          "roe_avg_pct": "35.37",
+          "eps_cny": "1.5022",
+          "dps_cny": "1.0516",
+          "pe_at_anchor_x": "27.59",
+          "div_yield_pretax_pct": "2.54",
+          "div_yield_post20_pct": "2.03",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2028E",
+          "rev_yi": "644.62",
+          "tea_rev_yi": "301.72",
+          "water_rev_yi": "192.87",
+          "tea_opm_pct": "44.50",
+          "water_opm_pct": "32.00",
+          "pbt_yi": "231.77",
+          "np_yi": "175.56",
+          "npm_pct": "27.24",
+          "ocf_yi": "215.13",
+          "capex_yi": "72.00",
+          "fcf_op_yi": "141.78",
+          "true_fcfe_yi": "145.21",
+          "div_declared_yi": "122.90",
+          "div_paid_in_yr_yi": "118.26",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "317.00",
+          "end_equity_yi": "560.01",
+          "fcfe_div_cov_x": "1.18",
+          "roe_avg_pct": "33.04",
+          "eps_cny": "1.5611",
+          "dps_cny": "1.0927",
+          "pe_at_anchor_x": "26.55",
+          "div_yield_pretax_pct": "2.64",
+          "div_yield_post20_pct": "2.11",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2029E",
+          "rev_yi": "668.84",
+          "tea_rev_yi": "316.80",
+          "water_rev_yi": "194.80",
+          "tea_opm_pct": "44.50",
+          "water_opm_pct": "32.00",
+          "pbt_yi": "241.49",
+          "np_yi": "182.93",
+          "npm_pct": "27.35",
+          "ocf_yi": "226.08",
+          "capex_yi": "70.00",
+          "fcf_op_yi": "154.73",
+          "true_fcfe_yi": "158.58",
+          "div_declared_yi": "128.05",
+          "div_paid_in_yr_yi": "122.90",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "352.68",
+          "end_equity_yi": "620.05",
+          "fcfe_div_cov_x": "1.24",
+          "roe_avg_pct": "31.00",
+          "eps_cny": "1.6266",
+          "dps_cny": "1.1386",
+          "pe_at_anchor_x": "25.48",
+          "div_yield_pretax_pct": "2.75",
+          "div_yield_post20_pct": "2.20",
+          "public_float_pct": "15.8440"
+        }
+      ]
+    },
+    "III_A": {
+      "name": "情景 III-A：四重极端双杀（水类重挫+茶饮失速+减值汇兑共振+刚性 Capex，70% 弹性派息）",
+      "rows": [
+        {
+          "year": "2026E(全)",
+          "rev_yi": "576.10",
+          "tea_rev_yi": "257.80",
+          "water_rev_yi": "184.44",
+          "tea_opm_pct": "46.94",
+          "water_opm_pct": "32.69",
+          "pbt_yi": "215.78",
+          "np_yi": "163.42",
+          "npm_pct": "28.37",
+          "ocf_yi": "197.08",
+          "capex_yi": "70.00",
+          "fcf_op_yi": "125.77",
+          "true_fcfe_yi": "130.07",
+          "div_declared_yi": "114.39",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "271.14",
+          "end_equity_yi": "446.21",
+          "fcfe_div_cov_x": "1.14",
+          "roe_avg_pct": "35.17",
+          "eps_cny": "1.4531",
+          "dps_cny": "1.0171",
+          "pe_at_anchor_x": "28.52",
+          "div_yield_pretax_pct": "2.45",
+          "div_yield_post20_pct": "1.96",
+          "public_float_pct": "15.8440",
+          "h2_details": {
+            "rev_26h2": "278.92",
+            "np_26h2": "74.55",
+            "ocf_26h2": "89.96",
+            "capex_26h2": "31.80",
+            "true_fcfe_26h2": "59.05"
+          }
+        },
+        {
+          "year": "2027E",
+          "rev_yi": "556.17",
+          "tea_rev_yi": "265.54",
+          "water_rev_yi": "156.77",
+          "tea_opm_pct": "42.00",
+          "water_opm_pct": "29.50",
+          "pbt_yi": "185.50",
+          "np_yi": "140.52",
+          "npm_pct": "25.26",
+          "ocf_yi": "168.87",
+          "capex_yi": "72.00",
+          "fcf_op_yi": "95.52",
+          "true_fcfe_yi": "98.67",
+          "div_declared_yi": "98.36",
+          "div_paid_in_yr_yi": "114.39",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "255.42",
+          "end_equity_yi": "472.33",
+          "fcfe_div_cov_x": "1.00",
+          "roe_avg_pct": "30.60",
+          "eps_cny": "1.2494",
+          "dps_cny": "0.8746",
+          "pe_at_anchor_x": "33.17",
+          "div_yield_pretax_pct": "2.11",
+          "div_yield_post20_pct": "1.69",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2028E",
+          "rev_yi": "573.81",
+          "tea_rev_yi": "276.16",
+          "water_rev_yi": "159.91",
+          "tea_opm_pct": "42.50",
+          "water_opm_pct": "30.00",
+          "pbt_yi": "196.75",
+          "np_yi": "149.04",
+          "npm_pct": "25.97",
+          "ocf_yi": "187.63",
+          "capex_yi": "68.00",
+          "fcf_op_yi": "118.28",
+          "true_fcfe_yi": "121.19",
+          "div_declared_yi": "104.33",
+          "div_paid_in_yr_yi": "98.36",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "278.24",
+          "end_equity_yi": "523.01",
+          "fcfe_div_cov_x": "1.16",
+          "roe_avg_pct": "29.95",
+          "eps_cny": "1.3252",
+          "dps_cny": "0.9276",
+          "pe_at_anchor_x": "31.28",
+          "div_yield_pretax_pct": "2.24",
+          "div_yield_post20_pct": "1.79",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2029E",
+          "rev_yi": "597.64",
+          "tea_rev_yi": "289.97",
+          "water_rev_yi": "164.70",
+          "tea_opm_pct": "43.00",
+          "water_opm_pct": "30.50",
+          "pbt_yi": "209.04",
+          "np_yi": "158.34",
+          "npm_pct": "26.49",
+          "ocf_yi": "201.09",
+          "capex_yi": "65.00",
+          "fcf_op_yi": "134.74",
+          "true_fcfe_yi": "137.99",
+          "div_declared_yi": "110.84",
+          "div_paid_in_yr_yi": "104.33",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "311.91",
+          "end_equity_yi": "577.03",
+          "fcfe_div_cov_x": "1.24",
+          "roe_avg_pct": "28.79",
+          "eps_cny": "1.4080",
+          "dps_cny": "0.9856",
+          "pe_at_anchor_x": "29.44",
+          "div_yield_pretax_pct": "2.38",
+          "div_yield_post20_pct": "1.90",
+          "public_float_pct": "15.8440"
+        }
+      ]
+    },
+    "III_B": {
+      "name": "情景 III-B：四重极端双杀 + 硬扛 111.34 亿绝对派息底线不降",
+      "rows": [
+        {
+          "year": "2026E(全)",
+          "rev_yi": "576.10",
+          "tea_rev_yi": "257.80",
+          "water_rev_yi": "184.44",
+          "tea_opm_pct": "46.94",
+          "water_opm_pct": "32.69",
+          "pbt_yi": "215.78",
+          "np_yi": "163.42",
+          "npm_pct": "28.37",
+          "ocf_yi": "197.08",
+          "capex_yi": "70.00",
+          "fcf_op_yi": "125.77",
+          "true_fcfe_yi": "130.07",
+          "div_declared_yi": "114.39",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "271.14",
+          "end_equity_yi": "446.21",
+          "fcfe_div_cov_x": "1.14",
+          "roe_avg_pct": "35.17",
+          "eps_cny": "1.4531",
+          "dps_cny": "1.0171",
+          "pe_at_anchor_x": "28.52",
+          "div_yield_pretax_pct": "2.45",
+          "div_yield_post20_pct": "1.96",
+          "public_float_pct": "15.8440",
+          "h2_details": {
+            "rev_26h2": "278.92",
+            "np_26h2": "74.55",
+            "ocf_26h2": "89.96",
+            "capex_26h2": "31.80",
+            "true_fcfe_26h2": "59.05"
+          }
+        },
+        {
+          "year": "2027E",
+          "rev_yi": "556.17",
+          "tea_rev_yi": "265.54",
+          "water_rev_yi": "156.77",
+          "tea_opm_pct": "42.00",
+          "water_opm_pct": "29.50",
+          "pbt_yi": "185.50",
+          "np_yi": "140.52",
+          "npm_pct": "25.26",
+          "ocf_yi": "168.87",
+          "capex_yi": "72.00",
+          "fcf_op_yi": "95.52",
+          "true_fcfe_yi": "98.67",
+          "div_declared_yi": "111.34",
+          "div_paid_in_yr_yi": "114.39",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "255.42",
+          "end_equity_yi": "472.33",
+          "fcfe_div_cov_x": "0.89",
+          "roe_avg_pct": "30.60",
+          "eps_cny": "1.2494",
+          "dps_cny": "0.9900",
+          "pe_at_anchor_x": "33.17",
+          "div_yield_pretax_pct": "2.39",
+          "div_yield_post20_pct": "1.91",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2028E",
+          "rev_yi": "573.81",
+          "tea_rev_yi": "276.16",
+          "water_rev_yi": "159.91",
+          "tea_opm_pct": "42.50",
+          "water_opm_pct": "30.00",
+          "pbt_yi": "196.75",
+          "np_yi": "149.04",
+          "npm_pct": "25.97",
+          "ocf_yi": "187.63",
+          "capex_yi": "68.00",
+          "fcf_op_yi": "118.28",
+          "true_fcfe_yi": "121.19",
+          "div_declared_yi": "111.34",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "265.26",
+          "end_equity_yi": "510.03",
+          "fcfe_div_cov_x": "1.09",
+          "roe_avg_pct": "30.34",
+          "eps_cny": "1.3252",
+          "dps_cny": "0.9900",
+          "pe_at_anchor_x": "31.28",
+          "div_yield_pretax_pct": "2.39",
+          "div_yield_post20_pct": "1.91",
+          "public_float_pct": "15.8440"
+        },
+        {
+          "year": "2029E",
+          "rev_yi": "597.64",
+          "tea_rev_yi": "289.97",
+          "water_rev_yi": "164.70",
+          "tea_opm_pct": "43.00",
+          "water_opm_pct": "30.50",
+          "pbt_yi": "208.80",
+          "np_yi": "158.17",
+          "npm_pct": "26.47",
+          "ocf_yi": "201.11",
+          "capex_yi": "65.00",
+          "fcf_op_yi": "134.76",
+          "true_fcfe_yi": "137.82",
+          "div_declared_yi": "111.34",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "291.74",
+          "end_equity_yi": "556.86",
+          "fcfe_div_cov_x": "1.24",
+          "roe_avg_pct": "29.65",
+          "eps_cny": "1.4064",
+          "dps_cny": "0.9900",
+          "pe_at_anchor_x": "29.47",
+          "div_yield_pretax_pct": "2.39",
+          "div_yield_post20_pct": "1.91",
+          "public_float_pct": "15.8440"
+        }
+      ]
+    },
+    "IV": {
+      "name": "情景 IV：资本配置优化（基准盈利 + 解禁后 80% 派息 + 27-29E 每年 60 亿注销回购）",
+      "rows": [
+        {
+          "year": "2026E(全)",
+          "rev_yi": "602.07",
+          "tea_rev_yi": "271.61",
+          "water_rev_yi": "191.85",
+          "tea_opm_pct": "48.50",
+          "water_opm_pct": "33.99",
+          "pbt_yi": "235.37",
+          "np_yi": "178.25",
+          "npm_pct": "29.61",
+          "ocf_yi": "217.71",
+          "capex_yi": "70.00",
+          "fcf_op_yi": "146.41",
+          "true_fcfe_yi": "150.70",
+          "div_declared_yi": "124.78",
+          "div_paid_in_yr_yi": "111.34",
+          "buyback_cny_yi": "0.00",
+          "buyback_shares_wan": "0.00",
+          "end_shares_yi": "112.4647",
+          "end_net_cash_C_yi": "291.78",
+          "end_equity_yi": "461.04",
+          "fcfe_div_cov_x": "1.21",
+          "roe_avg_pct": "37.76",
+          "eps_cny": "1.5850",
+          "dps_cny": "1.1095",
+          "pe_at_anchor_x": "26.15",
+          "div_yield_pretax_pct": "2.68",
+          "div_yield_post20_pct": "2.14",
+          "public_float_pct": "15.8440",
+          "h2_details": {
+            "rev_26h2": "304.89",
+            "np_26h2": "89.38",
+            "ocf_26h2": "110.59",
+            "capex_26h2": "31.80",
+            "true_fcfe_26h2": "79.68"
+          }
+        },
+        {
+          "year": "2027E",
+          "rev_yi": "663.06",
+          "tea_rev_yi": "312.35",
+          "water_rev_yi": "199.53",
+          "tea_opm_pct": "47.50",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "258.61",
+          "np_yi": "195.90",
+          "npm_pct": "29.54",
+          "ocf_yi": "238.43",
+          "capex_yi": "60.00",
+          "fcf_op_yi": "177.08",
+          "true_fcfe_yi": "180.55",
+          "div_declared_yi": "156.72",
+          "div_paid_in_yr_yi": "124.78",
+          "buyback_cny_yi": "60.00",
+          "buyback_shares_wan": "14476.20",
+          "end_shares_yi": "111.0170",
+          "end_net_cash_C_yi": "287.55",
+          "end_equity_yi": "472.16",
+          "fcfe_div_cov_x": "1.15",
+          "roe_avg_pct": "41.98",
+          "eps_cny": "1.7646",
+          "dps_cny": "1.4117",
+          "pe_at_anchor_x": "23.49",
+          "div_yield_pretax_pct": "3.41",
+          "div_yield_post20_pct": "2.72",
+          "public_float_pct": "17.0043"
+        },
+        {
+          "year": "2028E",
+          "rev_yi": "717.06",
+          "tea_rev_yi": "346.71",
+          "water_rev_yi": "207.51",
+          "tea_opm_pct": "47.00",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "278.63",
+          "np_yi": "211.06",
+          "npm_pct": "29.43",
+          "ocf_yi": "254.66",
+          "capex_yi": "52.00",
+          "fcf_op_yi": "201.31",
+          "true_fcfe_yi": "204.71",
+          "div_declared_yi": "168.85",
+          "div_paid_in_yr_yi": "156.72",
+          "buyback_cny_yi": "60.00",
+          "buyback_shares_wan": "14476.20",
+          "end_shares_yi": "109.5694",
+          "end_net_cash_C_yi": "275.54",
+          "end_equity_yi": "466.51",
+          "fcfe_div_cov_x": "1.21",
+          "roe_avg_pct": "44.97",
+          "eps_cny": "1.9263",
+          "dps_cny": "1.5410",
+          "pe_at_anchor_x": "21.52",
+          "div_yield_pretax_pct": "3.72",
+          "div_yield_post20_pct": "2.97",
+          "public_float_pct": "15.9077"
+        },
+        {
+          "year": "2029E",
+          "rev_yi": "767.05",
+          "tea_rev_yi": "377.92",
+          "water_rev_yi": "213.73",
+          "tea_opm_pct": "47.00",
+          "water_opm_pct": "35.00",
+          "pbt_yi": "298.49",
+          "np_yi": "226.11",
+          "npm_pct": "29.48",
+          "ocf_yi": "269.89",
+          "capex_yi": "50.00",
+          "fcf_op_yi": "218.54",
+          "true_fcfe_yi": "221.76",
+          "div_declared_yi": "180.89",
+          "div_paid_in_yr_yi": "168.85",
+          "buyback_cny_yi": "60.00",
+          "buyback_shares_wan": "14476.20",
+          "end_shares_yi": "108.1218",
+          "end_net_cash_C_yi": "268.45",
+          "end_equity_yi": "463.77",
+          "fcfe_div_cov_x": "1.23",
+          "roe_avg_pct": "48.61",
+          "eps_cny": "2.0913",
+          "dps_cny": "1.6730",
+          "pe_at_anchor_x": "19.82",
+          "div_yield_pretax_pct": "4.04",
+          "div_yield_post20_pct": "3.23",
+          "public_float_pct": "14.7818"
+        }
+      ]
+    }
+  },
+  "matrix_A_2027E_tea_growth_x_water_opm": {
+    "0.05": {
+      "0.30": {
+        "rev_yi": "635.90",
+        "np_yi": "179.32",
+        "pe_x": "25.99",
+        "true_fcfe_yi": "163.97",
+        "div_yield_post20_pct": "2.15"
+      },
+      "0.32": {
+        "rev_yi": "635.90",
+        "np_yi": "182.34",
+        "pe_x": "25.56",
+        "true_fcfe_yi": "166.99",
+        "div_yield_post20_pct": "2.19"
+      },
+      "0.35": {
+        "rev_yi": "635.90",
+        "np_yi": "186.87",
+        "pe_x": "24.94",
+        "true_fcfe_yi": "171.52",
+        "div_yield_post20_pct": "2.25"
+      },
+      "0.37": {
+        "rev_yi": "635.90",
+        "np_yi": "189.90",
+        "pe_x": "24.55",
+        "true_fcfe_yi": "174.55",
+        "div_yield_post20_pct": "2.28"
+      }
+    },
+    "0.10": {
+      "0.30": {
+        "rev_yi": "649.48",
+        "np_yi": "183.83",
+        "pe_x": "25.36",
+        "true_fcfe_yi": "168.48",
+        "div_yield_post20_pct": "2.21"
+      },
+      "0.32": {
+        "rev_yi": "649.48",
+        "np_yi": "186.85",
+        "pe_x": "24.95",
+        "true_fcfe_yi": "171.50",
+        "div_yield_post20_pct": "2.24"
+      },
+      "0.35": {
+        "rev_yi": "649.48",
+        "np_yi": "191.39",
+        "pe_x": "24.36",
+        "true_fcfe_yi": "176.04",
+        "div_yield_post20_pct": "2.30"
+      },
+      "0.37": {
+        "rev_yi": "649.48",
+        "np_yi": "194.41",
+        "pe_x": "23.98",
+        "true_fcfe_yi": "179.06",
+        "div_yield_post20_pct": "2.34"
+      }
+    },
+    "0.15": {
+      "0.30": {
+        "rev_yi": "663.06",
+        "np_yi": "188.34",
+        "pe_x": "24.75",
+        "true_fcfe_yi": "172.99",
+        "div_yield_post20_pct": "2.26"
+      },
+      "0.32": {
+        "rev_yi": "663.06",
+        "np_yi": "191.36",
+        "pe_x": "24.36",
+        "true_fcfe_yi": "176.01",
+        "div_yield_post20_pct": "2.30"
+      },
+      "0.35": {
+        "rev_yi": "663.06",
+        "np_yi": "195.90",
+        "pe_x": "23.79",
+        "true_fcfe_yi": "180.55",
+        "div_yield_post20_pct": "2.35"
+      },
+      "0.37": {
+        "rev_yi": "663.06",
+        "np_yi": "198.92",
+        "pe_x": "23.43",
+        "true_fcfe_yi": "183.57",
+        "div_yield_post20_pct": "2.39"
+      }
+    },
+    "0.20": {
+      "0.30": {
+        "rev_yi": "676.64",
+        "np_yi": "192.85",
+        "pe_x": "24.17",
+        "true_fcfe_yi": "177.50",
+        "div_yield_post20_pct": "2.32"
+      },
+      "0.32": {
+        "rev_yi": "676.64",
+        "np_yi": "195.87",
+        "pe_x": "23.80",
+        "true_fcfe_yi": "180.52",
+        "div_yield_post20_pct": "2.35"
+      },
+      "0.35": {
+        "rev_yi": "676.64",
+        "np_yi": "200.41",
+        "pe_x": "23.26",
+        "true_fcfe_yi": "185.06",
+        "div_yield_post20_pct": "2.41"
+      },
+      "0.37": {
+        "rev_yi": "676.64",
+        "np_yi": "203.43",
+        "pe_x": "22.91",
+        "true_fcfe_yi": "188.08",
+        "div_yield_post20_pct": "2.44"
+      }
+    }
+  },
+  "matrix_B_2027E_pet_x_rmb_appreciation": {
+    "-0.10": {
+      "-0.05": {
+        "delta_pbt_pet_yi": "7.33",
+        "delta_pbt_fx_yi": "2.55",
+        "delta_np_yi": "7.48",
+        "new_np_yi": "203.38",
+        "np_chg_pct": "3.82",
+        "npm_chg_bps": "113"
+      },
+      "0.00": {
+        "delta_pbt_pet_yi": "7.33",
+        "delta_pbt_fx_yi": "-0.00",
+        "delta_np_yi": "5.55",
+        "new_np_yi": "201.45",
+        "np_chg_pct": "2.83",
+        "npm_chg_bps": "84"
+      },
+      "0.05": {
+        "delta_pbt_pet_yi": "7.33",
+        "delta_pbt_fx_yi": "-2.55",
+        "delta_np_yi": "3.62",
+        "new_np_yi": "199.52",
+        "np_chg_pct": "1.85",
+        "npm_chg_bps": "55"
+      },
+      "0.10": {
+        "delta_pbt_pet_yi": "7.33",
+        "delta_pbt_fx_yi": "-5.09",
+        "delta_np_yi": "1.69",
+        "new_np_yi": "197.59",
+        "np_chg_pct": "0.86",
+        "npm_chg_bps": "26"
+      }
+    },
+    "0.00": {
+      "-0.05": {
+        "delta_pbt_pet_yi": "0.00",
+        "delta_pbt_fx_yi": "2.55",
+        "delta_np_yi": "1.93",
+        "new_np_yi": "197.83",
+        "np_chg_pct": "0.98",
+        "npm_chg_bps": "29"
+      },
+      "0.00": {
+        "delta_pbt_pet_yi": "0.00",
+        "delta_pbt_fx_yi": "-0.00",
+        "delta_np_yi": "0.00",
+        "new_np_yi": "195.90",
+        "np_chg_pct": "0.00",
+        "npm_chg_bps": "0"
+      },
+      "0.05": {
+        "delta_pbt_pet_yi": "0.00",
+        "delta_pbt_fx_yi": "-2.55",
+        "delta_np_yi": "-1.93",
+        "new_np_yi": "193.97",
+        "np_chg_pct": "-0.98",
+        "npm_chg_bps": "-29"
+      },
+      "0.10": {
+        "delta_pbt_pet_yi": "0.00",
+        "delta_pbt_fx_yi": "-5.09",
+        "delta_np_yi": "-3.86",
+        "new_np_yi": "192.04",
+        "np_chg_pct": "-1.97",
+        "npm_chg_bps": "-58"
+      }
+    },
+    "0.10": {
+      "-0.05": {
+        "delta_pbt_pet_yi": "-7.33",
+        "delta_pbt_fx_yi": "2.55",
+        "delta_np_yi": "-3.62",
+        "new_np_yi": "192.28",
+        "np_chg_pct": "-1.85",
+        "npm_chg_bps": "-55"
+      },
+      "0.00": {
+        "delta_pbt_pet_yi": "-7.33",
+        "delta_pbt_fx_yi": "-0.00",
+        "delta_np_yi": "-5.55",
+        "new_np_yi": "190.35",
+        "np_chg_pct": "-2.83",
+        "npm_chg_bps": "-84"
+      },
+      "0.05": {
+        "delta_pbt_pet_yi": "-7.33",
+        "delta_pbt_fx_yi": "-2.55",
+        "delta_np_yi": "-7.48",
+        "new_np_yi": "188.42",
+        "np_chg_pct": "-3.82",
+        "npm_chg_bps": "-113"
+      },
+      "0.10": {
+        "delta_pbt_pet_yi": "-7.33",
+        "delta_pbt_fx_yi": "-5.09",
+        "delta_np_yi": "-9.41",
+        "new_np_yi": "186.49",
+        "np_chg_pct": "-4.80",
+        "npm_chg_bps": "-142"
+      }
+    },
+    "0.20": {
+      "-0.05": {
+        "delta_pbt_pet_yi": "-14.65",
+        "delta_pbt_fx_yi": "2.55",
+        "delta_np_yi": "-9.17",
+        "new_np_yi": "186.73",
+        "np_chg_pct": "-4.68",
+        "npm_chg_bps": "-138"
+      },
+      "0.00": {
+        "delta_pbt_pet_yi": "-14.65",
+        "delta_pbt_fx_yi": "-0.00",
+        "delta_np_yi": "-11.10",
+        "new_np_yi": "184.80",
+        "np_chg_pct": "-5.67",
+        "npm_chg_bps": "-167"
+      },
+      "0.05": {
+        "delta_pbt_pet_yi": "-14.65",
+        "delta_pbt_fx_yi": "-2.55",
+        "delta_np_yi": "-13.03",
+        "new_np_yi": "182.87",
+        "np_chg_pct": "-6.65",
+        "npm_chg_bps": "-197"
+      },
+      "0.10": {
+        "delta_pbt_pet_yi": "-14.65",
+        "delta_pbt_fx_yi": "-5.09",
+        "delta_np_yi": "-14.96",
+        "new_np_yi": "180.94",
+        "np_chg_pct": "-7.64",
+        "npm_chg_bps": "-226"
+      }
+    }
+  },
+  "irr_2026_2029E_comparison": {
+    "I": {
+      "name": "情景 I：基准退坡（茶饮稳健降档 + 水类微修 + Capex 退坡）",
+      "eps_2029e_cny": "2.0275",
+      "dps_paid_27_29_pretax_cny": [
+        "1.1095",
+        "1.2193",
+        "1.3188"
+      ],
+      "sum_dps_post20_cny": "2.9181",
+      "irr_post20_pct": {
+        "18x": "-1.70",
+        "20x": "1.63",
+        "22x": "4.76",
+        "25x": "9.13",
+        "28x": "13.16"
+      },
+      "irr_corp_0wht_pct": {
+        "18x": "-1.09",
+        "20x": "2.22",
+        "22x": "5.33",
+        "25x": "9.67",
+        "28x": "13.69"
+      },
+      "breakeven_pe_0pct_irr_post20": "19.00",
+      "target_pe_8pct_irr_post20": "24.20",
+      "target_pe_8pct_irr_0wht": "23.81"
+    },
+    "II": {
+      "name": "情景 II：竞争换挡 + PET 通胀 + 高 Capex 延续",
+      "eps_2029e_cny": "1.6266",
+      "dps_paid_27_29_pretax_cny": [
+        "1.0575",
+        "1.0516",
+        "1.0927"
+      ],
+      "sum_dps_post20_cny": "2.5615",
+      "irr_post20_pct": {
+        "18x": "-8.62",
+        "20x": "-5.52",
+        "22x": "-2.62",
+        "25x": "1.44",
+        "28x": "5.19"
+      },
+      "irr_corp_0wht_pct": {
+        "18x": "-8.04",
+        "20x": "-4.96",
+        "22x": "-2.07",
+        "25x": "1.96",
+        "28x": "5.69"
+      },
+      "breakeven_pe_0pct_irr_post20": "23.91",
+      "target_pe_8pct_irr_post20": "30.40",
+      "target_pe_8pct_irr_0wht": "29.97"
+    },
+    "III_A": {
+      "name": "情景 III-A：四重极端双杀（水类重挫+茶饮失速+减值汇兑共振+刚性 Capex，70% 弹性派息）",
+      "eps_2029e_cny": "1.4080",
+      "dps_paid_27_29_pretax_cny": [
+        "1.0171",
+        "0.8746",
+        "0.9276"
+      ],
+      "sum_dps_post20_cny": "2.2555",
+      "irr_post20_pct": {
+        "18x": "-12.98",
+        "20x": "-10.03",
+        "22x": "-7.25",
+        "25x": "-3.39",
+        "28x": "0.19"
+      },
+      "irr_corp_0wht_pct": {
+        "18x": "-12.45",
+        "20x": "-9.51",
+        "22x": "-6.76",
+        "25x": "-2.91",
+        "28x": "0.65"
+      },
+      "breakeven_pe_0pct_irr_post20": "27.84",
+      "target_pe_8pct_irr_post20": "35.35",
+      "target_pe_8pct_irr_0wht": "34.91"
+    },
+    "III_B": {
+      "name": "情景 III-B：四重极端双杀 + 硬扛 111.34 亿绝对派息底线不降",
+      "eps_2029e_cny": "1.4064",
+      "dps_paid_27_29_pretax_cny": [
+        "1.0171",
+        "0.9900",
+        "0.9900"
+      ],
+      "sum_dps_post20_cny": "2.3977",
+      "irr_post20_pct": {
+        "18x": "-12.87",
+        "20x": "-9.92",
+        "22x": "-7.16",
+        "25x": "-3.30",
+        "28x": "0.27"
+      },
+      "irr_corp_0wht_pct": {
+        "18x": "-12.30",
+        "20x": "-9.37",
+        "22x": "-6.63",
+        "25x": "-2.79",
+        "28x": "0.76"
+      },
+      "breakeven_pe_0pct_irr_post20": "27.77",
+      "target_pe_8pct_irr_post20": "35.28",
+      "target_pe_8pct_irr_0wht": "34.82"
+    },
+    "IV": {
+      "name": "情景 IV：资本配置优化（基准盈利 + 解禁后 80% 派息 + 27-29E 每年 60 亿注销回购）",
+      "eps_2029e_cny": "2.0913",
+      "dps_paid_27_29_pretax_cny": [
+        "1.1095",
+        "1.4117",
+        "1.5410"
+      ],
+      "sum_dps_post20_cny": "3.2497",
+      "irr_post20_pct": {
+        "18x": "-0.46",
+        "20x": "2.90",
+        "22x": "6.05",
+        "25x": "10.45",
+        "28x": "14.52"
+      },
+      "irr_corp_0wht_pct": {
+        "18x": "0.21",
+        "20x": "3.55",
+        "22x": "6.68",
+        "25x": "11.05",
+        "28x": "15.09"
+      },
+      "breakeven_pe_0pct_irr_post20": "18.27",
+      "target_pe_8pct_irr_post20": "23.30",
+      "target_pe_8pct_irr_0wht": "22.88"
+    }
+  },
+  "checks": [
+    {
+      "name": "anchor_close_hkd",
+      "passed": true,
+      "detail": "48.400"
+    },
+    {
+      "name": "anchor_fx_hkd",
+      "passed": true,
+      "detail": "0.85635"
+    },
+    {
+      "name": "anchor_shares_total",
+      "passed": true,
+      "detail": "11246466400"
+    },
+    {
+      "name": "anchor_net_cash_C_26h1",
+      "passed": true,
+      "detail": "212.09"
+    },
+    {
+      "name": "anchor_equity_26h1",
+      "passed": true,
+      "detail": "371.66"
+    },
+    {
+      "name": "anchor_ev_C",
+      "passed": true,
+      "detail": "4449.27"
+    },
+    {
+      "name": "26h1_rev_sum",
+      "passed": true,
+      "detail": "297.18100"
+    },
+    {
+      "name": "26h1_pbt_bridge",
+      "passed": true,
+      "detail": "117.37061"
+    },
+    {
+      "name": "25h2_rev_sum_positive",
+      "passed": true,
+      "detail": "{'water': Decimal('92.66294'), 'tea': Decimal('115.07081'), 'func': Decimal('28.64455'), 'juice': Decimal('26.12420'), 'other': Decimal('6.80459')}"
+    },
+    {
+      "name": "fx_cash_26h1_sum",
+      "passed": true,
+      "detail": "50.94"
+    },
+    {
+      "name": "I_2026_nc_no_double_deduct",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "I_2026_eq_bridge",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "I_2027E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-23, eq=0E-23"
+    },
+    {
+      "name": "I_2028E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "I_2029E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "II_2026_nc_no_double_deduct",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "II_2026_eq_bridge",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "II_2027E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-23, eq=0E-23"
+    },
+    {
+      "name": "II_2028E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "II_2029E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "III_A_2026_nc_no_double_deduct",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "III_A_2026_eq_bridge",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "III_A_2027E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-23, eq=0E-23"
+    },
+    {
+      "name": "III_A_2028E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "III_A_2029E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "III_B_2026_nc_no_double_deduct",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "III_B_2026_eq_bridge",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "III_B_2027E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-23, eq=0E-23"
+    },
+    {
+      "name": "III_B_2028E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "III_B_2029E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "IV_2026_nc_no_double_deduct",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "IV_2026_eq_bridge",
+      "passed": true,
+      "detail": "0E-15"
+    },
+    {
+      "name": "IV_2027E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-23, eq=0E-23"
+    },
+    {
+      "name": "IV_2028E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "IV_2029E_nc_eq_bridge",
+      "passed": true,
+      "detail": "nc=0E-25, eq=0E-25"
+    },
+    {
+      "name": "sc4_buyback_below_xmax2",
+      "passed": true,
+      "detail": "434286012.0818368561167013371 < 518860920"
+    },
+    {
+      "name": "sc4_2029_public_float_above_1411",
+      "passed": true,
+      "detail": "14.78184773631858632052504357"
+    },
+    {
+      "name": "sc4_eps_accretion_vs_sc1",
+      "passed": true,
+      "detail": "2.091252154595469924073763814 vs 2.027520533038376760718107859"
+    },
+    {
+      "name": "sc4_nc_positive_2029",
+      "passed": true,
+      "detail": "268.4528375094703634568800282"
+    },
+    {
+      "name": "sc3b_2027_div_floor_triggered",
+      "passed": true,
+      "detail": "cov=0.8861652016320118469047512125"
+    },
+    {
+      "name": "sc3b_2029_nc_still_healthy",
+      "passed": true,
+      "detail": "291.7405739892050863389989397"
+    },
+    {
+      "name": "matrix_A_center_matches_sc1_27e",
+      "passed": true,
+      "detail": "195.90 vs 195.90"
+    },
+    {
+      "name": "matrix_B_center_zero_shock",
+      "passed": true,
+      "detail": "{'delta_pbt_pet_yi': '0.00', 'delta_pbt_fx_yi': '-0.00', 'delta_np_yi': '0.00', 'new_np_yi': '195.90', 'np_chg_pct': '0.00', 'npm_chg_bps': '0'}"
+    },
+    {
+      "name": "irr_sc4_gt_sc1_at_25x",
+      "passed": true,
+      "detail": "10.45 vs 9.13"
+    },
+    {
+      "name": "irr_0wht_gt_post20_all",
+      "passed": true,
+      "detail": "0% WHT > 20% WHT"
+    }
+  ]
+}
