@@ -1,0 +1,1400 @@
+{
+  "meta": {
+    "company": "中煤新集能源股份有限公司（新集能源）",
+    "code": "601918.SH",
+    "benchmark_date": "2026-12-18",
+    "created": "2026-12-20",
+    "precision": "Decimal(28)",
+    "assertions_total": 58,
+    "assertions_passed": 58,
+    "assertions_failed": 0
+  },
+  "market_anchor": {
+    "close_cny": "10.56",
+    "total_shares": "2590541800",
+    "treasury_shares": "0",
+    "market_cap_cny": "27356121408.00",
+    "market_cap_yi": "273.5612",
+    "unadj_52w_high": "12.16",
+    "unadj_52w_high_date": "2026-06-02",
+    "unadj_52w_low": "6.56",
+    "unadj_52w_low_date": "2025-12-30",
+    "rebound_from_low_pct": "60.98",
+    "drawdown_from_high_pct": "-13.16",
+    "bvps_26q3": "7.1057",
+    "pb_26q3": "1.4861",
+    "pe_ttm": "11.37",
+    "pe_ttm_kfe": "11.31",
+    "debt_ratio_26q3_pct": "63.18",
+    "debt_ratio_25ye_pct": "63.53",
+    "peers_static_20261218": [
+      {
+        "code": "601918",
+        "name": "新集能源",
+        "type": "煤电一体化（央企）",
+        "close": "10.56",
+        "pe_ttm_api": "11.37",
+        "pb_api": "1.49",
+        "mv_yi_api": "273.56"
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "type": "煤电运一体化龙头",
+        "close": "50.99",
+        "pe_ttm_api": "20.47",
+        "pb_api": "2.51",
+        "mv_yi_api": "11149.69"
+      },
+      {
+        "code": "601225",
+        "name": "陕西煤业",
+        "type": "动力煤龙头",
+        "close": "29.44",
+        "pe_ttm_api": "13.52",
+        "pb_api": "2.67",
+        "mv_yi_api": "2854.21"
+      },
+      {
+        "code": "601898",
+        "name": "中煤能源",
+        "type": "母集团上市旗舰",
+        "close": "14.08",
+        "pe_ttm_api": "10.29",
+        "pb_api": "1.11",
+        "mv_yi_api": "1866.82"
+      },
+      {
+        "code": "002128",
+        "name": "电投能源",
+        "type": "煤电铝一体化",
+        "close": "26.21",
+        "pe_ttm_api": "10.57",
+        "pb_api": "1.48",
+        "mv_yi_api": "819.45"
+      },
+      {
+        "code": "600985",
+        "name": "淮北矿业",
+        "type": "安徽两淮同区煤企",
+        "close": "14.40",
+        "pe_ttm_api": "15.02",
+        "pb_api": "0.90",
+        "mv_yi_api": "387.83"
+      },
+      {
+        "code": "600348",
+        "name": "华阳股份",
+        "type": "高瓦斯无烟煤+新矿",
+        "close": "8.38",
+        "pe_ttm_api": "13.37",
+        "pb_api": "1.07",
+        "mv_yi_api": "302.31"
+      },
+      {
+        "code": "600546",
+        "name": "山煤国际",
+        "type": "山西动力煤",
+        "close": "11.37",
+        "pe_ttm_api": "13.70",
+        "pb_api": "1.31",
+        "mv_yi_api": "225.41"
+      },
+      {
+        "code": "601699",
+        "name": "潞安环能",
+        "type": "山西喷吹煤",
+        "close": "12.91",
+        "pe_ttm_api": "17.22",
+        "pb_api": "0.81",
+        "mv_yi_api": "386.19"
+      },
+      {
+        "code": "601666",
+        "name": "平煤股份",
+        "type": "焦煤",
+        "close": "7.58",
+        "pe_ttm_api": "30.13",
+        "pb_api": "0.83",
+        "mv_yi_api": "187.18"
+      },
+      {
+        "code": "000543",
+        "name": "皖能电力",
+        "type": "安徽火电（六安电厂伙伴）",
+        "close": "7.56",
+        "pe_ttm_api": "13.70",
+        "pb_api": "0.98",
+        "mv_yi_api": "171.37"
+      },
+      {
+        "code": "600011",
+        "name": "华能国际",
+        "type": "全国火电龙头",
+        "close": "7.51",
+        "pe_ttm_api": "15.95",
+        "pb_api": "1.79",
+        "mv_yi_api": "1178.93"
+      },
+      {
+        "code": "600023",
+        "name": "浙能电力",
+        "type": "华东区域火电",
+        "close": "5.45",
+        "pe_ttm_api": "26.63",
+        "pb_api": "0.99",
+        "mv_yi_api": "730.78"
+      },
+      {
+        "code": "600795",
+        "name": "国电电力",
+        "type": "央企综合电力",
+        "close": "5.34",
+        "pe_ttm_api": "21.92",
+        "pb_api": "1.55",
+        "mv_yi_api": "952.42"
+      },
+      {
+        "code": "600027",
+        "name": "华电国际",
+        "type": "全国火电",
+        "close": "5.04",
+        "pe_ttm_api": "16.53",
+        "pb_api": "1.16",
+        "mv_yi_api": "585.23"
+      }
+    ]
+  },
+  "financials_yi": {
+    "FY23": {
+      "rev": "128.4479",
+      "cost": "77.5006",
+      "tax_add": "4.2075",
+      "s_exp": "0.5840",
+      "m_exp": "7.7874",
+      "rd_exp": "0.0798",
+      "fin_exp": "5.3897",
+      "int_exp": "5.5225",
+      "int_inc": "0.1422",
+      "inv_inc": "0.9265",
+      "assoc_inc": "0.9077",
+      "asset_imp": "-0.2397",
+      "credit_imp": "0.0727",
+      "nonop_exp": "0.3248",
+      "op_profit": "33.8933",
+      "ebt": "34.3757",
+      "tax": "10.3261",
+      "np": "24.0496",
+      "np_parent": "21.0936",
+      "np_minority": "2.9560",
+      "np_kfe": "20.5347",
+      "ocf": "37.9594",
+      "capex": "30.0605"
+    },
+    "FY24": {
+      "rev": "127.2718",
+      "cost": "72.8913",
+      "tax_add": "4.4572",
+      "s_exp": "0.5772",
+      "m_exp": "8.4064",
+      "rd_exp": "0.0093",
+      "fin_exp": "5.0333",
+      "int_exp": "5.1337",
+      "int_inc": "0.1070",
+      "inv_inc": "1.2580",
+      "assoc_inc": "1.2391",
+      "asset_imp": "-0.1315",
+      "credit_imp": "0.0331",
+      "nonop_exp": "0.4777",
+      "op_profit": "37.2874",
+      "ebt": "37.2640",
+      "tax": "10.4304",
+      "np": "26.8336",
+      "np_parent": "23.9294",
+      "np_minority": "2.9042",
+      "np_kfe": "23.8813",
+      "ocf": "34.5787",
+      "capex": "70.1494"
+    },
+    "FY25": {
+      "rev": "122.8026",
+      "cost": "73.6562",
+      "tax_add": "5.1324",
+      "s_exp": "0.6103",
+      "m_exp": "8.3159",
+      "rd_exp": "0.0495",
+      "fin_exp": "4.6815",
+      "int_exp": "4.8119",
+      "int_inc": "0.1517",
+      "inv_inc": "0.9010",
+      "assoc_inc": "0.8739",
+      "asset_imp": "-0.7302",
+      "credit_imp": "-0.3310",
+      "nonop_exp": "0.1875",
+      "op_profit": "30.3039",
+      "ebt": "30.5838",
+      "tax": "7.6199",
+      "np": "22.9640",
+      "np_parent": "21.3609",
+      "np_minority": "1.6030",
+      "np_kfe": "21.4040",
+      "ocf": "31.0360",
+      "capex": "72.9256"
+    },
+    "25H1": {
+      "rev": "58.1091",
+      "cost": "35.8308",
+      "tax_add": "2.2310",
+      "s_exp": "0.2584",
+      "m_exp": "3.6326",
+      "rd_exp": "0.0063",
+      "fin_exp": "2.4446",
+      "int_exp": "2.5407",
+      "int_inc": "0.1083",
+      "inv_inc": "0.3253",
+      "assoc_inc": "0.3033",
+      "asset_imp": "-0.0000",
+      "credit_imp": "0.0277",
+      "nonop_exp": "0.1082",
+      "op_profit": "14.1053",
+      "ebt": "14.0126",
+      "tax": "3.9878",
+      "np": "10.0248",
+      "np_parent": "9.2042",
+      "np_minority": "0.8206",
+      "np_kfe": "9.3463",
+      "ocf": "16.2673",
+      "capex": "29.6938"
+    },
+    "9M25": {
+      "rev": "90.0971",
+      "cost": "55.6334",
+      "tax_add": "3.4741",
+      "s_exp": "0.4039",
+      "m_exp": "5.6163",
+      "rd_exp": "0.0063",
+      "fin_exp": "3.6478",
+      "int_exp": "3.7760",
+      "int_inc": "0.1409",
+      "inv_inc": "0.7232",
+      "assoc_inc": "0.7012",
+      "asset_imp": "-0.1716",
+      "credit_imp": "0.0277",
+      "nonop_exp": "0.1495",
+      "op_profit": "21.8864",
+      "ebt": "22.0572",
+      "tax": "6.0393",
+      "np": "16.0179",
+      "np_parent": "14.7657",
+      "np_minority": "1.2522",
+      "np_kfe": "14.8244",
+      "ocf": "26.2328",
+      "capex": "52.7035"
+    },
+    "26Q1": {
+      "rev": "36.0687",
+      "cost": "23.1509",
+      "tax_add": "1.3515",
+      "s_exp": "0.1333",
+      "m_exp": "1.9844",
+      "rd_exp": "0.0000",
+      "fin_exp": "1.3182",
+      "int_exp": "1.3344",
+      "int_inc": "0.0167",
+      "inv_inc": "0.1792",
+      "assoc_inc": "0.1627",
+      "asset_imp": "0.0225",
+      "credit_imp": "0.0000",
+      "nonop_exp": "0.1986",
+      "op_profit": "8.3444",
+      "ebt": "8.3230",
+      "tax": "2.3712",
+      "np": "5.9518",
+      "np_parent": "5.4821",
+      "np_minority": "0.4697",
+      "np_kfe": "5.5046",
+      "ocf": "7.5919",
+      "capex": "15.6397"
+    },
+    "26H1": {
+      "rev": "78.9240",
+      "cost": "51.6686",
+      "tax_add": "3.1773",
+      "s_exp": "0.2797",
+      "m_exp": "4.0685",
+      "rd_exp": "0.0000",
+      "fin_exp": "2.7710",
+      "int_exp": "2.8438",
+      "int_inc": "0.0740",
+      "inv_inc": "0.9558",
+      "assoc_inc": "0.2390",
+      "asset_imp": "-0.0221",
+      "credit_imp": "-0.1088",
+      "nonop_exp": "0.5593",
+      "op_profit": "17.7779",
+      "ebt": "17.4328",
+      "tax": "4.7182",
+      "np": "12.7146",
+      "np_parent": "12.1745",
+      "np_minority": "0.5401",
+      "np_kfe": "12.2202",
+      "ocf": "22.2825",
+      "capex": "28.1665"
+    },
+    "9M26": {
+      "rev": "127.2458",
+      "cost": "85.1989",
+      "tax_add": "4.5468",
+      "s_exp": "0.4421",
+      "m_exp": "6.4444",
+      "rd_exp": "0.0041",
+      "fin_exp": "4.1876",
+      "int_exp": "4.2803",
+      "int_inc": "0.0953",
+      "inv_inc": "1.0911",
+      "assoc_inc": "0.3609",
+      "asset_imp": "-1.0707",
+      "credit_imp": "-0.1088",
+      "nonop_exp": "0.6756",
+      "op_profit": "26.4042",
+      "ebt": "26.0065",
+      "tax": "7.6408",
+      "np": "18.3658",
+      "np_parent": "17.4725",
+      "np_minority": "0.8932",
+      "np_kfe": "17.6100",
+      "ocf": "40.0622",
+      "capex": "35.4350"
+    },
+    "26Q2_derived": {
+      "rev": "42.8553",
+      "cost": "28.5177",
+      "ebt": "9.1099",
+      "np": "6.7628",
+      "np_parent": "6.6925",
+      "np_kfe": "6.7156",
+      "ocf": "14.6906",
+      "capex": "12.5268",
+      "asset_imp": "-0.0446"
+    },
+    "26Q3_derived": {
+      "rev": "48.3219",
+      "cost": "33.5303",
+      "ebt": "8.5737",
+      "np": "5.6511",
+      "np_parent": "5.2980",
+      "np_kfe": "5.3898",
+      "ocf": "17.7797",
+      "capex": "7.2686",
+      "asset_imp": "-1.0486"
+    },
+    "TTM_26Q3": {
+      "rev": "159.9513",
+      "cost": "103.2217",
+      "int_exp": "5.3162",
+      "ebt": "34.5332",
+      "np": "25.3118",
+      "np_parent": "24.0678",
+      "np_minority": "1.2440",
+      "np_kfe": "24.1895",
+      "ocf": "44.8655",
+      "capex": "55.6572",
+      "asset_imp": "-1.6293"
+    }
+  },
+  "gross_margin_pct": {
+    "FY23": "39.66",
+    "FY24": "42.73",
+    "FY25": "40.02",
+    "25H1": "38.34",
+    "26Q1": "35.81",
+    "26Q2": "33.46",
+    "26H1": "34.53",
+    "26Q3": "30.61",
+    "9M26": "33.04",
+    "TTM": "35.47"
+  },
+  "fcf_simple_yi": {
+    "FY23": "7.8990",
+    "FY24": "-35.5707",
+    "FY25": "-41.8897",
+    "25H1": "-13.4265",
+    "9M25": "-26.4707",
+    "26Q1": "-8.0478",
+    "26Q2": "2.1638",
+    "26H1": "-5.8840",
+    "26Q3": "10.5112",
+    "9M26": "4.6272",
+    "TTM": "-10.7917"
+  },
+  "coal_metrics": {
+    "FY23": {
+      "raw_prod_wt": "2139.99",
+      "prod_wt": "1936.91",
+      "sales_wt": "1968.61",
+      "ext_sales_wt": "1501.23",
+      "internal_sales_wt": "467.38",
+      "internal_ratio_pct": "23.74",
+      "avg_price_yuan_t": "551.38",
+      "ext_price_yuan_t": "551.74",
+      "internal_price_yuan_t": "550.22",
+      "unit_cost_yuan_t": "350.99",
+      "unit_gp_yuan_t": "200.40",
+      "gm_pct": "36.34"
+    },
+    "FY24": {
+      "raw_prod_wt": "2152.22",
+      "prod_wt": "1905.51",
+      "sales_wt": "1887.20",
+      "ext_sales_wt": "1309.63",
+      "internal_sales_wt": "577.57",
+      "internal_ratio_pct": "30.60",
+      "avg_price_yuan_t": "567.43",
+      "ext_price_yuan_t": "565.21",
+      "internal_price_yuan_t": "572.48",
+      "unit_cost_yuan_t": "339.68",
+      "unit_gp_yuan_t": "227.76",
+      "gm_pct": "40.14"
+    },
+    "FY25": {
+      "raw_prod_wt": "2216.96",
+      "prod_wt": "1975.82",
+      "sales_wt": "1969.29",
+      "ext_sales_wt": "1299.67",
+      "internal_sales_wt": "669.62",
+      "internal_ratio_pct": "34.00",
+      "avg_price_yuan_t": "532.47",
+      "ext_price_yuan_t": "518.35",
+      "internal_price_yuan_t": "559.89",
+      "unit_cost_yuan_t": "322.74",
+      "unit_gp_yuan_t": "209.73",
+      "gm_pct": "39.39"
+    },
+    "25H1": {
+      "raw_prod_wt": "1119.65",
+      "prod_wt": "993.72",
+      "sales_wt": "943.37",
+      "ext_sales_wt": "638.74",
+      "internal_sales_wt": "304.63",
+      "internal_ratio_pct": "32.29",
+      "avg_price_yuan_t": "528.51",
+      "ext_price_yuan_t": "513.39",
+      "internal_price_yuan_t": "560.22",
+      "unit_cost_yuan_t": "327.10",
+      "unit_gp_yuan_t": "201.41",
+      "gm_pct": "38.11"
+    },
+    "9M25": {
+      "raw_prod_wt": "1680.37",
+      "prod_wt": "1468.07",
+      "sales_wt": "1446.85",
+      "ext_sales_wt": "949.87",
+      "internal_sales_wt": "496.98",
+      "internal_ratio_pct": "34.35",
+      "avg_price_yuan_t": "523.19",
+      "ext_price_yuan_t": "508.38",
+      "internal_price_yuan_t": "551.49",
+      "unit_cost_yuan_t": "327.38",
+      "unit_gp_yuan_t": "195.81",
+      "gm_pct": "37.43"
+    },
+    "26Q1": {
+      "raw_prod_wt": "555.87",
+      "prod_wt": "499.41",
+      "sales_wt": "479.50",
+      "ext_sales_wt": "280.23",
+      "internal_sales_wt": "199.27",
+      "internal_ratio_pct": "41.56",
+      "avg_price_yuan_t": "541.46",
+      "ext_price_yuan_t": "533.07",
+      "internal_price_yuan_t": "553.28",
+      "unit_cost_yuan_t": "324.63",
+      "unit_gp_yuan_t": "216.83",
+      "gm_pct": "40.05"
+    },
+    "26H1": {
+      "raw_prod_wt": "1133.13",
+      "prod_wt": "1025.43",
+      "sales_wt": "1012.00",
+      "ext_sales_wt": "615.81",
+      "internal_sales_wt": "396.19",
+      "internal_ratio_pct": "39.15",
+      "avg_price_yuan_t": "558.83",
+      "ext_price_yuan_t": "559.79",
+      "internal_price_yuan_t": "557.34",
+      "unit_cost_yuan_t": "338.32",
+      "unit_gp_yuan_t": "220.51",
+      "gm_pct": "39.46"
+    },
+    "9M26": {
+      "raw_prod_wt": "1647.69",
+      "prod_wt": "1495.43",
+      "sales_wt": "1489.88",
+      "ext_sales_wt": "857.90",
+      "internal_sales_wt": "631.98",
+      "internal_ratio_pct": "42.42",
+      "avg_price_yuan_t": "581.66",
+      "ext_price_yuan_t": "605.33",
+      "internal_price_yuan_t": "549.53",
+      "unit_cost_yuan_t": "349.86",
+      "unit_gp_yuan_t": "231.80",
+      "gm_pct": "39.85"
+    },
+    "26Q3_derived": {
+      "sales_wt": "477.88",
+      "ext_sales_wt": "242.09",
+      "internal_sales_wt": "235.79",
+      "internal_ratio_pct": "49.34",
+      "avg_price_yuan_t": "630.00",
+      "ext_price_yuan_t": "721.17",
+      "internal_price_yuan_t": "536.40",
+      "unit_cost_yuan_t": "374.31",
+      "gm_pct": "40.59"
+    }
+  },
+  "power_op": {
+    "FY23": {
+      "gen": "104.79",
+      "on_grid": "98.95",
+      "price_ex_tax": "0.4098"
+    },
+    "FY24": {
+      "gen": "129.72",
+      "on_grid": "122.55",
+      "price_ex_tax": "0.4065"
+    },
+    "FY25_op_notice": {
+      "gen": "146.08",
+      "on_grid": "137.91",
+      "price_ex_tax": "0.3762"
+    },
+    "FY25_audited_AR": {
+      "gen": "142.23",
+      "on_grid": "134.46",
+      "price_ex_tax": "0.37665"
+    },
+    "25H1": {
+      "gen": "66.66",
+      "on_grid": "62.78",
+      "price_ex_tax": "0.3716"
+    },
+    "9M25": {
+      "gen": "110.31",
+      "on_grid": "103.80",
+      "price_ex_tax": "0.3715"
+    },
+    "26Q1": {
+      "gen": "59.56",
+      "on_grid": "56.42",
+      "price_ex_tax": "0.3589"
+    },
+    "26H1": {
+      "gen": "123.02",
+      "on_grid": "116.24",
+      "price_ex_tax": "0.3655"
+    },
+    "9M26": {
+      "gen": "208.21",
+      "on_grid": "196.60",
+      "price_ex_tax": "0.3699"
+    }
+  },
+  "power_capacity": {
+    "ctrl_gross_mw": "7960",
+    "ctrl_equity_mw": "4974.00",
+    "xuancheng_gross_mw": "1290",
+    "xuancheng_equity_mw": "632.10",
+    "total_equity_mw": "5606.10"
+  },
+  "subsidiaries_26h1_wan": {
+    "coal3_np_wan": "131971.45",
+    "liuzhuang_np_wan": "100705.86",
+    "liuzhuang_share_of_parent_pct": "82.72",
+    "pwr4_np_wan": "15045.88",
+    "pwr4_attr_np_wan": "9695.17",
+    "sales_power_np_wan": "1676.51",
+    "pwr4_rev_wan": "425356.69",
+    "pwr4_plus_sales_rev_wan": "428388.70",
+    "pwr_implied_rev_yi": "42.49",
+    "seg_pwr_ext_rev_yi": "23.2658"
+  },
+  "coal_2027_target_check": {
+    "prod_25_wt": "1975.82",
+    "target_27_wt": "1750.00",
+    "chg_pct": "-11.43"
+  },
+  "balance_sheet_penetration_yi": {
+    "cash_book_26h1": "33.0204",
+    "restricted_26h1": "0.4480",
+    "cce_26h1": "32.5724",
+    "mine_fund_25ye": "9.5275",
+    "mine_fund_26h1": "15.1134",
+    "mine_fund_growth_pct": "58.63",
+    "free_cash_26h1": "17.4591",
+    "cash_book_26q3": "35.2585",
+    "cce_26q3": "34.8105",
+    "free_cash_26q3_est": "19.6971",
+    "other_ca_26q3_vat_credit": "14.1593",
+    "total_debt_25ye": "243.5077",
+    "st_loan_26q3": "19.5118",
+    "curr_ncl_26q3": "44.2968",
+    "lt_loan_26q3": "191.9224",
+    "lease_26q3": "0.7300",
+    "lt_payable_26q3": "0.2413",
+    "short_debt_26q3": "63.8086",
+    "total_debt_26q3": "256.7023",
+    "short_debt_ratio_pct": "24.86",
+    "short_debt_cov_free_cash_x": "3.24",
+    "net_debt_book_26q3": "221.4438",
+    "net_debt_true_26q3": "237.0052",
+    "minority_eq_26q3": "27.3113",
+    "ev_book_26q3": "522.3164",
+    "ev_true_26q3": "537.8777",
+    "ev_true_over_mv_x": "1.97",
+    "lt_def_25ye": "58.8614",
+    "lt_def_26q3": "58.1872",
+    "lt_def_over_eq_pct": "31.61",
+    "subsidence_add_25": "7.8851",
+    "subsidence_amort_25": "0.9324",
+    "subsidence_add_over_amort_x": "8.46",
+    "provisions_26q3": "20.6439",
+    "yangcun_gross": "21.2600",
+    "yangcun_imp": "18.9575",
+    "yangcun_net": "2.3025",
+    "ppe_25ye": "290.1674",
+    "ppe_26q3": "386.9673",
+    "cip_25ye": "81.3676",
+    "cip_26q3": "12.9689",
+    "cip_transfer_26h1": "108.1022",
+    "cap_int_25": "1.3065",
+    "cap_rate_25_pct": "21.35",
+    "cap_int_26h1": "0.3908",
+    "cap_rate_26h1_pct": "12.08",
+    "dep_ppe_25h1": "7.8555",
+    "dep_ppe_26h1": "9.6800",
+    "dep_ppe_yoy_pct": "23.23",
+    "da_25h1": "8.9522",
+    "da_26h1": "10.7800",
+    "pwr_da_26h1": "3.9641",
+    "pwr_da_25fy": "4.1385"
+  },
+  "valuation_and_dividends": {
+    "implied_roe_pb_model": {
+      "g0": {
+        "Ke_8pct": "11.89",
+        "Ke_9pct": "13.37",
+        "Ke_10pct": "14.86"
+      },
+      "g2": {
+        "Ke_8pct": "10.92",
+        "Ke_9pct": "12.40",
+        "Ke_10pct": "13.89"
+      }
+    },
+    "roe_target_12_14_implied_np_yi": [
+      "22.09",
+      "25.77"
+    ],
+    "div_23_yi": "3.8858",
+    "div_24_yi": "4.1449",
+    "div_25_spec_yi": "1.2953",
+    "div_25_final_yi": "3.1087",
+    "div_25_total_yi": "4.4039",
+    "div_26q3_yi": "2.5905",
+    "payout_25_pct": "20.62",
+    "three_yr_cum_ratio_pct": "56.19",
+    "yield_fy25_pct": "1.61",
+    "yield_ttm_declared_pct": "2.08",
+    "div_27e_cond_dps": "0.2779",
+    "yield_27e_cond_pct": "2.63",
+    "matrix_a_implied_np_pe_roe": [
+      [
+        {
+          "coal_yi": "15.0",
+          "power_yi": "1.5",
+          "total_np_yi": "16.5",
+          "pe": "16.58",
+          "roe_pct": "8.96"
+        },
+        {
+          "coal_yi": "15.0",
+          "power_yi": "3.5",
+          "total_np_yi": "18.5",
+          "pe": "14.79",
+          "roe_pct": "10.05"
+        },
+        {
+          "coal_yi": "15.0",
+          "power_yi": "5.5",
+          "total_np_yi": "20.5",
+          "pe": "13.34",
+          "roe_pct": "11.14"
+        },
+        {
+          "coal_yi": "15.0",
+          "power_yi": "7.5",
+          "total_np_yi": "22.5",
+          "pe": "12.16",
+          "roe_pct": "12.22"
+        }
+      ],
+      [
+        {
+          "coal_yi": "18.0",
+          "power_yi": "1.5",
+          "total_np_yi": "19.5",
+          "pe": "14.03",
+          "roe_pct": "10.59"
+        },
+        {
+          "coal_yi": "18.0",
+          "power_yi": "3.5",
+          "total_np_yi": "21.5",
+          "pe": "12.72",
+          "roe_pct": "11.68"
+        },
+        {
+          "coal_yi": "18.0",
+          "power_yi": "5.5",
+          "total_np_yi": "23.5",
+          "pe": "11.64",
+          "roe_pct": "12.77"
+        },
+        {
+          "coal_yi": "18.0",
+          "power_yi": "7.5",
+          "total_np_yi": "25.5",
+          "pe": "10.73",
+          "roe_pct": "13.85"
+        }
+      ],
+      [
+        {
+          "coal_yi": "21.0",
+          "power_yi": "1.5",
+          "total_np_yi": "22.5",
+          "pe": "12.16",
+          "roe_pct": "12.22"
+        },
+        {
+          "coal_yi": "21.0",
+          "power_yi": "3.5",
+          "total_np_yi": "24.5",
+          "pe": "11.17",
+          "roe_pct": "13.31"
+        },
+        {
+          "coal_yi": "21.0",
+          "power_yi": "5.5",
+          "total_np_yi": "26.5",
+          "pe": "10.32",
+          "roe_pct": "14.40"
+        },
+        {
+          "coal_yi": "21.0",
+          "power_yi": "7.5",
+          "total_np_yi": "28.5",
+          "pe": "9.60",
+          "roe_pct": "15.48"
+        }
+      ],
+      [
+        {
+          "coal_yi": "24.0",
+          "power_yi": "1.5",
+          "total_np_yi": "25.5",
+          "pe": "10.73",
+          "roe_pct": "13.85"
+        },
+        {
+          "coal_yi": "24.0",
+          "power_yi": "3.5",
+          "total_np_yi": "27.5",
+          "pe": "9.95",
+          "roe_pct": "14.94"
+        },
+        {
+          "coal_yi": "24.0",
+          "power_yi": "5.5",
+          "total_np_yi": "29.5",
+          "pe": "9.27",
+          "roe_pct": "16.03"
+        },
+        {
+          "coal_yi": "24.0",
+          "power_yi": "7.5",
+          "total_np_yi": "31.5",
+          "pe": "8.68",
+          "roe_pct": "17.11"
+        }
+      ]
+    ],
+    "matrix_b_2027e_fcfe_delev": [
+      [
+        {
+          "ocf_yi": "35.0",
+          "capex_yi": "15.0",
+          "fcfe_yi": "12.5",
+          "after_div_delev_yi": "5.0"
+        },
+        {
+          "ocf_yi": "35.0",
+          "capex_yi": "25.0",
+          "fcfe_yi": "2.5",
+          "after_div_delev_yi": "-5.0"
+        },
+        {
+          "ocf_yi": "35.0",
+          "capex_yi": "35.0",
+          "fcfe_yi": "-7.5",
+          "after_div_delev_yi": "-15.0"
+        },
+        {
+          "ocf_yi": "35.0",
+          "capex_yi": "45.0",
+          "fcfe_yi": "-17.5",
+          "after_div_delev_yi": "-25.0"
+        }
+      ],
+      [
+        {
+          "ocf_yi": "45.0",
+          "capex_yi": "15.0",
+          "fcfe_yi": "22.5",
+          "after_div_delev_yi": "15.0"
+        },
+        {
+          "ocf_yi": "45.0",
+          "capex_yi": "25.0",
+          "fcfe_yi": "12.5",
+          "after_div_delev_yi": "5.0"
+        },
+        {
+          "ocf_yi": "45.0",
+          "capex_yi": "35.0",
+          "fcfe_yi": "2.5",
+          "after_div_delev_yi": "-5.0"
+        },
+        {
+          "ocf_yi": "45.0",
+          "capex_yi": "45.0",
+          "fcfe_yi": "-7.5",
+          "after_div_delev_yi": "-15.0"
+        }
+      ],
+      [
+        {
+          "ocf_yi": "55.0",
+          "capex_yi": "15.0",
+          "fcfe_yi": "32.5",
+          "after_div_delev_yi": "25.0"
+        },
+        {
+          "ocf_yi": "55.0",
+          "capex_yi": "25.0",
+          "fcfe_yi": "22.5",
+          "after_div_delev_yi": "15.0"
+        },
+        {
+          "ocf_yi": "55.0",
+          "capex_yi": "35.0",
+          "fcfe_yi": "12.5",
+          "after_div_delev_yi": "5.0"
+        },
+        {
+          "ocf_yi": "55.0",
+          "capex_yi": "45.0",
+          "fcfe_yi": "2.5",
+          "after_div_delev_yi": "-5.0"
+        }
+      ],
+      [
+        {
+          "ocf_yi": "65.0",
+          "capex_yi": "15.0",
+          "fcfe_yi": "42.5",
+          "after_div_delev_yi": "35.0"
+        },
+        {
+          "ocf_yi": "65.0",
+          "capex_yi": "25.0",
+          "fcfe_yi": "32.5",
+          "after_div_delev_yi": "25.0"
+        },
+        {
+          "ocf_yi": "65.0",
+          "capex_yi": "35.0",
+          "fcfe_yi": "22.5",
+          "after_div_delev_yi": "15.0"
+        },
+        {
+          "ocf_yi": "65.0",
+          "capex_yi": "45.0",
+          "fcfe_yi": "12.5",
+          "after_div_delev_yi": "5.0"
+        }
+      ]
+    ],
+    "note": "TTM完整D&A待2026年报核准，立项阶段不强造EBITDA倍数"
+  },
+  "assertions": [
+    {
+      "name": "26Q3 资产 == 负债 + 所有者权益",
+      "lhs": "57405867483.75",
+      "rhs": "57405867483.75",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 所有者权益 == 归母 + 少数",
+      "lhs": "21138780256.46",
+      "rhs": "21138780256.46",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "市值/归母净资产 == PB",
+      "lhs": "1.4861",
+      "rhs": "1.4861",
+      "diff": "0.0000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "25YE 资产负债率 == 63.53%",
+      "lhs": "63.53",
+      "rhs": "63.53",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY23 净利润 == 利润总额 - 所得税",
+      "lhs": "2404961111.44",
+      "rhs": "2404961111.44",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY23 净利润 == 归母 + 少数",
+      "lhs": "2404961111.44",
+      "rhs": "2404961111.44",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY24 净利润 == 利润总额 - 所得税",
+      "lhs": "2683361600.63",
+      "rhs": "2683361600.63",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY24 净利润 == 归母 + 少数",
+      "lhs": "2683361600.63",
+      "rhs": "2683361600.63",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY25 净利润 == 利润总额 - 所得税",
+      "lhs": "2296395042.61",
+      "rhs": "2296395042.61",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY25 净利润 == 归母 + 少数",
+      "lhs": "2296395042.61",
+      "rhs": "2296395042.61",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25H1 净利润 == 利润总额 - 所得税",
+      "lhs": "1002484278.48",
+      "rhs": "1002484278.48",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25H1 净利润 == 归母 + 少数",
+      "lhs": "1002484278.48",
+      "rhs": "1002484278.48",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "9M25 净利润 == 利润总额 - 所得税",
+      "lhs": "1601790492.88",
+      "rhs": "1601790492.88",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "9M25 净利润 == 归母 + 少数",
+      "lhs": "1601790492.88",
+      "rhs": "1601790492.89",
+      "diff": "0.01",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q1 净利润 == 利润总额 - 所得税",
+      "lhs": "595177144.69",
+      "rhs": "595177144.69",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q1 净利润 == 归母 + 少数",
+      "lhs": "595177144.69",
+      "rhs": "595177144.69",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 净利润 == 利润总额 - 所得税",
+      "lhs": "1271461114.63",
+      "rhs": "1271461114.63",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 净利润 == 归母 + 少数",
+      "lhs": "1271461114.63",
+      "rhs": "1271461114.63",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "9M26 净利润 == 利润总额 - 所得税",
+      "lhs": "1836575599.13",
+      "rhs": "1836575599.13",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "9M26 净利润 == 归母 + 少数",
+      "lhs": "1836575599.13",
+      "rhs": "1836575599.13",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1+25Q2 == 25H1 营收",
+      "lhs": "5810913716.05",
+      "rhs": "5810913716.05",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q3 == 9M25 营收",
+      "lhs": "9009711894.63",
+      "rhs": "9009711894.63",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q4 == FY25 营收",
+      "lhs": "12280256580.88",
+      "rhs": "12280256580.88",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1+25Q2 == 25H1 归母",
+      "lhs": "920423593.11",
+      "rhs": "920423593.11",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q3 == 9M25 归母",
+      "lhs": "1476571222.72",
+      "rhs": "1476571222.72",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q4 == FY25 归母",
+      "lhs": "2136092612.96",
+      "rhs": "2136092612.96",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q4 == FY25 扣非",
+      "lhs": "2140395015.47",
+      "rhs": "2140395015.47",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "25Q1-Q4 == FY25 OCF",
+      "lhs": "3103598704.57",
+      "rhs": "3103598704.57",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 倒算营收 == 季报单季",
+      "lhs": "4832187960.36",
+      "rhs": "4832187960.36",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 倒算利润总额 == 季报单季",
+      "lhs": "857369538.03",
+      "rhs": "857369538.03",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 倒算归母 == 季报单季",
+      "lhs": "529801924.39",
+      "rhs": "529801924.39",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 倒算扣非 == 季报单季",
+      "lhs": "538984653.05",
+      "rhs": "538984653.05",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY25 综合毛利率 == 40.02%",
+      "lhs": "40.02",
+      "rhs": "40.02",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "9M26 综合毛利率 == 33.04%",
+      "lhs": "33.04",
+      "rhs": "33.04",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 FY23 毛利 == 收入 - 成本",
+      "lhs": "394500.81",
+      "rhs": "394500.81",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 FY24 毛利 == 收入 - 成本",
+      "lhs": "429824.03",
+      "rhs": "429824.03",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 FY25 毛利 == 收入 - 成本",
+      "lhs": "413017.21",
+      "rhs": "413017.21",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 25H1 毛利 == 收入 - 成本",
+      "lhs": "189999.72",
+      "rhs": "189999.72",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 9M25 毛利 == 收入 - 成本",
+      "lhs": "283314.34",
+      "rhs": "283314.34",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 26Q1 毛利 == 收入 - 成本",
+      "lhs": "103971.11",
+      "rhs": "103971.11",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 26H1 毛利 == 收入 - 成本",
+      "lhs": "223158.38",
+      "rhs": "223158.38",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "煤炭 9M26 毛利 == 收入 - 成本",
+      "lhs": "345348.53",
+      "rhs": "345348.53",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY25 经营公告与年报发电量差异已登记",
+      "detail": "146.08 vs 142.23 亿 kWh",
+      "passed": true
+    },
+    {
+      "name": "控股煤电总装机 == 7,960 MW",
+      "lhs": "7960",
+      "rhs": "7960",
+      "diff": "0",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "控股权益煤电 == 4,974 MW",
+      "lhs": "4974.00",
+      "rhs": "4974",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "含宣城总权益煤电 == 5,606.1 MW",
+      "lhs": "5606.10",
+      "rhs": "5606.1",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 四控电厂净利合计 == 电力分部净利",
+      "lhs": "15045.88",
+      "rhs": "15045.874329",
+      "diff": "0.005671",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "26H1 分部电力对外收入存在归类疑点（待第1章核查）",
+      "detail": "分部附注=23.2658亿 vs 四控电厂合计=42.54亿 vs 上网×均价=42.49亿",
+      "passed": true
+    },
+    {
+      "name": "五对生产矿井核定产能 == 2,350 万吨/年",
+      "lhs": "2350",
+      "rhs": "2350",
+      "diff": "0",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "全部矿井（含杨村）资源量 == 4,344.446 百万吨",
+      "lhs": "4344.446",
+      "rhs": "4344.446",
+      "diff": "0.000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "全部矿井（含杨村）可采储量 == 1,831.084 百万吨",
+      "lhs": "1831.084",
+      "rhs": "1831.084",
+      "diff": "0.000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 货币资金 - 受限 == CCE",
+      "lhs": "3257244236.13",
+      "rhs": "3257244236.13",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26Q3 隐含抵质押冻结与 26H1 基本一致",
+      "lhs": "44800357.25",
+      "rhs": "44797308.87",
+      "diff": "3048.38",
+      "tol": "5000",
+      "passed": true
+    },
+    {
+      "name": "杨村煤矿净值 == 原值 - 减值",
+      "lhs": "230249646.72",
+      "rhs": "230249646.72",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 D&A 合计 == 分部附注",
+      "lhs": "1077998543.20",
+      "rhs": "1077998543.20",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "FY25 合计派现 == 4.4039 亿",
+      "lhs": "440392106.00",
+      "rhs": "440392106.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "近三年累计分红 == 1,243,460,064 元",
+      "lhs": "1243460064.00",
+      "rhs": "1243460064.00",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "近三年累计分红/年均净利 == 56.19%",
+      "lhs": "56.19",
+      "rhs": "56.19",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    }
+  ]
+}

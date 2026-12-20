@@ -1,0 +1,931 @@
+{
+  "meta": {
+    "company": "中煤新集能源股份有限公司（601918.SH）",
+    "chapter": "第二章：“煤电一体化”去魅：7.96GW 煤电真实 ROIC、区域电价与 70.8 亿外购煤逻辑审计",
+    "date": "2026-12-20",
+    "price_anchor_date": "2026-12-18",
+    "close_price": "10.56",
+    "market_cap_yi": "273.5612",
+    "total_assertions": 41,
+    "failed_assertions": 0
+  },
+  "module1_capacity_and_baseline": {
+    "ctrl_mw": "7960",
+    "ctrl_equity_mw": "4974.00",
+    "minority_mw_pct": "37.51",
+    "xuancheng_mw": "1290",
+    "xuancheng_equity_mw": "632.10",
+    "total_equity_mw_incl_xc": "5606.10",
+    "elec_rev_26h1_true_yi": "42.5357",
+    "elec_gm_26h1_standalone_pct": "9.62",
+    "elec_cost_26h1_standalone_yi": "38.4247",
+    "elec_cost_26h1_elim_yi": "8.7364",
+    "elec_cost_26h1_ext_yi": "29.6883"
+  },
+  "module2_subsidiaries_and_capex": {
+    "power_subs_26h1": {
+      "利辛发电": {
+        "assets_yi": "67.81",
+        "liab_yi": "38.90",
+        "ncl_yi": "21.21",
+        "equity_yi": "28.92",
+        "parent_eq_yi": "15.90",
+        "debt_ratio_pct": "57.36",
+        "rev_yi": "21.72",
+        "np_yi": "0.6490",
+        "np_parent_yi": "0.3569",
+        "net_margin_pct": "2.99",
+        "ocf_yi": "1.9131",
+        "eff_months_26h1": "6.0",
+        "roa_simple_h1_ann_pct": "1.91",
+        "roe_simple_h1_ann_pct": "4.49",
+        "roa_eff_ann_pct": "1.91",
+        "roe_eff_ann_pct": "4.49"
+      },
+      "滁州发电": {
+        "assets_yi": "51.15",
+        "liab_yi": "34.77",
+        "ncl_yi": "23.63",
+        "equity_yi": "16.38",
+        "parent_eq_yi": "13.93",
+        "debt_ratio_pct": "67.97",
+        "rev_yi": "7.44",
+        "np_yi": "0.3458",
+        "np_parent_yi": "0.2939",
+        "net_margin_pct": "4.65",
+        "ocf_yi": "0.8546",
+        "eff_months_26h1": "4.05",
+        "roa_simple_h1_ann_pct": "1.35",
+        "roe_simple_h1_ann_pct": "4.22",
+        "roa_eff_ann_pct": "2.00",
+        "roe_eff_ann_pct": "6.25"
+      },
+      "上饶发电": {
+        "assets_yi": "81.16",
+        "liab_yi": "64.87",
+        "ncl_yi": "46.61",
+        "equity_yi": "16.29",
+        "parent_eq_yi": "10.59",
+        "debt_ratio_pct": "79.93",
+        "rev_yi": "11.31",
+        "np_yi": "0.3827",
+        "np_parent_yi": "0.2487",
+        "net_margin_pct": "3.38",
+        "ocf_yi": "-0.7570",
+        "eff_months_26h1": "4.60",
+        "roa_simple_h1_ann_pct": "0.94",
+        "roe_simple_h1_ann_pct": "4.70",
+        "roa_eff_ann_pct": "1.23",
+        "roe_eff_ann_pct": "6.13"
+      },
+      "六安能源": {
+        "assets_yi": "50.26",
+        "liab_yi": "38.72",
+        "ncl_yi": "26.30",
+        "equity_yi": "11.54",
+        "parent_eq_yi": "6.35",
+        "debt_ratio_pct": "77.04",
+        "rev_yi": "2.06",
+        "np_yi": "0.1272",
+        "np_parent_yi": "0.0700",
+        "net_margin_pct": "6.18",
+        "ocf_yi": "-0.4571",
+        "eff_months_26h1": "1.00",
+        "roa_simple_h1_ann_pct": "0.51",
+        "roe_simple_h1_ann_pct": "2.20",
+        "roa_eff_ann_pct": "3.04",
+        "roe_eff_ann_pct": "13.22"
+      }
+    },
+    "four_plants_26h1_totals": {
+      "assets_yi": "250.39",
+      "liab_yi": "177.25",
+      "ncl_yi": "117.75",
+      "equity_yi": "73.13",
+      "min_eq_yi": "26.37",
+      "np_yi": "1.5046",
+      "np_parent_yi": "0.9695",
+      "ocf_yi": "1.5536",
+      "debt_ratio_pct": "70.79"
+    },
+    "capex_and_cost_per_kw": {
+      "利辛二期(2×660MW)": {
+        "budget_yi": "46.55",
+        "actual_trans_plus_cip_yi": "38.58",
+        "pct_of_budget": "82.88",
+        "saving_vs_budget_yi": "7.97",
+        "budget_yuan_per_kw": "3526.31",
+        "actual_yuan_per_kw": "2922.68",
+        "cap_ratio_pct": "20",
+        "cum_int_cap_yi": "0.5062"
+      },
+      "上饶发电(2×1000MW)": {
+        "budget_yi": "78.64",
+        "actual_trans_plus_cip_yi": "65.33",
+        "pct_of_budget": "83.07",
+        "saving_vs_budget_yi": "13.31",
+        "budget_yuan_per_kw": "3931.88",
+        "actual_yuan_per_kw": "3266.31",
+        "cap_ratio_pct": "20",
+        "cum_int_cap_yi": "0.9827"
+      },
+      "滁州发电(2×660MW)": {
+        "budget_yi": "53.14",
+        "actual_trans_plus_cip_yi": "41.39",
+        "pct_of_budget": "77.88",
+        "saving_vs_budget_yi": "11.75",
+        "budget_yuan_per_kw": "4026.11",
+        "actual_yuan_per_kw": "3135.65",
+        "cap_ratio_pct": "30",
+        "cum_int_cap_yi": "0.4595"
+      },
+      "六安能源(2×660MW)": {
+        "budget_yi": "56.93",
+        "actual_trans_plus_cip_yi": "42.17",
+        "pct_of_budget": "74.07",
+        "saving_vs_budget_yi": "14.76",
+        "budget_yuan_per_kw": "4312.97",
+        "actual_yuan_per_kw": "3194.58",
+        "cap_ratio_pct": "20",
+        "cum_int_cap_yi": "0.5929"
+      }
+    },
+    "four_new_phases_totals": {
+      "mw": "5960",
+      "budget_yi": "235.26",
+      "actual_plus_cip_yi": "187.46",
+      "pct_of_budget": "79.68",
+      "saving_yi": "47.80"
+    },
+    "xuancheng_49pct_anchor": {
+      "fy25_roe_pct": "12.73",
+      "h26_roe_ann_pct": "3.98",
+      "h26_np_yoy_pct": "-35.43",
+      "hist": {
+        "FY21": {
+          "rev": "20.8449",
+          "np": "-4.2957",
+          "eq": "5.9883",
+          "liab": "19.4424",
+          "assets": "25.4307",
+          "div_recv": "0",
+          "unreal_profit_wan": "-549.73"
+        },
+        "FY22": {
+          "rev": "29.1232",
+          "np": "1.2582",
+          "eq": "7.2625",
+          "liab": "16.7291",
+          "assets": "23.9917",
+          "div_recv": "0",
+          "unreal_profit_wan": "-517.87"
+        },
+        "FY23": {
+          "rev": "27.3089",
+          "np": "1.4221",
+          "eq": "8.7588",
+          "liab": "15.0009",
+          "assets": "23.7597",
+          "div_recv": "0",
+          "unreal_profit_wan": "-53.32"
+        },
+        "FY24": {
+          "rev": "26.6365",
+          "np": "1.8814",
+          "eq": "10.5514",
+          "liab": "12.6118",
+          "assets": "23.1632",
+          "div_recv": "0",
+          "unreal_profit_wan": "-1098.21"
+        },
+        "FY25": {
+          "rev": "25.9314",
+          "np": "1.5425",
+          "eq": "12.1169",
+          "liab": "12.4255",
+          "assets": "24.5424",
+          "div_recv": "0",
+          "unreal_profit_wan": "-1956.60"
+        },
+        "26H1": {
+          "rev": "11.3553",
+          "np": "0.2475",
+          "eq": "12.4399",
+          "liab": "11.6240",
+          "assets": "24.0639",
+          "div_recv": "0",
+          "unreal_profit_wan": "-1603.16"
+        }
+      }
+    }
+  },
+  "module3_tariff_and_lixin_bridge": {
+    "power_cost_unit_5y": {
+      "FY21": {
+        "gm_pct": "7.20",
+        "rev_ex_vat_yuan_kwh": "0.3447",
+        "fuel_ex_vat_yuan_kwh": "0.2748",
+        "da_ex_vat_yuan_kwh": "0.0206",
+        "non_fuel_yuan_kwh": "0.0451",
+        "spark_spread_yuan_kwh": "0.0699",
+        "fuel_share_pct": "85.91",
+        "da_share_pct": "6.46"
+      },
+      "FY22": {
+        "gm_pct": "22.68",
+        "rev_ex_vat_yuan_kwh": "0.4120",
+        "fuel_ex_vat_yuan_kwh": "0.2695",
+        "da_ex_vat_yuan_kwh": "0.0200",
+        "non_fuel_yuan_kwh": "0.0490",
+        "spark_spread_yuan_kwh": "0.1425",
+        "fuel_share_pct": "84.61",
+        "da_share_pct": "6.29"
+      },
+      "FY23": {
+        "gm_pct": "22.80",
+        "rev_ex_vat_yuan_kwh": "0.4109",
+        "fuel_ex_vat_yuan_kwh": "0.2665",
+        "da_ex_vat_yuan_kwh": "0.0206",
+        "non_fuel_yuan_kwh": "0.0507",
+        "spark_spread_yuan_kwh": "0.1444",
+        "fuel_share_pct": "84.01",
+        "da_share_pct": "6.50"
+      },
+      "FY24": {
+        "gm_pct": "19.59",
+        "rev_ex_vat_yuan_kwh": "0.4088",
+        "fuel_ex_vat_yuan_kwh": "0.2747",
+        "da_ex_vat_yuan_kwh": "0.0216",
+        "non_fuel_yuan_kwh": "0.0541",
+        "spark_spread_yuan_kwh": "0.1341",
+        "fuel_share_pct": "83.56",
+        "da_share_pct": "6.57"
+      },
+      "FY25": {
+        "gm_pct": "11.27",
+        "rev_ex_vat_yuan_kwh": "0.3766",
+        "fuel_ex_vat_yuan_kwh": "0.2665",
+        "da_ex_vat_yuan_kwh": "0.0305",
+        "non_fuel_yuan_kwh": "0.0677",
+        "spark_spread_yuan_kwh": "0.1101",
+        "fuel_share_pct": "79.74",
+        "da_share_pct": "9.13"
+      }
+    },
+    "lixin_fy24_fy25_bridge": {
+      "gp_fy24_yi": "9.7838",
+      "gp_fy25_yi": "5.7108",
+      "gp_drop_yi": "-4.0730",
+      "vol_net_effect_yi": "1.6478",
+      "price_effect_yi": "-4.3286",
+      "fuel_unit_effect_yi": "1.1036",
+      "da_delta_yi": "-1.4618",
+      "repair_delta_yi": "-0.6688",
+      "other_fixed_delta_yi": "-0.3679",
+      "p24_ex_vat": "0.4088",
+      "p25_ex_vat": "0.3766",
+      "f24_ex_vat": "0.2747",
+      "f25_ex_vat": "0.2665"
+    },
+    "q26_single_quarter_derived": {
+      "26Q1": {
+        "gen": "59.56",
+        "grid": "56.42",
+        "price_ex_vat": "0.3589"
+      },
+      "26Q2_est": {
+        "gen": "63.46",
+        "grid": "59.82",
+        "price_ex_vat": "0.3717"
+      },
+      "26Q3_est": {
+        "gen": "85.19",
+        "grid": "80.36",
+        "price_ex_vat": "0.3763"
+      },
+      "9M26": {
+        "gen": "208.21",
+        "grid": "196.60",
+        "price_ex_vat": "0.3699"
+      }
+    },
+    "two_part_tariff_decomp": {
+      "FY24": {
+        "comp_ex_vat": "0.4088",
+        "cap_per_kwh_ex_vat": "0.0172",
+        "energy_ex_vat": "0.3917",
+        "energy_incl_vat": "0.4426"
+      },
+      "FY25": {
+        "comp_ex_vat": "0.3766",
+        "cap_per_kwh_ex_vat": "0.0217",
+        "energy_ex_vat": "0.3549",
+        "energy_incl_vat": "0.4010"
+      },
+      "26H1": {
+        "comp_ex_vat": "0.3655",
+        "cap_per_kwh_ex_vat": "0.0374",
+        "energy_ex_vat": "0.3281",
+        "energy_incl_vat": "0.3707"
+      },
+      "27E_266bkwh": {
+        "cap_rev_yi": "11.61",
+        "cap_per_kwh_ex_vat": "0.0436",
+        "cap_per_kwh_incl_vat": "0.0493",
+        "assumed_comp_ex_vat_if_flat_9m26": "0.3699",
+        "implied_energy_ex_vat": "0.3263",
+        "implied_energy_incl_vat": "0.3687"
+      }
+    }
+  },
+  "module4_2027_roic_and_matrix": {
+    "plant_base_2027": {
+      "利辛一二期(坑口55%)": {
+        "gen_bkwh": "122.84",
+        "grid_bkwh": "116.45",
+        "rev_yi": "42.16",
+        "fuel_per_kwh": "0.2599",
+        "spark_spread": "0.1021",
+        "da_yi": "4.20",
+        "int_yi": "0.55",
+        "ebit_yi": "3.39",
+        "nopat_yi": "2.54",
+        "np_yi": "2.13",
+        "np_parent_yi": "1.17",
+        "ic_yi": "52.00",
+        "roic_pct": "4.88",
+        "roe_pct": "7.33"
+      },
+      "上饶发电(江西65%)": {
+        "gen_bkwh": "68.00",
+        "grid_bkwh": "64.74",
+        "rev_yi": "25.12",
+        "fuel_per_kwh": "0.2740",
+        "spark_spread": "0.1140",
+        "da_yi": "3.05",
+        "int_yi": "1.13",
+        "ebit_yi": "1.78",
+        "nopat_yi": "1.34",
+        "np_yi": "0.49",
+        "np_parent_yi": "0.32",
+        "ic_yi": "63.50",
+        "roic_pct": "2.10",
+        "roe_pct": "2.97"
+      },
+      "滁州发电(安徽85%)": {
+        "gen_bkwh": "44.88",
+        "grid_bkwh": "42.64",
+        "rev_yi": "15.56",
+        "fuel_per_kwh": "0.2626",
+        "spark_spread": "0.1024",
+        "da_yi": "1.95",
+        "int_yi": "0.58",
+        "ebit_yi": "0.61",
+        "nopat_yi": "0.46",
+        "np_yi": "0.03",
+        "np_parent_yi": "0.02",
+        "ic_yi": "40.50",
+        "roic_pct": "1.14",
+        "roe_pct": "0.17"
+      },
+      "六安能源(安徽55%)": {
+        "gen_bkwh": "44.88",
+        "grid_bkwh": "42.64",
+        "rev_yi": "15.56",
+        "fuel_per_kwh": "0.2653",
+        "spark_spread": "0.0997",
+        "da_yi": "1.95",
+        "int_yi": "0.64",
+        "ebit_yi": "0.50",
+        "nopat_yi": "0.37",
+        "np_yi": "-0.10",
+        "np_parent_yi": "-0.06",
+        "ic_yi": "38.30",
+        "roic_pct": "0.98",
+        "roe_pct": "-0.86"
+      }
+    },
+    "totals_base_2027": {
+      "gen_bkwh": "280.60",
+      "grid_bkwh": "266.46",
+      "rev_yi": "98.40",
+      "fuel_yi": "70.52",
+      "da_yi": "11.15",
+      "other_fixed_yi": "10.45",
+      "int_yi": "2.89",
+      "ebit_yi": "6.28",
+      "nopat_yi": "4.71",
+      "np_total_yi": "2.54",
+      "np_parent_yi": "1.46",
+      "ic_yi": "194.30",
+      "equity_yi": "73.80",
+      "parent_eq_yi": "47.19",
+      "roic_pct": "2.42",
+      "roe_total_pct": "3.44",
+      "roe_parent_pct": "3.09"
+    },
+    "sensitivity_matrix_4x4": [
+      {
+        "util_hours": 3200,
+        "gen_bkwh": "254.72",
+        "cells": {
+          "0.09": {
+            "grid_bkwh": "241.98",
+            "np_total_yi": "-2.04",
+            "np_parent_yi": "-1.27",
+            "roic_pct": "0.07"
+          },
+          "0.11": {
+            "grid_bkwh": "241.98",
+            "np_total_yi": "1.59",
+            "np_parent_yi": "1.00",
+            "roic_pct": "1.94"
+          },
+          "0.13": {
+            "grid_bkwh": "241.98",
+            "np_total_yi": "5.22",
+            "np_parent_yi": "3.26",
+            "roic_pct": "3.81"
+          },
+          "0.15": {
+            "grid_bkwh": "241.98",
+            "np_total_yi": "8.85",
+            "np_parent_yi": "5.53",
+            "roic_pct": "5.67"
+          }
+        }
+      },
+      {
+        "util_hours": 3520,
+        "gen_bkwh": "280.19",
+        "cells": {
+          "0.09": {
+            "grid_bkwh": "266.18",
+            "np_total_yi": "-0.40",
+            "np_parent_yi": "-0.25",
+            "roic_pct": "0.91"
+          },
+          "0.11": {
+            "grid_bkwh": "266.18",
+            "np_total_yi": "3.59",
+            "np_parent_yi": "2.24",
+            "roic_pct": "2.96"
+          },
+          "0.13": {
+            "grid_bkwh": "266.18",
+            "np_total_yi": "7.58",
+            "np_parent_yi": "4.74",
+            "roic_pct": "5.02"
+          },
+          "0.15": {
+            "grid_bkwh": "266.18",
+            "np_total_yi": "11.58",
+            "np_parent_yi": "7.23",
+            "roic_pct": "7.07"
+          }
+        }
+      },
+      {
+        "util_hours": 4000,
+        "gen_bkwh": "318.40",
+        "cells": {
+          "0.09": {
+            "grid_bkwh": "302.48",
+            "np_total_yi": "2.05",
+            "np_parent_yi": "1.28",
+            "roic_pct": "2.17"
+          },
+          "0.11": {
+            "grid_bkwh": "302.48",
+            "np_total_yi": "6.59",
+            "np_parent_yi": "4.12",
+            "roic_pct": "4.51"
+          },
+          "0.13": {
+            "grid_bkwh": "302.48",
+            "np_total_yi": "11.12",
+            "np_parent_yi": "6.95",
+            "roic_pct": "6.84"
+          },
+          "0.15": {
+            "grid_bkwh": "302.48",
+            "np_total_yi": "15.66",
+            "np_parent_yi": "9.79",
+            "roic_pct": "9.18"
+          }
+        }
+      },
+      {
+        "util_hours": 4500,
+        "gen_bkwh": "358.20",
+        "cells": {
+          "0.09": {
+            "grid_bkwh": "340.29",
+            "np_total_yi": "4.60",
+            "np_parent_yi": "2.87",
+            "roic_pct": "3.48"
+          },
+          "0.11": {
+            "grid_bkwh": "340.29",
+            "np_total_yi": "9.70",
+            "np_parent_yi": "6.06",
+            "roic_pct": "6.11"
+          },
+          "0.13": {
+            "grid_bkwh": "340.29",
+            "np_total_yi": "14.81",
+            "np_parent_yi": "9.25",
+            "roic_pct": "8.74"
+          },
+          "0.15": {
+            "grid_bkwh": "340.29",
+            "np_total_yi": "19.91",
+            "np_parent_yi": "12.44",
+            "roic_pct": "11.37"
+          }
+        }
+      }
+    ]
+  },
+  "module5_external_coal_audit": {
+    "std_coal_mt_27": "720.86",
+    "raw_4500_mt_27": "1121.34",
+    "mkt_5000_mt_27": "1009.20",
+    "non_pit_5000_mt_27": "588.28",
+    "related_limit_2027_yi": "70.80",
+    "est_ext_coal_purchase_yi": "46.05",
+    "est_ext_coal_mt_at_600": "767.50",
+    "non_pit_eq_pct": "67.84",
+    "swap_400mt_scenario": {
+      "coal_gain_ebt_yi": "4.40",
+      "elec_saving_ebt_yi": "0.40",
+      "total_parent_after_tax_gain_yi": "3.50"
+    },
+    "non_pit_3plants_roic_check": {
+      "ic_yi": "142.30",
+      "nopat_yi": "2.17",
+      "roic_pct": "1.52"
+    }
+  },
+  "module6_renewables_pipeline": {
+    "projects": [
+      {
+        "name": "亳州利辛一期 10 万 kW 风电（利辛南部风电场 EPC）",
+        "entity": "亳州市中新新能源 (100%)",
+        "budget_yi": "5.8473",
+        "ann_dyn_budget_yi": "6.6783",
+        "spent_26h1_yi": "3.3331",
+        "note": "26H1进度57.00%，公告称即将全容量并网"
+      },
+      {
+        "name": "中新海螺明光市岭西/岭东风电场",
+        "entity": "中新绿能(明光)新能源 (60%)",
+        "budget_yi": "14.6467",
+        "ann_dyn_budget_yi": "14.6467",
+        "spent_26h1_yi": "1.2023",
+        "note": "26H1进度8.21%，剩余13.44亿为最大新能源Capex"
+      },
+      {
+        "name": "中新电投(明光)太阳能光伏",
+        "entity": "联营企业 (40%)",
+        "budget_yi": "0",
+        "ann_dyn_budget_yi": "0",
+        "spent_26h1_yi": "0.4000",
+        "note": "26H1新设实缴出资0.40亿，权益法核算"
+      },
+      {
+        "name": "新集晶科(横峰县)新能源",
+        "entity": "控股子公司 (65%)",
+        "budget_yi": "0",
+        "ann_dyn_budget_yi": "0",
+        "spent_26h1_yi": "0",
+        "note": "注册资本3.20亿尚未实缴（权益认缴2.08亿）"
+      },
+      {
+        "name": "中煤新集(滁州/上饶/江西)/淮南新能源",
+        "entity": "控股80%-100%",
+        "budget_yi": "0",
+        "ann_dyn_budget_yi": "0",
+        "spent_26h1_yi": "0.5800",
+        "note": "上饶/江西/淮南合计实缴约0.58亿，滁州1000万未实缴"
+      }
+    ],
+    "remaining_capex_book_budget_yi": "15.96",
+    "remaining_capex_dyn_budget_yi": "16.79"
+  },
+  "assertions": [
+    {
+      "name": "基线对齐：总市值(亿元)",
+      "lhs": "273.5612",
+      "rhs": "273.5612",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "基线对齐：PB_26Q3",
+      "lhs": "1.4861",
+      "rhs": "1.4861",
+      "diff": "0.0000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "26H1 四控电厂营收合计 vs 附注七.61(2)(万元)",
+      "lhs": "425356.69",
+      "rhs": "425356.6818",
+      "diff": "0.0082",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "基线对齐：26H1 真实电力外销收入(亿元)",
+      "lhs": "42.5357",
+      "rhs": "42.5357",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "控股煤电总装机(MW)",
+      "lhs": "7960",
+      "rhs": "7960",
+      "diff": "0",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "控股煤电权益装机(MW)",
+      "lhs": "4974.00",
+      "rhs": "4974",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "含参股宣城总权益装机(MW)",
+      "lhs": "5606.10",
+      "rhs": "5606.1",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "装机加权少数股东比例(%)",
+      "lhs": "37.51",
+      "rhs": "37.51",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "利辛发电 资产合计恒等",
+      "lhs": "678131.67",
+      "rhs": "678131.67",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "利辛发电 负债合计恒等",
+      "lhs": "388954.35",
+      "rhs": "388954.35",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "利辛发电 少数股东权益勾稽(万元)",
+      "lhs": "130129.7940",
+      "rhs": "130164.2225",
+      "diff": "34.4285",
+      "tol": "40",
+      "passed": true
+    },
+    {
+      "name": "利辛发电 少数股东损益勾稽(万元)",
+      "lhs": "2920.3470",
+      "rhs": "2920.344977",
+      "diff": "0.002023",
+      "tol": "0.5",
+      "passed": true
+    },
+    {
+      "name": "滁州发电 资产合计恒等",
+      "lhs": "511527.27",
+      "rhs": "511527.27",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "滁州发电 负债合计恒等",
+      "lhs": "347692.98",
+      "rhs": "347692.98",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "滁州发电 少数股东权益勾稽(万元)",
+      "lhs": "24575.1435",
+      "rhs": "24582.901273",
+      "diff": "7.757773",
+      "tol": "40",
+      "passed": true
+    },
+    {
+      "name": "滁州发电 少数股东损益勾稽(万元)",
+      "lhs": "518.6295",
+      "rhs": "518.629272",
+      "diff": "0.000228",
+      "tol": "0.5",
+      "passed": true
+    },
+    {
+      "name": "上饶发电 资产合计恒等",
+      "lhs": "811589.68",
+      "rhs": "811589.68",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "上饶发电 负债合计恒等",
+      "lhs": "648691.42",
+      "rhs": "648691.42",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "上饶发电 少数股东权益勾稽(万元)",
+      "lhs": "57014.3910",
+      "rhs": "57014.393057",
+      "diff": "0.002057",
+      "tol": "40",
+      "passed": true
+    },
+    {
+      "name": "上饶发电 少数股东损益勾稽(万元)",
+      "lhs": "1339.3765",
+      "rhs": "1339.375549",
+      "diff": "0.000951",
+      "tol": "0.5",
+      "passed": true
+    },
+    {
+      "name": "六安能源 资产合计恒等",
+      "lhs": "502611.12",
+      "rhs": "502611.12",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "六安能源 负债合计恒等",
+      "lhs": "387200.99",
+      "rhs": "387200.99",
+      "diff": "0.00",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "六安能源 少数股东权益勾稽(万元)",
+      "lhs": "51934.5585",
+      "rhs": "51934.556409",
+      "diff": "0.002091",
+      "tol": "40",
+      "passed": true
+    },
+    {
+      "name": "六安能源 少数股东损益勾稽(万元)",
+      "lhs": "572.3550",
+      "rhs": "572.356377",
+      "diff": "0.001377",
+      "tol": "0.5",
+      "passed": true
+    },
+    {
+      "name": "26H1 四控电厂合计总资产 vs 电力分部(亿元)",
+      "lhs": "250.385974",
+      "rhs": "250.3860",
+      "diff": "0.000026",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "26H1 四控电厂合计净利润 vs 电力分部(亿元)",
+      "lhs": "1.504588",
+      "rhs": "1.5046",
+      "diff": "0.000012",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "26H1 四控电厂归母净利润(亿元)",
+      "lhs": "0.9695",
+      "rhs": "0.9695",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "26H1 三大新建煤电合计转固(亿元)",
+      "lhs": "108.1021799009",
+      "rhs": "108.1022",
+      "diff": "0.0000200991",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "FY21 电力成本明细求和",
+      "lhs": "316308.78",
+      "rhs": "316308.78",
+      "diff": "0.00",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "FY22 电力成本明细求和",
+      "lhs": "323444.19",
+      "rhs": "323444.19",
+      "diff": "0.00",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "FY23 电力成本明细求和",
+      "lhs": "313145.35",
+      "rhs": "313145.35",
+      "diff": "0.00",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "FY24 电力成本明细求和",
+      "lhs": "401661.53",
+      "rhs": "401661.53",
+      "diff": "0.00",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "FY25 电力成本明细求和",
+      "lhs": "449357.26",
+      "rhs": "449357.27",
+      "diff": "0.01",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "利辛 FY24→FY25 毛利变动归因桥闭合(亿元)",
+      "lhs": "-4.072970439100000000000000006",
+      "rhs": "-4.0729704391",
+      "diff": "6E-27",
+      "tol": "0.005",
+      "passed": true
+    },
+    {
+      "name": "纯电量电价跌破安徽基准0.3844(含税)",
+      "detail": "26H1 implied energy incl VAT < 0.3844",
+      "passed": true
+    },
+    {
+      "name": "2027 基准模型发电量贴近目标 280 亿kWh",
+      "lhs": "280.60",
+      "rhs": "280.40",
+      "diff": "0.20",
+      "tol": "1.0",
+      "passed": true
+    },
+    {
+      "name": "2027 基准模型上网电量贴近目标 266 亿kWh",
+      "lhs": "266.46032",
+      "rhs": "266.20",
+      "diff": "0.26032",
+      "tol": "1.0",
+      "passed": true
+    },
+    {
+      "name": "利辛 26H1 净利大幅下滑(-64.38%)",
+      "detail": "26H1 vs 25H1 Lixin NP",
+      "passed": true
+    },
+    {
+      "name": "2027 基准全盘电力 ROIC 显著低于煤炭 ROA 10.6%",
+      "detail": "2027 base power ROIC check",
+      "passed": true
+    },
+    {
+      "name": "非坑口三电厂资本占新建总盘绝对多数",
+      "detail": "non_pit_ic=142.30",
+      "passed": true
+    },
+    {
+      "name": "全部四控电厂 26H1 OCF 合计(亿元)",
+      "detail": "ocf=1.553618",
+      "passed": true
+    }
+  ]
+}
