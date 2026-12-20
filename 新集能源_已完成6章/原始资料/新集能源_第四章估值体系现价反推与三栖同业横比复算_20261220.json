@@ -1,0 +1,1325 @@
+{
+  "meta": {
+    "company": "中煤新集能源股份有限公司（新集能源）",
+    "code": "601918.SH",
+    "chapter": "第4章：估值体系、现价反推与三栖同业穿透横比（全量审计修订版）",
+    "benchmark_date": "2026-12-18",
+    "fx_hkd_cny_cfets_1218": "0.85591",
+    "created": "2026-12-20",
+    "precision": "Decimal(28)",
+    "assertions_total": 42,
+    "assertions_passed": 42,
+    "assertions_failed": 0
+  },
+  "xinji_anchor": {
+    "close_cny": "10.56",
+    "market_cap_yi": "273.5612",
+    "bv_26q3_yi": "184.0765",
+    "bvps_26q3": "7.1057",
+    "pb_26q3": "1.4861",
+    "np_ttm_book_yi": "24.0678",
+    "np_ttm_kfe_yi": "24.1895",
+    "np_ttm_true_yi": "18.3306",
+    "pe_ttm_book": "11.37",
+    "pe_ttm_kfe": "11.31",
+    "pe_ttm_true": "14.92",
+    "roe_ttm_book_pct": "13.07",
+    "roe_ttm_true_pct": "9.96",
+    "ev_book_yi": "522.3163",
+    "ev_true_yi": "537.8777",
+    "ev_full_eng_yi": "574.3477",
+    "ev_true_over_mv": "1.97",
+    "da_ttm_26h1x2_yi": "21.5600",
+    "ebitda_ttm_primary_yi": "61.41",
+    "ev_book_over_ebitda": "8.51",
+    "ev_true_over_ebitda": "8.76",
+    "ev_full_eng_over_ebitda": "9.35",
+    "da_ttm_25h2_26h1_yi": "19.4103",
+    "ebitda_ttm_25h2_26h1_yi": "59.26",
+    "ev_true_over_ebitda_25h2_26h1": "9.08",
+    "fcf_simple_ttm_yi": "-10.79",
+    "fcf_yield_ttm_pct": "-3.94",
+    "div_fy25_yield_pct": "1.61",
+    "div_reg_022_yield_pct": "2.08",
+    "div_ltm12m_027_yield_pct": "2.56",
+    "implied_coal_ev_base_yi": "330.36",
+    "implied_coal_ev_per_res_yuan_t": "22.83",
+    "implied_coal_ev_per_cap_yuan_t": "1405.78"
+  },
+  "zhongmei_penetration": {
+    "cash_book_26q3_yi": "973.38",
+    "restricted_26h1_yi": "119.91",
+    "free_cash_est_yi": "853.47",
+    "debt5_26q3_yi": "745.16",
+    "other_cl_deposits_26q3_yi": "405.99",
+    "net_debt_apparent_yi": "-228.22",
+    "net_debt_penetrated_yi": "297.68",
+    "note": "其他流动负债含极少量预收增值税/待转销项税，扣除后真实净负债仍约~290亿元，非表观净现金228亿元"
+  },
+  "peers_11_matrix": [
+    {
+      "code": "601918",
+      "name": "新集能源",
+      "group": "煤电一体化",
+      "source": "已核原件(第1-3章)",
+      "close_1218": "10.56",
+      "mc_a_yi": "273.56",
+      "mc_ah_yi": "273.56",
+      "bv_book_yi": "184.08",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "184.08",
+      "pb_book_a": "1.49",
+      "pb_true_a": "1.49",
+      "pb_true_ah": "1.49",
+      "np_ttm_common_yi": "24.07",
+      "pe_true_a": "11.37",
+      "roe_ttm_true_pct": "13.07",
+      "ev_a_yi": "537.88",
+      "ev_ah_yi": "537.88",
+      "ev_over_mv_a": "1.97",
+      "ev_over_mv_ah": "1.97",
+      "debt_ratio_pct": "63.18",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.17",
+      "div_fy25_yield_pct": "1.61",
+      "dps_ltm": "0.27",
+      "div_ltm_yield_pct": "2.56",
+      "fcf_simple_ttm_yi": "-10.79",
+      "fcf_yield_a_pct": "-3.94",
+      "fcf_yield_ah_pct": "-3.94",
+      "ev_ah_per_res_yuan_t": "37.18",
+      "ev_ah_per_cap_yuan_t": "2288.84",
+      "reserves_yit": "14.4688",
+      "cap_want": "2350",
+      "reserves_note": "在产五矿可采(含杨村18.31亿t)",
+      "cap_note": "核定产能(FY25商品煤1975.82万t)",
+      "pe_api": "11.37",
+      "pb_api": "1.49"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "group": "煤电运龙头",
+      "source": "复用华阳仓+26Q3报表校准",
+      "close_1218": "50.99",
+      "mc_a_yi": "11149.69",
+      "mc_ah_yi": "10585.83",
+      "bv_book_yi": "4445.69",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "4445.69",
+      "pb_book_a": "2.51",
+      "pb_true_a": "2.51",
+      "pb_true_ah": "2.38",
+      "np_ttm_common_yi": "592.04",
+      "pe_true_a": "18.83",
+      "roe_ttm_true_pct": "13.32",
+      "ev_a_yi": "12592.10",
+      "ev_ah_yi": "12028.24",
+      "ev_over_mv_a": "1.13",
+      "ev_over_mv_ah": "1.14",
+      "debt_ratio_pct": "40.83",
+      "debt_ratio_note": "26Q3并表后(原稿25.8%为重组前)",
+      "dps_fy25": "2.01",
+      "div_fy25_yield_pct": "3.94",
+      "dps_ltm": "2.01",
+      "div_ltm_yield_pct": "3.94",
+      "fcf_simple_ttm_yi": "369.12",
+      "fcf_yield_a_pct": "3.31",
+      "fcf_yield_ah_pct": "3.49",
+      "ev_ah_per_res_yuan_t": "69.49",
+      "ev_ah_per_cap_yuan_t": "3621.87",
+      "reserves_yit": "173.1",
+      "cap_want": "33210",
+      "reserves_note": "中国标准可采(25AR)",
+      "cap_note": "FY25商品煤产量",
+      "pe_api": "20.47",
+      "pb_api": "2.51"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "group": "动力煤龙头",
+      "source": "复用华阳仓已核+12/18市值",
+      "close_1218": "29.44",
+      "mc_a_yi": "2854.21",
+      "mc_ah_yi": "2854.21",
+      "bv_book_yi": "1074.54",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "1074.54",
+      "pb_book_a": "2.66",
+      "pb_true_a": "2.66",
+      "pb_true_ah": "2.66",
+      "np_ttm_common_yi": "211.17",
+      "pe_true_a": "13.52",
+      "roe_ttm_true_pct": "19.65",
+      "ev_a_yi": "3137.47",
+      "ev_ah_yi": "3137.47",
+      "ev_over_mv_a": "1.10",
+      "ev_over_mv_ah": "1.10",
+      "debt_ratio_pct": "37.00",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.948",
+      "div_fy25_yield_pct": "3.22",
+      "dps_ltm": "0.967",
+      "div_ltm_yield_pct": "3.28",
+      "fcf_simple_ttm_yi": "300.74",
+      "fcf_yield_a_pct": "10.54",
+      "fcf_yield_ah_pct": "10.54",
+      "ev_ah_per_res_yuan_t": "27.26",
+      "ev_ah_per_cap_yuan_t": "1913.09",
+      "reserves_yit": "115.11",
+      "cap_want": "16400",
+      "reserves_note": "可采储量(25AR)",
+      "cap_note": "核定产能(FY25原煤17489万t)",
+      "pe_api": "13.52",
+      "pb_api": "2.67"
+    },
+    {
+      "code": "601898",
+      "name": "中煤能源",
+      "group": "煤电一体化",
+      "source": "26Q3报表+26H1附注穿透",
+      "close_1218": "14.08",
+      "mc_a_yi": "1866.82",
+      "mc_ah_yi": "1658.02",
+      "bv_book_yi": "1684.33",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "1684.33",
+      "pb_book_a": "1.11",
+      "pb_true_a": "1.11",
+      "pb_true_ah": "0.98",
+      "np_ttm_common_yi": "181.48",
+      "pe_true_a": "10.29",
+      "roe_ttm_true_pct": "10.77",
+      "ev_a_yi": "2571.59",
+      "ev_ah_yi": "2362.79",
+      "ev_over_mv_a": "1.38",
+      "ev_over_mv_ah": "1.43",
+      "debt_ratio_pct": "46.52",
+      "debt_ratio_note": "含财务公司吸存405.99亿(其他流动负债)",
+      "dps_fy25": "0.383",
+      "div_fy25_yield_pct": "2.72",
+      "dps_ltm": "0.401",
+      "div_ltm_yield_pct": "2.85",
+      "fcf_simple_ttm_yi": "142.22",
+      "fcf_yield_a_pct": "7.62",
+      "fcf_yield_ah_pct": "8.58",
+      "ev_ah_per_res_yuan_t": "18.31",
+      "ev_ah_per_cap_yuan_t": "1748.92",
+      "reserves_yit": "129.05",
+      "cap_want": "13510",
+      "reserves_note": "可采储量(25AR)",
+      "cap_note": "FY25自产商品煤产量",
+      "pe_api": "10.29",
+      "pb_api": "1.11"
+    },
+    {
+      "code": "002128",
+      "name": "电投能源",
+      "group": "煤电铝一体化",
+      "source": "26Q3报表+重组公告快照",
+      "close_1218": "26.21",
+      "mc_a_yi": "819.45",
+      "mc_ah_yi": "819.45",
+      "bv_book_yi": "552.02",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "552.02",
+      "pb_book_a": "1.48",
+      "pb_true_a": "1.48",
+      "pb_true_ah": "1.48",
+      "np_ttm_common_yi": "77.52",
+      "pe_true_a": "10.57",
+      "roe_ttm_true_pct": "14.04",
+      "ev_a_yi": "946.95",
+      "ev_ah_yi": "946.95",
+      "ev_over_mv_a": "1.16",
+      "ev_over_mv_ah": "1.16",
+      "debt_ratio_pct": "27.94",
+      "debt_ratio_note": "重组白音华后现金大增(不含受限拆解)",
+      "dps_fy25": "1.00",
+      "div_fy25_yield_pct": "3.82",
+      "dps_ltm": "1.00",
+      "div_ltm_yield_pct": "3.82",
+      "fcf_simple_ttm_yi": "82.46",
+      "fcf_yield_a_pct": "10.06",
+      "fcf_yield_ah_pct": "10.06",
+      "ev_ah_per_res_yuan_t": "39.18",
+      "ev_ah_per_cap_yuan_t": "1503.10",
+      "reserves_yit": "24.17",
+      "cap_want": "6300",
+      "reserves_note": "保有储量(25YE，另含电解铝)",
+      "cap_note": "重组后核定产能(含白音华1500万t)",
+      "pe_api": "10.57",
+      "pb_api": "1.48"
+    },
+    {
+      "code": "600985",
+      "name": "淮北矿业",
+      "group": "两淮同区煤企",
+      "source": "复用华阳仓已核+12/18市值",
+      "close_1218": "14.40",
+      "mc_a_yi": "387.83",
+      "mc_ah_yi": "387.83",
+      "bv_book_yi": "432.45",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "432.45",
+      "pb_book_a": "0.90",
+      "pb_true_a": "0.90",
+      "pb_true_ah": "0.90",
+      "np_ttm_common_yi": "25.82",
+      "pe_true_a": "15.02",
+      "roe_ttm_true_pct": "5.97",
+      "ev_a_yi": "527.29",
+      "ev_ah_yi": "527.29",
+      "ev_over_mv_a": "1.36",
+      "ev_over_mv_ah": "1.36",
+      "debt_ratio_pct": "47.00",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.25",
+      "div_fy25_yield_pct": "1.74",
+      "dps_ltm": "0.35",
+      "div_ltm_yield_pct": "2.43",
+      "fcf_simple_ttm_yi": "0.94",
+      "fcf_yield_a_pct": "0.24",
+      "fcf_yield_ah_pct": "0.24",
+      "ev_ah_per_res_yuan_t": "26.27",
+      "ev_ah_per_cap_yuan_t": "3033.23",
+      "reserves_yit": "20.072",
+      "cap_want": "1738.38",
+      "reserves_note": "保有/可采口径(25AR)",
+      "cap_note": "FY25洗精煤/商品煤(含化工)",
+      "pe_api": "15.02",
+      "pb_api": "0.90"
+    },
+    {
+      "code": "600348",
+      "name": "华阳股份",
+      "group": "高瓦斯煤炭",
+      "source": "复用华阳仓已核+12/18市值",
+      "close_1218": "8.38",
+      "mc_a_yi": "302.31",
+      "mc_ah_yi": "302.31",
+      "bv_book_yi": "381.44",
+      "perp_debt_yi": "95.00",
+      "bv_true_yi": "281.66",
+      "pb_book_a": "0.79",
+      "pb_true_a": "1.07",
+      "pb_true_ah": "1.07",
+      "np_ttm_common_yi": "20.45",
+      "pe_true_a": "14.78",
+      "roe_ttm_true_pct": "7.26",
+      "ev_a_yi": "636.25",
+      "ev_ah_yi": "636.25",
+      "ev_over_mv_a": "2.10",
+      "ev_over_mv_ah": "2.10",
+      "debt_ratio_pct": "56.00",
+      "debt_ratio_note": "表观未含备考95亿永续债",
+      "dps_fy25": "0.237",
+      "div_fy25_yield_pct": "2.83",
+      "dps_ltm": "0.237",
+      "div_ltm_yield_pct": "2.83",
+      "fcf_simple_ttm_yi": "-12.19",
+      "fcf_yield_a_pct": "-4.03",
+      "fcf_yield_ah_pct": "-4.03",
+      "ev_ah_per_res_yuan_t": "21.69",
+      "ev_ah_per_cap_yuan_t": "1386.17",
+      "reserves_yit": "29.33",
+      "cap_want": "4590",
+      "reserves_note": "保有/评估可采口径",
+      "cap_note": "核定产能(FY25原煤4161万t)",
+      "pe_api": "13.37",
+      "pb_api": "1.07"
+    },
+    {
+      "code": "600546",
+      "name": "山煤国际",
+      "group": "山西动力煤",
+      "source": "复用华阳仓已核+12/18市值",
+      "close_1218": "11.37",
+      "mc_a_yi": "225.41",
+      "mc_ah_yi": "225.41",
+      "bv_book_yi": "171.43",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "171.43",
+      "pb_book_a": "1.31",
+      "pb_true_a": "1.31",
+      "pb_true_ah": "1.31",
+      "np_ttm_common_yi": "16.46",
+      "pe_true_a": "13.69",
+      "roe_ttm_true_pct": "9.60",
+      "ev_a_yi": "278.86",
+      "ev_ah_yi": "278.86",
+      "ev_over_mv_a": "1.24",
+      "ev_over_mv_ah": "1.24",
+      "debt_ratio_pct": "49.00",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.355",
+      "div_fy25_yield_pct": "3.12",
+      "dps_ltm": "0.355",
+      "div_ltm_yield_pct": "3.12",
+      "fcf_simple_ttm_yi": "34.25",
+      "fcf_yield_a_pct": "15.20",
+      "fcf_yield_ah_pct": "15.20",
+      "ev_ah_per_res_yuan_t": "40.30",
+      "ev_ah_per_cap_yuan_t": "794.70",
+      "reserves_yit": "6.919",
+      "cap_want": "3509",
+      "reserves_note": "保有/可采口径(25AR，偏低)",
+      "cap_note": "FY25原煤产量",
+      "pe_api": "13.70",
+      "pb_api": "1.31"
+    },
+    {
+      "code": "000543",
+      "name": "皖能电力",
+      "group": "安徽区域火电",
+      "source": "26Q3报表+公开25AR",
+      "close_1218": "7.56",
+      "mc_a_yi": "171.37",
+      "mc_ah_yi": "171.37",
+      "bv_book_yi": "175.46",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "175.46",
+      "pb_book_a": "0.98",
+      "pb_true_a": "0.98",
+      "pb_true_ah": "0.98",
+      "np_ttm_common_yi": "12.50",
+      "pe_true_a": "13.71",
+      "roe_ttm_true_pct": "7.12",
+      "ev_a_yi": "731.67",
+      "ev_ah_yi": "731.67",
+      "ev_over_mv_a": "4.27",
+      "ev_over_mv_ah": "4.27",
+      "debt_ratio_pct": "64.00",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.379",
+      "div_fy25_yield_pct": "5.01",
+      "dps_ltm": "0.379",
+      "div_ltm_yield_pct": "5.01",
+      "fcf_simple_ttm_yi": "11.00",
+      "fcf_yield_a_pct": "6.42",
+      "fcf_yield_ah_pct": "6.42",
+      "ev_ah_per_res_yuan_t": "N/A",
+      "ev_ah_per_cap_yuan_t": "N/A",
+      "reserves_yit": "N/A",
+      "cap_want": "N/A",
+      "reserves_note": "纯火电",
+      "cap_note": "纯火电",
+      "pe_api": "13.70",
+      "pb_api": "0.98"
+    },
+    {
+      "code": "600011",
+      "name": "华能国际",
+      "group": "全国火电龙头",
+      "source": "26Q3报表+25AR永续息实绩",
+      "close_1218": "7.51",
+      "mc_a_yi": "1178.93",
+      "mc_ah_yi": "1073.55",
+      "bv_book_yi": "1434.66",
+      "perp_debt_yi": "774.49",
+      "bv_true_yi": "660.17",
+      "pb_book_a": "0.82",
+      "pb_true_a": "1.79",
+      "pb_true_ah": "1.63",
+      "np_ttm_common_yi": "46.18",
+      "pe_true_a": "25.53",
+      "roe_ttm_true_pct": "7.00",
+      "ev_a_yi": "5613.73",
+      "ev_ah_yi": "5508.35",
+      "ev_over_mv_a": "4.76",
+      "ev_over_mv_ah": "5.13",
+      "debt_ratio_pct": "65.32",
+      "debt_ratio_note": "还原永续债后77.77%",
+      "dps_fy25": "0.40",
+      "div_fy25_yield_pct": "5.33",
+      "dps_ltm": "0.40",
+      "div_ltm_yield_pct": "5.33",
+      "fcf_simple_ttm_yi": "23.28",
+      "fcf_yield_a_pct": "1.97",
+      "fcf_yield_ah_pct": "2.17",
+      "ev_ah_per_res_yuan_t": "N/A",
+      "ev_ah_per_cap_yuan_t": "N/A",
+      "reserves_yit": "N/A",
+      "cap_want": "N/A",
+      "reserves_note": "纯火电",
+      "cap_note": "纯火电",
+      "pe_api": "15.95",
+      "pb_api": "1.79"
+    },
+    {
+      "code": "600023",
+      "name": "浙能电力",
+      "group": "华东区域火电",
+      "source": "26Q3报表+公开25AR",
+      "close_1218": "5.45",
+      "mc_a_yi": "730.78",
+      "mc_ah_yi": "730.78",
+      "bv_book_yi": "739.00",
+      "perp_debt_yi": "0.00",
+      "bv_true_yi": "739.00",
+      "pb_book_a": "0.99",
+      "pb_true_a": "0.99",
+      "pb_true_ah": "0.99",
+      "np_ttm_common_yi": "27.44",
+      "pe_true_a": "26.63",
+      "roe_ttm_true_pct": "3.71",
+      "ev_a_yi": "1202.98",
+      "ev_ah_yi": "1202.98",
+      "ev_over_mv_a": "1.65",
+      "ev_over_mv_ah": "1.65",
+      "debt_ratio_pct": "45.42",
+      "debt_ratio_note": "零永续债",
+      "dps_fy25": "0.33",
+      "div_fy25_yield_pct": "6.06",
+      "dps_ltm": "0.33",
+      "div_ltm_yield_pct": "6.06",
+      "fcf_simple_ttm_yi": "5.16",
+      "fcf_yield_a_pct": "0.71",
+      "fcf_yield_ah_pct": "0.71",
+      "ev_ah_per_res_yuan_t": "N/A",
+      "ev_ah_per_cap_yuan_t": "N/A",
+      "reserves_yit": "N/A",
+      "cap_want": "N/A",
+      "reserves_note": "纯火电",
+      "cap_note": "纯火电",
+      "pe_api": "26.63",
+      "pb_api": "0.99"
+    }
+  ],
+  "peer_10_medians_ex_xinji": {
+    "fy25_div_yield_min_max_med": [
+      "1.74",
+      "6.06",
+      "3.52"
+    ],
+    "ltm_div_yield_min_max_med": [
+      "2.43",
+      "6.06",
+      "3.55"
+    ],
+    "fcf_yield_ah_min_max_med": [
+      "-4.03",
+      "15.20",
+      "4.96"
+    ]
+  },
+  "ols_models": {
+    "group_a_primary_n8_ah": {
+      "n": 8,
+      "sample": [
+        "中国神华",
+        "陕西煤业",
+        "中煤能源",
+        "淮北矿业",
+        "华阳股份",
+        "山煤国际",
+        "皖能电力",
+        "浙能电力"
+      ],
+      "use_ah_pb": true,
+      "intercept": "0.2050",
+      "slope": "0.1244",
+      "r2": "0.7916",
+      "xinji_fit_pb_at_book_roe": "1.83",
+      "premium_at_book_roe_pct": "-18.87",
+      "xinji_fit_pb_at_true_roe": "1.44",
+      "premium_at_true_roe_pct": "2.92"
+    },
+    "group_b_coal_int_n6_ah": {
+      "n": 6,
+      "sample": [
+        "中国神华",
+        "陕西煤业",
+        "中煤能源",
+        "淮北矿业",
+        "华阳股份",
+        "山煤国际"
+      ],
+      "use_ah_pb": true,
+      "intercept": "-0.0084",
+      "slope": "0.1405",
+      "r2": "0.8105",
+      "xinji_fit_pb_at_book_roe": "1.83",
+      "premium_at_book_roe_pct": "-18.71",
+      "xinji_fit_pb_at_true_roe": "1.39",
+      "premium_at_true_roe_pct": "6.89"
+    },
+    "group_c_orig_n9_a_same": {
+      "n": 9,
+      "sample": [
+        "中国神华",
+        "陕西煤业",
+        "中煤能源",
+        "电投能源",
+        "淮北矿业",
+        "华阳股份",
+        "山煤国际",
+        "皖能电力",
+        "浙能电力"
+      ],
+      "use_ah_pb": false,
+      "intercept": "0.2522",
+      "slope": "0.1175",
+      "r2": "0.7375",
+      "xinji_fit_pb_at_book_roe": "1.79",
+      "premium_at_book_roe_pct": "-16.88",
+      "xinji_fit_pb_at_true_roe": "1.42",
+      "premium_at_true_roe_pct": "4.52"
+    }
+  },
+  "sotp_dual_track": {
+    "ctrl_pwr_eq_yi": "46.77",
+    "xuancheng_book_yi": "6.89",
+    "other_non_coal_book_yi": "6.95",
+    "coal_side_net_debt_yi": "102.00",
+    "track1_ev_ebitda": [
+      {
+        "scenario": "保守（低煤价/弱电厂/全额减值）",
+        "coal_ebitda_yi": "38.0",
+        "coal_ev_mult": "5.0",
+        "coal_ev_yi": "190.00",
+        "coal_net_debt_yi": "102.00",
+        "coal_eq_yi": "88.00",
+        "ctrl_pwr_val_yi": "25.72",
+        "ctrl_pwr_pb": "0.55",
+        "xuancheng_val_yi": "2.76",
+        "xuancheng_mult": "0.40",
+        "other_non_coal_val_yi": "5.56",
+        "other_mult": "0.80",
+        "imp_haircut_yi": "9.20",
+        "total_eq_yi": "112.84",
+        "vps_cny": "4.36",
+        "diff_vs_1056_pct": "-58.75"
+      },
+      {
+        "scenario": "基准（稳态煤/低ROIC电/半额勘探）",
+        "coal_ebitda_yi": "44.0",
+        "coal_ev_mult": "5.8",
+        "coal_ev_yi": "255.20",
+        "coal_net_debt_yi": "102.00",
+        "coal_eq_yi": "153.20",
+        "ctrl_pwr_val_yi": "35.08",
+        "ctrl_pwr_pb": "0.75",
+        "xuancheng_val_yi": "4.13",
+        "xuancheng_mult": "0.60",
+        "other_non_coal_val_yi": "6.95",
+        "other_mult": "1.00",
+        "imp_haircut_yi": "5.75",
+        "total_eq_yi": "193.61",
+        "vps_cny": "7.47",
+        "diff_vs_1056_pct": "-29.23"
+      },
+      {
+        "scenario": "乐观（高煤价/电厂修复/仅杨村）",
+        "coal_ebitda_yi": "50.0",
+        "coal_ev_mult": "6.5",
+        "coal_ev_yi": "325.00",
+        "coal_net_debt_yi": "102.00",
+        "coal_eq_yi": "223.00",
+        "ctrl_pwr_val_yi": "46.77",
+        "ctrl_pwr_pb": "1.00",
+        "xuancheng_val_yi": "5.51",
+        "xuancheng_mult": "0.80",
+        "other_non_coal_val_yi": "7.65",
+        "other_mult": "1.10",
+        "imp_haircut_yi": "2.30",
+        "total_eq_yi": "280.63",
+        "vps_cny": "10.83",
+        "diff_vs_1056_pct": "2.58"
+      }
+    ],
+    "track2_true_pe": [
+      {
+        "scenario": "保守（FY25锚真煤利）",
+        "coal_true_np_yi": "12.5",
+        "coal_pe": "10.0",
+        "coal_eq_yi": "125.00",
+        "ctrl_pwr_val_yi": "25.72",
+        "xuancheng_val_yi": "2.76",
+        "other_non_coal_val_yi": "5.56",
+        "imp_haircut_yi": "9.20",
+        "total_eq_yi": "149.84",
+        "vps_cny": "5.78",
+        "diff_vs_1056_pct": "-45.23"
+      },
+      {
+        "scenario": "基准（TTM锚真煤利）",
+        "coal_true_np_yi": "14.5",
+        "coal_pe": "12.0",
+        "coal_eq_yi": "174.00",
+        "ctrl_pwr_val_yi": "35.08",
+        "xuancheng_val_yi": "4.13",
+        "other_non_coal_val_yi": "6.95",
+        "imp_haircut_yi": "5.75",
+        "total_eq_yi": "214.41",
+        "vps_cny": "8.28",
+        "diff_vs_1056_pct": "-21.62"
+      },
+      {
+        "scenario": "乐观（高景气真煤利）",
+        "coal_true_np_yi": "17.0",
+        "coal_pe": "14.0",
+        "coal_eq_yi": "238.00",
+        "ctrl_pwr_val_yi": "46.77",
+        "xuancheng_val_yi": "5.51",
+        "other_non_coal_val_yi": "7.65",
+        "imp_haircut_yi": "2.30",
+        "total_eq_yi": "295.63",
+        "vps_cny": "11.41",
+        "diff_vs_1056_pct": "8.07"
+      }
+    ]
+  },
+  "reverse_dcf_multistage": {
+    "乐观": {
+      "Ke_8pct": {
+        "pv_explicit_yi": "91.57",
+        "required_tv_pv_yi": "181.99",
+        "tv_pct_of_mc": "66.53",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "18.34",
+          "g_1pct": "16.05",
+          "g_2pct": "13.76"
+        }
+      },
+      "Ke_9pct": {
+        "pv_explicit_yi": "89.80",
+        "required_tv_pv_yi": "183.76",
+        "tv_pct_of_mc": "67.17",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "21.42",
+          "g_1pct": "19.04",
+          "g_2pct": "16.66"
+        }
+      },
+      "Ke_10pct": {
+        "pv_explicit_yi": "88.08",
+        "required_tv_pv_yi": "185.48",
+        "tv_pct_of_mc": "67.80",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "24.69",
+          "g_1pct": "22.22",
+          "g_2pct": "19.75"
+        }
+      }
+    },
+    "基准": {
+      "Ke_8pct": {
+        "pv_explicit_yi": "47.72",
+        "required_tv_pv_yi": "225.84",
+        "tv_pct_of_mc": "82.55",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "22.76",
+          "g_1pct": "19.91",
+          "g_2pct": "17.07"
+        }
+      },
+      "Ke_9pct": {
+        "pv_explicit_yi": "46.70",
+        "required_tv_pv_yi": "226.86",
+        "tv_pct_of_mc": "82.93",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "26.44",
+          "g_1pct": "23.50",
+          "g_2pct": "20.57"
+        }
+      },
+      "Ke_10pct": {
+        "pv_explicit_yi": "45.71",
+        "required_tv_pv_yi": "227.85",
+        "tv_pct_of_mc": "83.29",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "30.33",
+          "g_1pct": "27.29",
+          "g_2pct": "24.26"
+        }
+      }
+    },
+    "下行": {
+      "Ke_8pct": {
+        "pv_explicit_yi": "6.18",
+        "required_tv_pv_yi": "267.38",
+        "tv_pct_of_mc": "97.74",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "26.95",
+          "g_1pct": "23.58",
+          "g_2pct": "20.21"
+        }
+      },
+      "Ke_9pct": {
+        "pv_explicit_yi": "5.95",
+        "required_tv_pv_yi": "267.61",
+        "tv_pct_of_mc": "97.83",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "31.19",
+          "g_1pct": "27.73",
+          "g_2pct": "24.26"
+        }
+      },
+      "Ke_10pct": {
+        "pv_explicit_yi": "5.73",
+        "required_tv_pv_yi": "267.84",
+        "tv_pct_of_mc": "97.91",
+        "req_fcfe_2030_by_g": {
+          "g_0pct": "35.65",
+          "g_1pct": "32.08",
+          "g_2pct": "28.52"
+        }
+      }
+    }
+  },
+  "gordon_implied_roe": {
+    "g_0pct": {
+      "Ke_8pct": {
+        "req_roe_pct": "11.89",
+        "req_np_yi": "21.88"
+      },
+      "Ke_9pct": {
+        "req_roe_pct": "13.38",
+        "req_np_yi": "24.62"
+      },
+      "Ke_10pct": {
+        "req_roe_pct": "14.86",
+        "req_np_yi": "27.36"
+      }
+    },
+    "g_1pct": {
+      "Ke_8pct": {
+        "req_roe_pct": "11.40",
+        "req_np_yi": "20.99"
+      },
+      "Ke_9pct": {
+        "req_roe_pct": "12.89",
+        "req_np_yi": "23.73"
+      },
+      "Ke_10pct": {
+        "req_roe_pct": "14.38",
+        "req_np_yi": "26.46"
+      }
+    },
+    "g_2pct": {
+      "Ke_8pct": {
+        "req_roe_pct": "10.92",
+        "req_np_yi": "20.10"
+      },
+      "Ke_9pct": {
+        "req_roe_pct": "12.40",
+        "req_np_yi": "22.83"
+      },
+      "Ke_10pct": {
+        "req_roe_pct": "13.89",
+        "req_np_yi": "25.57"
+      }
+    }
+  },
+  "dividend_yield_ladder": [
+    {
+      "payout_pct": "20.00",
+      "true_ttm_18.33": {
+        "div_yi": "3.67",
+        "yield_pct": "1.34"
+      },
+      "base_27e_21.50": {
+        "div_yi": "4.30",
+        "yield_pct": "1.57"
+      },
+      "book_ttm_24.07": {
+        "div_yi": "4.81",
+        "yield_pct": "1.76"
+      }
+    },
+    {
+      "payout_pct": "30.00",
+      "true_ttm_18.33": {
+        "div_yi": "5.50",
+        "yield_pct": "2.01"
+      },
+      "base_27e_21.50": {
+        "div_yi": "6.45",
+        "yield_pct": "2.36"
+      },
+      "book_ttm_24.07": {
+        "div_yi": "7.22",
+        "yield_pct": "2.64"
+      }
+    },
+    {
+      "payout_pct": "40.00",
+      "true_ttm_18.33": {
+        "div_yi": "7.33",
+        "yield_pct": "2.68"
+      },
+      "base_27e_21.50": {
+        "div_yi": "8.60",
+        "yield_pct": "3.14"
+      },
+      "book_ttm_24.07": {
+        "div_yi": "9.63",
+        "yield_pct": "3.52"
+      }
+    },
+    {
+      "payout_pct": "50.00",
+      "true_ttm_18.33": {
+        "div_yi": "9.17",
+        "yield_pct": "3.35"
+      },
+      "base_27e_21.50": {
+        "div_yi": "10.75",
+        "yield_pct": "3.93"
+      },
+      "book_ttm_24.07": {
+        "div_yi": "12.03",
+        "yield_pct": "4.40"
+      }
+    }
+  ],
+  "historical_bands": {
+    "pb_daily_10y_2016_2026": {
+      "n_days": 2649,
+      "min": "0.92",
+      "p25": "1.21",
+      "median": "1.52",
+      "p75": "1.97",
+      "max": "5.26",
+      "current_pb": "1.49",
+      "current_pct_rank": "47.00"
+    },
+    "pb_daily_5y_2021_2026": {
+      "n_days": 1445,
+      "min": "0.92",
+      "p25": "1.15",
+      "median": "1.33",
+      "p75": "1.58",
+      "max": "2.63",
+      "current_pb": "1.49",
+      "current_pct_rank": "66.51"
+    },
+    "pe_ye_2020_2025_pct_rank": "100.00",
+    "pe_ye_2021_2025_pct_rank": "100.00",
+    "year_end_2016_2025": [
+      {
+        "year": 2016,
+        "date": "2016-12-30",
+        "close": "4.72",
+        "bvps": "1.74",
+        "pb_ye": "2.71",
+        "np_parent_yi": "2.42",
+        "pe_ye": "50.58"
+      },
+      {
+        "year": 2017,
+        "date": "2017-12-29",
+        "close": "3.88",
+        "bvps": "1.85",
+        "pb_ye": "2.10",
+        "np_parent_yi": "0.22",
+        "pe_ye": "454.19"
+      },
+      {
+        "year": 2018,
+        "date": "2018-12-28",
+        "close": "3.01",
+        "bvps": "2.05",
+        "pb_ye": "1.47",
+        "np_parent_yi": "2.61",
+        "pe_ye": "29.84"
+      },
+      {
+        "year": 2019,
+        "date": "2019-12-31",
+        "close": "3.24",
+        "bvps": "2.35",
+        "pb_ye": "1.38",
+        "np_parent_yi": "5.76",
+        "pe_ye": "14.57"
+      },
+      {
+        "year": 2020,
+        "date": "2020-12-31",
+        "close": "3.13",
+        "bvps": "2.68",
+        "pb_ye": "1.17",
+        "np_parent_yi": "8.47",
+        "pe_ye": "9.57"
+      },
+      {
+        "year": 2021,
+        "date": "2021-12-31",
+        "close": "4.54",
+        "bvps": "3.71",
+        "pb_ye": "1.22",
+        "np_parent_yi": "26.62",
+        "pe_ye": "4.42"
+      },
+      {
+        "year": 2022,
+        "date": "2022-12-30",
+        "close": "4.19",
+        "bvps": "4.44",
+        "pb_ye": "0.94",
+        "np_parent_yi": "20.77",
+        "pe_ye": "5.23"
+      },
+      {
+        "year": 2023,
+        "date": "2023-12-29",
+        "close": "5.27",
+        "bvps": "5.22",
+        "pb_ye": "1.01",
+        "np_parent_yi": "21.09",
+        "pe_ye": "6.47"
+      },
+      {
+        "year": 2024,
+        "date": "2024-12-31",
+        "close": "7.18",
+        "bvps": "6.00",
+        "pb_ye": "1.20",
+        "np_parent_yi": "23.93",
+        "pe_ye": "7.77"
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-31",
+        "close": "6.61",
+        "bvps": "6.55",
+        "pb_ye": "1.01",
+        "np_parent_yi": "21.36",
+        "pe_ye": "8.02"
+      }
+    ]
+  },
+  "shareholders_26h1_to_26q3": {
+    "top10_26q3": [
+      {
+        "rank": 1,
+        "name": "中国中煤能源集团有限公司",
+        "shares_26q3": 826840926,
+        "pct_26q3": "31.92",
+        "shares_26h1": 826840926,
+        "pct_26h1": "31.92",
+        "chg_wan": "0.00",
+        "status": "不变（拟划转安徽公司）"
+      },
+      {
+        "rank": 2,
+        "name": "国华能源有限公司",
+        "shares_26q3": 196707787,
+        "pct_26q3": "7.59",
+        "shares_26h1": 196707787,
+        "pct_26h1": "7.59",
+        "chg_wan": "0.00",
+        "status": "冻结1144.16万股"
+      },
+      {
+        "rank": 3,
+        "name": "安徽新集煤电（集团）有限公司",
+        "shares_26q3": 185902860,
+        "pct_26q3": "7.18",
+        "shares_26h1": 185902860,
+        "pct_26h1": "7.18",
+        "chg_wan": "0.00",
+        "status": "26Q3末质押1945万股；11/24扩至9295万股(50%)"
+      },
+      {
+        "rank": 4,
+        "name": "国泰中证煤炭ETF",
+        "shares_26q3": 39729537,
+        "pct_26q3": "1.53",
+        "shares_26h1": 53153907,
+        "pct_26h1": "2.05",
+        "chg_wan": "-1342.44",
+        "status": "减仓-25.26%"
+      },
+      {
+        "rank": 5,
+        "name": "平安人寿－分红－个险分红专户",
+        "shares_26q3": 32549520,
+        "pct_26q3": "1.26",
+        "shares_26h1": 0,
+        "pct_26h1": "0.00",
+        "chg_wan": "+3254.95",
+        "status": "26Q3新进"
+      },
+      {
+        "rank": 6,
+        "name": "鹏华中国50开放式证券投资基金",
+        "shares_26q3": 21213800,
+        "pct_26q3": "0.82",
+        "shares_26h1": 22736800,
+        "pct_26h1": "0.88",
+        "chg_wan": "-152.30",
+        "status": "小幅减持-6.70%"
+      },
+      {
+        "rank": 7,
+        "name": "前海开源沪港深优势精选",
+        "shares_26q3": 20214700,
+        "pct_26q3": "0.78",
+        "shares_26h1": 19887300,
+        "pct_26h1": "0.77",
+        "chg_wan": "+32.74",
+        "status": "微增+1.65%"
+      },
+      {
+        "rank": 8,
+        "name": "中国诚通控股集团有限公司",
+        "shares_26q3": 19852899,
+        "pct_26q3": "0.77",
+        "shares_26h1": 19852899,
+        "pct_26h1": "0.77",
+        "chg_wan": "0.00",
+        "status": "不变"
+      },
+      {
+        "rank": 9,
+        "name": "香港中央结算有限公司（北向）",
+        "shares_26q3": 16884917,
+        "pct_26q3": "0.65",
+        "shares_26h1": 35173841,
+        "pct_26h1": "1.36",
+        "chg_wan": "-1828.89",
+        "status": "大幅减持-51.99%"
+      },
+      {
+        "rank": 10,
+        "name": "前海开源中国稀缺资产",
+        "shares_26q3": 16592900,
+        "pct_26q3": "0.64",
+        "shares_26h1": 0,
+        "pct_26h1": "0.00",
+        "chg_wan": "+1659.29",
+        "status": "26Q3新进"
+      }
+    ],
+    "exited_from_26h1": [
+      {
+        "name": "中国人寿保险－传统－普通保险产品",
+        "shares_26h1": 28194998,
+        "pct_26h1": "1.09"
+      },
+      {
+        "name": "基本养老保险基金一二零四组合",
+        "shares_26h1": 19870270,
+        "pct_26h1": "0.77"
+      }
+    ],
+    "top4_10_h1_pct": "7.69",
+    "top4_10_q3_pct": "6.45",
+    "top4_10_chg_pct": "-1.24"
+  },
+  "assertions": [
+    {
+      "name": "xj_mc_yi",
+      "passed": true,
+      "detail": "mc=273.5612"
+    },
+    {
+      "name": "xj_pb_26q3",
+      "passed": true,
+      "detail": "pb=1.4861"
+    },
+    {
+      "name": "xj_pe_ttm_book",
+      "passed": true,
+      "detail": "pe_book=11.37"
+    },
+    {
+      "name": "xj_pe_ttm_true",
+      "passed": true,
+      "detail": "pe_true=14.92"
+    },
+    {
+      "name": "xj_roe_ttm_book_1307",
+      "passed": true,
+      "detail": "roe_book=13.07"
+    },
+    {
+      "name": "xj_roe_ttm_true_996",
+      "passed": true,
+      "detail": "roe_true=9.96"
+    },
+    {
+      "name": "xj_ev_book",
+      "passed": true,
+      "detail": "ev_book=522.3163"
+    },
+    {
+      "name": "xj_ev_true",
+      "passed": true,
+      "detail": "ev_true=537.8777"
+    },
+    {
+      "name": "xj_ev_full_eng",
+      "passed": true,
+      "detail": "ev_full=574.3477"
+    },
+    {
+      "name": "xj_ebitda_no_double_count",
+      "passed": true,
+      "detail": "ebitda=61.41"
+    },
+    {
+      "name": "xj_ev_true_ebitda_876",
+      "passed": true,
+      "detail": "x=8.76"
+    },
+    {
+      "name": "xj_ev_full_ebitda_935",
+      "passed": true,
+      "detail": "x=9.35"
+    },
+    {
+      "name": "xj_div_12m_256",
+      "passed": true,
+      "detail": "div12m=2.56%"
+    },
+    {
+      "name": "xj_fcf_yield_neg",
+      "passed": true,
+      "detail": "fcf_y=-3.94%"
+    },
+    {
+      "name": "sh_mc_a_matches_api",
+      "passed": true,
+      "detail": "sh_a=11149.69"
+    },
+    {
+      "name": "zm_mc_a_matches_api",
+      "passed": true,
+      "detail": "zm_a=1866.82"
+    },
+    {
+      "name": "hn_mc_a_matches_api",
+      "passed": true,
+      "detail": "hn_a=1178.93"
+    },
+    {
+      "name": "hb_fy25_yield_174",
+      "passed": true,
+      "detail": "1.74"
+    },
+    {
+      "name": "hb_ltm_yield_243",
+      "passed": true,
+      "detail": "2.43"
+    },
+    {
+      "name": "sm_fy25_yield_322",
+      "passed": true,
+      "detail": "3.22"
+    },
+    {
+      "name": "zm_ltm_yield_285",
+      "passed": true,
+      "detail": "2.85"
+    },
+    {
+      "name": "zm_pen_net_debt_pos",
+      "passed": true,
+      "detail": "zm_nd_pen=297.68"
+    },
+    {
+      "name": "hn_true_pe_2553",
+      "passed": true,
+      "detail": "25.53"
+    },
+    {
+      "name": "hn_true_roe_700",
+      "passed": true,
+      "detail": "7.00"
+    },
+    {
+      "name": "hy_book_pb_079",
+      "passed": true,
+      "detail": "0.79"
+    },
+    {
+      "name": "dt_ev_94695",
+      "passed": true,
+      "detail": "946.95"
+    },
+    {
+      "name": "sh_debt_ratio_4083",
+      "passed": true,
+      "detail": "40.83"
+    },
+    {
+      "name": "zn_debt_ratio_4542",
+      "passed": true,
+      "detail": "45.42"
+    },
+    {
+      "name": "hn_debt_ratio_6532",
+      "passed": true,
+      "detail": "65.32"
+    },
+    {
+      "name": "ols_a_r2_gt_078",
+      "passed": true,
+      "detail": "R2_A=0.7916"
+    },
+    {
+      "name": "ols_b_r2_gt_075",
+      "passed": true,
+      "detail": "R2_B=0.8105"
+    },
+    {
+      "name": "sotp_ctrl_pwr_eq_4677",
+      "passed": true,
+      "detail": "ctrl_pwr_eq=46.77"
+    },
+    {
+      "name": "sotp_other_non_coal_695",
+      "passed": true,
+      "detail": "other=6.95"
+    },
+    {
+      "name": "sotp_ev_base_below_price",
+      "passed": true,
+      "detail": "ev_base=193.61"
+    },
+    {
+      "name": "sotp_pe_base_near_ev_base",
+      "passed": true,
+      "detail": "pe=8.28 vs ev=7.47"
+    },
+    {
+      "name": "gordon_ke9_g0_1338",
+      "passed": true,
+      "detail": "13.38"
+    },
+    {
+      "name": "rdcf_base_ke9_g0_gt_25",
+      "passed": true,
+      "detail": "{'pv_explicit_yi': '46.70', 'required_tv_pv_yi': '226.86', 'tv_pct_of_mc': '82.93', 'req_fcfe_2030_by_g': {'g_0pct': '26.44', 'g_1pct': '23.50', 'g_2pct': '20.57'}}"
+    },
+    {
+      "name": "kline_2649_days",
+      "passed": true,
+      "detail": "n=2649"
+    },
+    {
+      "name": "ye_pe_20_25_is_100",
+      "passed": true,
+      "detail": "pct=100.00%"
+    },
+    {
+      "name": "ye_pe_21_25_is_100",
+      "passed": true,
+      "detail": "pct=100.00%"
+    },
+    {
+      "name": "top10_len_10",
+      "passed": true,
+      "detail": "len=10"
+    },
+    {
+      "name": "top4_10_chg_neg",
+      "passed": true,
+      "detail": "q3=6.45, h1=7.69"
+    }
+  ]
+}
