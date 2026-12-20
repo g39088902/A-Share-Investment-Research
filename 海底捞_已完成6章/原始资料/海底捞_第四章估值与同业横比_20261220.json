@@ -1,0 +1,2165 @@
+{
+  "meta": {
+    "chapter": "第四章：估值体系、10.190 港元现价反推与国内外餐饮同业穿透横比",
+    "date": "2026-12-20",
+    "market_anchor_date": "2026-12-18",
+    "fx_anchor": {
+      "HKD_CNY": "0.85591",
+      "USD_CNY": "6.7060",
+      "USD_HKD": "7.834936"
+    },
+    "disclaimer": "仅供基本面与估值研究参考，不构成投资建议，不设目标价、不分配主观概率。"
+  },
+  "sources": {
+    "new_pdfs": [
+      {
+        "file": "第四章龙头/01579_2026032400949_c.pdf",
+        "bytes": 87852,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 790,
+        "sha256": "cd4952dd3b0da1c8eac696a15998b3a2d305297c0216624131462bd4a2f28e3e"
+      },
+      {
+        "file": "第四章龙头/01579_2026042402469_c.pdf",
+        "bytes": 4919240,
+        "mib": "4.69",
+        "pages": 398,
+        "chars": 782497,
+        "sha256": "4a263f1d55afd25476c8e9944e53a221e0c0dcda28ad2da05506c05f7e7797f5"
+      },
+      {
+        "file": "第四章龙头/01579_2026082500493_c.pdf",
+        "bytes": 86859,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 790,
+        "sha256": "a5126dfa6b5058dd04c67883be75a1c416b272b3ebe4f070b9296ebe2094d4e7"
+      },
+      {
+        "file": "第四章龙头/01579_2026092200196_c.pdf",
+        "bytes": 4352580,
+        "mib": "4.15",
+        "pages": 90,
+        "chars": 154919,
+        "sha256": "abbeeec7ea562f7c6eeaa64fa1913873cf77cef05e3787e2983008d8cd7b1f01"
+      },
+      {
+        "file": "第四章龙头/01579_2026120200408_c.pdf",
+        "bytes": 474380,
+        "mib": "0.45",
+        "pages": 3,
+        "chars": 1512,
+        "sha256": "b1cefef38e14b8ce1916850948089e2d65c953d67ff3cf95a67e2b4962b3aafa"
+      },
+      {
+        "file": "第四章龙头/09658_2026041301249_c.pdf",
+        "bytes": 4967837,
+        "mib": "4.74",
+        "pages": 350,
+        "chars": 691009,
+        "sha256": "7ad896447b80e9199069c94ed5c527bf25c607919e9751f2cb2839a4461036e7"
+      },
+      {
+        "file": "第四章龙头/09658_2026092200822_c.pdf",
+        "bytes": 2433596,
+        "mib": "2.32",
+        "pages": 86,
+        "chars": 148675,
+        "sha256": "e074c7832266e8df2dd5f124d62034f54c4c365f0a4b2c1f95046d858390462e"
+      },
+      {
+        "file": "第四章龙头/09658_2026112501086_c.pdf",
+        "bytes": 298913,
+        "mib": "0.29",
+        "pages": 13,
+        "chars": 7283,
+        "sha256": "c1a67e5e2d40ccb53f05113ab0f0c6171e205cae1899f6e1440d6f9f87085814"
+      },
+      {
+        "file": "第四章龙头/09658_2026120201900_c.pdf",
+        "bytes": 447635,
+        "mib": "0.43",
+        "pages": 4,
+        "chars": 1087,
+        "sha256": "cf5b4a5c04c9c4d25aebd0e650ab1b6fe3ace6d6e8c1f986ce77db9ed0148e41"
+      },
+      {
+        "file": "第四章龙头/09987_2026040802375_c.pdf",
+        "bytes": 3455924,
+        "mib": "3.30",
+        "pages": 217,
+        "chars": 231869,
+        "sha256": "a43f428dc6ae8090bfcb09354b5741de746d0124291e223c14b7214c1299ee68"
+      },
+      {
+        "file": "第四章龙头/09987_2026090103086_c.pdf",
+        "bytes": 3692459,
+        "mib": "3.52",
+        "pages": 79,
+        "chars": 75294,
+        "sha256": "4a768f54d1f465b1fd75b86330b18472e55ee2a07353f92dd3ace7cd3f9e5da7"
+      },
+      {
+        "file": "第四章龙头/09987_2026110302208_c.pdf",
+        "bytes": 98123,
+        "mib": "0.09",
+        "pages": 2,
+        "chars": 1011,
+        "sha256": "c4ee1d0af675df23aa8ce41b2fec24ec248aee195c459a9df82fe3dde6889d57"
+      },
+      {
+        "file": "第四章龙头/09987_2026121801171_c.pdf",
+        "bytes": 144293,
+        "mib": "0.14",
+        "pages": 13,
+        "chars": 8707,
+        "sha256": "690bc116e6f0077de71734dca94a73f4549ef2d8bc8d01495307675a178810e5"
+      },
+      {
+        "file": "第四章正餐/九毛九11月报.pdf",
+        "bytes": 69908,
+        "mib": "0.07",
+        "pages": 10,
+        "chars": 7778,
+        "sha256": "62656876f669df12451dd911372ea9e7c7b908a91cae90cf6c02e512254c0ddf"
+      },
+      {
+        "file": "第四章正餐/九毛九25全年业绩.pdf",
+        "bytes": 187161,
+        "mib": "0.18",
+        "pages": 50,
+        "chars": 107650,
+        "sha256": "ef5c677a953796926f7f2f975d291b47b9f842e3a57ce1ae9a5dbc8c51e985db"
+      },
+      {
+        "file": "第四章正餐/九毛九25年报.pdf",
+        "bytes": 2925364,
+        "mib": "2.79",
+        "pages": 238,
+        "chars": 465077,
+        "sha256": "7365812bdc0d2b434aa2dd40e10fd4a2dc86270b2b744a6574b814a62edc5d30"
+      },
+      {
+        "file": "第四章正餐/九毛九25末股息.pdf",
+        "bytes": 42547,
+        "mib": "0.04",
+        "pages": 2,
+        "chars": 2315,
+        "sha256": "f29a2436262e63ef15aa8a01eb40bf55e9ef6be752a027968be13a764b957d55"
+      },
+      {
+        "file": "第四章正餐/九毛九261218翌日披露.pdf",
+        "bytes": 368814,
+        "mib": "0.35",
+        "pages": 7,
+        "chars": 10984,
+        "sha256": "135f40a43cb218fc2dcaad8e03743f5a2fda141b4522d7a1e0d515eacd217a47"
+      },
+      {
+        "file": "第四章正餐/九毛九26中报.pdf",
+        "bytes": 2066974,
+        "mib": "1.97",
+        "pages": 106,
+        "chars": 185300,
+        "sha256": "bb5e4416bf3baa45024618699a349264271540d736651ea9f25b02e8a34a99d0"
+      },
+      {
+        "file": "第四章正餐/小菜园11月报.pdf",
+        "bytes": 476669,
+        "mib": "0.45",
+        "pages": 3,
+        "chars": 1630,
+        "sha256": "19f22cba939a3acfbf89a44fafb04359159dd98478bcd6acb820bff8f07e3184"
+      },
+      {
+        "file": "第四章正餐/小菜园25年报.pdf",
+        "bytes": 3123831,
+        "mib": "2.98",
+        "pages": 201,
+        "chars": 123802,
+        "sha256": "2d507145f5db32403e6633d6456d2f60d58bc0f57e2fff59d9415f51e2747cdc"
+      },
+      {
+        "file": "第四章正餐/小菜园25末股息.pdf",
+        "bytes": 88993,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 812,
+        "sha256": "e98fc5883530ade940918dc531d4c62af234eb528131bcfae8d4f0bf5d1bf00c"
+      },
+      {
+        "file": "第四章正餐/小菜园26中报.pdf",
+        "bytes": 1993993,
+        "mib": "1.90",
+        "pages": 65,
+        "chars": 38643,
+        "sha256": "ad4ecbaf23c7d3bd21fe5a7864f0963c342ed0ced7a7908bbcdbb46961a2ce82"
+      },
+      {
+        "file": "第四章正餐/小菜园26中股息.pdf",
+        "bytes": 88391,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 775,
+        "sha256": "b64c3c99b0744ff04621ea9b3d10e7464e93dd1e9405df2d1f9ccf290daa2532"
+      },
+      {
+        "file": "第四章正餐/小菜园26特股息.pdf",
+        "bytes": 89072,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 782,
+        "sha256": "6722b5db39dce628268159081a41e41b95c325914f4d64c0569113882cb96dfa"
+      },
+      {
+        "file": "第四章正餐/小菜园特别股息公告.pdf",
+        "bytes": 146447,
+        "mib": "0.14",
+        "pages": 2,
+        "chars": 1164,
+        "sha256": "e55195c5b03d04ffdbc575c7b4278ffcd89d30722ddc223705fb13df0bcac98a"
+      },
+      {
+        "file": "第四章正餐/绿茶11月报.pdf",
+        "bytes": 143921,
+        "mib": "0.14",
+        "pages": 10,
+        "chars": 2659,
+        "sha256": "7e192c7e2d7720889108bf206c63deb890a4ff911ac8be2642a801ce06649118"
+      },
+      {
+        "file": "第四章正餐/绿茶25年报.pdf",
+        "bytes": 3728301,
+        "mib": "3.56",
+        "pages": 195,
+        "chars": 129432,
+        "sha256": "b83783a24bb2c8765c40334b639275d18be10280a0b2cf833e6808f7ae35d747"
+      },
+      {
+        "file": "第四章正餐/绿茶25末股息.pdf",
+        "bytes": 89017,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 824,
+        "sha256": "2ab55417aac16d05e254b43024c7b70a58e3701320c2edcf44a76734d15e2c2c"
+      },
+      {
+        "file": "第四章正餐/绿茶26中报.pdf",
+        "bytes": 3802409,
+        "mib": "3.63",
+        "pages": 65,
+        "chars": 44926,
+        "sha256": "bb7126d9de9d85c98675c8bd3181bf45849756ac6dedd3272f4aa09a78669d73"
+      },
+      {
+        "file": "第四章正餐/绿茶26中股息.pdf",
+        "bytes": 86524,
+        "mib": "0.08",
+        "pages": 2,
+        "chars": 795,
+        "sha256": "f761e49dfc26ff595459fce765ffc6f71cde6577d156d56b8bcae0eeff6c5051"
+      },
+      {
+        "file": "第四章正餐/绿茶独董辞任.pdf",
+        "bytes": 103218,
+        "mib": "0.10",
+        "pages": 2,
+        "chars": 1320,
+        "sha256": "33ce37244cee9e518ff587de301d3f9dc1b55babc15d5f94afa7b0b81da8ad0a"
+      }
+    ],
+    "new_jsons": [
+      {
+        "file": "海底捞_历史日线不复权_20180926_20261218.json",
+        "bytes": 254879,
+        "sha256": "04e4dd82a21d8a3299b6919010675ac60c79a00fdb67a11021280a1bc55f0c81"
+      },
+      {
+        "file": "hkdcny_daily_20180926_20261218.json",
+        "bytes": 58311,
+        "sha256": "9fda397e12ef4c226b1d6d2fc601d6b76a0f6b080eb321cea5a15aa3d04bb820"
+      },
+      {
+        "file": "ccass_06862_snapshots.json",
+        "bytes": 21977,
+        "sha256": "065201ad314dd9dbcd0ae2971320f8c64f4cb9c3e82c62a32f92c2290466b0ae"
+      },
+      {
+        "file": "第四章海外/MCD_xbrl_slim_2024_2026.json",
+        "bytes": 210169,
+        "sha256": "fec568d06ab313d75e7df0b13e2f84032f1865a75c72172f7afb00dfc2f09dae"
+      },
+      {
+        "file": "第四章海外/DRI_xbrl_slim_2024_2026.json",
+        "bytes": 212111,
+        "sha256": "fed0e109c61b566e3bf21f8457101300b5ecde523c0ee075abc36d0840208eff"
+      },
+      {
+        "file": "第四章海外/TXRH_xbrl_slim_2024_2026.json",
+        "bytes": 210959,
+        "sha256": "f02d9876c1ce2d34dd430971298118cedd47c765a8b88d4f2d8e05eef9d0d7a5"
+      },
+      {
+        "file": "第四章海外/YUMC_xbrl_slim_2024_2026.json",
+        "bytes": 275536,
+        "sha256": "d674ca9507c4af3ad0f1cf16c296561a6caf90f7b9d500c6f884af8b4886185a"
+      }
+    ]
+  },
+  "hdl_valuation_calibration": {
+    "price_hkd": "10.190",
+    "fx_hkd_cny": "0.85591",
+    "fx_usd_cny": "6.7060",
+    "fx_usd_hkd": "7.834936",
+    "shares_full": 5574000000,
+    "shares_trust": 158521660,
+    "shares_eff": 5415478340,
+    "mcap_full_hkd_yi": "567.9906",
+    "mcap_eff_hkd_yi": "551.8372",
+    "mcap_full_cny_yi": "486.1488",
+    "mcap_eff_cny_yi": "472.3230",
+    "ttm_rev_k": 44858967,
+    "ttm_np_k": 4058170,
+    "ttm_ebitda_stat_k": 7877526,
+    "ttm_ebitdar_stat_k": 8314762,
+    "ttm_ebitda_core_k": 7442664,
+    "ttm_eff_tax_pct": "29.44",
+    "pe_full": "11.98",
+    "pe_eff": "11.64",
+    "pb_eff": "4.84",
+    "ex_cash_pe_mech_origB": "10.42",
+    "ex_cash_pe_mech_bankB": "10.49",
+    "ex_cash_pe_exint25_bankB": "10.95",
+    "ex_cash_pe_exintEff_bankB": "10.92",
+    "ex_cash_pe_mech_broad_incl_PE": "10.03",
+    "ev_incl_lease_bankB_yi": "459.73",
+    "ev_to_ebitda_stat": "5.84",
+    "ev_to_ebitdar_stat": "5.53",
+    "ev_to_ebitda_core": "6.18",
+    "true_fcf_strict_yi": "25.81",
+    "true_fcf_rich_yi": "28.05",
+    "fcf_yield_strict_mcap_pct": "5.46",
+    "fcf_yield_rich_mcap_pct": "5.94",
+    "fcf_yield_strict_ev_op_pct": "6.06",
+    "p_to_fcf_strict": "18.30",
+    "p_to_fcf_rich": "16.84",
+    "div_yield_pretax_pct": "7.47",
+    "div_yield_aftertax20_pct": "5.97"
+  },
+  "pit_events": [
+    {
+      "date": "2018-09-26",
+      "label": "FY17_IPO",
+      "ttm_np_k": 1027845,
+      "eq_owner_k": 7476214,
+      "dps_hkd": "0"
+    },
+    {
+      "date": "2019-03-26",
+      "label": "FY18",
+      "ttm_np_k": 1646156,
+      "eq_owner_k": 8624972,
+      "dps_hkd": "0.076"
+    },
+    {
+      "date": "2019-08-20",
+      "label": "19H1",
+      "ttm_np_k": 1905542,
+      "eq_owner_k": 9190960,
+      "dps_hkd": "0.076"
+    },
+    {
+      "date": "2020-03-25",
+      "label": "FY19",
+      "ttm_np_k": 2344711,
+      "eq_owner_k": 10623001,
+      "dps_hkd": "0.150"
+    },
+    {
+      "date": "2020-08-25",
+      "label": "20H1",
+      "ttm_np_k": 435727,
+      "eq_owner_k": 8921592,
+      "dps_hkd": "0.150"
+    },
+    {
+      "date": "2021-03-23",
+      "label": "FY20",
+      "ttm_np_k": 309546,
+      "eq_owner_k": 10233951,
+      "dps_hkd": "0.021"
+    },
+    {
+      "date": "2021-08-24",
+      "label": "21H1",
+      "ttm_np_k": 1407093,
+      "eq_owner_k": 10240721,
+      "dps_hkd": "0.021"
+    },
+    {
+      "date": "2022-03-23",
+      "label": "FY21",
+      "ttm_np_k": -4163175,
+      "eq_owner_k": 7914560,
+      "dps_hkd": "0"
+    },
+    {
+      "date": "2022-08-30",
+      "label": "22H1",
+      "ttm_np_k": -4531371,
+      "eq_owner_k": 7645915,
+      "dps_hkd": "0"
+    },
+    {
+      "date": "2023-03-30",
+      "label": "FY22_cont",
+      "ttm_np_k": 1638466,
+      "eq_owner_k": 7443187,
+      "dps_hkd": "0"
+    },
+    {
+      "date": "2023-08-29",
+      "label": "23H1_cont",
+      "ttm_np_k": 3823246,
+      "eq_owner_k": 9300716,
+      "dps_hkd": "0"
+    },
+    {
+      "date": "2024-03-26",
+      "label": "FY23",
+      "ttm_np_k": 4499080,
+      "eq_owner_k": 11526630,
+      "dps_hkd": "0.824"
+    },
+    {
+      "date": "2024-08-27",
+      "label": "24H1",
+      "ttm_np_k": 4279153,
+      "eq_owner_k": 9553427,
+      "dps_hkd": "1.215"
+    },
+    {
+      "date": "2025-03-25",
+      "label": "FY24",
+      "ttm_np_k": 4708084,
+      "eq_owner_k": 10433794,
+      "dps_hkd": "0.898"
+    },
+    {
+      "date": "2025-08-25",
+      "label": "25H1",
+      "ttm_np_k": 4428484,
+      "eq_owner_k": 9577803,
+      "dps_hkd": "0.845"
+    },
+    {
+      "date": "2026-03-24",
+      "label": "FY25",
+      "ttm_np_k": 4049824,
+      "eq_owner_k": 10013932,
+      "dps_hkd": "0.722"
+    },
+    {
+      "date": "2026-08-25",
+      "label": "26H1",
+      "ttm_np_k": 4058170,
+      "eq_owner_k": 9765180,
+      "dps_hkd": "0.761"
+    }
+  ],
+  "pit_summary": {
+    "full_2018_2026": {
+      "total_days": 2029,
+      "loss_days_excl_from_pe": 251,
+      "price_hkd": {
+        "n": 2029,
+        "min": 9.07,
+        "p10": 12.84,
+        "p25": 14.68,
+        "median": 17.66,
+        "mean": 23.68,
+        "p75": 30.6,
+        "p90": 43.45,
+        "max": 83.55,
+        "current": 10.19,
+        "pct_rank": 3.3
+      },
+      "pe_pit": {
+        "n": 1778,
+        "min": 10.28,
+        "p10": 14.44,
+        "p25": 17.21,
+        "median": 54.34,
+        "mean": 122.7,
+        "p75": 84.47,
+        "p90": 571.47,
+        "max": 846.25,
+        "current": 11.64,
+        "pct_rank": 3.7
+      },
+      "pb_pit": {
+        "n": 2029,
+        "min": 4.27,
+        "p10": 6.4,
+        "p25": 7.47,
+        "median": 10.27,
+        "mean": 12.11,
+        "p75": 15.36,
+        "p90": 19.09,
+        "max": 41.33,
+        "current": 4.84,
+        "pct_rank": 3.4
+      },
+      "div_yield_pretax_pct": {
+        "n": 1412,
+        "min": 0.04,
+        "p10": 0.08,
+        "p25": 0.22,
+        "median": 0.44,
+        "mean": 3.17,
+        "p75": 6.25,
+        "p90": 7.61,
+        "max": 9.91,
+        "current": 7.47,
+        "pct_rank": 88.7
+      }
+    },
+    "post_spinoff_2023_2026": {
+      "total_days": 917,
+      "loss_days_excl_from_pe": 0,
+      "price_hkd": {
+        "n": 917,
+        "min": 9.07,
+        "p10": 11.33,
+        "p25": 13.2,
+        "median": 14.82,
+        "mean": 15.15,
+        "p75": 17.18,
+        "p90": 19.12,
+        "max": 23.7,
+        "current": 10.19,
+        "pct_rank": 7.2
+      },
+      "pe_pit": {
+        "n": 917,
+        "min": 10.28,
+        "p10": 13.0,
+        "p25": 14.8,
+        "median": 17.35,
+        "mean": 21.45,
+        "p75": 19.97,
+        "p90": 51.28,
+        "max": 72.44,
+        "current": 11.64,
+        "pct_rank": 7.2
+      },
+      "pb_pit": {
+        "n": 917,
+        "min": 4.27,
+        "p10": 5.23,
+        "p25": 6.65,
+        "median": 7.43,
+        "mean": 7.87,
+        "p75": 8.68,
+        "p90": 11.54,
+        "max": 15.95,
+        "current": 4.84,
+        "pct_rank": 7.2
+      },
+      "div_yield_pretax_pct": {
+        "n": 673,
+        "min": 4.04,
+        "p10": 4.92,
+        "p25": 5.41,
+        "median": 6.29,
+        "mean": 6.41,
+        "p75": 7.33,
+        "p90": 8.13,
+        "max": 9.91,
+        "current": 7.47,
+        "pct_rank": 76.4
+      }
+    },
+    "high_div_regime_2024_2026": {
+      "total_days": 672,
+      "loss_days_excl_from_pe": 0,
+      "price_hkd": {
+        "n": 672,
+        "min": 9.07,
+        "p10": 10.34,
+        "p25": 12.62,
+        "median": 14.36,
+        "mean": 14.25,
+        "p75": 15.99,
+        "p90": 17.5,
+        "max": 20.4,
+        "current": 10.19,
+        "pct_rank": 9.8
+      },
+      "pe_pit": {
+        "n": 672,
+        "min": 10.28,
+        "p10": 11.77,
+        "p25": 14.33,
+        "median": 15.78,
+        "mean": 16.02,
+        "p75": 18.23,
+        "p90": 19.6,
+        "max": 22.72,
+        "current": 11.64,
+        "pct_rank": 9.8
+      },
+      "pb_pit": {
+        "n": 672,
+        "min": 4.27,
+        "p10": 4.89,
+        "p25": 5.88,
+        "median": 7.03,
+        "mean": 6.93,
+        "p75": 8.02,
+        "p90": 8.59,
+        "max": 9.88,
+        "current": 4.84,
+        "pct_rank": 9.8
+      },
+      "div_yield_pretax_pct": {
+        "n": 672,
+        "min": 4.04,
+        "p10": 4.92,
+        "p25": 5.44,
+        "median": 6.29,
+        "mean": 6.41,
+        "p75": 7.33,
+        "p90": 8.13,
+        "max": 9.91,
+        "current": 7.47,
+        "pct_rank": 76.3
+      }
+    }
+  },
+  "liquidity": {
+    "est_free_float_shares": 1810772540,
+    "windows": {
+      "20d": {
+        "avg_vol_wan": "2449.4",
+        "avg_amt_hkd_yi": "2.41",
+        "avg_amt_cny_yi": "2.06",
+        "ann_turn_full_pct": "109.9",
+        "ann_turn_freefloat_pct": "338.2"
+      },
+      "60d": {
+        "avg_vol_wan": "2004.0",
+        "avg_amt_hkd_yi": "1.95",
+        "avg_amt_cny_yi": "1.67",
+        "ann_turn_full_pct": "89.9",
+        "ann_turn_freefloat_pct": "276.7"
+      },
+      "250d": {
+        "avg_vol_wan": "2131.2",
+        "avg_amt_hkd_yi": "2.70",
+        "avg_amt_cny_yi": "2.31",
+        "ann_turn_full_pct": "95.6",
+        "ann_turn_freefloat_pct": "294.2"
+      }
+    }
+  },
+  "ccass_summary": [
+    {
+      "date": "2026/01/14",
+      "participants": 242,
+      "ccass_total_pct": "97.70%",
+      "ubs_B01161_sh": 3889190152,
+      "ubs_pct": "69.77",
+      "hsbc_C00019_sh": 465071571,
+      "hsbc_pct": "8.34",
+      "citi_C00010_sh": 105447109,
+      "citi_pct": "1.89",
+      "southbound_sh": 496658544,
+      "southbound_pct": "8.91",
+      "a00003_sh": 313320696,
+      "a00004_sh": 183337848
+    },
+    {
+      "date": "2026/05/22",
+      "participants": 228,
+      "ccass_total_pct": "97.71%",
+      "ubs_B01161_sh": 3891582136,
+      "ubs_pct": "69.82",
+      "hsbc_C00019_sh": 487486102,
+      "hsbc_pct": "8.75",
+      "citi_C00010_sh": 99323969,
+      "citi_pct": "1.78",
+      "southbound_sh": 513220654,
+      "southbound_pct": "9.21",
+      "a00003_sh": 319102962,
+      "a00004_sh": 194117692
+    },
+    {
+      "date": "2026/09/07",
+      "participants": 227,
+      "ccass_total_pct": "97.71%",
+      "ubs_B01161_sh": 3893729000,
+      "ubs_pct": "69.86",
+      "hsbc_C00019_sh": 546189948,
+      "hsbc_pct": "9.80",
+      "citi_C00010_sh": 101163735,
+      "citi_pct": "1.81",
+      "southbound_sh": 458481308,
+      "southbound_pct": "8.23",
+      "a00003_sh": 314614616,
+      "a00004_sh": 143866692
+    },
+    {
+      "date": "2026/09/11",
+      "participants": 232,
+      "ccass_total_pct": "97.70%",
+      "ubs_B01161_sh": 3641940768,
+      "ubs_pct": "65.34",
+      "hsbc_C00019_sh": 597006904,
+      "hsbc_pct": "10.71",
+      "citi_C00010_sh": 185655767,
+      "citi_pct": "3.33",
+      "southbound_sh": 504126733,
+      "southbound_pct": "9.04",
+      "a00003_sh": 343641041,
+      "a00004_sh": 160485692
+    },
+    {
+      "date": "2026/10/15",
+      "participants": 231,
+      "ccass_total_pct": "97.70%",
+      "ubs_B01161_sh": 3608367383,
+      "ubs_pct": "64.74",
+      "hsbc_C00019_sh": 575051141,
+      "hsbc_pct": "10.32",
+      "citi_C00010_sh": 208129410,
+      "citi_pct": "3.73",
+      "southbound_sh": 552714733,
+      "southbound_pct": "9.92",
+      "a00003_sh": 376126041,
+      "a00004_sh": 176588692
+    },
+    {
+      "date": "2026/12/18",
+      "participants": 228,
+      "ccass_total_pct": "97.93%",
+      "ubs_B01161_sh": 3490212634,
+      "ubs_pct": "62.62",
+      "hsbc_C00019_sh": 647526391,
+      "hsbc_pct": "11.62",
+      "citi_C00010_sh": 236132702,
+      "citi_pct": "4.24",
+      "southbound_sh": 606450733,
+      "southbound_pct": "10.88",
+      "a00003_sh": 407942041,
+      "a00004_sh": 198508692
+    }
+  ],
+  "peers_10": [
+    {
+      "code": "06862.HK",
+      "name": "海底捞",
+      "std": "IFRS 16",
+      "period": "TTM 26H1",
+      "price_local": "10.190 HKD",
+      "mcap_cny_yi": "472.32",
+      "net_cash_ex_lease_yi": "46.56",
+      "lease_liab_yi": "33.47",
+      "ev_incl_lease_yi": "459.73",
+      "rev_yi": "448.59",
+      "np_owner_yi": "40.58",
+      "net_margin_pct": "9.0",
+      "roe_pct": "41.6",
+      "ebitda_yi": "78.78",
+      "ebitdar_yi": "83.15",
+      "true_fcf_yi": "25.81",
+      "pe": "11.64",
+      "ex_cash_pe_mech": "10.49",
+      "pb": "4.84",
+      "ev_to_ebitda": "5.84",
+      "ev_to_ebitdar": "5.53",
+      "fcf_yield_pct": "5.46",
+      "div_recur_pre_pct": "7.47",
+      "div_recur_after_pct": "5.97",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "0.00",
+      "tsy_recur_after_pct": "5.97",
+      "tsy_incl_spec_pct": "5.97",
+      "wht_note": "开曼0%+港股通个人20%",
+      "sssg_note": "26H1同店-1.3%(二线-2.5%)",
+      "stores_note": "自营1,290/加盟99",
+      "note": "现金池采第三章修订B(剔L2/L3私募16.13亿及公司债2.72亿)；含息FCF 28.05亿"
+    },
+    {
+      "code": "09987.HK",
+      "name": "百胜中国",
+      "std": "US GAAP",
+      "period": "TTM 26Q3",
+      "price_local": "409.800 HKD",
+      "mcap_cny_yi": "1168.70",
+      "net_cash_ex_lease_yi": "1.43",
+      "lease_liab_yi": "146.66",
+      "ev_incl_lease_yi": "1363.22",
+      "rev_yi": "852.27",
+      "np_owner_yi": "67.33",
+      "net_margin_pct": "7.9",
+      "roe_pct": "18.7",
+      "ebitda_yi": "127.82",
+      "ebitdar_yi": "193.20",
+      "true_fcf_yi": "63.57",
+      "pe": "17.36",
+      "ex_cash_pe_mech": "17.34",
+      "pb": "3.25",
+      "ev_to_ebitda": "10.67",
+      "ev_to_ebitdar": "7.06",
+      "fcf_yield_pct": "5.44",
+      "div_recur_pre_pct": "2.22",
+      "div_recur_after_pct": "1.55",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "7.14",
+      "tsy_recur_after_pct": "8.70",
+      "tsy_incl_spec_pct": "8.70",
+      "wht_note": "特拉华美国公司，EF001列30%预扣(注)",
+      "sssg_note": "26Q3同店-3%(交易量+3%)",
+      "stores_note": "19,989家(加盟19%)",
+      "note": "含12-22待派Q3股息；回购注销为主(TTM $12.45亿)；EV按美国准则已扣租金故EBITDA偏低，以EBITDAR对标"
+    },
+    {
+      "code": "00999.HK",
+      "name": "小菜园",
+      "std": "IFRS 16",
+      "period": "TTM 26H1",
+      "price_local": "7.045 HKD",
+      "mcap_cny_yi": "70.25",
+      "net_cash_ex_lease_yi": "7.50",
+      "lease_liab_yi": "7.73",
+      "ev_incl_lease_yi": "70.51",
+      "rev_yi": "55.34",
+      "np_owner_yi": "6.23",
+      "net_margin_pct": "11.2",
+      "roe_pct": "25.9",
+      "ebitda_yi": "13.65",
+      "ebitdar_yi": "14.58",
+      "true_fcf_yi": "2.50",
+      "pe": "11.28",
+      "ex_cash_pe_mech": "10.08",
+      "pb": "2.92",
+      "ev_to_ebitda": "5.17",
+      "ev_to_ebitdar": "4.84",
+      "fcf_yield_pct": "3.55",
+      "div_recur_pre_pct": "7.12",
+      "div_recur_after_pct": "5.69",
+      "div_spec_after_pct": "5.69",
+      "buyback_yield_pct": "0.68",
+      "tsy_recur_after_pct": "6.38",
+      "tsy_incl_spec_pct": "12.07",
+      "wht_note": "开曼0%+港股通个人20%",
+      "sssg_note": "26H1同店日销-12.5%(翻台3.1→3.3)",
+      "stores_note": "824家直营",
+      "note": "常规息TTM 5.00亿(7.12%税前/5.69%税后)+26-12已派特别息5.00亿(已扣出EV现金)；短贷跃升至5.6亿配15.4亿FVTPL"
+    },
+    {
+      "code": "06831.HK",
+      "name": "绿茶集团",
+      "std": "IFRS 16",
+      "period": "TTM 26H1",
+      "price_local": "3.040 HKD",
+      "mcap_cny_yi": "17.13",
+      "net_cash_ex_lease_yi": "8.14",
+      "lease_liab_yi": "13.46",
+      "ev_incl_lease_yi": "22.47",
+      "rev_yi": "51.47",
+      "np_owner_yi": "5.44",
+      "net_margin_pct": "10.6",
+      "roe_pct": "34.4",
+      "ebitda_yi": "12.31",
+      "ebitdar_yi": "13.26",
+      "true_fcf_yi": "2.92",
+      "pe": "3.15",
+      "ex_cash_pe_mech": "1.65",
+      "pb": "1.08",
+      "ev_to_ebitda": "1.83",
+      "ev_to_ebitdar": "1.70",
+      "fcf_yield_pct": "17.05",
+      "div_recur_pre_pct": "26.00",
+      "div_recur_after_pct": "20.80",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "11.89",
+      "tsy_recur_after_pct": "32.69",
+      "tsy_incl_spec_pct": "32.69",
+      "wht_note": "开曼0%+港股通个人20%",
+      "sssg_note": "26H1同店-9.7%(翻台3.1→2.9)",
+      "stores_note": "733家直营",
+      "note": "极低估值+大幅净现金(扣两笔未付息4.45亿后仍余8.14亿)；25H1零回购故2.04亿严格为TTM 12M，其中26H1 1.68亿含0.74亿RSU受托人购回(均价约8港元)，3.04港元股价分母坍缩放大历史回报率，且26H1同店-9.7%，高息持续性待验"
+    },
+    {
+      "code": "09922.HK",
+      "name": "九毛九",
+      "std": "IFRS 16",
+      "period": "TTM 26H1",
+      "price_local": "0.925 HKD",
+      "mcap_cny_yi": "10.51",
+      "net_cash_ex_lease_yi": "3.48",
+      "lease_liab_yi": "12.71",
+      "ev_incl_lease_yi": "19.73",
+      "rev_yi": "48.71",
+      "np_owner_yi": "0.73",
+      "net_margin_pct": "1.5",
+      "roe_pct": "2.4",
+      "ebitda_yi": "8.89",
+      "ebitdar_yi": "10.06",
+      "true_fcf_yi": "0.99",
+      "pe": "14.33",
+      "ex_cash_pe_mech": "9.58",
+      "pb": "0.34",
+      "ev_to_ebitda": "2.22",
+      "ev_to_ebitdar": "1.96",
+      "fcf_yield_pct": "9.44",
+      "div_recur_pre_pct": "2.33",
+      "div_recur_after_pct": "1.86",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "10.33",
+      "tsy_recur_after_pct": "12.19",
+      "tsy_incl_spec_pct": "12.19",
+      "wht_note": "开曼0%+港股通个人20%",
+      "sssg_note": "26Q3太二内地+10.4%/怂-26.8%",
+      "stores_note": "584家(太二462/怂48)",
+      "note": "0.34x PB深度破净但利润微薄(净利率1.5%)；扣租后True FCF 0.99亿，严格TTM 26H1回购1.08亿(另26H2待注销1,051.2万股/1,166万港元未计入防跨期重叠)；不含非流动金融资产4.07亿"
+    },
+    {
+      "code": "09658.HK",
+      "name": "特海国际",
+      "std": "IFRS 16",
+      "period": "TTM 26Q3*",
+      "price_local": "7.815 HKD",
+      "mcap_cny_yi": "39.36",
+      "net_cash_ex_lease_yi": "18.00",
+      "lease_liab_yi": "17.20",
+      "ev_incl_lease_yi": "38.81",
+      "rev_yi": "60.63",
+      "np_owner_yi": "1.07",
+      "net_margin_pct": "1.8",
+      "roe_pct": "3.9",
+      "ebitda_yi": "8.87",
+      "ebitdar_yi": "10.54",
+      "true_fcf_yi": "0.23",
+      "pe": "36.73",
+      "ex_cash_pe_mech": "19.93",
+      "pb": "1.45",
+      "ev_to_ebitda": "4.37",
+      "ev_to_ebitdar": "3.68",
+      "fcf_yield_pct": "0.59",
+      "div_recur_pre_pct": "0.00",
+      "div_recur_after_pct": "0.00",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "0.00",
+      "tsy_recur_after_pct": "0.00",
+      "tsy_incl_spec_pct": "0.00",
+      "wht_note": "零分红/零回购",
+      "sssg_note": "26Q3翻台4.0(同店日销-2.3%)",
+      "stores_note": "132家直营(14国)",
+      "note": "*P&L/BS为TTM 26Q3，True FCF因季报未拆明细采TTM 26H1实数；零分红但净现金18.0亿占市值45.8%"
+    },
+    {
+      "code": "01579.HK",
+      "name": "颐海国际*",
+      "std": "IFRS 16",
+      "period": "TTM 26H1",
+      "price_local": "17.800 HKD",
+      "mcap_cny_yi": "147.80",
+      "net_cash_ex_lease_yi": "18.12",
+      "lease_liab_yi": "1.10",
+      "ev_incl_lease_yi": "131.99",
+      "rev_yi": "70.32",
+      "np_owner_yi": "9.20",
+      "net_margin_pct": "13.1",
+      "roe_pct": "20.0",
+      "ebitda_yi": "16.35",
+      "ebitdar_yi": "16.47",
+      "true_fcf_yi": "8.04",
+      "pe": "16.06",
+      "ex_cash_pe_mech": "14.09",
+      "pb": "3.21",
+      "ev_to_ebitda": "8.07",
+      "ev_to_ebitdar": "8.02",
+      "fcf_yield_pct": "5.44",
+      "div_recur_pre_pct": "5.83",
+      "div_recur_after_pct": "4.66",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "0.00",
+      "tsy_recur_after_pct": "4.66",
+      "tsy_incl_spec_pct": "4.66",
+      "wht_note": "开曼0%+港股通个人20%",
+      "sssg_note": "26H1关联销售+15.9%",
+      "stores_note": "调味品工厂(非门店)",
+      "note": "*关联生态对照标(非可比餐企)：26H1营收+14.3%/归母+21.4%，市场给16.06x PE/8.02x EV/EBITDAR"
+    },
+    {
+      "code": "MCD.N",
+      "name": "麦当劳",
+      "std": "US GAAP",
+      "period": "TTM 26Q3",
+      "price_local": "282.60 USD",
+      "mcap_cny_yi": "13375.44",
+      "net_cash_ex_lease_yi": "-2590.33",
+      "lease_liab_yi": "986.79",
+      "ev_incl_lease_yi": "16952.55",
+      "rev_yi": "1863.06",
+      "np_owner_yi": "603.20",
+      "net_margin_pct": "32.4",
+      "roe_pct": "负权益",
+      "ebitda_yi": "1027.16",
+      "ebitdar_yi": "1136.53",
+      "true_fcf_yi": "502.35",
+      "pe": "22.17",
+      "ex_cash_pe_mech": "26.47",
+      "pb": "负权益",
+      "ev_to_ebitda": "16.50",
+      "ev_to_ebitdar": "14.92",
+      "fcf_yield_pct": "3.76",
+      "div_recur_pre_pct": "2.65",
+      "div_recur_after_pct": "2.65",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "1.17",
+      "tsy_recur_after_pct": "3.82",
+      "tsy_incl_spec_pct": "3.82",
+      "wht_note": "美股参照(股息税前)",
+      "sssg_note": "26Q3全球同店+1.5%",
+      "stores_note": "45,356家(加盟95%)",
+      "note": "全球重特许收租王(95%加盟)；FY25租费16.31亿美元计入EBITDAR；净债极高故P/E与EV/EBITDAR双高"
+    },
+    {
+      "code": "DRI.N",
+      "name": "达登餐饮",
+      "std": "US GAAP",
+      "period": "TTM Q1FY27",
+      "price_local": "245.37 USD",
+      "mcap_cny_yi": "1861.72",
+      "net_cash_ex_lease_yi": "-160.63",
+      "lease_liab_yi": "400.64",
+      "ev_incl_lease_yi": "2422.98",
+      "rev_yi": "896.36",
+      "np_owner_yi": "79.29",
+      "net_margin_pct": "8.8",
+      "roe_pct": "57.2",
+      "ebitda_yi": "143.05",
+      "ebitdar_yi": "175.61",
+      "true_fcf_yi": "67.76",
+      "pe": "23.48",
+      "ex_cash_pe_mech": "25.51",
+      "pb": "13.42",
+      "ev_to_ebitda": "16.94",
+      "ev_to_ebitdar": "13.80",
+      "fcf_yield_pct": "3.64",
+      "div_recur_pre_pct": "2.53",
+      "div_recur_after_pct": "2.53",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "2.56",
+      "tsy_recur_after_pct": "5.09",
+      "tsy_incl_spec_pct": "5.09",
+      "wht_note": "美股参照(股息税前)",
+      "sssg_note": "Q1FY27综合同店+3.1%",
+      "stores_note": "~2,100+直营正餐",
+      "note": "北美多品牌全服务正餐龙头(Olive Garden/LongHorn)，最贴近海底捞正餐属性但杠杆更高、零大股东减持"
+    },
+    {
+      "code": "TXRH.OQ",
+      "name": "德克萨斯牛排",
+      "std": "US GAAP",
+      "period": "TTM 26Q3",
+      "price_local": "182.68 USD",
+      "mcap_cny_yi": "803.95",
+      "net_cash_ex_lease_yi": "6.13",
+      "lease_liab_yi": "71.47",
+      "ev_incl_lease_yi": "870.66",
+      "rev_yi": "427.05",
+      "np_owner_yi": "28.12",
+      "net_margin_pct": "6.6",
+      "roe_pct": "26.4",
+      "ebitda_yi": "48.20",
+      "ebitdar_yi": "55.03",
+      "true_fcf_yi": "27.01",
+      "pe": "28.59",
+      "ex_cash_pe_mech": "28.37",
+      "pb": "7.54",
+      "ev_to_ebitda": "18.06",
+      "ev_to_ebitdar": "15.82",
+      "fcf_yield_pct": "3.36",
+      "div_recur_pre_pct": "1.61",
+      "div_recur_after_pct": "1.61",
+      "div_spec_after_pct": "0.00",
+      "buyback_yield_pct": "1.12",
+      "tsy_recur_after_pct": "2.73",
+      "tsy_incl_spec_pct": "2.73",
+      "wht_note": "美股参照(股息税前)",
+      "sssg_note": "26Q3同店+4.3%",
+      "stores_note": "737直营+103加盟",
+      "note": "北美高成长直营牛排标杆(同店+4.3%)，ROE 26.4%享28.6x PE与15.8x EV/EBITDAR高溢价"
+    }
+  ],
+  "yumc_treaty10_ref": {
+    "div_yield_10_pct": 2.0,
+    "tsy_10_pct": 9.14
+  },
+  "reverse_dcf": {
+    "ev_op_yi": "425.77",
+    "ev_broad_incl_PE_yi": "406.91",
+    "g_broad_sens_pct": "4.97",
+    "bases": {
+      "strict_25_81": {
+        "desc": "TTM严格租后未加息（当前实数）",
+        "fcf0_yi": "25.81",
+        "g_perp_pct": {
+          "0.085": "2.30",
+          "0.095": "3.24",
+          "0.105": "4.19",
+          "0.115": "5.13"
+        },
+        "cagr_10y_pct": {
+          "0.085": {
+            "-0.01": "5.52",
+            "0.00": "4.70",
+            "0.01": "3.76",
+            "0.02": "2.66"
+          },
+          "0.095": {
+            "-0.01": "7.16",
+            "0.00": "6.43",
+            "0.01": "5.59",
+            "0.02": "4.64"
+          },
+          "0.105": {
+            "-0.01": "8.74",
+            "0.00": "8.08",
+            "0.01": "7.33",
+            "0.02": "6.49"
+          },
+          "0.115": {
+            "-0.01": "10.27",
+            "0.00": "9.66",
+            "0.01": "8.99",
+            "0.02": "8.23"
+          }
+        }
+      },
+      "wc_zero_31_28": {
+        "desc": "TTM营运资金归零（扣WC净占5.47亿还原）",
+        "fcf0_yi": "31.28",
+        "g_perp_pct": {
+          "0.085": "1.08",
+          "0.095": "2.01",
+          "0.105": "2.94",
+          "0.115": "3.87"
+        },
+        "cagr_10y_pct": {
+          "0.085": {
+            "-0.01": "2.82",
+            "0.00": "2.04",
+            "0.01": "1.15",
+            "0.02": "0.11"
+          },
+          "0.095": {
+            "-0.01": "4.40",
+            "0.00": "3.70",
+            "0.01": "2.91",
+            "0.02": "2.01"
+          },
+          "0.105": {
+            "-0.01": "5.91",
+            "0.00": "5.29",
+            "0.01": "4.58",
+            "0.02": "3.79"
+          },
+          "0.115": {
+            "-0.01": "7.38",
+            "0.00": "6.81",
+            "0.01": "6.18",
+            "0.02": "5.47"
+          }
+        }
+      },
+      "reno22_21_29": {
+        "desc": "22亿总Capex翻新承压（第三章口径）",
+        "fcf0_yi": "21.29",
+        "g_perp_pct": {
+          "0.085": "3.33",
+          "0.095": "4.28",
+          "0.105": "5.24",
+          "0.115": "6.19"
+        },
+        "cagr_10y_pct": {
+          "0.085": {
+            "-0.01": "8.21",
+            "0.00": "7.34",
+            "0.01": "6.35",
+            "0.02": "5.20"
+          },
+          "0.095": {
+            "-0.01": "9.91",
+            "0.00": "9.13",
+            "0.01": "8.26",
+            "0.02": "7.26"
+          },
+          "0.105": {
+            "-0.01": "11.55",
+            "0.00": "10.84",
+            "0.01": "10.06",
+            "0.02": "9.17"
+          },
+          "0.115": {
+            "-0.01": "13.13",
+            "0.00": "12.49",
+            "0.01": "11.78",
+            "0.02": "10.98"
+          }
+        }
+      }
+    }
+  },
+  "discount_decomposition": {
+    "vs_YUMC": {
+      "pe_ratio_pct": "-32.9",
+      "ev_ebitdar_diff_pct": "-21.7",
+      "fcf_yield_diff_pctpt": "0.02",
+      "tsy_diff_pctpt_yumc30": "-2.73",
+      "tsy_diff_pctpt_yumc10": "-3.17"
+    },
+    "vs_DRI": {
+      "pe_diff_pct": "-50.4",
+      "ev_ebitdar_diff_pct": "-59.9",
+      "fcf_yield_diff_pctpt": "1.82"
+    },
+    "vs_XCY": {
+      "pe_diff_pct": "3.2",
+      "ev_ebitdar_diff_pct": "14.3",
+      "tsy_recur_diff_pctpt": "-0.41"
+    }
+  },
+  "irr_matrix_3y_hkconnect20": {
+    "bull_recover": {
+      "label": "同店修复（29E 46亿 / 80%）",
+      "eps29_cny": 0.849,
+      "cum_div_aftertax_cny": 1.56,
+      "breakeven_exit_pe": 8.43,
+      "irr_pct": {
+        "8x": -1.51,
+        "10x": 5.13,
+        "12x": 10.99,
+        "14x": 16.28,
+        "16x": 21.11
+      },
+      "hkd_irr_12x_cny_up5": 13.01,
+      "hkd_irr_12x_cny_dn5": 9.11
+    },
+    "base_hold": {
+      "label": "守底稳态（29E 40亿 / 85%）",
+      "eps29_cny": 0.739,
+      "cum_div_aftertax_cny": 1.507,
+      "breakeven_exit_pe": 9.77,
+      "irr_pct": {
+        "8x": -5.62,
+        "10x": 0.69,
+        "12x": 6.27,
+        "14x": 11.3,
+        "16x": 15.9
+      },
+      "hkd_irr_12x_cny_up5": 8.21,
+      "hkd_irr_12x_cny_dn5": 4.46
+    },
+    "reno_squeeze": {
+      "label": "翻新承压（29E 36亿 / 65%）",
+      "eps29_cny": 0.665,
+      "cum_div_aftertax_cny": 1.066,
+      "breakeven_exit_pe": 11.52,
+      "irr_pct": {
+        "8x": -10.39,
+        "10x": -4.2,
+        "12x": 1.26,
+        "14x": 6.18,
+        "16x": 10.67
+      },
+      "hkd_irr_12x_cny_up5": 3.09,
+      "hkd_irr_12x_cny_dn5": -0.44
+    },
+    "double_bear": {
+      "label": "双压下行（29E 30亿 / 60%）",
+      "eps29_cny": 0.554,
+      "cum_div_aftertax_cny": 0.851,
+      "breakeven_exit_pe": 14.21,
+      "irr_pct": {
+        "8x": -16.12,
+        "10x": -10.26,
+        "12x": -5.1,
+        "14x": -0.46,
+        "16x": 3.78
+      },
+      "hkd_irr_12x_cny_up5": -3.4,
+      "hkd_irr_12x_cny_dn5": -6.69
+    }
+  },
+  "passed": 172,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/01579_2026032400949_c.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/01579_2026042402469_c.pdf",
+      "passed": true,
+      "detail": "4.69 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/01579_2026082500493_c.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/01579_2026092200196_c.pdf",
+      "passed": true,
+      "detail": "4.15 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/01579_2026120200408_c.pdf",
+      "passed": true,
+      "detail": "0.45 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09658_2026041301249_c.pdf",
+      "passed": true,
+      "detail": "4.74 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09658_2026092200822_c.pdf",
+      "passed": true,
+      "detail": "2.32 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09658_2026112501086_c.pdf",
+      "passed": true,
+      "detail": "0.29 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09658_2026120201900_c.pdf",
+      "passed": true,
+      "detail": "0.43 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09987_2026040802375_c.pdf",
+      "passed": true,
+      "detail": "3.30 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09987_2026090103086_c.pdf",
+      "passed": true,
+      "detail": "3.52 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09987_2026110302208_c.pdf",
+      "passed": true,
+      "detail": "0.09 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章龙头/09987_2026121801171_c.pdf",
+      "passed": true,
+      "detail": "0.14 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九11月报.pdf",
+      "passed": true,
+      "detail": "0.07 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九25全年业绩.pdf",
+      "passed": true,
+      "detail": "0.18 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九25年报.pdf",
+      "passed": true,
+      "detail": "2.79 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九25末股息.pdf",
+      "passed": true,
+      "detail": "0.04 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九261218翌日披露.pdf",
+      "passed": true,
+      "detail": "0.35 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/九毛九26中报.pdf",
+      "passed": true,
+      "detail": "1.97 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园11月报.pdf",
+      "passed": true,
+      "detail": "0.45 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园25年报.pdf",
+      "passed": true,
+      "detail": "2.98 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园25末股息.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园26中报.pdf",
+      "passed": true,
+      "detail": "1.90 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园26中股息.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园26特股息.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/小菜园特别股息公告.pdf",
+      "passed": true,
+      "detail": "0.14 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶11月报.pdf",
+      "passed": true,
+      "detail": "0.14 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶25年报.pdf",
+      "passed": true,
+      "detail": "3.56 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶25末股息.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶26中报.pdf",
+      "passed": true,
+      "detail": "3.63 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶26中股息.pdf",
+      "passed": true,
+      "detail": "0.08 MiB"
+    },
+    {
+      "name": "PDF < 5 MiB: 第四章正餐/绿茶独董辞任.pdf",
+      "passed": true,
+      "detail": "0.10 MiB"
+    },
+    {
+      "name": "JSON exists: 海底捞_历史日线不复权_20180926_20261218.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: hkdcny_daily_20180926_20261218.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: ccass_06862_snapshots.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: MCD_xbrl_slim_2024_2026.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: DRI_xbrl_slim_2024_2026.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: TXRH_xbrl_slim_2024_2026.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON exists: YUMC_xbrl_slim_2024_2026.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026042402469_c.pdf p.272 contains 6,612,566",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026042402469_c.pdf p.272 contains 1,275,433",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026042402469_c.pdf p.272 contains 853,964",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.46 contains 3,346,661",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.46 contains 2,927,391",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.46 contains 375,599",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.46 contains 309,480",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.44 contains 1,750,420",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.44 contains 4,608,463",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.44 contains 121,489",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.74 contains 1,036,700,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01579_2026092200196_c.pdf p.74 contains 66,568,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026041301249_c.pdf p.243 contains 840,755",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026041301249_c.pdf p.243 contains 36,429",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026041301249_c.pdf p.243 contains 49,507",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.10 contains 229,336",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.10 contains 214,048",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.10 contains 9,226",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.10 contains 3,593",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.11 contains 243,408",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026112501086_c.pdf p.11 contains 46,541",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026092200822_c.pdf p.72 contains 588,366",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09658_2026092200822_c.pdf p.72 contains 61,933,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09987_2026110302208_c.pdf p.1 contains 0.29",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09987_2026110302208_c.pdf p.1 contains 30%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "09987_2026121801171_c.pdf p.2 contains 335,009,827",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园25年报.pdf p.128 contains 5,345,091",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园25年报.pdf p.128 contains 985,615",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园25年报.pdf p.128 contains 715,092",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.35 contains 2,902,600",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.35 contains 2,713,666",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.35 contains 289,839",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.35 contains 382,397",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.37 contains 1,535,851",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.37 contains 270,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园26中报.pdf p.37 contains 253,684",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园特别股息公告.pdf p.1 contains 0.4292",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园特别股息公告.pdf p.1 contains 1,176,518,800",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "小菜园特别股息公告.pdf p.1 contains 11,492,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶25年报.pdf p.113 contains 4,762,967",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶25年报.pdf p.113 contains 577,130",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶25年报.pdf p.113 contains 486,481",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.34 contains 2,674,754",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.34 contains 2,290,375",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.34 contains 290,775",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.34 contains 233,710",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.36 contains 1,183,400",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶26中报.pdf p.36 contains 283,170",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶11月报.pdf p.2 contains 658,454,800",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶11月报.pdf p.2 contains 15,000,000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "绿茶11月报.pdf p.2 contains 673,454,800",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九25年报.pdf p.112 contains 5,232,993",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九25年报.pdf p.112 contains 73,663",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.51 contains 2,391,313",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.51 contains 2,753,436",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.51 contains 103,690",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.51 contains 77,866",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.54 contains 587,902",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.54 contains 222,790",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九26中报.pdf p.54 contains 160,024",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九11月报.pdf p.2 contains 1,337,583,700",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "九毛九261218翌日披露.pdf p.2 contains 1,337,583,700",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260424_2025年年度报告.pdf p.152 contains 43,225,355",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260424_2025年年度报告.pdf p.152 contains 5,811,695",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260424_2025年年度报告.pdf p.152 contains 238,205",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260424_2025年年度报告.pdf p.152 contains 428,606",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 22,336,906",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 20,703,294",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 2,557,087",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 2,626,953",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 83,472",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 120,034",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 224,831",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20260922_2026年中期报告.pdf p.50 contains 216,201",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HDL dual share check",
+      "passed": true,
+      "detail": "lhs=5415478340 rhs=5415478340 diff=0 tol=0"
+    },
+    {
+      "name": "HDL B-C-fwd == lease check",
+      "passed": true,
+      "detail": "lhs=3346694 rhs=3346698 diff=4 tol=10"
+    },
+    {
+      "name": "HDL 26H1 NCI equity verified",
+      "passed": true,
+      "detail": "49263"
+    },
+    {
+      "name": "Ch3 mech Ex-Cash PE == 10.49",
+      "passed": true,
+      "detail": "lhs=10.49 rhs=10.49 diff=0.00 tol=0.01"
+    },
+    {
+      "name": "Setup mech Ex-Cash PE == 10.42",
+      "passed": true,
+      "detail": "lhs=10.42 rhs=10.42 diff=0.00 tol=0.01"
+    },
+    {
+      "name": "20240923_2024年中期报告.pdf p.66 contains 0.391",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20250424_2024年年度报告.pdf p.205 contains 0.507",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "20250922_2025年中期报告.pdf p.67 contains 0.338",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CCASS >= 5 valid dates",
+      "passed": true,
+      "detail": "6"
+    },
+    {
+      "name": "YUMC A/US dual price parity < 2%",
+      "passed": true,
+      "detail": "HK=1168.70 vs US=1152.97"
+    },
+    {
+      "name": "10 peers computed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.085 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999927589302 rhs=425.76585452431986 diff=7.2410698E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.085 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999964724046 rhs=425.76585452431986 diff=3.5275954E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.085 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999917067190 rhs=425.76585452431986 diff=8.2932810E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.085 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000002303005 rhs=425.76585452431986 diff=2.303005E-23 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.095 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999977662338 rhs=425.76585452431986 diff=2.2337662E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.095 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000080692526 rhs=425.76585452431986 diff=8.0692526E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.095 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999955803250 rhs=425.76585452431986 diff=4.4196750E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.095 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000072648291 rhs=425.76585452431986 diff=7.2648291E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.105 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999944447001 rhs=425.76585452431986 diff=5.5552999E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.105 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999971268021 rhs=425.76585452431986 diff=2.8731979E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.105 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999966891136 rhs=425.76585452431986 diff=3.3108864E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.105 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999965100097 rhs=425.76585452431986 diff=3.4899903E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.115 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000002068399 rhs=425.76585452431986 diff=2.068399E-23 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.115 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000000307571 rhs=425.76585452431986 diff=3.07571E-24 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.115 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000012929571 rhs=425.76585452431986 diff=1.2929571E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF strict_25_81 ke=0.115 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000062338636 rhs=425.76585452431986 diff=6.2338636E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.085 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999983806111 rhs=425.76585452431986 diff=1.6193889E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.085 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000048455842 rhs=425.76585452431986 diff=4.8455842E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.085 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000049036628 rhs=425.76585452431986 diff=4.9036628E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.085 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999981138155 rhs=425.76585452431986 diff=1.8861845E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.095 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999994047188 rhs=425.76585452431986 diff=5.952812E-23 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.095 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999958982133 rhs=425.76585452431986 diff=4.1017867E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.095 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999956925456 rhs=425.76585452431986 diff=4.3074544E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.095 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999961620591 rhs=425.76585452431986 diff=3.8379409E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.105 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000037721275 rhs=425.76585452431986 diff=3.7721275E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.105 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000056930683 rhs=425.76585452431986 diff=5.6930683E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.105 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999999622500 rhs=425.76585452431986 diff=3.77500E-24 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.105 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000005423983 rhs=425.76585452431986 diff=5.423983E-23 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.115 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999958278315 rhs=425.76585452431986 diff=4.1721685E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.115 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000007412089 rhs=425.76585452431986 diff=7.412089E-23 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.115 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000026436581 rhs=425.76585452431986 diff=2.6436581E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF wc_zero_31_28 ke=0.115 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000028782252 rhs=425.76585452431986 diff=2.8782252E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.085 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999929238189 rhs=425.76585452431986 diff=7.0761811E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.085 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000010072382 rhs=425.76585452431986 diff=1.0072382E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.085 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000060283836 rhs=425.76585452431986 diff=6.0283836E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.085 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999926811747 rhs=425.76585452431986 diff=7.3188253E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.095 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000026506804 rhs=425.76585452431986 diff=2.6506804E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.095 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999959818786 rhs=425.76585452431986 diff=4.0181214E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.095 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999977133830 rhs=425.76585452431986 diff=2.2866170E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.095 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000018438890 rhs=425.76585452431986 diff=1.8438890E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.105 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000011162879 rhs=425.76585452431986 diff=1.1162879E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.105 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000023419313 rhs=425.76585452431986 diff=2.3419313E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.105 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000023818184 rhs=425.76585452431986 diff=2.3818184E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.105 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000019644767 rhs=425.76585452431986 diff=1.9644767E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.115 gt=-0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999966692771 rhs=425.76585452431986 diff=3.3307229E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.115 gt=0.00",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000072310300 rhs=425.76585452431986 diff=7.2310300E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.115 gt=0.01",
+      "passed": true,
+      "detail": "lhs=425.76585452431986000000048789533 rhs=425.76585452431986 diff=4.8789533E-22 tol=0.001"
+    },
+    {
+      "name": "RevDCF reno22_21_29 ke=0.115 gt=0.02",
+      "passed": true,
+      "detail": "lhs=425.76585452431985999999976974513 rhs=425.76585452431986 diff=2.3025487E-22 tol=0.001"
+    }
+  ]
+}
