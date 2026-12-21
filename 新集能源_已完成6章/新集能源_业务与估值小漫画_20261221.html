@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="updated" content="2026-12-21">
+  <meta name="description" content="8 格手绘风 SVG 小漫画，零背景拆解新集能源（601918.SH）的深井煤电业务家底、4 层暗账与 10.56 元现价为何偏贵。估值锚 2026-12-18。">
+  <title>新集能源（601918.SH）｜8 格漫画看懂业务与 10.56 元为什么贵了</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #faf5ea;
+      --paper-desk: #e4dfd3;
+      --card: #fffdf8;
+      --ink: #19232b;
+      --text: #2c3942;
+      --sub: #5b6973;
+      --amber: #e5922a;
+      --amber-soft: #fdf0d8;
+      --red: #c84028;
+      --red-soft: #fae6e2;
+      --teal: #1d6e6b;
+      --teal-soft: #e0f0ee;
+      --steel: #3b6d8c;
+      --steel-soft: #e3eef5;
+      --rule: #d5cdbc;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--paper-desk);
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: clamp(14px, 3.6vw, 16px);
+      line-height: 1.56;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      overflow-x: clip;
+    }
+
+    .comic-sheet {
+      container: sheet / inline-size;
+      inline-size: 100%;
+      max-inline-size: 430px;
+      margin-inline: auto;
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(25, 35, 43, 0.055) 1px, transparent 1px);
+      background-size: 14px 14px;
+      border-inline: 1px solid rgba(25, 35, 43, 0.12);
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, p, ul, ol, li, figure, figcaption, dl, dt, dd {
+      margin: 0;
+      padding: 0;
+    }
+
+    svg {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    /* ── Header / Cover ── */
+    .cover {
+      background-color: var(--ink);
+      color: var(--paper);
+      padding-block: 16px 20px;
+      padding-inline: 18px;
+      border-block-end: 4px solid var(--amber);
+      position: relative;
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #f3c47d;
+      padding-block-end: 10px;
+      border-block-end: 1px dashed rgba(250, 245, 234, 0.25);
+    }
+
+    .masthead-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--amber);
+      color: var(--ink);
+      padding-block: 2px;
+      padding-inline: 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    .cover h1 {
+      margin-block: 12px 6px;
+      font-size: clamp(23px, 6.2cqi, 27px);
+      line-height: 1.24;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #fffdf8;
+      text-wrap: balance;
+    }
+
+    .cover h1 .hl {
+      color: #ffbe66;
+    }
+
+    .cover-sub {
+      font-size: 13px;
+      line-height: 1.48;
+      color: #c9d5dc;
+      margin-block-end: 12px;
+    }
+
+    .cover-art {
+      background-color: #f4ebd8;
+      border: 2.5px solid #0d1419;
+      border-radius: 6px;
+      box-shadow: 0 4px 0 #0d1419;
+      overflow: clip;
+    }
+
+    .verdict-strip {
+      margin-block-start: 14px;
+      background-color: #24323d;
+      border: 2px solid #f3c47d;
+      border-radius: 6px;
+      overflow: clip;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-block-end: 1px dashed rgba(243, 196, 125, 0.35);
+    }
+
+    .kpi-cell {
+      padding-block: 8px 7px;
+      padding-inline: 4px;
+      text-align: center;
+    }
+
+    .kpi-cell + .kpi-cell {
+      border-inline-start: 1px solid rgba(250, 245, 234, 0.14);
+    }
+
+    .kpi-label {
+      display: block;
+      font-size: 10px;
+      color: #b7c6d0;
+      line-height: 1.25;
+    }
+
+    .kpi-val {
+      display: block;
+      margin-block-start: 2px;
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffcb7c;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .kpi-val.warn {
+      color: #ff947f;
+    }
+
+    .verdict-line {
+      padding-block: 9px 10px;
+      padding-inline: 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #f6f1e4;
+    }
+
+    .verdict-line strong {
+      color: #ffbe66;
+    }
+
+    /* ── Main Stream ── */
+    .stream {
+      padding-block: 16px 12px;
+      padding-inline: 14px;
+    }
+
+    .part-banner {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-block: 4px 12px;
+      padding-block: 8px;
+      padding-inline: 12px;
+      background-color: var(--teal);
+      color: #fffdf8;
+      border: 2.2px solid var(--ink);
+      border-radius: 6px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .part-banner.part-red {
+      background-color: var(--red);
+      margin-block-start: 20px;
+    }
+
+    .part-banner.part-steel {
+      background-color: var(--ink);
+      margin-block-start: 20px;
+    }
+
+    .part-tag {
+      flex: 0 0 auto;
+      font-size: 10.5px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      padding-block: 2px;
+      padding-inline: 6px;
+      background-color: #fffdf8;
+      color: var(--ink);
+      border-radius: 3px;
+    }
+
+    .part-banner h2 {
+      font-size: 14.5px;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #fffdf8;
+    }
+
+    /* ── Comic Panel Card ── */
+    .panel {
+      background-color: var(--card);
+      border: 2.2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-block-end: 16px;
+      overflow: clip;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding-block: 10px 8px;
+      padding-inline: 12px;
+      border-block-end: 1.5px solid var(--rule);
+      background-color: #fff9ec;
+    }
+
+    .panel.accent-red .panel-head {
+      background-color: #fdf2ef;
+    }
+
+    .panel.accent-steel .panel-head {
+      background-color: #f1f6f9;
+    }
+
+    .panel-num {
+      flex: 0 0 auto;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-inline-size: 46px;
+      padding-block: 3px;
+      padding-inline: 5px;
+      background-color: var(--ink);
+      color: #ffcb7c;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .panel.accent-red .panel-num {
+      background-color: var(--red);
+      color: #fffdf8;
+    }
+
+    .panel.accent-teal .panel-num {
+      background-color: var(--teal);
+      color: #fffdf8;
+    }
+
+    .panel.accent-steel .panel-num {
+      background-color: var(--steel);
+      color: #fffdf8;
+    }
+
+    .panel-num small {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      opacity: 0.92;
+      margin-block-start: 1px;
+    }
+
+    .panel-head h3 {
+      font-size: 15px;
+      font-weight: 900;
+      line-height: 1.32;
+      color: var(--ink);
+      padding-block-start: 1px;
+    }
+
+    .scene {
+      margin: 10px 11px 0;
+      border: 2px solid var(--ink);
+      border-radius: 5px;
+      overflow: clip;
+      background-color: #f8f3e6;
+    }
+
+    /* ── Dual Metric Row ── */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      margin-block: 10px 0;
+      margin-inline: 11px;
+      border-block: 1.5px solid var(--rule);
+    }
+
+    .metric {
+      padding-block: 8px 9px;
+      padding-inline: 6px;
+      min-inline-size: 0;
+    }
+
+    .metric + .metric {
+      border-inline-start: 1.5px dashed var(--rule);
+      padding-inline-start: 10px;
+    }
+
+    .metric-val {
+      display: block;
+      font-size: 17px;
+      font-weight: 900;
+      line-height: 1.2;
+      color: var(--teal);
+      letter-spacing: -0.02em;
+    }
+
+    .metric-val.red {
+      color: var(--red);
+    }
+
+    .metric-val.steel {
+      color: var(--steel);
+    }
+
+    .metric-val.amber {
+      color: #b4640e;
+    }
+
+    .metric-desc {
+      display: block;
+      margin-block-start: 3px;
+      font-size: 10.8px;
+      line-height: 1.36;
+      color: var(--sub);
+    }
+
+    .panel-copy {
+      padding-block: 9px 10px;
+      padding-inline: 12px;
+      font-size: 12.6px;
+      line-height: 1.58;
+      color: var(--text);
+    }
+
+    .panel-copy strong {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .panel-foot {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      padding-block: 7px 8px;
+      padding-inline: 12px;
+      background-color: var(--amber-soft);
+      border-block-start: 1.5px solid var(--ink);
+      font-size: 11.4px;
+      line-height: 1.46;
+      color: #3f2b12;
+    }
+
+    .panel.accent-red .panel-foot {
+      background-color: var(--red-soft);
+      color: #541c13;
+    }
+
+    .panel.accent-teal .panel-foot {
+      background-color: var(--teal-soft);
+      color: #103d3b;
+    }
+
+    .panel.accent-steel .panel-foot {
+      background-color: var(--steel-soft);
+      color: #163649;
+    }
+
+    .foot-pill {
+      flex: 0 0 auto;
+      display: inline-block;
+      margin-block-start: 1px;
+      padding-block: 1px;
+      padding-inline: 5px;
+      background-color: var(--ink);
+      color: #fffdf8;
+      border-radius: 3px;
+      font-size: 9.8px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    /* ── Peer Comparison Bars (Panel 07) ── */
+    .peer-box {
+      margin-block: 10px 0;
+      margin-inline: 11px;
+      border: 1.5px solid var(--rule);
+      border-radius: 5px;
+      padding-block: 8px;
+      padding-inline: 9px;
+      background-color: #faf6ed;
+    }
+
+    .peer-head {
+      display: grid;
+      grid-template-columns: 74px 1fr 44px 52px;
+      gap: 6px;
+      font-size: 9.8px;
+      font-weight: 700;
+      color: var(--sub);
+      padding-block-end: 5px;
+      border-block-end: 1px solid var(--rule);
+      text-align: right;
+    }
+
+    .peer-head span:first-child {
+      text-align: left;
+    }
+
+    .peer-row {
+      display: grid;
+      grid-template-columns: 74px 1fr 44px 52px;
+      gap: 6px;
+      align-items: center;
+      padding-block: 5px;
+      font-size: 11.2px;
+      text-align: right;
+      border-block-end: 1px dashed rgba(213, 205, 188, 0.7);
+    }
+
+    .peer-row:last-child {
+      border-block-end: 0;
+      padding-block-end: 2px;
+    }
+
+    .peer-name {
+      text-align: left;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .peer-name small {
+      display: block;
+      font-size: 9.2px;
+      font-weight: 600;
+      color: var(--sub);
+    }
+
+    .peer-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .peer-track {
+      flex: 1 1 auto;
+      block-size: 9px;
+      background-color: #e4ddcf;
+      border: 1px solid rgba(25, 35, 43, 0.2);
+      border-radius: 2px;
+      overflow: clip;
+    }
+
+    .peer-fill {
+      display: block;
+      block-size: 100%;
+      inline-size: var(--pct, 50%);
+      background-color: var(--bar-c, var(--teal));
+    }
+
+    .peer-pb {
+      flex: 0 0 auto;
+      font-size: 10.6px;
+      font-weight: 800;
+      color: var(--ink);
+      min-inline-size: 32px;
+      text-align: right;
+    }
+
+    .peer-row.is-hero {
+      background-color: #fae6e2;
+      margin-inline: -5px;
+      padding-inline: 5px;
+      border-radius: 3px;
+    }
+
+    .peer-row.is-hero .peer-name,
+    .peer-row.is-hero .peer-pb,
+    .peer-row.is-hero .peer-fcf {
+      color: var(--red);
+      font-weight: 900;
+    }
+
+    .peer-div {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .peer-fcf {
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .peer-fcf.neg {
+      color: var(--red);
+    }
+
+    /* ── Extra Cards (Reassurance & Calendar) ── */
+    .extra-card {
+      background-color: var(--card);
+      border: 2.2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-block-end: 16px;
+      overflow: clip;
+    }
+
+    .extra-head {
+      padding-block: 10px 9px;
+      padding-inline: 13px;
+      background-color: var(--teal);
+      color: #fffdf8;
+      border-block-end: 2px solid var(--ink);
+    }
+
+    .extra-head.is-dark {
+      background-color: var(--ink);
+    }
+
+    .extra-kicker {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #d7f2ee;
+    }
+
+    .extra-head.is-dark .extra-kicker {
+      color: #ffcb7c;
+    }
+
+    .extra-head h3 {
+      margin-block-start: 2px;
+      font-size: 15px;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #fffdf8;
+    }
+
+    .safe-note {
+      padding-block: 10px 9px;
+      padding-inline: 13px;
+      background-color: var(--teal-soft);
+      border-block-end: 1.5px dashed var(--teal);
+      font-size: 12px;
+      line-height: 1.52;
+      color: #133c3a;
+    }
+
+    .safe-note strong {
+      color: #0b2c2a;
+    }
+
+    .myth-list {
+      list-style: none;
+      padding-block: 4px 8px;
+      padding-inline: 13px;
+    }
+
+    .myth-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding-block: 7px;
+      font-size: 11.9px;
+      line-height: 1.48;
+    }
+
+    .myth-item + .myth-item {
+      border-block-start: 1px dashed var(--rule);
+    }
+
+    .myth-x {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 18px;
+      block-size: 18px;
+      margin-block-start: 2px;
+      background-color: var(--red-soft);
+      border: 1.4px solid var(--red);
+      border-radius: 3px;
+      color: var(--red);
+      font-size: 10px;
+      font-weight: 900;
+    }
+
+    .myth-item b {
+      color: var(--ink);
+    }
+
+    .role-tips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 11px 12px 9px;
+      background-color: #f4eee0;
+      border-block-end: 1.5px solid var(--rule);
+    }
+
+    .role-box {
+      padding: 8px 9px;
+      background-color: var(--card);
+      border: 1.6px solid var(--ink);
+      border-radius: 5px;
+      font-size: 11.2px;
+      line-height: 1.46;
+    }
+
+    .role-box .role-title {
+      display: block;
+      font-size: 11.4px;
+      font-weight: 900;
+      color: var(--red);
+      margin-block-end: 3px;
+    }
+
+    .role-box.holder .role-title {
+      color: var(--teal);
+    }
+
+    .cal-list {
+      padding: 8px 13px 12px;
+      list-style: none;
+    }
+
+    .cal-item {
+      padding-block: 8px;
+    }
+
+    .cal-item + .cal-item {
+      border-block-start: 1.5px dashed var(--rule);
+    }
+
+    .cal-top {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-block-end: 4px;
+    }
+
+    .cal-date {
+      flex: 0 0 auto;
+      font-size: 10.6px;
+      font-weight: 900;
+      padding-block: 2px;
+      padding-inline: 6px;
+      background-color: var(--ink);
+      color: #ffcb7c;
+      border-radius: 3px;
+    }
+
+    .cal-date.hot {
+      background-color: var(--red);
+      color: #fffdf8;
+    }
+
+    .cal-name {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .cal-sig {
+      display: grid;
+      gap: 2px;
+      font-size: 11.2px;
+      line-height: 1.44;
+    }
+
+    .sig-g {
+      color: #14524f;
+    }
+
+    .sig-r {
+      color: #8b2615;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background-color: var(--ink);
+      color: #cfd8de;
+      padding-block: 16px 20px;
+      padding-inline: 16px;
+      border-block-start: 4px solid var(--amber);
+      font-size: 11px;
+      line-height: 1.58;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 800;
+      color: #ffcb7c;
+      padding-block-end: 8px;
+      margin-block-end: 8px;
+      border-block-end: 1px dashed rgba(250, 245, 234, 0.25);
+    }
+
+    .footer p + p {
+      margin-block-start: 6px;
+    }
+
+    .disclaimer {
+      margin-block-start: 10px;
+      padding-block: 7px;
+      padding-inline: 10px;
+      border: 1.5px solid #e5922a;
+      border-radius: 4px;
+      background-color: rgba(229, 146, 42, 0.14);
+      color: #ffe2b3;
+      font-weight: 700;
+      font-size: 11.2px;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 10mm;
+      }
+      html {
+        background: #fff;
+      }
+      body {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+      .comic-sheet {
+        max-inline-size: 430px;
+        border: 0;
+      }
+      .cover, .panel, .extra-card, .footer {
+        break-inside: avoid;
+      }
+      .part-banner {
+        break-after: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="comic-sheet">
+    <!-- ══════════ 封面 ══════════ -->
+    <header class="cover">
+      <div class="masthead">
+        <span class="masthead-badge">601918.SH · 零背景投研漫画</span>
+        <span>估值锚 2026-12-18</span>
+      </div>
+      <h1>新集能源：挖煤发电的“偏科生”<br><span class="hl">10.56 元</span>为什么贵了？</h1>
+      <p class="cover-sub">8 格小漫画一次拆透：它到底靠啥赚钱、藏了哪几层暗账、以及今天买进去三年赔率怎么样。</p>
+
+      <div class="cover-art">
+        <svg viewBox="0 0 390 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面漫画：新集号煤电巨轮船头堆着写有刘庄扛82.7%的煤矿，船尾载着三座冒烟冷却塔并拖着237亿净债铁锚，码头上戴圆眼镜的小散看着10.56元手机发愣">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f9edd5"/>
+              <stop offset="100%" stop-color="#eed6ad"/>
+            </linearGradient>
+            <pattern id="waves" width="28" height="10" patternUnits="userSpaceOnUse">
+              <path d="M0 6 Q7 1 14 6 T28 6" fill="none" stroke="#8cb7cc" stroke-width="1.4" opacity="0.5"/>
+            </pattern>
+            <pattern id="coalDot" width="8" height="8" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" fill="#4f5f6b"/>
+              <circle cx="6" cy="6" r="1" fill="#3a4954"/>
+            </pattern>
+          </defs>
+
+          <!-- 天空与太阳 -->
+          <rect width="390" height="132" fill="url(#sky)"/>
+          <circle cx="332" cy="40" r="24" fill="#f2b857" stroke="#19232b" stroke-width="2"/>
+          <path d="M32 34 h36 a8 8 0 0 0 -3 -14 a10 10 0 0 0 -19 -2 a7 7 0 0 0 -14 6 a6 6 0 0 0 0 10 z" fill="#fffdf8" stroke="#19232b" stroke-width="1.8"/>
+              <!-- 冷却塔烟云（右移避开旗帜） -->
+              <path d="M262 24 h32 a6 6 0 0 0 -2 -10 a8 8 0 0 0 -14 -2 a5 5 0 0 0 -9 4 a4 4 0 0 0 -7 8 z" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+
+          <!-- 远山 -->
+          <path d="M0 120 L58 88 L116 116 L176 92 L248 122 L318 96 L390 118 L390 132 L0 132 Z" fill="#dfd0b2" stroke="#19232b" stroke-width="1.5" opacity="0.7"/>
+
+          <!-- 冷却塔与烟云（放在旗帜之前绘制，确保不压旗帜） -->
+          <g transform="translate(226 54)">
+            <!-- 烟云 -->
+            <circle cx="26" cy="-10" r="6.5" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <circle cx="38" cy="-15" r="8.5" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <circle cx="64" cy="-9" r="5.5" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <circle cx="76" cy="-14" r="7.5" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <!-- 塔1 -->
+            <path d="M12 0 L32 0 L37 44 L7 44 Z" fill="#d8e4ec" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="11" y="10" width="22" height="5" fill="#c84028"/>
+            <!-- 塔2 -->
+            <path d="M41 6 L57 6 L61 44 L37 44 Z" fill="#c2d4e0" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+            <!-- 塔3 -->
+            <path d="M65 2 L82 2 L86 44 L61 44 Z" fill="#d8e4ec" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="64" y="11" width="19" height="5" fill="#3b6d8c"/>
+          </g>
+
+          <!-- 船体「新集号」 -->
+          <path d="M108 98 L334 98 L314 134 L126 134 Z" fill="#3b6d8c" stroke="#19232b" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M116 115 L324 115 L314 134 L126 134 Z" fill="#c84028" stroke="#19232b" stroke-width="2"/>
+          <rect x="180" y="103" width="66" height="15" rx="3" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+          <text x="213" y="114.5" text-anchor="middle" font-size="10.5" font-weight="900" fill="#19232b">新 集 号</text>
+
+          <!-- 船头煤堆 (核心印钞机) -->
+          <path d="M118 98 L138 64 L166 56 L196 66 L216 98 Z" fill="#23303a" stroke="#19232b" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M126 96 L142 69 L166 61 L190 70 L207 96 Z" fill="url(#coalDot)"/>
+          <!-- 旗杆与旗帜（置于烟云上方） -->
+          <line x1="162" y1="56" x2="162" y2="12" stroke="#19232b" stroke-width="2.2"/>
+          <path d="M162 12 L244 12 L237 22.5 L244 33 L162 33 Z" fill="#1d6e6b" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+          <text x="199" y="26" text-anchor="middle" font-size="9.2" font-weight="800" fill="#fffdf8">刘庄扛 82.7%</text>
+
+          <!-- 海水 -->
+          <rect y="128" width="390" height="64" fill="#b8d5e3"/>
+          <rect y="128" width="390" height="64" fill="url(#waves)"/>
+          <line x1="0" y1="128" x2="390" y2="128" stroke="#19232b" stroke-width="2.2"/>
+          <!-- 水下深影 -->
+          <rect y="150" width="390" height="42" fill="#8bb4c9" opacity="0.55"/>
+
+          <!-- 铁锚链条与「净债 237 亿」铁锚 -->
+          <line x1="296" y1="130" x2="296" y2="148" stroke="#19232b" stroke-width="2.6" stroke-dasharray="4 2"/>
+          <g transform="translate(296 164)">
+            <rect x="-46" y="-16" width="92" height="31" rx="5" fill="#19232b" stroke="#0d1419" stroke-width="2"/>
+            <path d="M-36 -6 h8 m-4 -4 v14 m-6 -3 q6 6 12 0" fill="none" stroke="#ffcb7c" stroke-width="2" stroke-linecap="round"/>
+            <text x="8" y="-2" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ff947f">铁锚：净债</text>
+            <text x="8" y="10" text-anchor="middle" font-size="11.5" font-weight="900" fill="#fffdf8">237 亿元</text>
+          </g>
+
+          <!-- 电厂高杠杆小标签 -->
+          <g transform="translate(256 76)">
+            <rect x="0" y="0" width="60" height="17" rx="3" fill="#ffcb7c" stroke="#19232b" stroke-width="1.6"/>
+            <text x="30" y="12" text-anchor="middle" font-size="8.6" font-weight="800" fill="#19232b">双倍杠杆船</text>
+          </g>
+
+          <!-- 左侧木码头 -->
+          <path d="M0 124 L94 124 L94 134 L0 134 Z" fill="#b4834f" stroke="#19232b" stroke-width="2"/>
+          <rect x="14" y="134" width="10" height="36" fill="#8b6036" stroke="#19232b" stroke-width="1.8"/>
+          <rect x="72" y="134" width="10" height="36" fill="#8b6036" stroke="#19232b" stroke-width="1.8"/>
+
+          <!-- 角色：小散 -->
+          <g transform="translate(46 124)">
+            <!-- 腿 -->
+            <line x1="-6" y1="-22" x2="-8" y2="0" stroke="#19232b" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="6" y1="-22" x2="8" y2="0" stroke="#19232b" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- 身体 -->
+            <rect x="-11" y="-44" width="22" height="23" rx="6" fill="#e5922a" stroke="#19232b" stroke-width="2"/>
+            <!-- 头 -->
+            <circle cx="0" cy="-56" r="12" fill="#ffe2c2" stroke="#19232b" stroke-width="2"/>
+            <!-- 头发 -->
+            <path d="M-11 -59 Q0 -73 12 -58 Q6 -64 -2 -62 Q-7 -63 -11 -59 Z" fill="#19232b"/>
+            <!-- 圆眼镜 -->
+            <circle cx="-4" cy="-55" r="3.6" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <circle cx="5" cy="-55" r="3.6" fill="#fffdf8" stroke="#19232b" stroke-width="1.5"/>
+            <line x1="-0.5" y1="-55" x2="1.5" y2="-55" stroke="#19232b" stroke-width="1.5"/>
+            <circle cx="-3.5" cy="-55" r="1.2" fill="#19232b"/>
+            <circle cx="5.5" cy="-55" r="1.2" fill="#19232b"/>
+            <!-- 惊讶小嘴 -->
+            <ellipse cx="0.5" cy="-48.5" rx="2.5" ry="2.1" fill="#c84028"/>
+            <!-- 举着手机的手 -->
+            <line x1="10" y1="-38" x2="21" y2="-45" stroke="#19232b" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="20" y="-56" width="12" height="19" rx="2" fill="#19232b" stroke="#19232b" stroke-width="1.4"/>
+            <rect x="22" y="-53" width="8" height="13" fill="#ffe7c2"/>
+          </g>
+
+          <!-- 小散对话气泡 -->
+          <g transform="translate(8 20)">
+            <rect x="0" y="0" width="110" height="36" rx="8" fill="#fffdf8" stroke="#19232b" stroke-width="2"/>
+            <polygon points="34,36 42,36 42,46" fill="#fffdf8" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="35" y1="36" x2="41" y2="36" stroke="#fffdf8" stroke-width="3"/>
+            <text x="55" y="15.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#19232b">10.56 元、PE 11.4×</text>
+            <text x="55" y="28.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c84028">看着挺便宜？真假？</text>
+          </g>
+
+          <!-- 左下水纹标签 -->
+              <rect x="108" y="154" width="128" height="22" rx="4" fill="#fffdf8" stroke="#19232b" stroke-width="1.8"/>
+          <text x="172" y="169" text-anchor="middle" font-size="9.6" font-weight="800" fill="#1d6e6b">✓ 央企中煤撑腰·不违约</text>
+        </svg>
+      </div>
+
+      <div class="verdict-strip">
+        <div class="kpi-grid">
+          <div class="kpi-cell">
+            <span class="kpi-label">现价</span>
+            <span class="kpi-val">10.56 元</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">总市值</span>
+            <span class="kpi-val">273.56 亿</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">市净率 PB</span>
+            <span class="kpi-val warn">1.49×</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">FY25 息率</span>
+            <span class="kpi-val warn">1.61%</span>
+          </div>
+        </div>
+        <p class="verdict-line"><strong>一句话定调：</strong>短期绝不会暴雷（央企中国中煤撑腰），但现价已处于<strong>“偏满偏贵、安全垫偏薄、赔率不对称”</strong>的位置。</p>
+      </div>
+    </header>
+
+    <main class="stream">
+      <!-- ══════════ 上篇 ══════════ -->
+      <div class="part-banner">
+        <span class="part-tag">上篇</span>
+        <h2>新集能源到底是干什么的？（3 格看透）</h2>
+      </div>
+
+      <!-- 第 01 格 -->
+      <section class="panel accent-teal">
+        <div class="panel-head">
+          <span class="panel-num">01<small>业务</small></span>
+          <h3>安徽淮南深井挖煤 + 发电，不是“露天随便铲”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 158" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="对比漫画：左侧是安徽淮南深井突出矿井，地面有塌陷搬迁的村庄，井下有瓦斯红灯、水泵和擦汗的矿工队长；右侧虚线框是想象中轻松挖煤的内蒙露天矿">
+              <!-- 左侧：实景深井（无重叠） -->
+              <rect x="0" y="0" width="246" height="158" fill="#efe6d3"/>
+              <!-- 地面草地与塌陷凹陷 -->
+              <path d="M0 44 L76 44 Q118 58 160 44 L246 44 L246 158 L0 158 Z" fill="#6f5a4a"/>
+              <path d="M0 44 L76 44 Q118 58 160 44 L246 44 L246 54 Q118 68 0 54 Z" fill="#7aa16c" stroke="#19232b" stroke-width="1.8"/>
+              <!-- 地面小房子（塌陷搬迁） -->
+              <g transform="translate(88 22) rotate(5)">
+                <rect x="0" y="10" width="22" height="15" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+                <polygon points="-3,11 11,1 25,11" fill="#c84028" stroke="#19232b" stroke-width="1.6" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(115 26) rotate(-4)">
+                <rect x="0" y="10" width="18" height="13" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+                <polygon points="-2,11 9,2 20,11" fill="#d97b3e" stroke="#19232b" stroke-width="1.6" stroke-linejoin="round"/>
+              </g>
+              <rect x="14" y="10" width="68" height="20" rx="4" fill="#c84028" stroke="#19232b" stroke-width="1.6"/>
+              <text x="48" y="23.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fffdf8">地面塌陷搬迁</text>
+              <path d="M82 22 L95 28" stroke="#c84028" stroke-width="1.6" stroke-dasharray="2 2"/>
+              <text x="190" y="22" text-anchor="middle" font-size="9.6" font-weight="800" fill="#19232b">淮南深井矿</text>
+              <text x="190" y="34" text-anchor="middle" font-size="8.6" font-weight="700" fill="#5b6973">（实景 · 高难度）</text>
+
+              <!-- 竖井与深井巷道 -->
+              <rect x="30" y="44" width="22" height="84" fill="#2d3942" stroke="#19232b" stroke-width="2"/>
+              <path d="M30 120 L226 120 L226 148 L30 148 Z" fill="#232d35" stroke="#19232b" stroke-width="2"/>
+              <!-- 井下积水 -->
+              <rect x="32" y="138" width="192" height="8" fill="#5fa1bd" opacity="0.8"/>
+              <!-- 瓦斯报警灯 -->
+              <circle cx="192" cy="116" r="5" fill="#e0432c" stroke="#19232b" stroke-width="1.5"/>
+              <path d="M192 104 v5 M182 109 l3 3 M202 109 l-3 3" stroke="#e0432c" stroke-width="1.8" stroke-linecap="round"/>
+              <rect x="150" y="88" width="76" height="19" rx="3" fill="#fff2ee" stroke="#c84028" stroke-width="1.6"/>
+              <text x="188" y="101" text-anchor="middle" font-size="9" font-weight="800" fill="#c84028">瓦斯+涌水高危!</text>
+
+              <!-- 井下水泵 -->
+              <rect x="44" y="128" width="26" height="14" rx="2" fill="#3b6d8c" stroke="#19232b" stroke-width="1.5"/>
+              <text x="57" y="138.5" text-anchor="middle" font-size="7.5" font-weight="800" fill="#fffdf8">水泵</text>
+
+              <!-- 矿工队长角色 -->
+              <g transform="translate(106 142)">
+                <line x1="-5" y1="-15" x2="-6" y2="0" stroke="#19232b" stroke-width="3" stroke-linecap="round"/>
+                <line x1="5" y1="-15" x2="6" y2="0" stroke="#19232b" stroke-width="3" stroke-linecap="round"/>
+                <rect x="-10" y="-33" width="20" height="19" rx="4" fill="#1d6e6b" stroke="#19232b" stroke-width="1.8"/>
+                <circle cx="0" cy="-42" r="9.5" fill="#ffe2c2" stroke="#19232b" stroke-width="1.8"/>
+                <!-- 安全帽 + 矿灯 -->
+                <path d="M-11 -45 A11 10 0 0 1 11 -45 Z" fill="#f0b63a" stroke="#19232b" stroke-width="1.8"/>
+                <rect x="-12" y="-46" width="24" height="3" rx="1.5" fill="#d99a1e" stroke="#19232b" stroke-width="1.3"/>
+                <circle cx="0" cy="-51" r="3" fill="#fff6b8" stroke="#19232b" stroke-width="1.3"/>
+                <!-- 汗滴 -->
+                <path d="M12 -43 q3 4 0 6 q-3 -2 0 -6 z" fill="#7ec4e0" stroke="#19232b" stroke-width="1"/>
+                <!-- 眼睛与嘴 -->
+                <circle cx="-3" cy="-41" r="1.2" fill="#19232b"/>
+                <circle cx="3" cy="-41" r="1.2" fill="#19232b"/>
+                <path d="M-3 -36 q3 2 6 0" fill="none" stroke="#19232b" stroke-width="1.4" stroke-linecap="round"/>
+              </g>
+
+              <!-- 矿工气泡 -->
+              <g transform="translate(56 59)">
+                <rect x="0" y="0" width="136" height="30" rx="6" fill="#fffdf8" stroke="#19232b" stroke-width="1.8"/>
+                <polygon points="48,30 56,30 51,38" fill="#fffdf8" stroke="#19232b" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="49" y1="30" x2="55" y2="30" stroke="#fffdf8" stroke-width="2.5"/>
+                <text x="68" y="13" text-anchor="middle" font-size="9" font-weight="800" fill="#19232b">俺们一半多成本是死开销</text>
+                <text x="68" y="25" text-anchor="middle" font-size="8.6" font-weight="700" fill="#c84028">挖不挖煤都得发工资!</text>
+              </g>
+
+              <!-- 分隔线 -->
+              <line x1="246" y1="0" x2="246" y2="158" stroke="#19232b" stroke-width="2.2" stroke-dasharray="5 3"/>
+
+              <!-- 右侧：想象中的内蒙露天矿 -->
+              <rect x="246" y="0" width="124" height="158" fill="#f7f4eb"/>
+              <text x="308" y="21" text-anchor="middle" font-size="9.5" font-weight="800" fill="#5b6973">你以为的挖煤</text>
+              <text x="308" y="34" text-anchor="middle" font-size="8.6" font-weight="700" fill="#7d8b94">（内蒙露天大坑）</text>
+              <!-- 露天阶梯土坡 -->
+              <path d="M254 112 L274 96 L340 96 L362 112 L362 142 L254 142 Z" fill="#dcd3be" stroke="#7d8b94" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <path d="M276 112 L322 112 L330 130 L268 130 Z" fill="#46535e" stroke="#5b6973" stroke-width="1.4"/>
+              <!-- 简化挖掘机 -->
+              <g transform="translate(274 68)">
+                <rect x="16" y="16" width="22" height="14" rx="2" fill="#e5922a" stroke="#19232b" stroke-width="1.5"/>
+                <rect x="14" y="30" width="26" height="6" rx="3" fill="#2c3942"/>
+                <path d="M22 18 L6 8 L-4 22" fill="none" stroke="#19232b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M-8 22 L0 22 L-4 30 Z" fill="#5b6973" stroke="#19232b" stroke-width="1.2"/>
+              </g>
+              <rect x="260" y="130" width="96" height="20" rx="4" fill="#e0f0ee" stroke="#1d6e6b" stroke-width="1.4"/>
+              <text x="308" y="143.5" text-anchor="middle" font-size="8.8" font-weight="800" fill="#1d6e6b">✓ 铲着轻松·成本低</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val">5 座煤矿</span>
+              <span class="metric-desc">3 座煤与瓦斯突出矿井，强制计提 50 元/吨安全费</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">55.8%</span>
+              <span class="metric-desc">刚性死开销占比（人工 39.8% + 安全费 16.1%）</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">背后是央企<strong>中国中煤</strong>，干的就是“挖煤 + 烧煤发电”。但安徽深井矿人多、瓦斯重、还得防涌水，<strong>成本刚性极强，最怕减产摊贵</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看成本</span>
+          <span>26Q3 原煤产量一跌 <strong>-10.86%</strong>，吨煤成本立刻跳涨 <strong>+23.67 元/吨</strong>（93.6% 源于固定成本被摊贵）。</span>
+        </div>
+      </section>
+
+      <!-- 第 02 格 -->
+      <section class="panel accent-teal">
+        <div class="panel-head">
+          <span class="panel-num">02<small>偏科</small></span>
+          <h3>名义五矿双引擎，实为“刘庄一矿独扛全家”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：刘庄矿工队长咬牙单肩扛起标着82.7%利润的大金元宝堆，旁边标着母公司老矿本部的木桶漏水连亏5.5年，右侧标着250亿四座电厂的水龙头只滴出0.97亿一滴水">
+              <rect width="370" height="162" fill="#f7f0e1"/>
+              <!-- 地板 -->
+              <rect y="140" width="370" height="22" fill="#dfd3bc"/>
+              <line x1="0" y1="140" x2="370" y2="140" stroke="#19232b" stroke-width="2"/>
+
+              <!-- 左：刘庄单矿扛大鼎（大金袋/元宝堆） -->
+              <g transform="translate(86 140)">
+                <!-- 支撑木托 -->
+                <path d="M-22 -48 L22 -48 L18 -40 L-18 -40 Z" fill="#1d6e6b" stroke="#19232b" stroke-width="1.8"/>
+                <!-- 巨大金元宝/利润山 -->
+                <path d="M-50 -48 L-42 -96 Q0 -118 42 -96 L50 -48 Z" fill="#f0b63a" stroke="#19232b" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M-36 -54 L-30 -88 Q0 -106 30 -88 L36 -54 Z" fill="#ffcf5c"/>
+                <text x="0" y="-82" text-anchor="middle" font-size="14" font-weight="900" fill="#19232b">82.7%</text>
+                <text x="0" y="-66" text-anchor="middle" font-size="9" font-weight="800" fill="#5e3a07">合并归母利润</text>
+                <text x="0" y="-54" text-anchor="middle" font-size="8.2" font-weight="700" fill="#5e3a07">(26H1 赚 10.07亿)</text>
+                <!-- 矿工咬牙扛着 -->
+                <line x1="-10" y1="-15" x2="-12" y2="0" stroke="#19232b" stroke-width="3.2" stroke-linecap="round"/>
+                <line x1="10" y1="-15" x2="12" y2="0" stroke="#19232b" stroke-width="3.2" stroke-linecap="round"/>
+                <rect x="-12" y="-31" width="24" height="17" rx="4" fill="#1d6e6b" stroke="#19232b" stroke-width="1.8"/>
+                <line x1="-11" y1="-28" x2="-18" y2="-44" stroke="#19232b" stroke-width="3" stroke-linecap="round"/>
+                <line x1="11" y1="-28" x2="18" y2="-44" stroke="#19232b" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="0" cy="-35" r="8.5" fill="#ffe2c2" stroke="#19232b" stroke-width="1.8"/>
+                <path d="M-9 -38 A9 8 0 0 1 9 -38 Z" fill="#f0b63a" stroke="#19232b" stroke-width="1.6"/>
+                <line x1="-4" y1="-34" x2="-1.5" y2="-33" stroke="#19232b" stroke-width="1.6"/>
+                <line x1="4" y1="-34" x2="1.5" y2="-33" stroke="#19232b" stroke-width="1.6"/>
+                <rect x="-3" y="-31" width="6" height="2.4" fill="#fffdf8" stroke="#19232b" stroke-width="0.9"/>
+              </g>
+
+              <!-- 气泡 -->
+              <g transform="translate(8 6)">
+                <rect x="0" y="0" width="138" height="28" rx="6" fill="#fffdf8" stroke="#19232b" stroke-width="1.8"/>
+                <polygon points="62,28 70,28 66,36" fill="#fffdf8" stroke="#19232b" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="63" y1="28" x2="69" y2="28" stroke="#fffdf8" stroke-width="2.5"/>
+                <text x="69" y="12.5" text-anchor="middle" font-size="8.8" font-weight="800" fill="#19232b">刘庄：2027 还要减产</text>
+                <text x="69" y="23.5" text-anchor="middle" font-size="8.6" font-weight="800" fill="#c84028">我真快扛不住啦!</text>
+              </g>
+
+              <!-- 中：母公司老矿漏水桶 -->
+              <g transform="translate(202 140)">
+                <path d="M-24 -52 L24 -52 L19 -8 L-19 -8 Z" fill="#9a7b5f" stroke="#19232b" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="-22" y1="-36" x2="22" y2="-36" stroke="#19232b" stroke-width="1.8"/>
+                <line x1="-20" y1="-22" x2="20" y2="-22" stroke="#19232b" stroke-width="1.8"/>
+                <!-- 漏水洞 -->
+                <circle cx="-12" cy="-14" r="3.5" fill="#19232b"/>
+                <path d="M-12 -10 Q-16 -2 -10 2" fill="none" stroke="#c84028" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="10" cy="-18" r="2.8" fill="#19232b"/>
+                <path d="M10 -15 Q16 -6 14 2" fill="none" stroke="#c84028" stroke-width="2.2" stroke-linecap="round"/>
+                <ellipse cx="2" cy="4" rx="22" ry="4" fill="#c84028" opacity="0.35"/>
+                <text x="0" y="-40" text-anchor="middle" font-size="8.6" font-weight="800" fill="#fffdf8">老矿本部</text>
+                <rect x="-32" y="-76" width="64" height="19" rx="4" fill="#fae6e2" stroke="#c84028" stroke-width="1.6"/>
+                <text x="0" y="-63.5" text-anchor="middle" font-size="8.6" font-weight="800" fill="#c84028">连亏 5.5 年</text>
+              </g>
+
+              <!-- 右：250亿大电厂水龙头滴一滴 -->
+              <g transform="translate(306 140)">
+                <!-- 巨型蓝色水箱 -->
+                <rect x="-42" y="-118" width="84" height="44" rx="5" fill="#3b6d8c" stroke="#19232b" stroke-width="2.2"/>
+                <text x="0" y="-99" text-anchor="middle" font-size="9.6" font-weight="900" fill="#fffdf8">四座控股电厂</text>
+                <text x="0" y="-85" text-anchor="middle" font-size="8.5" font-weight="700" fill="#d9eef8">总资产 250 亿元</text>
+                <!-- 粗管转细水龙头 -->
+                <rect x="-6" y="-74" width="12" height="14" fill="#7c98aa" stroke="#19232b" stroke-width="1.8"/>
+                <path d="M-10 -60 h20 v7 h-20 z" fill="#b5c6d1" stroke="#19232b" stroke-width="1.6"/>
+                <!-- 一小滴水 -->
+                <path d="M0 -46 Q6 -36 0 -30 Q-6 -36 0 -46 Z" fill="#5fa1bd" stroke="#19232b" stroke-width="1.5"/>
+                <!-- 小碗 -->
+                <path d="M-22 -14 L22 -14 L15 0 L-15 0 Z" fill="#fffdf8" stroke="#19232b" stroke-width="1.8"/>
+                <rect x="-36" y="-29" width="72" height="16" rx="3" fill="#fffdf8" stroke="#3b6d8c" stroke-width="1.4"/>
+                <text x="0" y="-18" text-anchor="middle" font-size="8.3" font-weight="800" fill="#3b6d8c">归母仅 0.97 亿!</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val">82.72%</span>
+              <span class="metric-desc">26H1 刘庄单矿赚 10.07 亿，独扛合并归母利润</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val amber">10.6% vs 1.2%</span>
+              <span class="metric-desc">249 亿煤矿 vs 250 亿电厂资产的年化 ROA</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">煤矿和电厂资产规模一样大，赚钱能力却差了近 <strong>9 倍</strong>。更反常的是，管理层把 <strong>2027 商品煤目标下调 -11.43% 至 1,750 万吨+</strong>，跌穿过去四年保守计划均值（1,843 万吨），真减产会再顶高吨成本 <strong>20 元/吨+</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看储量</span>
+          <span>母公司老矿本部扣分红连续五年半亏损；板集煤矿可采储量曾在 2022 年重核暗降 <strong>-33.5%</strong>（少近 1 亿吨）。</span>
+        </div>
+      </section>
+
+      <!-- 第 03 格 -->
+      <section class="panel accent-steel">
+        <div class="panel-head">
+          <span class="panel-num">03<small>去魅</small></span>
+          <h3>砸 250 亿建的三座新电厂，戳破“坑口一体”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 166" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：左侧是紧挨矿口的坑口老厂利辛电厂，被市场电价下跌乌云压着，利润从6.45亿滑到0.65亿；右侧是远离矿山的上饶、滁州、六安三座非坑口新厂，靠火车外购市场煤，贴着80%借钱和合伙人分37.5%的标签">
+              <rect width="370" height="166" fill="#eef4f8"/>
+              <line x1="0" y1="138" x2="370" y2="138" stroke="#19232b" stroke-width="2"/>
+              <rect y="138" width="370" height="28" fill="#d9cfc0"/>
+
+              <!-- 左侧：坑口老标杆 利辛 -->
+              <rect x="8" y="8" width="144" height="20" rx="4" fill="#1d6e6b" stroke="#19232b" stroke-width="1.6"/>
+              <text x="80" y="21.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#fffdf8">老坑口 · 利辛电厂</text>
+              <!-- 乌云（电价下跌） -->
+              <path d="M28 55 h96 a10 10 0 0 0 -4 -19 a14 14 0 0 0 -27 -2 a11 11 0 0 0 -21 6 a9 9 0 0 0 -44 15 z" fill="#70808c" stroke="#19232b" stroke-width="1.8"/>
+              <text x="76" y="47.5" text-anchor="middle" font-size="8.6" font-weight="800" fill="#fffdf8">纯电量价跌破基准</text>
+              <line x1="56" y1="58" x2="51" y2="70" stroke="#3b6d8c" stroke-width="1.8"/>
+              <line x1="78" y1="58" x2="73" y2="70" stroke="#3b6d8c" stroke-width="1.8"/>
+              <line x1="100" y1="58" x2="95" y2="70" stroke="#3b6d8c" stroke-width="1.8"/>
+              <!-- 矿山 + 传送带 + 利辛厂房 -->
+              <polygon points="10,138 28,108 50,138" fill="#2d3942" stroke="#19232b" stroke-width="1.8" stroke-linejoin="round"/>
+              <line x1="39" y1="125" x2="70" y2="112" stroke="#e5922a" stroke-width="4"/>
+              <line x1="39" y1="125" x2="70" y2="112" stroke="#19232b" stroke-width="1.2" stroke-dasharray="3 2"/>
+              <rect x="70" y="96" width="54" height="42" fill="#d8e4ec" stroke="#19232b" stroke-width="2"/>
+              <path d="M126 78 h14 l4 60 h-22 z" fill="#b8c9d4" stroke="#19232b" stroke-width="1.8"/>
+              <text x="97" y="114" text-anchor="middle" font-size="8.4" font-weight="800" fill="#19232b">利辛</text>
+              <rect x="14" y="142" width="132" height="19" rx="3" fill="#fffdf8" stroke="#c84028" stroke-width="1.4"/>
+              <text x="80" y="155" text-anchor="middle" font-size="8.6" font-weight="800" fill="#c84028">净利 6.45亿 → 0.65亿!</text>
+
+              <!-- 分隔竖线 -->
+              <!-- 分隔竖线 -->
+              <line x1="162" y1="6" x2="162" y2="160" stroke="#19232b" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+              <!-- 右侧：外地三座非坑口新厂 -->
+              <rect x="172" y="8" width="190" height="20" rx="4" fill="#c84028" stroke="#19232b" stroke-width="1.6"/>
+              <text x="267" y="21.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#fffdf8">外地三新厂：上饶 / 滁州 / 六安</text>
+
+              <!-- 管理层气泡 -->
+              <g transform="translate(174 34)">
+                <rect x="0" y="0" width="184" height="26" rx="5" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+                <polygon points="88,26 96,26 92,33" fill="#fffdf8" stroke="#19232b" stroke-width="1.6" stroke-linejoin="round"/>
+                <line x1="89" y1="26" x2="95" y2="26" stroke="#fffdf8" stroke-width="2.5"/>
+                <text x="92" y="16.5" text-anchor="middle" font-size="8.8" font-weight="800" fill="#19232b">“外购煤比烧自家煤更划算！”</text>
+              </g>
+
+              <!-- 三座新厂 -->
+              <rect x="228" y="84" width="126" height="54" rx="3" fill="#cbdbe6" stroke="#19232b" stroke-width="2"/>
+              <rect x="240" y="70" width="16" height="14" fill="#9eb6c7" stroke="#19232b" stroke-width="1.6"/>
+              <rect x="274" y="66" width="16" height="18" fill="#9eb6c7" stroke="#19232b" stroke-width="1.6"/>
+              <rect x="308" y="70" width="16" height="14" fill="#9eb6c7" stroke="#19232b" stroke-width="1.6"/>
+              <rect x="236" y="92" width="110" height="16" rx="3" fill="#c84028"/>
+              <text x="291" y="103.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#fffdf8">上饶/六安 80% 借钱</text>
+              <rect x="236" y="113" width="110" height="16" rx="3" fill="#19232b"/>
+              <text x="291" y="124.5" text-anchor="middle" font-size="8.4" font-weight="800" fill="#ffcb7c">合伙人分走 37.5%</text>
+
+              <!-- 拉市场煤的小火车 -->
+              <g transform="translate(172 114)">
+                <rect x="0" y="4" width="44" height="16" rx="2" fill="#e5922a" stroke="#19232b" stroke-width="1.6"/>
+                <polygon points="4,4 16,-4 30,-4 40,4" fill="#23303a" stroke="#19232b" stroke-width="1.3"/>
+                <circle cx="10" cy="21" r="3.5" fill="#19232b"/>
+                <circle cx="34" cy="21" r="3.5" fill="#19232b"/>
+                <path d="M45 12 l8 0 m-3 -3 l3 3 l-3 3" stroke="#19232b" stroke-width="1.6" fill="none"/>
+              </g>
+
+              <rect x="174" y="142" width="186" height="19" rx="3" fill="#fffdf8" stroke="#3b6d8c" stroke-width="1.4"/>
+              <text x="267" y="155" text-anchor="middle" font-size="8.5" font-weight="800" fill="#3b6d8c">实质 = 买市场煤的普通高杠杆火电</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">1.52%</span>
+              <span class="metric-desc">三新厂 27E 基准 ROIC（锁死 142 亿，跑输 2.4%–2.8% 贷息）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val steel">37.51%</span>
+              <span class="metric-desc">四家电厂权益归皖能/国电投/大唐等少数股东</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">保底容量电价虽猛涨 <strong>+65%</strong>（100 → 165 元/kW），可新能源挤满电网后，含税纯电量电价摔到 <strong>0.3707 元</strong>（跌破安徽基准 0.3844 元），左口袋红包全从右口袋让了出去。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看真相</span>
+          <span>外购煤一年多挣 <strong>+3.5 亿</strong>归母（精明小账），却戳破了新电厂坑口护城河；参股 49% 宣城电厂已连续五年半零分红。</span>
+        </div>
+      </section>
+
+      <!-- ══════════ 下篇 ══════════ -->
+      <div class="part-banner part-red">
+        <span class="part-tag">下篇</span>
+        <h2>看着 11 倍 PE，10.56 元为什么说贵了？</h2>
+      </div>
+
+      <!-- 第 04 格 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">04<small>暗账①</small></span>
+          <h3>塌陷搬迁费挂资产表，利润“美颜”虚高约 1/4</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：左侧手机App发光显示PE 11.37倍、净利24.1亿；右侧审计员掀开地板露出长期待摊58.19亿大暗箱，上方粗管倒进5年新增39.37亿，下方细管只进利润表3.02亿，投入是摊销的13倍">
+              <rect width="370" height="162" fill="#fbf3ee"/>
+
+              <!-- 左：发光行情 App -->
+              <g transform="translate(14 14)">
+                <rect x="0" y="0" width="96" height="134" rx="11" fill="#19232b" stroke="#0d1419" stroke-width="2"/>
+                <rect x="7" y="13" width="82" height="106" rx="4" fill="#fffdf8"/>
+                <rect x="33" y="5" width="30" height="4" rx="2" fill="#465866"/>
+                <text x="48" y="30" text-anchor="middle" font-size="8.6" font-weight="800" fill="#5b6973">炒股 App 首页</text>
+                <rect x="14" y="39" width="68" height="32" rx="4" fill="#e0f0ee" stroke="#1d6e6b" stroke-width="1.4"/>
+                <text x="48" y="51" text-anchor="middle" font-size="8" font-weight="700" fill="#1d6e6b">滚动 PE</text>
+                <text x="48" y="65" text-anchor="middle" font-size="14" font-weight="900" fill="#1d6e6b">11.37×</text>
+                <rect x="14" y="77" width="68" height="30" rx="4" fill="#fdf0d8" stroke="#e5922a" stroke-width="1.4"/>
+                <text x="48" y="89" text-anchor="middle" font-size="7.8" font-weight="700" fill="#8b5208">表观归母 TTM</text>
+                <text x="48" y="102" text-anchor="middle" font-size="11.5" font-weight="900" fill="#8b5208">24.07 亿</text>
+                <text x="48" y="114" text-anchor="middle" font-size="7.2" font-weight="700" fill="#1d6e6b">✨ 美颜滤镜 ON</text>
+              </g>
+
+              <!-- 放大镜/掀开连接箭头 -->
+              <line x1="114" y1="78" x2="138" y2="78" stroke="#c84028" stroke-width="3" stroke-linecap="round"/>
+              <polygon points="135,72 146,78 135,84" fill="#c84028"/>
+
+              <!-- 右：审计暗箱（长期待摊管道） -->
+              <g transform="translate(150 10)">
+                <rect x="0" y="0" width="210" height="142" rx="7" fill="#fffdf8" stroke="#19232b" stroke-width="2"/>
+                <rect x="0" y="0" width="210" height="24" rx="5" fill="#19232b"/>
+                <text x="105" y="15.5" text-anchor="middle" font-size="9.4" font-weight="800" fill="#ffcb7c">掀开地板：长期待摊 58.19 亿元</text>
+
+                <!-- 粗管道流入 -->
+                <rect x="18" y="34" width="124" height="28" rx="4" fill="#c84028" stroke="#19232b" stroke-width="1.8"/>
+                <text x="80" y="46.5" text-anchor="middle" font-size="8.6" font-weight="800" fill="#fffdf8">5 年新增沉陷搬迁支出</text>
+                <text x="80" y="57.5" text-anchor="middle" font-size="10.2" font-weight="900" fill="#ffebad">39.37 亿元 (粗管狂进)</text>
+                <polygon points="80,66 72,74 88,74" fill="#c84028" transform="rotate(180 80 70)"/>
+
+                <!-- 中间大箱子 -->
+                <rect x="18" y="75" width="124" height="24" rx="4" fill="#e9e0cf" stroke="#19232b" stroke-width="1.8" stroke-dasharray="4 2"/>
+                <text x="80" y="90.5" text-anchor="middle" font-size="8.8" font-weight="900" fill="#19232b">投入是摊销的 13 倍!</text>
+
+                <!-- 细滴管进利润表 -->
+                <rect x="74" y="99" width="12" height="12" fill="#1d6e6b" stroke="#19232b" stroke-width="1.4"/>
+                <rect x="18" y="111" width="124" height="22" rx="4" fill="#e0f0ee" stroke="#1d6e6b" stroke-width="1.6"/>
+                <text x="80" y="125.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#1d6e6b">5年进利润表仅 3.02 亿</text>
+
+                <!-- 右侧小审计员 + 放大镜 -->
+                <g transform="translate(178 128)">
+                  <line x1="-4" y1="-15" x2="-5" y2="0" stroke="#19232b" stroke-width="2.6"/>
+                  <line x1="4" y1="-15" x2="5" y2="0" stroke="#19232b" stroke-width="2.6"/>
+                  <rect x="-9" y="-33" width="18" height="19" rx="4" fill="#3b6d8c" stroke="#19232b" stroke-width="1.6"/>
+                  <circle cx="0" cy="-42" r="8.5" fill="#ffe2c2" stroke="#19232b" stroke-width="1.6"/>
+                  <path d="M-9 -45 A9 8 0 0 1 9 -45 Z" fill="#3b6d8c" stroke="#19232b" stroke-width="1.5"/>
+                  <circle cx="-3" cy="-41" r="1.2" fill="#19232b"/>
+                  <circle cx="3" cy="-41" r="1.2" fill="#19232b"/>
+                  <!-- 放大镜 -->
+                  <line x1="-9" y1="-26" x2="-19" y2="-38" stroke="#19232b" stroke-width="2.4" stroke-linecap="round"/>
+                  <circle cx="-23" cy="-43" r="6" fill="rgba(229,244,240,0.75)" stroke="#19232b" stroke-width="1.8"/>
+                </g>
+
+                <!-- 小注解 -->
+                <rect x="148" y="34" width="54" height="36" rx="4" fill="#fdf0d8" stroke="#e5922a" stroke-width="1.3"/>
+                <text x="175" y="47" text-anchor="middle" font-size="7.6" font-weight="800" fill="#70400a">花 800 买菜</text>
+                <text x="175" y="58" text-anchor="middle" font-size="7.6" font-weight="800" fill="#c84028">只记 100 块</text>
+                <text x="175" y="67" text-anchor="middle" font-size="6.8" font-weight="700" fill="#70400a">当然好看!</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">11.37× → 14.92×</span>
+              <span class="metric-desc">软件滚动 PE → 还原塌陷搬迁后的真实 PE</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">13.07% → 9.96%</span>
+              <span class="metric-desc">表观 ROE → 还原后真实 ROE（25 年虚高 26.9%）</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">沉陷搬迁赔偿没进当年费用，而是放进“长期待摊”慢慢摊。按真实经济成本还原后，<strong>2025 归母净利从 21.36 亿掉到 15.62 亿</strong>，滚动 12 个月真实归母只有 <strong>18.33 亿</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">严谨注</span>
+          <span>塌陷付现已在经营现金流扣过，算自由现金流绝不重复扣。另警惕 26Q3 突爆 <strong>-1.05 亿</strong>减值及表内 <strong>9.2 亿</strong>静默减值雷池。</span>
+        </div>
+      </section>
+
+      <!-- 第 05 格 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">05<small>暗账②</small></span>
+          <h3>买股自带“车贷”：274 亿市值背 538 亿总盘子</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 166" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="冰山漫画：水面之上只露出273.56亿股票市值，水面之下是庞大的237.01亿穿透净负债和27.31亿少数股东权益，总盘子EV达537.88亿约为市值2倍；左侧小铁锁盒标注35.3亿现金里15.1亿环保专户被锁死">
+              <defs>
+                <linearGradient id="waterDeep" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#3c7794"/>
+                  <stop offset="100%" stop-color="#17384a"/>
+                </linearGradient>
+              </defs>
+              <!-- 天空 -->
+              <rect width="370" height="62" fill="#f3ede0"/>
+              <!-- 海水 -->
+              <rect y="62" width="370" height="104" fill="url(#waterDeep)"/>
+              <path d="M0 62 Q18 57 36 62 T72 62 T108 62 T144 62 T180 62 T216 62 T252 62 T288 62 T324 62 T360 62 L370 62" fill="none" stroke="#19232b" stroke-width="2.2"/>
+
+              <!-- 冰山尖端（水上：股票市值） -->
+              <polygon points="150,62 186,18 228,36 246,62" fill="#fffdf8" stroke="#19232b" stroke-width="2.2" stroke-linejoin="round"/>
+              <text x="196" y="45" text-anchor="middle" font-size="8.6" font-weight="800" fill="#19232b">股票市值</text>
+              <text x="196" y="56.5" text-anchor="middle" font-size="10.2" font-weight="900" fill="#1d6e6b">273.56 亿</text>
+
+              <!-- 左上角小散 -->
+              <g transform="translate(36 58)">
+                <rect x="-8" y="-22" width="16" height="15" rx="4" fill="#e5922a" stroke="#19232b" stroke-width="1.6"/>
+                <circle cx="0" cy="-31" r="8" fill="#ffe2c2" stroke="#19232b" stroke-width="1.6"/>
+                <circle cx="-2.8" cy="-30.5" r="2.3" fill="#fffdf8" stroke="#19232b" stroke-width="1.2"/>
+                <circle cx="3.2" cy="-30.5" r="2.3" fill="#fffdf8" stroke="#19232b" stroke-width="1.2"/>
+                <rect x="-12" y="-7" width="24" height="7" rx="3" fill="#b4834f" stroke="#19232b" stroke-width="1.4"/>
+              </g>
+              <!-- 小散对话气泡 -->
+              <g transform="translate(56 12)">
+                <rect x="0" y="0" width="94" height="24" rx="5" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+                <polygon points="0,12 0,20 -8,18" fill="#fffdf8" stroke="#19232b" stroke-width="1.6" stroke-linejoin="round"/>
+                <line x1="0" y1="13" x2="0" y2="19" stroke="#fffdf8" stroke-width="2.6"/>
+                <text x="47" y="15.5" text-anchor="middle" font-size="8.6" font-weight="800" fill="#19232b">看着盘子挺轻巧？</text>
+              </g>
+
+              <!-- 右上角大字标签 -->
+              <rect x="260" y="14" width="98" height="36" rx="5" fill="#fae6e2" stroke="#c84028" stroke-width="1.8"/>
+              <text x="309" y="29" text-anchor="middle" font-size="8.6" font-weight="800" fill="#c84028">连人带债总盘子</text>
+              <text x="309" y="43" text-anchor="middle" font-size="11.5" font-weight="900" fill="#c84028">EV 537.88 亿</text>
+
+              <!-- 水下巨大冰山（净债 + 少数股东） -->
+              <polygon points="150,62 246,62 276,96 254,142 184,154 128,128 118,88" fill="#89bdd4" stroke="#19232b" stroke-width="2.2" stroke-linejoin="round"/>
+              <polygon points="150,62 204,62 184,154 128,128 118,88" fill="#b0d6e6"/>
+              <line x1="126" y1="120" x2="262" y2="120" stroke="#19232b" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <text x="196" y="88" text-anchor="middle" font-size="9.6" font-weight="900" fill="#19232b">穿透净负债</text>
+              <text x="196" y="106" text-anchor="middle" font-size="15" font-weight="900" fill="#c84028">237.01 亿</text>
+              <text x="196" y="135" text-anchor="middle" font-size="8.6" font-weight="800" fill="#19232b">少数股东权益 27.31 亿</text>
+
+              <!-- 左下：被锁死的环保专户铁盒 -->
+              <g transform="translate(10 82)">
+                <rect x="0" y="0" width="98" height="68" rx="5" fill="#24323d" stroke="#ffcb7c" stroke-width="1.8"/>
+                <rect x="38" y="8" width="22" height="16" rx="2" fill="#e5922a" stroke="#19232b" stroke-width="1.4"/>
+                <path d="M43 8 v-4 a6 5 0 0 1 12 0 v4" fill="none" stroke="#ffcb7c" stroke-width="2"/>
+                <text x="49" y="37" text-anchor="middle" font-size="8.2" font-weight="800" fill="#ffcb7c">账面现金 35.3 亿</text>
+                <text x="49" y="49" text-anchor="middle" font-size="8.5" font-weight="900" fill="#ff947f">15.1 亿锁死!</text>
+                <text x="49" y="61" text-anchor="middle" font-size="7.4" font-weight="600" fill="#cfd8de">环保专户·不能花</text>
+              </g>
+
+              <!-- 右下：倍数大印章 -->
+              <g transform="translate(278 96)">
+                <rect x="0" y="0" width="80" height="44" rx="5" fill="#c84028" stroke="#fffdf8" stroke-width="1.8"/>
+                <text x="40" y="17" text-anchor="middle" font-size="8.6" font-weight="800" fill="#ffebad">EV ÷ 市值</text>
+                <text x="40" y="36" text-anchor="middle" font-size="16" font-weight="900" fill="#fffdf8">1.97×</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">8.76× vs 5.83×</span>
+              <span class="metric-desc">真实 EV/EBITDA（含尾款 9.35×）vs 煤炭同行中位数</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val steel">19.70 亿</span>
+              <span class="metric-desc">扣监管专户后真活钱（对照 63.81 亿一年内短债）</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">买股票等于替公司扛债。近一半现金被淮南政府监管专户锁死，加上 <strong>256.7 亿有息债</strong>，总盘子估值比煤炭同行中位数贵了一半，实际是在用<strong>双倍杠杆下注</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看风险</span>
+          <span>顺风时杠杆放大涨幅；一旦逆风，债务一分不会少，年利息飙至 <strong>9.5–12.4 亿</strong>，死死压住股东权益。</span>
+        </div>
+      </section>
+
+      <!-- 第 06 格 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">06<small>暗账③</small></span>
+          <h3>现金流“假拐点”：49 亿工程尾款排队催账</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：小散举着26Q3简化FCF转正10.5亿彩旗欢呼，但背后排着三队催账人，分别举着49.14亿设备工程尾款、16到17亿新能源续建和环保专户锁现的牌子；右下角小钱袋写着2027自由现金仅6.21亿">
+              <rect width="370" height="162" fill="#faf2e4"/>
+              <rect y="138" width="370" height="24" fill="#e2d7c3"/>
+              <line x1="0" y1="138" x2="370" y2="138" stroke="#19232b" stroke-width="2"/>
+
+              <!-- 左：小散欢呼彩旗 -->
+              <g transform="translate(52 138)">
+                <line x1="-5" y1="-15" x2="-7" y2="0" stroke="#19232b" stroke-width="3"/>
+                <line x1="5" y1="-15" x2="7" y2="0" stroke="#19232b" stroke-width="3"/>
+                <rect x="-10" y="-35" width="20" height="21" rx="5" fill="#e5922a" stroke="#19232b" stroke-width="1.8"/>
+                <circle cx="0" cy="-45" r="9.5" fill="#ffe2c2" stroke="#19232b" stroke-width="1.8"/>
+                <circle cx="-3" cy="-45" r="2.6" fill="#fffdf8" stroke="#19232b" stroke-width="1.3"/>
+                <circle cx="3.5" cy="-45" r="2.6" fill="#fffdf8" stroke="#19232b" stroke-width="1.3"/>
+                <path d="M-3 -39 q3 3 6 0" fill="none" stroke="#19232b" stroke-width="1.5"/>
+                <!-- 旗杆 -->
+                <line x1="-10" y1="-30" x2="-18" y2="-84" stroke="#19232b" stroke-width="2.2"/>
+                <path d="M-18 -84 L58 -84 L50 -70 L58 -56 L-18 -56 Z" fill="#1d6e6b" stroke="#19232b" stroke-width="1.8" stroke-linejoin="round"/>
+                <text x="18" y="-72" text-anchor="middle" font-size="8.2" font-weight="800" fill="#fffdf8">26Q3 FCF 转正!</text>
+                <text x="18" y="-61.5" text-anchor="middle" font-size="8.8" font-weight="900" fill="#ffcb7c">+10.51 亿 🎉</text>
+              </g>
+
+              <!-- 背后三队催账大牌子 -->
+              <text x="236" y="21" text-anchor="middle" font-size="9.5" font-weight="900" fill="#c84028">⚠️ 转身就是三座催账大山：</text>
+
+              <!-- 大山1 -->
+              <g transform="translate(120 30)">
+                <rect x="0" y="0" width="236" height="31" rx="5" fill="#c84028" stroke="#19232b" stroke-width="1.8"/>
+                <text x="14" y="13.5" font-size="8.6" font-weight="800" fill="#ffebad">① 头号欠条（占应付 82.5%）</text>
+                <text x="14" y="25.5" font-size="10.2" font-weight="900" fill="#fffdf8">设备 + 工程尾款 49.14 亿元</text>
+              </g>
+
+              <!-- 大山2 -->
+              <g transform="translate(132 67)">
+                <rect x="0" y="0" width="224" height="27" rx="5" fill="#3b6d8c" stroke="#19232b" stroke-width="1.8"/>
+                <text x="14" y="17.5" font-size="9.2" font-weight="800" fill="#fffdf8">② 风电续建待砸 16–17 亿元</text>
+              </g>
+
+              <!-- 大山3 -->
+              <g transform="translate(144 100)">
+                <rect x="0" y="0" width="212" height="27" rx="5" fill="#5b6973" stroke="#19232b" stroke-width="1.8"/>
+                <text x="14" y="17.5" font-size="9.2" font-weight="800" fill="#fffdf8">③ 矿井改造 8.86 亿 + 环保锁现</text>
+              </g>
+
+              <!-- 底部钱袋总结 -->
+              <rect x="114" y="136" width="242" height="20" rx="4" fill="#fffdf8" stroke="#19232b" stroke-width="1.6"/>
+              <text x="235" y="149.5" text-anchor="middle" font-size="8.7" font-weight="800" fill="#19232b">2027 基准自由现金仅 <tspan fill="#c84028" font-weight="900">6.21 亿</tspan> · 三季度只是慢付半拍</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">49.14 亿</span>
+              <span class="metric-desc">应付设备工程尾款（27E 基准现金 Capex 仍达 33.5 亿）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val amber">1.61% → ~2.3%</span>
+              <span class="metric-desc">FY25 息率 → 27E 自由现金仅勉强盖 30% 分红</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">母公司账上躺着 <strong>71.08 亿</strong>可分红利润，法律不卡分红，<strong>卡的是真现金！</strong>如果 2027 硬提 50% 分红反而要借新债发钱。真现金牛拐点得熬到 <strong>2028H2–2029</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看透支</span>
+          <span>多阶段 Reverse DCF 条件测算：现价有 <strong>82.93% 的市值押在 2030 年以后</strong>，要求届时永不再开百亿级新大项目。</span>
+        </div>
+      </section>
+
+      <!-- 第 07 格 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">07<small>比价</small></span>
+          <h3>同业货架一称：比亲妈、邻居、合伙人都贵</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 144" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="超市货架漫画：C位高标价罐头是新集能源PB 1.49倍息率1.61%，旁边三个贴绿色折扣高息标签分别是亲妈中煤能源PB 0.98倍、邻居淮北矿业PB 0.90倍、合伙人皖能电力PB 0.98倍息率5.01%">
+              <rect width="370" height="144" fill="#f7f2e7"/>
+              <!-- 货架背板 -->
+              <rect x="8" y="34" width="354" height="82" rx="4" fill="#ebe2cf" stroke="#19232b" stroke-width="1.8"/>
+              <rect x="4" y="114" width="362" height="11" rx="2" fill="#b4834f" stroke="#19232b" stroke-width="2"/>
+              <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="900" fill="#19232b">煤炭 / 火电同业超市货架（2026-12-18 收盘）</text>
+
+              <!-- 罐头1: 新集能源（C位红标最贵） -->
+              <g transform="translate(22 44)">
+                <rect x="0" y="0" width="76" height="70" rx="5" fill="#fae6e2" stroke="#c84028" stroke-width="2.4"/>
+                <rect x="-2" y="-12" width="44" height="16" rx="3" fill="#c84028" stroke="#19232b" stroke-width="1.4"/>
+                <text x="20" y="-1" text-anchor="middle" font-size="8.2" font-weight="900" fill="#fffdf8">最偏满!</text>
+                <text x="38" y="19" text-anchor="middle" font-size="10.5" font-weight="900" fill="#19232b">新集能源</text>
+                <text x="38" y="37" text-anchor="middle" font-size="13.5" font-weight="900" fill="#c84028">1.49×</text>
+                <text x="38" y="50" text-anchor="middle" font-size="8" font-weight="700" fill="#5b6973">PB (剔永续)</text>
+                <rect x="10" y="54" width="56" height="12" rx="2" fill="#c84028"/>
+                <text x="38" y="63" text-anchor="middle" font-size="7.6" font-weight="800" fill="#fffdf8">息 1.61%</text>
+              </g>
+
+              <!-- 罐头2: 亲妈 中煤 -->
+              <g transform="translate(108 52)">
+                <rect x="0" y="0" width="76" height="62" rx="5" fill="#e0f0ee" stroke="#1d6e6b" stroke-width="2"/>
+                <text x="38" y="16" text-anchor="middle" font-size="9.6" font-weight="900" fill="#19232b">亲妈 · 中煤</text>
+                <text x="38" y="33" text-anchor="middle" font-size="12.5" font-weight="900" fill="#1d6e6b">0.98×</text>
+                <text x="38" y="44" text-anchor="middle" font-size="7.4" font-weight="700" fill="#5b6973">A+H 综合 PB</text>
+                <rect x="10" y="47" width="56" height="12" rx="2" fill="#1d6e6b"/>
+                <text x="38" y="56" text-anchor="middle" font-size="7.6" font-weight="800" fill="#fffdf8">息 2.72%</text>
+              </g>
+
+              <!-- 罐头3: 同省 淮北 -->
+              <g transform="translate(194 52)">
+                <rect x="0" y="0" width="76" height="62" rx="5" fill="#e0f0ee" stroke="#1d6e6b" stroke-width="2"/>
+                <text x="38" y="16" text-anchor="middle" font-size="9.6" font-weight="900" fill="#19232b">邻居 · 淮北</text>
+                <text x="38" y="33" text-anchor="middle" font-size="12.5" font-weight="900" fill="#1d6e6b">0.90×</text>
+                <text x="38" y="44" text-anchor="middle" font-size="7.4" font-weight="700" fill="#5b6973">破净打九折</text>
+                <rect x="10" y="47" width="56" height="12" rx="2" fill="#1d6e6b"/>
+                <text x="38" y="56" text-anchor="middle" font-size="7.6" font-weight="800" fill="#fffdf8">息 1.74%</text>
+              </g>
+
+              <!-- 罐头4: 合伙 皖能 -->
+              <g transform="translate(280 52)">
+                <rect x="0" y="0" width="76" height="62" rx="5" fill="#e3eef5" stroke="#3b6d8c" stroke-width="2"/>
+                <text x="38" y="16" text-anchor="middle" font-size="9.6" font-weight="900" fill="#19232b">合伙 · 皖能</text>
+                <text x="38" y="33" text-anchor="middle" font-size="12.5" font-weight="900" fill="#3b6d8c">0.98×</text>
+                <text x="38" y="44" text-anchor="middle" font-size="7.4" font-weight="700" fill="#5b6973">安徽火电伙伴</text>
+                <rect x="10" y="47" width="56" height="12" rx="2" fill="#e5922a"/>
+                <text x="38" y="56" text-anchor="middle" font-size="7.6" font-weight="900" fill="#19232b">息 5.01%</text>
+              </g>
+
+              <text x="185" y="137" text-anchor="middle" font-size="9" font-weight="800" fill="#5b6973">小散：“亲妈、邻居、合伙人都打折还高息，新集凭啥贵五成？”</text>
+            </svg>
+          </div>
+          <figcaption class="peer-box">
+            <div class="peer-head">
+              <span>公司（角色）</span>
+              <span>PB（剔永续）</span>
+              <span>息率</span>
+              <span>FCF 收率</span>
+            </div>
+            <div class="peer-row is-hero">
+              <span class="peer-name">新集能源<small>主角</small></span>
+              <span class="peer-bar-wrap"><span class="peer-track"><i class="peer-fill" style="--pct:100%;--bar-c:#c84028"></i></span><span class="peer-pb">1.49×</span></span>
+              <span class="peer-div">1.61%</span>
+              <span class="peer-fcf neg">-3.94%</span>
+            </div>
+            <div class="peer-row">
+              <span class="peer-name">中煤能源<small>A+H 综合</small></span>
+              <span class="peer-bar-wrap"><span class="peer-track"><i class="peer-fill" style="--pct:66%;--bar-c:#1d6e6b"></i></span><span class="peer-pb">0.98×</span></span>
+              <span class="peer-div">2.72%</span>
+              <span class="peer-fcf">+8.58%</span>
+            </div>
+            <div class="peer-row">
+              <span class="peer-name">淮北矿业<small>同省邻居</small></span>
+              <span class="peer-bar-wrap"><span class="peer-track"><i class="peer-fill" style="--pct:60%;--bar-c:#1d6e6b"></i></span><span class="peer-pb">0.90×</span></span>
+              <span class="peer-div">1.74%</span>
+              <span class="peer-fcf">+0.24%</span>
+            </div>
+            <div class="peer-row">
+              <span class="peer-name">皖能电力<small>电厂伙伴</small></span>
+              <span class="peer-bar-wrap"><span class="peer-track"><i class="peer-fill" style="--pct:66%;--bar-c:#3b6d8c"></i></span><span class="peer-pb">0.98×</span></span>
+              <span class="peer-div">5.01%</span>
+              <span class="peer-fcf">+6.42%</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">把煤电拆开单卖（双轨 SOTP 条件测算）：<strong>基准仅值 7.47 / 8.28 元</strong>，乐观才 <strong>10.83 / 11.41 元</strong>——10.56 元几乎提前买光了乐观剧本。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看筹码</span>
+          <span>股价自低点反弹 +61%，但 26Q3 第 4–10 名机构反从 <strong>7.69% 降至 6.45%</strong>（北向砍半、养老金退出）；同业竞争延至 <strong>2031 年</strong>，五年无重组预期。</span>
+        </div>
+      </section>
+
+      <!-- 第 08 格 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">08<small>赔率</small></span>
+          <h3>三年算总账：顺风才赚，平庸白熬，逆风亏得疼</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三年年化回报条件压测条形图：10.56元买入拿三年到2029年底，景气上行按11.37倍PE退出年化正14.8%，按10倍PE正10.3%；基准守线按11.37倍PE退出仅正2.04%，按1.10倍PB仅正0.27%，按煤炭中位数5.83倍EV/EBITDA反亏15.30%；煤电双弱亏20.0%，四重极端亏48.6%">
+              <rect width="370" height="198" fill="#fffdf8"/>
+              <text x="185" y="19" text-anchor="middle" font-size="9.8" font-weight="900" fill="#19232b">10.56 元买入拿三年（至 2029E 年化 IRR 条件测算）</text>
+
+              <!-- 区域底色 -->
+              <rect x="148" y="28" width="122" height="140" fill="#fae6e2" opacity="0.28"/>
+              <rect x="270" y="28" width="92" height="140" fill="#e0f0ee" opacity="0.32"/>
+
+              <!-- 零轴 (x = 270，比例约 2.0px / 1%，区间 -50%..+20%) -->
+              <line x1="270" y1="28" x2="270" y2="168" stroke="#19232b" stroke-width="1.8" stroke-dasharray="3 2"/>
+              <text x="270" y="182" text-anchor="middle" font-size="8" font-weight="800" fill="#5b6973">0% 盈亏线</text>
+              <text x="206" y="182" text-anchor="middle" font-size="7.8" font-weight="700" fill="#c84028">← 亏损区</text>
+              <text x="322" y="182" text-anchor="middle" font-size="7.8" font-weight="700" fill="#1d6e6b">盈利区 →</text>
+
+              <!-- 绿1: 景气上行 11.37x PE (+14.76%) -->
+              <text x="10" y="46" font-size="8.7" font-weight="800" fill="#14524f">景气上行 (11.4×PE)</text>
+              <rect x="270" y="36" width="30" height="13" rx="2" fill="#1d6e6b" stroke="#19232b" stroke-width="1.3"/>
+              <text x="305" y="46" font-size="9" font-weight="900" fill="#1d6e6b">+14.8%</text>
+
+              <!-- 绿2: 景气上行 10x PE (+10.34%) -->
+              <text x="10" y="67" font-size="8.6" font-weight="700" fill="#5b6973">景气上行 (10×PE)</text>
+              <rect x="270" y="57" width="21" height="13" rx="2" fill="#4fa09c" stroke="#19232b" stroke-width="1.2"/>
+              <text x="296" y="67" font-size="8.8" font-weight="800" fill="#1d6e6b">+10.3%</text>
+
+              <!-- 黄1: 基准守线 11.37x PE (+2.04%) -->
+              <text x="10" y="88" font-size="8.7" font-weight="800" fill="#8b5208">基准守线 (11.4×PE)</text>
+              <rect x="270" y="78" width="6" height="13" rx="1.5" fill="#e5922a" stroke="#19232b" stroke-width="1.2"/>
+              <text x="281" y="88" font-size="8.6" font-weight="900" fill="#b4640e">+2.04% 像存定期</text>
+
+              <!-- 黄2: 基准回煤炭中位 5.83x EV/EBITDA (-15.30%) -->
+              <text x="10" y="109" font-size="8.5" font-weight="800" fill="#8b2615">基准回中位 5.83×EV</text>
+              <rect x="239" y="99" width="31" height="13" rx="2" fill="#df6b47" stroke="#19232b" stroke-width="1.3"/>
+              <text x="234" y="109" text-anchor="end" font-size="8.6" font-weight="900" fill="#c84028">-15.3%</text>
+
+              <!-- 红1: 煤电双弱 (-20.00%) -->
+              <text x="10" y="130" font-size="8.5" font-weight="800" fill="#8b2615">煤电双弱 (11.4×PE)</text>
+              <rect x="230" y="120" width="40" height="13" rx="2" fill="#c84028" stroke="#19232b" stroke-width="1.3"/>
+              <text x="225" y="130" text-anchor="end" font-size="8.6" font-weight="900" fill="#c84028">-20.0%</text>
+
+              <!-- 红2: 四重极端 (-48.60%) -->
+              <text x="10" y="151" font-size="8.5" font-weight="800" fill="#6b180b">四重极端 (11.4×PE)</text>
+              <rect x="173" y="141" width="97" height="13" rx="2" fill="#7d1f11" stroke="#19232b" stroke-width="1.3"/>
+              <text x="168" y="151" text-anchor="end" font-size="8.6" font-weight="900" fill="#7d1f11">-48.6%*</text>
+
+              <text x="185" y="194" text-anchor="middle" font-size="7.4" font-weight="700" fill="#5b6973">*注：四重极端下即便按 0.90× PB 兜底，年化仍亏 -15.6%</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val amber">+2.04% / 年</span>
+              <span class="metric-desc">基准剧本按原 11.37× PE 卖出，三年几乎白熬</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">-15.30% / 年</span>
+              <span class="metric-desc">基准估值若向煤炭中位 5.83× EV/EBITDA 回归</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">现价几乎押中了“<strong>煤量不减、煤价高位、新电厂大赚、停开新大项目</strong>”四张好牌。基准按 1.10× PB 退也仅 <strong>+0.27%/年</strong>，逆风时高杠杆更是放大痛感。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">看结论</span>
+          <span>不是担心新集倒闭，而是 <strong>10.56 元没给坏消息留缓冲垫</strong>。</span>
+        </div>
+      </section>
+
+      <!-- ══════════ 番外收尾 ══════════ -->
+      <div class="part-banner part-steel">
+        <span class="part-tag">番外</span>
+        <h2>定心丸与行动日历（别被假消息吓着）</h2>
+      </div>
+
+      <!-- 卡片 A: 央企保命账 + 5 项伪风险 -->
+      <section class="extra-card">
+        <div class="extra-head">
+          <span class="extra-kicker">REASSURANCE · 排雷清单</span>
+          <h3>先吃颗定心丸：5 个“假鬼故事”全已辟谣</h3>
+        </div>
+        <div class="safe-note">
+          <strong>央企信用底盘硬，短期绝不违约：</strong>实控人国务院国资委 / 中国中煤；全部是低息银行信用贷（零债券、零永续、零抵押、零担保），自家财务公司还留着 <strong>80.87 亿元</strong>未动用授信。
+        </div>
+        <ul class="myth-list">
+          <li class="myth-item"><span class="myth-x">×</span><span><b>财务公司掏空？</b>净存出仅约 <strong>4 亿</strong>（央企克制型），不良率 0%，年利差机会成本很小。</span></li>
+          <li class="myth-item"><span class="myth-x">×</span><span><b>四高管同日爆雷？</b>三副总只是平移新设的<strong>中煤安徽集团</strong>；仅需盯总会计师补聘进度。</span></li>
+          <li class="myth-item"><span class="myth-x">×</span><span><b>三股东质押爆仓？</b>以新换旧只净增 <strong>80 万股</strong>，平仓线约 5.26–6.58 元，离现价差四五成。</span></li>
+          <li class="myth-item"><span class="myth-x">×</span><span><b>短债 64 亿断链？</b>备用授信充足滚续无忧；母公司可分红利润 71.08 亿，法律不卡分红。</span></li>
+          <li class="myth-item"><span class="myth-x">×</span><span><b>表外担保/败诉巨赔？</b>零担保、零占用、零处罚；5 场历史大官司赢了 4 场。</span></li>
+        </ul>
+      </section>
+
+      <!-- 卡片 B: 4 个日历节点 -->
+      <section class="extra-card">
+        <div class="extra-head is-dark">
+          <span class="extra-kicker">CALENDAR · 观察清单</span>
+          <h3>不用天天盯盘，只看这 4 个日历节点</h3>
+        </div>
+        <div class="role-tips">
+          <div class="role-box">
+            <span class="role-title">空仓想买的人</span>
+            不建议在 <strong>10.56 元</strong>急着建仓，放观察池等回调折价或等 2027-01/03 成绩单翻绿。
+          </div>
+          <div class="role-box holder">
+            <span class="role-title">低成本持有（6–8 元）</span>
+            别被假鬼故事吓走，但清醒认识到当下赚的是<strong>“煤价 + 杠杆弹性”</strong>而非高息防卫。
+          </div>
+        </div>
+        <ul class="cal-list">
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-01</span><span class="cal-name">2026 年度经营数据公告</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 变好：商品煤 ≥ 1,950 万吨，吨毛利守住 ≥ 230 元/吨</span>
+              <span class="sig-r">🔴 变坏：&lt; 1,880 万吨，或吨成本突破 385–400 元/吨</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date hot">2027-03 ★最关键</span><span class="cal-name">2026 年报 + 分红 + 2027 预算</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 变好：27 预算 ≤ 26 亿、减值 ≤ 1.5 亿、派现率 ≥ 35%</span>
+              <span class="sig-r">🔴 变坏：预算 &gt; 36 亿 / 新开大项目、Q4 减值 ≥ 5 亿、分红破 30%</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-05~06</span><span class="cal-name">年度股东大会 + 划转/高管公告</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 变好：完成安徽集团划转过户、补齐正式总会计师</span>
+              <span class="sig-r">🔴 变坏：仍缺财务总监、再现附注串行错误、反对率 &gt; 10%</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-08</span><span class="cal-name">2027 半年报（电厂满发大考）</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 变好：点火价差 ≥ 0.13 元/度、电力归母年化 ≥ 4 亿</span>
+              <span class="sig-r">🔴 变坏：纯电量价 &lt; 0.35 元/度、净债升破 255–260 亿</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ══════════ 页脚 ══════════ -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <span>新集能源（601918.SH）· 图解投研漫画</span>
+        <span>2026-12-21</span>
+      </div>
+      <p><strong>统一研究截面：</strong>2026-12-18 收盘 10.56 元（总股本 25.91 亿股，52 周区间 6.56–12.16 元）；资产负债表锚定 2026-09-30（环保专户按 26H1 锚）。</p>
+      <p><strong>数据来源：</strong>本系列第 1–6 章深度投研报告与零背景通俗汇总，基于 82 份巨潮资讯网（CNINFO）官方矢量 PDF 原件及 475 项精确校验。文中严格区分已核事实与条件测算。</p>
+      <p class="disclaimer">合规提示：本文不设目标价、不分配主观概率，仅供研究参考，不构成任何买入、卖出或持有建议。</p>
+    </footer>
+  </article>
+</body>
+</html>
