@@ -1,0 +1,2170 @@
+{
+  "meta": {
+    "company": "安图生物",
+    "code": "603658.SH",
+    "chapter": "第 4 章：估值体系、40.11 元现价反推与国内外 IVD 同业穿透横比",
+    "as_of_date": "2026-12-21",
+    "price_anchor_date": "2026-12-18",
+    "close_price_cny": "40.11",
+    "precision": "Decimal(28)",
+    "assertions_total": 121,
+    "assertions_failed": 0,
+    "disclaimer": "仅供估值体系拆解与数学条件反推，不构成投资建议，不设目标价、不分配主观概率。"
+  },
+  "module1_multiples_and_pit": {
+    "multiples": {
+      "close_price": "40.11",
+      "shares": "571424768",
+      "market_cap_yi": "229.1985",
+      "equity_26q3_yi": "90.2376",
+      "tbv_26q3_yi": "88.5862",
+      "bvps_26q3": "15.7917",
+      "pb_26q3": "2.5399",
+      "p_tbv_26q3": "2.5873",
+      "pb_imp10_inst": "2.5647",
+      "pb_imp20_inst": "2.5899",
+      "pe_ttm_rep": "21.71",
+      "pe_ttm_kfe": "22.68",
+      "pe_ttm_exp_main": "26.14",
+      "pe_ttm_exp_alt_26h1x2": "25.66",
+      "ttm_np_exp_main_yi": "8.7667",
+      "ttm_np_exp_alt_yi": "8.9337",
+      "pe_fy25_rep": "21.46",
+      "pe_fy25_exp": "25.78",
+      "ev_tier1_yi": "212.0841",
+      "ev_tier2_yi": "221.3710",
+      "ev_firm_tier2_yi": "222.3757",
+      "ev_firm_std_yi": "195.5342",
+      "ex_cash_pe_rep_t1": "20.09",
+      "ex_cash_pe_rep_t2": "20.97",
+      "ex_cash_pe_exp_t1": "24.19",
+      "ex_cash_pe_exp_t2": "25.25",
+      "ex_cash_pe_exp_t1_int_adj": "24.94",
+      "pbt_ttm_yi": "11.9685",
+      "int_ttm_yi": "0.0935",
+      "da_fy25_yi": "4.9217",
+      "da_ttm_est_yi": "4.8310",
+      "ebitda_fy25_yi": "17.2890",
+      "ebitda_ttm_est_yi": "16.8931",
+      "ev_ebitda_fy25_tier2": "12.86",
+      "ev_ebitda_ttm_tier2": "13.16",
+      "ev_ebitda_ttm_std": "11.57",
+      "p_fcf_fy25_total": "31.50",
+      "p_fcf_fy25_own": "23.87",
+      "p_fcf_ttm_total": "43.60",
+      "ps_ttm": "5.28",
+      "div_yield_fy25_pct": "3.27",
+      "payout_fy25_rep_pct": "70.09",
+      "payout_fy25_exp_div_only_pct": "84.19",
+      "payout_fy25_exp_with_buyback_pct": "85.22",
+      "roe_ttm_rep_pct": "11.70",
+      "roe_ttm_exp_main_pct": "9.72"
+    },
+    "pit_10y": {
+      "n_days": 2381,
+      "start": "2017-03-03",
+      "end": "2026-12-18",
+      "pe": {
+        "min": 15.86,
+        "p10": 18.82,
+        "p25": 21.25,
+        "median": 33.91,
+        "mean": 41.28,
+        "p75": 53.56,
+        "p90": 74.26,
+        "max": 103.46,
+        "current": 21.71,
+        "percentile": 25.83
+      },
+      "pb": {
+        "min": 1.79,
+        "p10": 2.42,
+        "p25": 3.16,
+        "median": 4.8,
+        "mean": 9.14,
+        "p75": 14.35,
+        "p90": 20.53,
+        "max": 28.82,
+        "current": 2.54,
+        "percentile": 13.69
+      }
+    },
+    "pit_6y": {
+      "n_days": 1445,
+      "start": "2021-01-04",
+      "end": "2026-12-18",
+      "pe": {
+        "min": 15.86,
+        "p10": 18.39,
+        "p25": 19.34,
+        "median": 24.53,
+        "mean": 28.57,
+        "p75": 31.01,
+        "p90": 45.62,
+        "max": 93.25,
+        "current": 21.71,
+        "percentile": 42.56
+      },
+      "pb": {
+        "min": 1.79,
+        "p10": 2.27,
+        "p25": 2.62,
+        "median": 3.51,
+        "mean": 4.31,
+        "p75": 4.5,
+        "p90": 5.96,
+        "max": 21.97,
+        "current": 2.54,
+        "percentile": 22.56
+      }
+    },
+    "pit_3y": {
+      "n_days": 718,
+      "start": "2024-01-02",
+      "end": "2026-12-18",
+      "pe": {
+        "min": 15.86,
+        "p10": 17.9,
+        "p25": 18.57,
+        "median": 19.32,
+        "mean": 20.32,
+        "p75": 20.77,
+        "p90": 24.87,
+        "max": 33.27,
+        "current": 21.71,
+        "percentile": 84.4
+      },
+      "pb": {
+        "min": 1.79,
+        "p10": 2.09,
+        "p25": 2.36,
+        "median": 2.61,
+        "mean": 2.74,
+        "p75": 3.01,
+        "p90": 3.6,
+        "max": 4.73,
+        "current": 2.54,
+        "percentile": 45.4
+      }
+    },
+    "share_capital_events": [
+      {
+        "end_date": "2015-11-27",
+        "total_shares": "378000000"
+      },
+      {
+        "end_date": "2016-08-19",
+        "total_shares": "420000000"
+      },
+      {
+        "end_date": "2017-09-01",
+        "total_shares": "420000000"
+      },
+      {
+        "end_date": "2019-09-02",
+        "total_shares": "420000000"
+      },
+      {
+        "end_date": "2020-02-18",
+        "total_shares": "430602899"
+      },
+      {
+        "end_date": "2020-11-12",
+        "total_shares": "450978659"
+      },
+      {
+        "end_date": "2020-12-31",
+        "total_shares": "450978659"
+      },
+      {
+        "end_date": "2021-05-12",
+        "total_shares": "450978659"
+      },
+      {
+        "end_date": "2021-05-27",
+        "total_shares": "586272256"
+      },
+      {
+        "end_date": "2024-07-02",
+        "total_shares": "581011346"
+      },
+      {
+        "end_date": "2025-02-21",
+        "total_shares": "571424768"
+      }
+    ]
+  },
+  "module2_domestic_ivd_peers": {
+    "peers": [
+      {
+        "code": "603658.SH",
+        "name": "安图生物",
+        "price": "40.11",
+        "mcap_yi": "229.20",
+        "equity_26q3_yi": "90.24",
+        "goodwill_26q3_yi": "1.65",
+        "gw_pct_equity": "1.83",
+        "pb": "2.54",
+        "p_tbv": "2.59",
+        "net_cash_std_yi": "34.67",
+        "notes_payable_yi": "9.29",
+        "ev_std_yi": "195.53",
+        "rev_fy25_yi": "42.26",
+        "rev_ttm_yi": "43.39",
+        "np_fy25_yi": "10.68",
+        "np_ttm_yi": "10.56",
+        "np_ttm_exp_yi": "8.77",
+        "pe_ttm_rep": "21.71",
+        "pe_ttm_exp": "26.14",
+        "ebitda_fy25_yi": "17.29",
+        "ev_ebitda_fy25_std": "11.31",
+        "fcf_fy25_yi": "7.37",
+        "fcf_ttm_yi": "5.36",
+        "p_fcf_ttm": "42.78",
+        "rd_cap_ratio_pct": "27.68",
+        "overseas_rev_fy25_yi": "3.84",
+        "overseas_share_pct": "9.27",
+        "roe_ttm_rep_pct": "11.70",
+        "roe_ttm_exp_pct": "9.72",
+        "ocf_9m26_to_np": "0.63",
+        "notes_to_rev_fy25_pct": "21.97",
+        "div_yield_pct": "3.27",
+        "total_sh_yield_pct": "3.31",
+        "div_plus_bb_to_fcf_fy25_pct": "102.75",
+        "ev_ebitda_fy25_tier2": "12.86",
+        "ev_ebitda_ttm_tier2": "13.16",
+        "net_cash_tier1_yi": "17.11",
+        "net_cash_tier2_yi": "7.83"
+      },
+      {
+        "code": "300760.SZ",
+        "name": "迈瑞医疗",
+        "price": "182.10",
+        "mcap_yi": "2206.69",
+        "equity_26q3_yi": "412.03",
+        "goodwill_26q3_yi": "110.30",
+        "gw_pct_equity": "26.77",
+        "pb": "5.36",
+        "p_tbv": "7.31",
+        "net_cash_std_yi": "201.05",
+        "notes_payable_yi": "0.00",
+        "ev_std_yi": "2054.53",
+        "rev_fy25_yi": "332.82",
+        "rev_ttm_yi": "345.46",
+        "np_fy25_yi": "81.36",
+        "np_ttm_yi": "77.50",
+        "np_ttm_exp_yi": "74.52",
+        "pe_ttm_rep": "28.47",
+        "pe_ttm_exp": "29.61",
+        "ebitda_fy25_yi": "114.45",
+        "ev_ebitda_fy25_std": "17.95",
+        "fcf_fy25_yi": "81.07",
+        "fcf_ttm_yi": "90.87",
+        "p_fcf_ttm": "24.29",
+        "rd_cap_ratio_pct": "8.91",
+        "overseas_rev_fy25_yi": "176.50",
+        "overseas_share_pct": "53.03",
+        "roe_ttm_rep_pct": "18.81",
+        "roe_ttm_exp_pct": "18.09",
+        "ocf_9m26_to_np": "1.15",
+        "notes_to_rev_fy25_pct": "0.00",
+        "div_yield_pct": "2.41",
+        "total_sh_yield_pct": "2.41",
+        "div_plus_bb_to_fcf_fy25_pct": "65.50"
+      },
+      {
+        "code": "300832.SZ",
+        "name": "新产业",
+        "price": "60.81",
+        "mcap_yi": "477.80",
+        "equity_26q3_yi": "94.00",
+        "goodwill_26q3_yi": "1.09",
+        "gw_pct_equity": "1.16",
+        "pb": "5.08",
+        "p_tbv": "5.14",
+        "net_cash_std_yi": "27.52",
+        "notes_payable_yi": "0.00",
+        "ev_std_yi": "450.27",
+        "rev_fy25_yi": "45.77",
+        "rev_ttm_yi": "48.50",
+        "np_fy25_yi": "16.20",
+        "np_ttm_yi": "18.06",
+        "np_ttm_exp_yi": "18.06",
+        "pe_ttm_rep": "26.46",
+        "pe_ttm_exp": "26.46",
+        "ebitda_fy25_yi": "20.90",
+        "ev_ebitda_fy25_std": "21.54",
+        "fcf_fy25_yi": "12.11",
+        "fcf_ttm_yi": "16.49",
+        "p_fcf_ttm": "28.98",
+        "rd_cap_ratio_pct": "0.00",
+        "overseas_rev_fy25_yi": "20.09",
+        "overseas_share_pct": "43.89",
+        "roe_ttm_rep_pct": "19.21",
+        "roe_ttm_exp_pct": "19.21",
+        "ocf_9m26_to_np": "1.09",
+        "notes_to_rev_fy25_pct": "0.00",
+        "div_yield_pct": "1.97",
+        "total_sh_yield_pct": "1.97",
+        "div_plus_bb_to_fcf_fy25_pct": "77.67"
+      },
+      {
+        "code": "688575.SH",
+        "name": "亚辉龙",
+        "price": "9.91",
+        "mcap_yi": "56.63",
+        "equity_26q3_yi": "28.24",
+        "goodwill_26q3_yi": "0.05",
+        "gw_pct_equity": "0.19",
+        "pb": "2.00",
+        "p_tbv": "2.01",
+        "net_cash_std_yi": "-2.46",
+        "notes_payable_yi": "0.09",
+        "ev_std_yi": "59.01",
+        "rev_fy25_yi": "18.11",
+        "rev_ttm_yi": "19.53",
+        "np_fy25_yi": "0.23",
+        "np_ttm_yi": "1.06",
+        "np_ttm_exp_yi": "1.05",
+        "pe_ttm_rep": "53.19",
+        "pe_ttm_exp": "54.05",
+        "ebitda_fy25_yi": "4.15",
+        "ev_ebitda_fy25_std": "14.20",
+        "fcf_fy25_yi": "0.63",
+        "fcf_ttm_yi": "1.98",
+        "p_fcf_ttm": "28.67",
+        "rd_cap_ratio_pct": "0.65",
+        "overseas_rev_fy25_yi": "3.16",
+        "overseas_share_pct": "17.44",
+        "roe_ttm_rep_pct": "3.77",
+        "roe_ttm_exp_pct": "3.71",
+        "ocf_9m26_to_np": "2.66",
+        "notes_to_rev_fy25_pct": "0.47",
+        "div_yield_pct": "0.21",
+        "total_sh_yield_pct": "0.21",
+        "div_plus_bb_to_fcf_fy25_pct": "19.17"
+      },
+      {
+        "code": "300463.SZ",
+        "name": "迈克生物",
+        "price": "8.29",
+        "mcap_yi": "50.13",
+        "equity_26q3_yi": "63.03",
+        "goodwill_26q3_yi": "0.51",
+        "gw_pct_equity": "0.81",
+        "pb": "0.80",
+        "p_tbv": "0.80",
+        "net_cash_std_yi": "2.93",
+        "notes_payable_yi": "0.08",
+        "ev_std_yi": "47.50",
+        "rev_fy25_yi": "21.70",
+        "rev_ttm_yi": "21.75",
+        "np_fy25_yi": "-0.36",
+        "np_ttm_yi": "-0.33",
+        "np_ttm_exp_yi": "-1.01",
+        "pe_ttm_rep": "亏损",
+        "pe_ttm_exp": "亏损",
+        "ebitda_fy25_yi": "2.93",
+        "ev_ebitda_fy25_std": "16.21",
+        "fcf_fy25_yi": "-1.47",
+        "fcf_ttm_yi": "1.61",
+        "p_fcf_ttm": "31.16",
+        "rd_cap_ratio_pct": "20.06",
+        "overseas_rev_fy25_yi": "2.23",
+        "overseas_share_pct": "10.29",
+        "roe_ttm_rep_pct": "-0.52",
+        "roe_ttm_exp_pct": "-1.60",
+        "ocf_9m26_to_np": "10.76",
+        "notes_to_rev_fy25_pct": "0.38",
+        "div_yield_pct": "0.00",
+        "total_sh_yield_pct": "0.00",
+        "div_plus_bb_to_fcf_fy25_pct": "负FCF"
+      },
+      {
+        "code": "300406.SZ",
+        "name": "九强生物",
+        "price": "13.06",
+        "mcap_yi": "76.55",
+        "equity_26q3_yi": "36.06",
+        "goodwill_26q3_yi": "14.98",
+        "gw_pct_equity": "41.53",
+        "pb": "2.12",
+        "p_tbv": "3.63",
+        "net_cash_std_yi": "-4.85",
+        "notes_payable_yi": "0.00",
+        "ev_std_yi": "81.35",
+        "rev_fy25_yi": "13.56",
+        "rev_ttm_yi": "13.74",
+        "np_fy25_yi": "1.90",
+        "np_ttm_yi": "2.51",
+        "np_ttm_exp_yi": "2.51",
+        "pe_ttm_rep": "30.54",
+        "pe_ttm_exp": "30.54",
+        "ebitda_fy25_yi": "3.58",
+        "ev_ebitda_fy25_std": "22.74",
+        "fcf_fy25_yi": "5.26",
+        "fcf_ttm_yi": "5.43",
+        "p_fcf_ttm": "14.09",
+        "rd_cap_ratio_pct": "0.00",
+        "overseas_rev_fy25_yi": "0.57",
+        "overseas_share_pct": "4.18",
+        "roe_ttm_rep_pct": "6.95",
+        "roe_ttm_exp_pct": "6.95",
+        "ocf_9m26_to_np": "1.28",
+        "notes_to_rev_fy25_pct": "0.00",
+        "div_yield_pct": "9.18",
+        "total_sh_yield_pct": "9.43",
+        "div_plus_bb_to_fcf_fy25_pct": "137.26"
+      },
+      {
+        "code": "688389.SH",
+        "name": "普门科技",
+        "price": "10.77",
+        "mcap_yi": "46.15",
+        "equity_26q3_yi": "21.08",
+        "goodwill_26q3_yi": "0.23",
+        "gw_pct_equity": "1.10",
+        "pb": "2.19",
+        "p_tbv": "2.21",
+        "net_cash_std_yi": "10.28",
+        "notes_payable_yi": "0.00",
+        "ev_std_yi": "35.90",
+        "rev_fy25_yi": "10.38",
+        "rev_ttm_yi": "12.04",
+        "np_fy25_yi": "1.84",
+        "np_ttm_yi": "1.36",
+        "np_ttm_exp_yi": "1.36",
+        "pe_ttm_rep": "34.02",
+        "pe_ttm_exp": "34.02",
+        "ebitda_fy25_yi": "2.22",
+        "ev_ebitda_fy25_std": "16.18",
+        "fcf_fy25_yi": "1.98",
+        "fcf_ttm_yi": "1.79",
+        "p_fcf_ttm": "25.77",
+        "rd_cap_ratio_pct": "0.00",
+        "overseas_rev_fy25_yi": "4.35",
+        "overseas_share_pct": "41.94",
+        "roe_ttm_rep_pct": "6.43",
+        "roe_ttm_exp_pct": "6.43",
+        "ocf_9m26_to_np": "1.45",
+        "notes_to_rev_fy25_pct": "0.00",
+        "div_yield_pct": "2.62",
+        "total_sh_yield_pct": "2.62",
+        "div_plus_bb_to_fcf_fy25_pct": "61.17"
+      },
+      {
+        "code": "300482.SZ",
+        "name": "万孚生物",
+        "price": "14.85",
+        "mcap_yi": "69.52",
+        "equity_26q3_yi": "54.04",
+        "goodwill_26q3_yi": "1.09",
+        "gw_pct_equity": "2.02",
+        "pb": "1.29",
+        "p_tbv": "1.31",
+        "net_cash_std_yi": "16.23",
+        "notes_payable_yi": "0.54",
+        "ev_std_yi": "53.93",
+        "rev_fy25_yi": "20.87",
+        "rev_ttm_yi": "19.66",
+        "np_fy25_yi": "-0.63",
+        "np_ttm_yi": "-0.63",
+        "np_ttm_exp_yi": "-1.01",
+        "pe_ttm_rep": "亏损",
+        "pe_ttm_exp": "亏损",
+        "ebitda_fy25_yi": "1.85",
+        "ev_ebitda_fy25_std": "29.16",
+        "fcf_fy25_yi": "1.58",
+        "fcf_ttm_yi": "7.09",
+        "p_fcf_ttm": "9.80",
+        "rd_cap_ratio_pct": "11.94",
+        "overseas_rev_fy25_yi": "10.36",
+        "overseas_share_pct": "49.64",
+        "roe_ttm_rep_pct": "-1.16",
+        "roe_ttm_exp_pct": "-1.88",
+        "ocf_9m26_to_np": "3.77",
+        "notes_to_rev_fy25_pct": "2.58",
+        "div_yield_pct": "1.48",
+        "total_sh_yield_pct": "4.29",
+        "div_plus_bb_to_fcf_fy25_pct": "188.31"
+      }
+    ],
+    "st_dirui_tail_ref": {
+      "code": "300396.SZ",
+      "name": "ST迪瑞",
+      "price": "6.74",
+      "shares": "272700161",
+      "mcap_yi": "18.38",
+      "equity_26q3_yi": "15.21",
+      "pb_26q3": "1.21",
+      "note": "9M26 营收 6.30 亿 / 归母 -0.16 亿 / OCF -1.27 亿 / 短借+一年内 3.77 亿，亏损尾部参照"
+    },
+    "duel_antu_vs_snibe": {
+      "mcap_ratio_snibe_to_antu": "2.08",
+      "pe_ttm_rep_gap": "4.75",
+      "pe_ttm_exp_gap": "0.32",
+      "fcf_fy25_snibe_vs_antu_ratio": "1.64",
+      "fcf_ttm_snibe_vs_antu_ratio": "3.08",
+      "overseas_share_gap_pp": "34.62",
+      "rd_cap_gap_pp": "27.68",
+      "roe_exp_gap_pp": "9.49",
+      "div_yield_gap_pp": "1.30"
+    }
+  },
+  "module3_global_ivd_peers": {
+    "fx_20261218": {
+      "USD_CNY": "6.7060",
+      "EUR_CNY": "7.1905",
+      "JPY100_CNY": "4.1495",
+      "CHF_CNY": "7.7121"
+    },
+    "peers": [
+      {
+        "name": "Roche Holding",
+        "ticker": "ROG.SW",
+        "ccy": "CHF",
+        "mcap_local_bn": "272.0",
+        "mcap_cny_yi": "20976.91",
+        "pe": "25.9",
+        "pb": "9.4",
+        "ev_ebitda": "15.1",
+        "div_yield_pct": "2.65",
+        "ivd_note": "9M26 诊断分部 CHF 10.28B（+4% CER，占集团 22.1%）；中国定价/集采改革压制，靠中心实验室与病理抵销"
+      },
+      {
+        "name": "Abbott Labs",
+        "ticker": "ABT",
+        "ccy": "USD",
+        "mcap_local_bn": "180.5",
+        "mcap_cny_yi": "12104.33",
+        "pe": "34.0",
+        "pb": "—",
+        "ev_ebitda": "16.4",
+        "div_yield_pct": "2.50",
+        "ivd_note": "Q3 2026 营收 $13.01B（+7% 内生）；Core Lab 称已逐步消化/跨越中国 VBP 同比高基数"
+      },
+      {
+        "name": "Danaher",
+        "ticker": "DHR",
+        "ccy": "USD",
+        "mcap_local_bn": "164.0",
+        "mcap_cny_yi": "10997.84",
+        "pe": "36.5",
+        "pb": "3.06",
+        "ev_ebitda": "23.9",
+        "div_yield_pct": "0.68",
+        "ivd_note": "Q3 2026 营收 $6.55–6.60B（Adj. EPS $2.11）；称中国诊断 VBP 已转为可预测常态（~$75–100M/年影响）"
+      },
+      {
+        "name": "Siemens Healthineers",
+        "ticker": "SHL.DE",
+        "ccy": "EUR",
+        "mcap_local_bn": "49.7",
+        "mcap_cny_yi": "3573.68",
+        "pe": "22.5",
+        "pb": "2.81",
+        "ev_ebitda": "14.8",
+        "div_yield_pct": "2.28",
+        "ivd_note": "FY26（至 9/30）营收 €23.63B（+4%）；诊断分部 Q4 同比 -4.2%、EBIT率仅 5.4%，启动分拆诊断业务"
+      },
+      {
+        "name": "Sysmex (纯IVD标杆)",
+        "ticker": "6869.T",
+        "ccy": "JPY",
+        "mcap_local_bn": "1330.0",
+        "mcap_cny_yi": "551.88",
+        "pe": "39.6 (Fwd 29.0)",
+        "pb": "2.80",
+        "ev_ebitda": "11.4",
+        "div_yield_pct": "1.79",
+        "ivd_note": "1H FY26 营收 ¥272.8B（+17.3%）；中国区仍受控费/最低必要性原则压制（本地币仅历史 80–85%），靠欧美对冲"
+      }
+    ],
+    "summary": {
+      "median_ev_ebitda": "15.10",
+      "mean_ev_ebitda": "16.32",
+      "median_div_yield_pct": "2.28",
+      "antu_vs_sysmex_ev_ebitda_ratio": "1.15"
+    }
+  },
+  "module4_four_mirror_reverse_valuation": {
+    "pb_roe_matrix": [
+      {
+        "basis": "报表 PB",
+        "pb": "2.5399",
+        "ke_pct": 8,
+        "implied_roe": {
+          "g_0pct": "20.32",
+          "g_2pct": "17.24",
+          "g_3pct": "15.70",
+          "g_4pct": "14.16"
+        },
+        "gap_vs_fy25_rep_g2_bp": 499,
+        "gap_vs_fy25_exp_g2_bp": 700,
+        "gap_vs_ttm_exp_g2_bp": 752
+      },
+      {
+        "basis": "报表 PB",
+        "pb": "2.5399",
+        "ke_pct": 9,
+        "implied_roe": {
+          "g_0pct": "22.86",
+          "g_2pct": "19.78",
+          "g_3pct": "18.24",
+          "g_4pct": "16.70"
+        },
+        "gap_vs_fy25_rep_g2_bp": 753,
+        "gap_vs_fy25_exp_g2_bp": 954,
+        "gap_vs_ttm_exp_g2_bp": 1006
+      },
+      {
+        "basis": "报表 PB",
+        "pb": "2.5399",
+        "ke_pct": 10,
+        "implied_roe": {
+          "g_0pct": "25.40",
+          "g_2pct": "22.32",
+          "g_3pct": "20.78",
+          "g_4pct": "19.24"
+        },
+        "gap_vs_fy25_rep_g2_bp": 1007,
+        "gap_vs_fy25_exp_g2_bp": 1208,
+        "gap_vs_ttm_exp_g2_bp": 1260
+      },
+      {
+        "basis": "剔商誉 P/TBV",
+        "pb": "2.5873",
+        "ke_pct": 8,
+        "implied_roe": {
+          "g_0pct": "20.70",
+          "g_2pct": "17.52",
+          "g_3pct": "15.94",
+          "g_4pct": "14.35"
+        },
+        "gap_vs_fy25_rep_g2_bp": 527,
+        "gap_vs_fy25_exp_g2_bp": 728,
+        "gap_vs_ttm_exp_g2_bp": 780
+      },
+      {
+        "basis": "剔商誉 P/TBV",
+        "pb": "2.5873",
+        "ke_pct": 9,
+        "implied_roe": {
+          "g_0pct": "23.29",
+          "g_2pct": "20.11",
+          "g_3pct": "18.52",
+          "g_4pct": "16.94"
+        },
+        "gap_vs_fy25_rep_g2_bp": 786,
+        "gap_vs_fy25_exp_g2_bp": 987,
+        "gap_vs_ttm_exp_g2_bp": 1039
+      },
+      {
+        "basis": "剔商誉 P/TBV",
+        "pb": "2.5873",
+        "ke_pct": 10,
+        "implied_roe": {
+          "g_0pct": "25.87",
+          "g_2pct": "22.70",
+          "g_3pct": "21.11",
+          "g_4pct": "19.52"
+        },
+        "gap_vs_fy25_rep_g2_bp": 1045,
+        "gap_vs_fy25_exp_g2_bp": 1246,
+        "gap_vs_ttm_exp_g2_bp": 1298
+      },
+      {
+        "basis": "仪器10%减值 PB",
+        "pb": "2.5647",
+        "ke_pct": 8,
+        "implied_roe": {
+          "g_0pct": "20.52",
+          "g_2pct": "17.39",
+          "g_3pct": "15.82",
+          "g_4pct": "14.26"
+        },
+        "gap_vs_fy25_rep_g2_bp": 514,
+        "gap_vs_fy25_exp_g2_bp": 715,
+        "gap_vs_ttm_exp_g2_bp": 767
+      },
+      {
+        "basis": "仪器10%减值 PB",
+        "pb": "2.5647",
+        "ke_pct": 9,
+        "implied_roe": {
+          "g_0pct": "23.08",
+          "g_2pct": "19.95",
+          "g_3pct": "18.39",
+          "g_4pct": "16.82"
+        },
+        "gap_vs_fy25_rep_g2_bp": 770,
+        "gap_vs_fy25_exp_g2_bp": 971,
+        "gap_vs_ttm_exp_g2_bp": 1023
+      },
+      {
+        "basis": "仪器10%减值 PB",
+        "pb": "2.5647",
+        "ke_pct": 10,
+        "implied_roe": {
+          "g_0pct": "25.65",
+          "g_2pct": "22.52",
+          "g_3pct": "20.95",
+          "g_4pct": "19.39"
+        },
+        "gap_vs_fy25_rep_g2_bp": 1027,
+        "gap_vs_fy25_exp_g2_bp": 1228,
+        "gap_vs_ttm_exp_g2_bp": 1280
+      },
+      {
+        "basis": "仪器20%减值 PB",
+        "pb": "2.5899",
+        "ke_pct": 8,
+        "implied_roe": {
+          "g_0pct": "20.72",
+          "g_2pct": "17.54",
+          "g_3pct": "15.95",
+          "g_4pct": "14.36"
+        },
+        "gap_vs_fy25_rep_g2_bp": 529,
+        "gap_vs_fy25_exp_g2_bp": 730,
+        "gap_vs_ttm_exp_g2_bp": 782
+      },
+      {
+        "basis": "仪器20%减值 PB",
+        "pb": "2.5899",
+        "ke_pct": 9,
+        "implied_roe": {
+          "g_0pct": "23.31",
+          "g_2pct": "20.13",
+          "g_3pct": "18.54",
+          "g_4pct": "16.95"
+        },
+        "gap_vs_fy25_rep_g2_bp": 788,
+        "gap_vs_fy25_exp_g2_bp": 989,
+        "gap_vs_ttm_exp_g2_bp": 1041
+      },
+      {
+        "basis": "仪器20%减值 PB",
+        "pb": "2.5899",
+        "ke_pct": 10,
+        "implied_roe": {
+          "g_0pct": "25.90",
+          "g_2pct": "22.72",
+          "g_3pct": "21.13",
+          "g_4pct": "19.54"
+        },
+        "gap_vs_fy25_rep_g2_bp": 1047,
+        "gap_vs_fy25_exp_g2_bp": 1248,
+        "gap_vs_ttm_exp_g2_bp": 1300
+      }
+    ],
+    "reverse_dcf": [
+      {
+        "ke_pct": 8,
+        "gt_pct": 2,
+        "perp_fcfe_t1_yi": "12.48",
+        "perp_fcfe_t2_yi": "13.02",
+        "multiple_of_fy25_fcfe_total_t2": "1.79",
+        "multiple_of_ttm_fcfe_total_t2": "2.48",
+        "multiple_of_fy25_fcfe_own_t1": "1.30",
+        "cagr10y_from_fy25_total_t2_pct": "9.55",
+        "cagr10y_from_fy25_own_t1_pct": "5.40",
+        "cagr10y_from_ttm_total_t2_pct": "13.78"
+      },
+      {
+        "ke_pct": 8,
+        "gt_pct": 3,
+        "perp_fcfe_t1_yi": "10.30",
+        "perp_fcfe_t2_yi": "10.75",
+        "multiple_of_fy25_fcfe_total_t2": "1.48",
+        "multiple_of_ttm_fcfe_total_t2": "2.04",
+        "multiple_of_fy25_fcfe_own_t1": "1.07",
+        "cagr10y_from_fy25_total_t2_pct": "7.93",
+        "cagr10y_from_fy25_own_t1_pct": "3.88",
+        "cagr10y_from_ttm_total_t2_pct": "12.06"
+      },
+      {
+        "ke_pct": 9,
+        "gt_pct": 2,
+        "perp_fcfe_t1_yi": "14.55",
+        "perp_fcfe_t2_yi": "15.19",
+        "multiple_of_fy25_fcfe_total_t2": "2.09",
+        "multiple_of_ttm_fcfe_total_t2": "2.89",
+        "multiple_of_fy25_fcfe_own_t1": "1.52",
+        "cagr10y_from_fy25_total_t2_pct": "11.85",
+        "cagr10y_from_fy25_own_t1_pct": "7.58",
+        "cagr10y_from_ttm_total_t2_pct": "16.21"
+      },
+      {
+        "ke_pct": 9,
+        "gt_pct": 3,
+        "perp_fcfe_t1_yi": "12.35",
+        "perp_fcfe_t2_yi": "12.90",
+        "multiple_of_fy25_fcfe_total_t2": "1.77",
+        "multiple_of_ttm_fcfe_total_t2": "2.45",
+        "multiple_of_fy25_fcfe_own_t1": "1.29",
+        "cagr10y_from_fy25_total_t2_pct": "10.48",
+        "cagr10y_from_fy25_own_t1_pct": "6.30",
+        "cagr10y_from_ttm_total_t2_pct": "14.75"
+      },
+      {
+        "ke_pct": 10,
+        "gt_pct": 2,
+        "perp_fcfe_t1_yi": "16.63",
+        "perp_fcfe_t2_yi": "17.36",
+        "multiple_of_fy25_fcfe_total_t2": "2.39",
+        "multiple_of_ttm_fcfe_total_t2": "3.30",
+        "multiple_of_fy25_fcfe_own_t1": "1.73",
+        "cagr10y_from_fy25_total_t2_pct": "13.98",
+        "cagr10y_from_fy25_own_t1_pct": "9.59",
+        "cagr10y_from_ttm_total_t2_pct": "18.46"
+      },
+      {
+        "ke_pct": 10,
+        "gt_pct": 3,
+        "perp_fcfe_t1_yi": "14.41",
+        "perp_fcfe_t2_yi": "15.04",
+        "multiple_of_fy25_fcfe_total_t2": "2.07",
+        "multiple_of_ttm_fcfe_total_t2": "2.86",
+        "multiple_of_fy25_fcfe_own_t1": "1.50",
+        "cagr10y_from_fy25_total_t2_pct": "12.80",
+        "cagr10y_from_fy25_own_t1_pct": "8.49",
+        "cagr10y_from_ttm_total_t2_pct": "17.19"
+      }
+    ],
+    "forward_dcf_conditional": [
+      {
+        "scenario": "S1 回款与盈利修复",
+        "cf_27_28_29_yi": [
+          "10.24",
+          "11.77",
+          "13.22"
+        ],
+        "g_mid_2030_36_pct": "6.00",
+        "gt_pct": "2.50",
+        "results": {
+          "ke_8": {
+            "ev_yi": "269.87",
+            "eq_t2_yi": "277.70",
+            "ps_t2": "48.60",
+            "diff_vs_price_t2_pct": "21.16",
+            "eq_t1_yi": "286.99",
+            "ps_t1": "50.22"
+          },
+          "ke_9": {
+            "ev_yi": "225.93",
+            "eq_t2_yi": "233.75",
+            "ps_t2": "40.91",
+            "diff_vs_price_t2_pct": "1.99",
+            "eq_t1_yi": "243.04",
+            "ps_t1": "42.53"
+          },
+          "ke_10": {
+            "ev_yi": "193.82",
+            "eq_t2_yi": "201.65",
+            "ps_t2": "35.29",
+            "diff_vs_price_t2_pct": "-12.02",
+            "eq_t1_yi": "210.94",
+            "ps_t1": "36.91"
+          }
+        }
+      },
+      {
+        "scenario": "S2 垫资延续温和增长",
+        "cf_27_28_29_yi": [
+          "6.12",
+          "6.80",
+          "7.61"
+        ],
+        "g_mid_2030_36_pct": "4.00",
+        "gt_pct": "2.50",
+        "results": {
+          "ke_8": {
+            "ev_yi": "140.45",
+            "eq_t2_yi": "148.27",
+            "ps_t2": "25.95",
+            "diff_vs_price_t2_pct": "-35.31",
+            "eq_t1_yi": "157.56",
+            "ps_t1": "27.57"
+          },
+          "ke_9": {
+            "ev_yi": "118.16",
+            "eq_t2_yi": "125.99",
+            "ps_t2": "22.05",
+            "diff_vs_price_t2_pct": "-45.03",
+            "eq_t1_yi": "135.27",
+            "ps_t1": "23.67"
+          },
+          "ke_10": {
+            "ev_yi": "101.84",
+            "eq_t2_yi": "109.67",
+            "ps_t2": "19.19",
+            "diff_vs_price_t2_pct": "-52.15",
+            "eq_t1_yi": "118.96",
+            "ps_t1": "20.82"
+          }
+        }
+      },
+      {
+        "scenario": "S3 集采深压弱回款",
+        "cf_27_28_29_yi": [
+          "3.46",
+          "3.14",
+          "2.98"
+        ],
+        "g_mid_2030_36_pct": "2.00",
+        "gt_pct": "2.50",
+        "results": {
+          "ke_8": {
+            "ev_yi": "51.07",
+            "eq_t2_yi": "58.90",
+            "ps_t2": "10.31",
+            "diff_vs_price_t2_pct": "-74.30",
+            "eq_t1_yi": "68.19",
+            "ps_t1": "11.93"
+          },
+          "ke_9": {
+            "ev_yi": "43.38",
+            "eq_t2_yi": "51.21",
+            "ps_t2": "8.96",
+            "diff_vs_price_t2_pct": "-77.66",
+            "eq_t1_yi": "60.50",
+            "ps_t1": "10.59"
+          },
+          "ke_10": {
+            "ev_yi": "37.74",
+            "eq_t2_yi": "45.56",
+            "ps_t2": "7.97",
+            "diff_vs_price_t2_pct": "-80.12",
+            "eq_t1_yi": "54.85",
+            "ps_t1": "9.60"
+          }
+        }
+      }
+    ],
+    "sotp_implied_option": [
+      {
+        "core_exp_pe": 16,
+        "core_val_yi": "140.27",
+        "implied_option_mcap_yi": "88.93",
+        "implied_option_ev_t1_yi": "71.82",
+        "implied_option_ev_t2_yi": "81.10",
+        "vs_ch2_band": "高于上沿"
+      },
+      {
+        "core_exp_pe": 18,
+        "core_val_yi": "157.80",
+        "implied_option_mcap_yi": "71.40",
+        "implied_option_ev_t1_yi": "54.28",
+        "implied_option_ev_t2_yi": "63.57",
+        "vs_ch2_band": "高于上沿"
+      },
+      {
+        "core_exp_pe": 20,
+        "core_val_yi": "175.33",
+        "implied_option_mcap_yi": "53.86",
+        "implied_option_ev_t1_yi": "36.75",
+        "implied_option_ev_t2_yi": "46.04",
+        "vs_ch2_band": "落入中高沿"
+      }
+    ],
+    "sotp_implied_core_pe": [
+      {
+        "option_anchor": "期权下沿 14.95亿",
+        "core_pe_ev_t1": "22.49",
+        "core_pe_ev_t2": "23.55",
+        "core_pe_mcap": "24.44"
+      },
+      {
+        "option_anchor": "期权中值 36.87亿",
+        "core_pe_ev_t1": "19.99",
+        "core_pe_ev_t2": "21.05",
+        "core_pe_mcap": "21.94"
+      },
+      {
+        "option_anchor": "期权上沿 58.78亿",
+        "core_pe_ev_t1": "17.49",
+        "core_pe_ev_t2": "18.55",
+        "core_pe_mcap": "19.44"
+      }
+    ],
+    "ddm_matrix": [
+      {
+        "ke_pct": 8,
+        "dps_70_req_g_pct": "4.58",
+        "dps_50_est": "0.93",
+        "dps_50_yield_pct": "2.33",
+        "dps_50_req_g_pct": "5.54"
+      },
+      {
+        "ke_pct": 9,
+        "dps_70_req_g_pct": "5.55",
+        "dps_50_est": "0.93",
+        "dps_50_yield_pct": "2.33",
+        "dps_50_req_g_pct": "6.52"
+      },
+      {
+        "ke_pct": 10,
+        "dps_70_req_g_pct": "6.52",
+        "dps_50_est": "0.93",
+        "dps_50_yield_pct": "2.33",
+        "dps_50_req_g_pct": "7.50"
+      }
+    ],
+    "irr_3yr_matrix": [
+      {
+        "scenario": "S1 回款与盈利修复 (70%派息)",
+        "np29_rep_yi": "13.60",
+        "np29_exp_note": "FY29 还原参考 ~12.71亿（5年摊销假设）",
+        "eps29_rep": "2.3800",
+        "cum_div_per_share": "4.28",
+        "exits_by_rep_pe": {
+          "15x": {
+            "exit_price": "35.70",
+            "irr_pct": "-0.11"
+          },
+          "18x": {
+            "exit_price": "42.84",
+            "irr_pct": "5.69"
+          },
+          "20x": {
+            "exit_price": "47.60",
+            "irr_pct": "9.23"
+          },
+          "22x": {
+            "exit_price": "52.36",
+            "irr_pct": "12.54"
+          },
+          "25x": {
+            "exit_price": "59.50",
+            "irr_pct": "17.17"
+          }
+        },
+        "pe_req_irr_0_pct": "15.05",
+        "pe_req_irr_8_pct": "19.29",
+        "pe_req_irr_10_pct": "20.46"
+      },
+      {
+        "scenario": "S2 垫资延续温和 (70%派息)",
+        "np29_rep_yi": "11.80",
+        "np29_exp_note": "FY29 还原参考 ~10.91亿（5年摊销假设）",
+        "eps29_rep": "2.0650",
+        "cum_div_per_share": "4.00",
+        "exits_by_rep_pe": {
+          "15x": {
+            "exit_price": "30.98",
+            "irr_pct": "-4.62"
+          },
+          "18x": {
+            "exit_price": "37.17",
+            "irr_pct": "0.90"
+          },
+          "20x": {
+            "exit_price": "41.30",
+            "irr_pct": "4.27"
+          },
+          "22x": {
+            "exit_price": "45.43",
+            "irr_pct": "7.43"
+          },
+          "25x": {
+            "exit_price": "51.63",
+            "irr_pct": "11.84"
+          }
+        },
+        "pe_req_irr_0_pct": "17.49",
+        "pe_req_irr_8_pct": "22.37",
+        "pe_req_irr_10_pct": "23.72"
+      },
+      {
+        "scenario": "S3 集采深压硬扛 (70%派息)",
+        "np29_rep_yi": "8.60",
+        "np29_exp_note": "FY29 还原参考 ~7.71亿（5年摊销假设）",
+        "eps29_rep": "1.5050",
+        "cum_div_per_share": "3.46",
+        "exits_by_rep_pe": {
+          "15x": {
+            "exit_price": "22.58",
+            "irr_pct": "-13.95"
+          },
+          "18x": {
+            "exit_price": "27.09",
+            "irr_pct": "-8.99"
+          },
+          "20x": {
+            "exit_price": "30.10",
+            "irr_pct": "-5.97"
+          },
+          "22x": {
+            "exit_price": "33.11",
+            "irr_pct": "-3.13"
+          },
+          "25x": {
+            "exit_price": "37.63",
+            "irr_pct": "0.83"
+          }
+        },
+        "pe_req_irr_0_pct": "24.35",
+        "pe_req_irr_8_pct": "31.07",
+        "pe_req_irr_10_pct": "32.92"
+      },
+      {
+        "scenario": "S4 垫资延续降派息 (50%派息)",
+        "np29_rep_yi": "11.80",
+        "np29_exp_note": "FY29 还原参考 ~10.91亿（5年摊销假设）",
+        "eps29_rep": "2.0650",
+        "cum_div_per_share": "2.86",
+        "exits_by_rep_pe": {
+          "15x": {
+            "exit_price": "30.98",
+            "irr_pct": "-5.66"
+          },
+          "18x": {
+            "exit_price": "37.17",
+            "irr_pct": "-0.07"
+          },
+          "20x": {
+            "exit_price": "41.30",
+            "irr_pct": "3.33"
+          },
+          "22x": {
+            "exit_price": "45.43",
+            "irr_pct": "6.52"
+          },
+          "25x": {
+            "exit_price": "51.63",
+            "irr_pct": "10.96"
+          }
+        },
+        "pe_req_irr_0_pct": "18.04",
+        "pe_req_irr_8_pct": "22.97",
+        "pe_req_irr_10_pct": "24.33"
+      }
+    ]
+  },
+  "module5_chips_etf_and_anchors": {
+    "shareholders_26q3": 34932,
+    "top2_shares": "406078189",
+    "top2_pct": "71.06",
+    "free_float_shares": "165346579",
+    "free_float_pct": "28.94",
+    "free_float_mcap_yi": "66.32",
+    "annual_turnover_on_free_float_20d_pct": "619.66",
+    "dacheng_3_funds_shares_26q3": "10477637",
+    "dacheng_3_pct_total": "1.83",
+    "dacheng_3_pct_free_float": "6.34",
+    "dacheng_3_mcap_yi": "4.20",
+    "dacheng_3_days_to_liquidate_20d": "2.47",
+    "nf_div_lowvol50_26q1_to_q3_chg_pct": "143.96",
+    "nf_div_lowvol50_26q3_mcap_yi": "1.61",
+    "nf_div_lowvol50_days_to_liquidate_20d": "0.95",
+    "hw_medical_etf_26q3_mcap_yi": "1.76",
+    "hw_medical_etf_days_to_liquidate_20d": "1.03",
+    "zf_shares_26q3": "76632416",
+    "zf_mcap_yi": "30.74",
+    "zf_days_to_liquidate_20d": "18.10",
+    "hkcc_24ye_to_26q3_chg_pct": "-63.52",
+    "margin_261218_yi": "2.7428",
+    "margin_pct_free_float": "4.14",
+    "margin_300d_max_yi": "6.2564",
+    "margin_300d_min_yi": "2.7428",
+    "margin_drawdown_from_max_pct": "-56.16",
+    "short_balance_wan": "428.37",
+    "price_vs_zf_4160_pct": "-3.58",
+    "price_vs_ctrl_3951_pct": "1.52",
+    "price_vs_buyback_4647_pct": "-13.69",
+    "avg_turnover_20_60_120_yi": [
+      "1.70",
+      "1.85",
+      "1.48"
+    ],
+    "avg_vol_20d_wan_shares": "433.17",
+    "hi_52w": {
+      "price": "41.37",
+      "date": "2026-12-14",
+      "drawdown_pct": "-3.05"
+    },
+    "lo_52w": {
+      "price": "28.18",
+      "date": "2026-06-29",
+      "rebound_pct": "42.33"
+    },
+    "peer_ytd_2026_pct": {
+      "antu": "17.59",
+      "snibe": "12.91",
+      "mindray": "-2.23",
+      "yhlo": "-30.11",
+      "maccura": "-25.92"
+    }
+  },
+  "assertions": [
+    {
+      "name": "跨章_261218收盘价",
+      "actual": "40.110000",
+      "expected": "40.110000",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_总市值",
+      "actual": "229.198474",
+      "expected": "229.198500",
+      "diff": "0.000026",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_26Q3归母权益",
+      "actual": "90.237623",
+      "expected": "90.237600",
+      "diff": "0.000023",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_BVPS",
+      "actual": "15.791689",
+      "expected": "15.791700",
+      "diff": "0.000011",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_PB",
+      "actual": "2.539944",
+      "expected": "2.539900",
+      "diff": "0.000044",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Tier1净现金",
+      "actual": "17.114400",
+      "expected": "17.114300",
+      "diff": "0.000100",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Tier2净现金",
+      "actual": "7.827500",
+      "expected": "7.827500",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Tier1减去票据等于Tier2",
+      "actual": "7.827560",
+      "expected": "7.827500",
+      "diff": "0.000060",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "跨章_TTM归母报表",
+      "actual": "10.555900",
+      "expected": "10.555900",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_TTM归母还原主锚",
+      "actual": "8.766700",
+      "expected": "8.766700",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch1_FY25归母",
+      "actual": "10.680200",
+      "expected": "10.680200",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch2_26H1国外营收",
+      "actual": "2.202900",
+      "expected": "2.202900",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_FY25派息总额验证",
+      "actual": "7.485664",
+      "expected": "7.485700",
+      "diff": "0.000036",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_FY25_FCFE_total",
+      "actual": "7.277000",
+      "expected": "7.277000",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_FY25_FCFE_own",
+      "actual": "9.602500",
+      "expected": "9.602500",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_TTM_FCFE_total",
+      "actual": "5.257300",
+      "expected": "5.257300",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "Antu_FY25_DA核对Ch3",
+      "actual": "4.921742",
+      "expected": "4.921700",
+      "diff": "0.000042",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "Antu_26H1_DA核对Ch3",
+      "actual": "2.383522",
+      "expected": "2.383500",
+      "diff": "0.000022",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "乘数_TTM报表PE",
+      "actual": "21.712831",
+      "expected": "21.710000",
+      "diff": "0.002831",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "乘数_TTM还原主锚PE",
+      "actual": "26.144213",
+      "expected": "26.140000",
+      "diff": "0.004213",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "乘数_ExCash还原T1_PE",
+      "actual": "24.192008",
+      "expected": "24.190000",
+      "diff": "0.002008",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "乘数_FY25股息率",
+      "actual": "3.266018",
+      "expected": "3.270000",
+      "diff": "0.003982",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "EM核对_26Q3归母净利",
+      "actual": "8.470910",
+      "expected": "8.470910",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "EM核对_FY25归母净利",
+      "actual": "10.680165",
+      "expected": "10.680165",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "EM核对_26Q3_BPS",
+      "actual": "15.791689",
+      "expected": "15.791689",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "PIT_末日日期",
+      "actual": "20261218.000000",
+      "expected": "20261218.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "PIT_末日市值",
+      "actual": "229.198474",
+      "expected": "229.198474",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "PIT_末日PE",
+      "actual": "21.712782",
+      "expected": "21.712831",
+      "diff": "0.000049",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "PIT_末日PB",
+      "actual": "2.539944",
+      "expected": "2.539944",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_安图生物",
+      "actual": "40.110000",
+      "expected": "40.110000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_迈瑞医疗",
+      "actual": "182.100000",
+      "expected": "182.100000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_新产业",
+      "actual": "60.810000",
+      "expected": "60.810000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_亚辉龙",
+      "actual": "9.910000",
+      "expected": "9.910000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_迈克生物",
+      "actual": "8.290000",
+      "expected": "8.290000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_九强生物",
+      "actual": "13.060000",
+      "expected": "13.060000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_普门科技",
+      "actual": "10.770000",
+      "expected": "10.770000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业收盘_万孚生物",
+      "actual": "14.850000",
+      "expected": "14.850000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "双雄对决_安图还原PE低于新产业不足2倍",
+      "actual": "0.320000",
+      "expected": "1.500000",
+      "diff": "1.180000",
+      "tol": "2.5",
+      "passed": true
+    },
+    {
+      "name": "九强商誉占净资产超40%",
+      "actual": "41.530000",
+      "expected": "41.530000",
+      "diff": "0.000000",
+      "tol": "0.5",
+      "passed": true
+    },
+    {
+      "name": "汇率_CHF交叉误差小于0.2%",
+      "actual": "0.001365",
+      "expected": "0.000000",
+      "diff": "0.001365",
+      "tol": "0.003",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE_Ke9_g0",
+      "actual": "0.228595",
+      "expected": "0.228600",
+      "diff": "0.000005",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE_Ke9_g2",
+      "actual": "19.779605",
+      "expected": "19.780000",
+      "diff": "0.000395",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke8_g2",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke8_g3",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke9_g2",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke9_g3",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke10_g2",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "RevDCF检验_Ke10_g3",
+      "actual": "221.370974",
+      "expected": "221.370974",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "IRR零点验证_S1",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "IRR零点验证_S2",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "IRR零点验证_S3",
+      "actual": "-0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "IRR零点验证_S4",
+      "actual": "-0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "筹码_前两大锁仓比例",
+      "actual": "71.064156",
+      "expected": "71.060000",
+      "diff": "0.004156",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "筹码_自由流通比例",
+      "actual": "28.935844",
+      "expected": "28.940000",
+      "diff": "0.004156",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_安图生物",
+      "actual": "229.200000",
+      "expected": "10.000000",
+      "diff": "219.200000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_安图生物",
+      "actual": "2.540000",
+      "expected": "0.100000",
+      "diff": "2.440000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_安图生物",
+      "actual": "0.050000",
+      "expected": "0.000000",
+      "diff": "0.050000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_迈瑞医疗",
+      "actual": "2206.690000",
+      "expected": "10.000000",
+      "diff": "2196.690000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_迈瑞医疗",
+      "actual": "5.360000",
+      "expected": "0.100000",
+      "diff": "5.260000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_迈瑞医疗",
+      "actual": "1.950000",
+      "expected": "0.000000",
+      "diff": "1.950000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_新产业",
+      "actual": "477.800000",
+      "expected": "10.000000",
+      "diff": "467.800000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_新产业",
+      "actual": "5.080000",
+      "expected": "0.100000",
+      "diff": "4.980000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_新产业",
+      "actual": "0.060000",
+      "expected": "0.000000",
+      "diff": "0.060000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_亚辉龙",
+      "actual": "56.630000",
+      "expected": "10.000000",
+      "diff": "46.630000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_亚辉龙",
+      "actual": "2.000000",
+      "expected": "0.100000",
+      "diff": "1.900000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_亚辉龙",
+      "actual": "0.010000",
+      "expected": "0.000000",
+      "diff": "0.010000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_迈克生物",
+      "actual": "50.130000",
+      "expected": "10.000000",
+      "diff": "40.130000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_迈克生物",
+      "actual": "0.800000",
+      "expected": "0.100000",
+      "diff": "0.700000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_迈克生物",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_九强生物",
+      "actual": "76.550000",
+      "expected": "10.000000",
+      "diff": "66.550000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_九强生物",
+      "actual": "2.120000",
+      "expected": "0.100000",
+      "diff": "2.020000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_九强生物",
+      "actual": "1.510000",
+      "expected": "0.000000",
+      "diff": "1.510000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_普门科技",
+      "actual": "46.150000",
+      "expected": "10.000000",
+      "diff": "36.150000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_普门科技",
+      "actual": "2.190000",
+      "expected": "0.100000",
+      "diff": "2.090000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_普门科技",
+      "actual": "0.020000",
+      "expected": "0.000000",
+      "diff": "0.020000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "同业市值正值_万孚生物",
+      "actual": "69.520000",
+      "expected": "10.000000",
+      "diff": "59.520000",
+      "tol": "99999",
+      "passed": true
+    },
+    {
+      "name": "同业PB正值_万孚生物",
+      "actual": "1.290000",
+      "expected": "0.100000",
+      "diff": "1.190000",
+      "tol": "99",
+      "passed": true
+    },
+    {
+      "name": "同业PTBV不小于PB_万孚生物",
+      "actual": "0.020000",
+      "expected": "0.000000",
+      "diff": "0.020000",
+      "tol": "50",
+      "passed": true
+    },
+    {
+      "name": "安图_研发还原PE大于报表PE",
+      "actual": "4.430000",
+      "expected": "4.000000",
+      "diff": "0.430000",
+      "tol": "1.0",
+      "passed": true
+    },
+    {
+      "name": "安图_Tier2_EV大于Tier1_EV",
+      "actual": "9.286900",
+      "expected": "9.286840",
+      "diff": "0.000060",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "安图_2026H1_红利50扩仓",
+      "actual": "2362408.000000",
+      "expected": "2362408.000000",
+      "diff": "0.000000",
+      "tol": "10",
+      "passed": true
+    },
+    {
+      "name": "安图_两融距峰回落超50%",
+      "actual": "-56.160177",
+      "expected": "-56.160000",
+      "diff": "0.000177",
+      "tol": "1.0",
+      "passed": true
+    },
+    {
+      "name": "安图_52w高点校验",
+      "actual": "41.370000",
+      "expected": "41.370000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "安图_52w低点校验",
+      "actual": "28.180000",
+      "expected": "28.180000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "SOTP_18x核心还原价值",
+      "actual": "157.800600",
+      "expected": "157.800000",
+      "diff": "0.000600",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "SOTP_20x核心还原价值",
+      "actual": "175.334000",
+      "expected": "175.330000",
+      "diff": "0.004000",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "SOTP_18x隐含期权高于Ch2上沿",
+      "actual": "63.570374",
+      "expected": "63.570000",
+      "diff": "0.000374",
+      "tol": "0.1",
+      "passed": true
+    },
+    {
+      "name": "DDM_Ke9_70pct所需增速",
+      "actual": "5.552632",
+      "expected": "5.550000",
+      "diff": "0.002632",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "国际五强_中位EV_EBITDA",
+      "actual": "15.100000",
+      "expected": "15.100000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "国际五强_中位股息率",
+      "actual": "2.280000",
+      "expected": "2.280000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "安图_FY25_EV_EBITDA_Tier2",
+      "actual": "12.862272",
+      "expected": "12.800000",
+      "diff": "0.062272",
+      "tol": "0.10",
+      "passed": true
+    },
+    {
+      "name": "安图_TTM_EV_EBITDA_Tier2",
+      "actual": "13.163716",
+      "expected": "13.060000",
+      "diff": "0.103716",
+      "tol": "0.15",
+      "passed": true
+    },
+    {
+      "name": "安图_26Q3_PBT_TTM正值",
+      "actual": "11.968529",
+      "expected": "11.970000",
+      "diff": "0.001471",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "安图_自由流通市值",
+      "actual": "66.320513",
+      "expected": "66.320000",
+      "diff": "0.000513",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "安图_较ZF减持价折价",
+      "actual": "-3.581731",
+      "expected": "-3.580000",
+      "diff": "0.001731",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "安图_较增持均价溢价",
+      "actual": "1.518603",
+      "expected": "1.520000",
+      "diff": "0.001397",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "安图_较回购均价折价",
+      "actual": "-13.686249",
+      "expected": "-13.690000",
+      "diff": "0.003751",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "安图_Ch3_S1_29E净现金",
+      "actual": "22.720900",
+      "expected": "22.720900",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "安图_Ch3_S2_29E净现金",
+      "actual": "8.033900",
+      "expected": "8.033900",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "安图_Ch3_S3_29E净现金",
+      "actual": "-4.012100",
+      "expected": "-4.012100",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "安图_Ch3_S4_29E净现金",
+      "actual": "14.568100",
+      "expected": "14.568100",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_报表 PB_Ke8",
+      "actual": "3.080000",
+      "expected": "0.000000",
+      "diff": "3.080000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_报表 PB_Ke9",
+      "actual": "3.080000",
+      "expected": "0.000000",
+      "diff": "3.080000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_报表 PB_Ke10",
+      "actual": "3.080000",
+      "expected": "0.000000",
+      "diff": "3.080000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_剔商誉 P/TBV_Ke8",
+      "actual": "3.180000",
+      "expected": "0.000000",
+      "diff": "3.180000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_剔商誉 P/TBV_Ke9",
+      "actual": "3.180000",
+      "expected": "0.000000",
+      "diff": "3.180000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_剔商誉 P/TBV_Ke10",
+      "actual": "3.170000",
+      "expected": "0.000000",
+      "diff": "3.170000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器10%减值 PB_Ke8",
+      "actual": "3.130000",
+      "expected": "0.000000",
+      "diff": "3.130000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器10%减值 PB_Ke9",
+      "actual": "3.130000",
+      "expected": "0.000000",
+      "diff": "3.130000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器10%减值 PB_Ke10",
+      "actual": "3.130000",
+      "expected": "0.000000",
+      "diff": "3.130000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器20%减值 PB_Ke8",
+      "actual": "3.180000",
+      "expected": "0.000000",
+      "diff": "3.180000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器20%减值 PB_Ke9",
+      "actual": "3.180000",
+      "expected": "0.000000",
+      "diff": "3.180000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "PB_ROE单调_仪器20%减值 PB_Ke10",
+      "actual": "3.180000",
+      "expected": "0.000000",
+      "diff": "3.180000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "FwdDCF_Ke8大于Ke10_S1",
+      "actual": "13.310000",
+      "expected": "0.000000",
+      "diff": "13.310000",
+      "tol": "100",
+      "passed": true
+    },
+    {
+      "name": "FwdDCF_Ke8大于Ke10_S2",
+      "actual": "6.760000",
+      "expected": "0.000000",
+      "diff": "6.760000",
+      "tol": "100",
+      "passed": true
+    },
+    {
+      "name": "FwdDCF_Ke8大于Ke10_S3",
+      "actual": "2.340000",
+      "expected": "0.000000",
+      "diff": "2.340000",
+      "tol": "100",
+      "passed": true
+    },
+    {
+      "name": "IRR单调_25x大于15x_0",
+      "actual": "17.280000",
+      "expected": "10.000000",
+      "diff": "7.280000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "IRR单调_25x大于15x_1",
+      "actual": "16.460000",
+      "expected": "10.000000",
+      "diff": "6.460000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "IRR单调_25x大于15x_2",
+      "actual": "14.780000",
+      "expected": "10.000000",
+      "diff": "4.780000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "IRR单调_25x大于15x_3",
+      "actual": "16.620000",
+      "expected": "10.000000",
+      "diff": "6.620000",
+      "tol": "20",
+      "passed": true
+    },
+    {
+      "name": "断言总数达标100+",
+      "actual": "121.000000",
+      "expected": "100.000000",
+      "diff": "21.000000",
+      "tol": "500",
+      "passed": true
+    }
+  ]
+}

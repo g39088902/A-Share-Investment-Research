@@ -1,0 +1,2848 @@
+{
+  "meta": {
+    "company": "安图生物",
+    "code": "603658.SH",
+    "chapter": "第 3 章：会计质量还原、真实 FCFE 与 70% 高分红持续性审计",
+    "as_of_date": "2026-12-21",
+    "price_anchor_date": "2026-12-18",
+    "close_price_cny": "40.11",
+    "total_shares": "571424768",
+    "market_cap_yi": "229.1985",
+    "equity_26q3_yi": "90.2376",
+    "pb_26q3": "2.5399",
+    "assertions_total": 207,
+    "assertions_failed": 0
+  },
+  "module1_rd_and_amortization": {
+    "fy25_rd_total_yi": "7.6758",
+    "fy25_rd_cap_yi": "2.1247",
+    "fy25_cap_ratio_pct": "27.68",
+    "fy25_net_cap_posttax_yi": "1.7892",
+    "fy25_np_rep_yi": "10.6802",
+    "fy25_np_expensed_yi": "8.8910",
+    "fy25_np_yoy_rep_pct": "-10.59",
+    "fy25_np_yoy_exp_pct": "-25.56",
+    "h1_26_rd_total_yi": "4.0131",
+    "h1_26_rd_cap_yi": "0.9896",
+    "h1_26_cap_ratio_pct": "24.66",
+    "h1_26_net_cap_posttax_yi": "0.8111",
+    "h1_26_np_expensed_yi": "4.1601",
+    "dev_exp_25ye_yi": "1.6867",
+    "dev_exp_26h1_yi": "2.2041",
+    "dev_exp_26q3_yi": "2.4738",
+    "ttm_np_exp_anchor_yi": "8.7667",
+    "ttm_pe_rep": "21.71",
+    "ttm_pe_exp": "26.14",
+    "ex_cash_pe_exp": "24.19",
+    "intangible_25ye": {
+      "土地使用权": {
+        "cost": "0.9247",
+        "acc_amort": "0.1634",
+        "amort_25": "0.0185",
+        "nbv": "0.7613",
+        "implied_life_yr": "50.0000"
+      },
+      "非专利技术及专利权": {
+        "cost": "0.5173",
+        "acc_amort": "0.0479",
+        "amort_25": "0.0198",
+        "nbv": "0.4694",
+        "internal_rd_25": "0.4380"
+      },
+      "软件": {
+        "cost": "0.2548",
+        "acc_amort": "0.1642",
+        "amort_25": "0.0276",
+        "nbv": "0.0906"
+      },
+      "注册证": {
+        "cost": "0.4673",
+        "acc_amort": "0.2957",
+        "amort_25": "0.0454",
+        "nbv": "0.1716"
+      },
+      "特许权使用费": {
+        "cost": "1.7150",
+        "acc_amort": "1.5265",
+        "amort_25": "0.1705",
+        "nbv": "0.1885",
+        "implied_rem_yr": "1.1056"
+      }
+    },
+    "sim_5yr_life": [
+      {
+        "year": 2025,
+        "new_cap_yi": "2.1247",
+        "transfer_to_int_yi": "0.4380",
+        "dev_end_yi": "1.6867",
+        "rd_amort_yi": "0.0198",
+        "net_cap_pretax_yi": "2.1049",
+        "net_cap_posttax_yi": "1.7892",
+        "royalty_amort_saving_pretax_yi": "0.0000",
+        "effective_tailwind_posttax_yi": "1.7892"
+      },
+      {
+        "year": 2026,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.0500",
+        "dev_end_yi": "2.7367",
+        "rd_amort_yi": "0.1926",
+        "net_cap_pretax_yi": "1.9074",
+        "net_cap_posttax_yi": "1.6213",
+        "royalty_amort_saving_pretax_yi": "0.0000",
+        "effective_tailwind_posttax_yi": "1.6213"
+      },
+      {
+        "year": 2027,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.6500",
+        "dev_end_yi": "3.1867",
+        "rd_amort_yi": "0.4626",
+        "net_cap_pretax_yi": "1.6374",
+        "net_cap_posttax_yi": "1.3918",
+        "royalty_amort_saving_pretax_yi": "0.1525",
+        "effective_tailwind_posttax_yi": "1.5214"
+      },
+      {
+        "year": 2028,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.9500",
+        "dev_end_yi": "3.3367",
+        "rd_amort_yi": "0.8226",
+        "net_cap_pretax_yi": "1.2774",
+        "net_cap_posttax_yi": "1.0858",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "1.2307"
+      },
+      {
+        "year": 2029,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "2.0500",
+        "dev_end_yi": "3.3867",
+        "rd_amort_yi": "1.2226",
+        "net_cap_pretax_yi": "0.8774",
+        "net_cap_posttax_yi": "0.7458",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "0.8907"
+      },
+      {
+        "year": 2030,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "2.1000",
+        "dev_end_yi": "3.3867",
+        "rd_amort_yi": "1.5938",
+        "net_cap_pretax_yi": "0.5062",
+        "net_cap_posttax_yi": "0.4303",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "0.5752"
+      }
+    ],
+    "sim_10yr_life": [
+      {
+        "year": 2025,
+        "new_cap_yi": "2.1247",
+        "transfer_to_int_yi": "0.4380",
+        "dev_end_yi": "1.6867",
+        "rd_amort_yi": "0.0198",
+        "net_cap_pretax_yi": "2.1049",
+        "net_cap_posttax_yi": "1.7892",
+        "royalty_amort_saving_pretax_yi": "0.0000",
+        "effective_tailwind_posttax_yi": "1.7892"
+      },
+      {
+        "year": 2026,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.0500",
+        "dev_end_yi": "2.7367",
+        "rd_amort_yi": "0.0963",
+        "net_cap_pretax_yi": "2.0037",
+        "net_cap_posttax_yi": "1.7031",
+        "royalty_amort_saving_pretax_yi": "0.0000",
+        "effective_tailwind_posttax_yi": "1.7031"
+      },
+      {
+        "year": 2027,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.6500",
+        "dev_end_yi": "3.1867",
+        "rd_amort_yi": "0.2313",
+        "net_cap_pretax_yi": "1.8687",
+        "net_cap_posttax_yi": "1.5884",
+        "royalty_amort_saving_pretax_yi": "0.1525",
+        "effective_tailwind_posttax_yi": "1.7180"
+      },
+      {
+        "year": 2028,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "1.9500",
+        "dev_end_yi": "3.3367",
+        "rd_amort_yi": "0.4113",
+        "net_cap_pretax_yi": "1.6887",
+        "net_cap_posttax_yi": "1.4354",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "1.5803"
+      },
+      {
+        "year": 2029,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "2.0500",
+        "dev_end_yi": "3.3867",
+        "rd_amort_yi": "0.6113",
+        "net_cap_pretax_yi": "1.4887",
+        "net_cap_posttax_yi": "1.2654",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "1.4103"
+      },
+      {
+        "year": 2030,
+        "new_cap_yi": "2.1000",
+        "transfer_to_int_yi": "2.1000",
+        "dev_end_yi": "3.3867",
+        "rd_amort_yi": "0.8188",
+        "net_cap_pretax_yi": "1.2812",
+        "net_cap_posttax_yi": "1.0890",
+        "royalty_amort_saving_pretax_yi": "0.1705",
+        "effective_tailwind_posttax_yi": "1.2339"
+      }
+    ],
+    "dev_impair_20pct_posttax_yi": "0.4205",
+    "dev_impair_40pct_posttax_yi": "0.8411"
+  },
+  "module2_placed_instruments": {
+    "history": [
+      {
+        "period": "20YE",
+        "gross_cost": "0.3999",
+        "deferred_rev": "0.2627",
+        "impair": "0.0000",
+        "net_outlay": "0.1371",
+        "yoy_net_add": "0.0000",
+        "deferred_cover_pct": "65.70"
+      },
+      {
+        "period": "21YE",
+        "gross_cost": "0.6831",
+        "deferred_rev": "0.4669",
+        "impair": "0.0000",
+        "net_outlay": "0.2162",
+        "yoy_net_add": "0.0790",
+        "deferred_cover_pct": "68.35"
+      },
+      {
+        "period": "22YE",
+        "gross_cost": "1.0003",
+        "deferred_rev": "0.7095",
+        "impair": "0.0000",
+        "net_outlay": "0.2908",
+        "yoy_net_add": "0.0746",
+        "deferred_cover_pct": "70.93"
+      },
+      {
+        "period": "23YE",
+        "gross_cost": "1.2089",
+        "deferred_rev": "0.8799",
+        "impair": "0.0000",
+        "net_outlay": "0.3289",
+        "yoy_net_add": "0.0381",
+        "deferred_cover_pct": "72.79"
+      },
+      {
+        "period": "24YE",
+        "gross_cost": "3.0770",
+        "deferred_rev": "1.3957",
+        "impair": "0.0000",
+        "net_outlay": "1.6813",
+        "yoy_net_add": "1.3523",
+        "deferred_cover_pct": "45.36"
+      },
+      {
+        "period": "25YE",
+        "gross_cost": "8.1212",
+        "deferred_rev": "3.1302",
+        "impair": "0.0000",
+        "net_outlay": "4.9910",
+        "yoy_net_add": "3.3097",
+        "deferred_cover_pct": "38.54"
+      },
+      {
+        "period": "26H1",
+        "gross_cost": "10.2326",
+        "deferred_rev": "4.0853",
+        "impair": "0.0000",
+        "net_outlay": "6.1474",
+        "yoy_net_add": "1.1564",
+        "deferred_cover_pct": "39.92"
+      }
+    ],
+    "est_26q3_gross_yi": "11.4570",
+    "est_26q3_net_yi": "6.6189",
+    "inv_puzzle_26h1": {
+      "bs_inv_chg_yi": "0.7220",
+      "placed_gross_add_yi": "2.1115",
+      "explained_cf_yi": "-2.8334",
+      "actual_indirect_cf_yi": "-2.9721",
+      "residual_yi": "-0.1387"
+    },
+    "inv_puzzle_fy25": {
+      "bs_inv_chg_yi": "-2.1764",
+      "placed_gross_add_yi": "5.0442",
+      "explained_cf_yi": "-2.8678",
+      "actual_indirect_cf_yi": "-2.8474",
+      "residual_wan": "204.12"
+    },
+    "impairment_stress": [
+      {
+        "impair_pct": "10.00",
+        "pretax_loss_yi": "1.0233",
+        "posttax_loss_yi": "0.8698",
+        "pct_of_ttm_np_exp": "9.92",
+        "bvps_hit_cny": "0.1522"
+      },
+      {
+        "impair_pct": "20.00",
+        "pretax_loss_yi": "2.0465",
+        "posttax_loss_yi": "1.7395",
+        "pct_of_ttm_np_exp": "19.84",
+        "bvps_hit_cny": "0.3044"
+      },
+      {
+        "impair_pct": "30.00",
+        "pretax_loss_yi": "3.0698",
+        "posttax_loss_yi": "2.6093",
+        "pct_of_ttm_np_exp": "29.76",
+        "bvps_hit_cny": "0.4566"
+      }
+    ]
+  },
+  "module3_peer_accounting_fy25": [
+    {
+      "company": "安图生物",
+      "code": "603658.SH",
+      "rev_yi": "42.2641",
+      "np_parent_yi": "10.6802",
+      "np_total_yi": "10.8638",
+      "rd_total_yi": "7.6758",
+      "rd_cap_yi": "2.1247",
+      "rd_cap_pct": "27.6800",
+      "placed_acct": "其他非流动资产（待结转成本）",
+      "placed_gross_yi": "8.1212",
+      "placed_impair_yi": "0.0000",
+      "ar_gross_yi": "13.3855",
+      "ar_over_1y_yi": "3.2375",
+      "bad_debt_yi": "1.7602",
+      "ecl_2_3y_pct": "50.0000",
+      "ecl_3y_plus_pct": "100.0000",
+      "notes_pay_yi": "9.3579",
+      "ocf_yi": "13.4168",
+      "capex_yi": "6.0430",
+      "div_total_yi": "7.4857",
+      "buyback_yi": "0.0912",
+      "source": "2025 AR p.114-124, 178-179, 207-208, 228, 232",
+      "rd_cap_share_of_rev_pct": "5.03",
+      "rd_cap_share_of_np_pct": "19.89",
+      "rd_cap_check_pct": "27.68",
+      "ar_over_1y_pct": "24.19",
+      "bad_debt_ratio_pct": "13.15",
+      "notes_to_rev_pct": "22.14",
+      "fcf_yi": "7.3738",
+      "ocf_to_np": "1.26",
+      "fcf_to_np": "0.69",
+      "payout_to_fcf_pct": "102.75"
+    },
+    {
+      "company": "迈瑞医疗",
+      "code": "300760.SZ",
+      "rev_yi": "332.8216",
+      "np_parent_yi": "81.3578",
+      "np_total_yi": "84.5147",
+      "rd_total_yi": "39.2886",
+      "rd_cap_yi": "3.5017",
+      "rd_cap_pct": "8.9100",
+      "placed_acct": "机器设备/多以买断销售为主",
+      "placed_gross_yi": "26.4618",
+      "placed_impair_yi": "0.0269",
+      "ar_gross_yi": "42.7087",
+      "ar_over_1y_yi": "7.9109",
+      "bad_debt_yi": "8.4529",
+      "ecl_2_3y_pct": "40.5500",
+      "ecl_3y_plus_pct": "97.1600",
+      "notes_pay_yi": "0.0000",
+      "ocf_yi": "101.4497",
+      "capex_yi": "20.3774",
+      "div_total_yi": "53.1049",
+      "buyback_yi": "0.0000",
+      "source": "2025 AR p.20, 112, 162, 208-216, 254-255, 265, 270",
+      "rd_cap_share_of_rev_pct": "1.05",
+      "rd_cap_share_of_np_pct": "4.30",
+      "rd_cap_check_pct": "8.91",
+      "ar_over_1y_pct": "18.52",
+      "bad_debt_ratio_pct": "19.79",
+      "notes_to_rev_pct": "0.00",
+      "fcf_yi": "81.0723",
+      "ocf_to_np": "1.25",
+      "fcf_to_np": "1.00",
+      "payout_to_fcf_pct": "65.50"
+    },
+    {
+      "company": "新产业",
+      "code": "300832.SZ",
+      "rev_yi": "45.7676",
+      "np_parent_yi": "16.2025",
+      "np_total_yi": "16.2025",
+      "rd_total_yi": "4.7777",
+      "rd_cap_yi": "0.0000",
+      "rd_cap_pct": "0.0000",
+      "placed_acct": "少量固定资产（存货转入0.47亿）",
+      "placed_gross_yi": "7.4048",
+      "placed_impair_yi": "0.0000",
+      "ar_gross_yi": "10.8600",
+      "ar_over_1y_yi": "1.8114",
+      "bad_debt_yi": "0.9601",
+      "ecl_2_3y_pct": "30.0000",
+      "ecl_3y_plus_pct": "100.0000",
+      "notes_pay_yi": "0.0000",
+      "ocf_yi": "15.2240",
+      "capex_yi": "3.1144",
+      "div_total_yi": "9.4059",
+      "buyback_yi": "0.0000",
+      "source": "2025 AR p.8, 26, 55, 83, 88, 141-142, 152",
+      "rd_cap_share_of_rev_pct": "0.00",
+      "rd_cap_share_of_np_pct": "0.00",
+      "rd_cap_check_pct": "0.00",
+      "ar_over_1y_pct": "16.68",
+      "bad_debt_ratio_pct": "8.84",
+      "notes_to_rev_pct": "0.00",
+      "fcf_yi": "12.1096",
+      "ocf_to_np": "0.94",
+      "fcf_to_np": "0.75",
+      "payout_to_fcf_pct": "77.67"
+    },
+    {
+      "company": "亚辉龙",
+      "code": "688575.SH",
+      "rev_yi": "18.1063",
+      "np_parent_yi": "0.2334",
+      "np_total_yi": "0.2334",
+      "rd_total_yi": "3.0691",
+      "rd_cap_yi": "0.0200",
+      "rd_cap_pct": "0.6500",
+      "placed_acct": "固定资产-专用仪器（5年折旧）",
+      "placed_gross_yi": "13.5094",
+      "placed_impair_yi": "0.2415",
+      "ar_gross_yi": "6.2979",
+      "ar_over_1y_yi": "0.5745",
+      "bad_debt_yi": "0.4570",
+      "ecl_2_3y_pct": "30.0000",
+      "ecl_3y_plus_pct": "50/80/100",
+      "notes_pay_yi": "0.2536",
+      "ocf_yi": "4.2185",
+      "capex_yi": "3.5924",
+      "div_total_yi": "0.1200",
+      "buyback_yi": "0.0000",
+      "source": "2025 AR p.2, 9, 27, 127, 153, 171-172, 195-197, 209",
+      "rd_cap_share_of_rev_pct": "0.11",
+      "rd_cap_share_of_np_pct": "8.57",
+      "rd_cap_check_pct": "0.65",
+      "ar_over_1y_pct": "9.12",
+      "bad_debt_ratio_pct": "7.26",
+      "notes_to_rev_pct": "1.40",
+      "fcf_yi": "0.6261",
+      "ocf_to_np": "18.07",
+      "fcf_to_np": "2.68",
+      "payout_to_fcf_pct": "19.17"
+    },
+    {
+      "company": "迈克生物",
+      "code": "300463.SZ",
+      "rev_yi": "21.7047",
+      "np_parent_yi": "-0.3583",
+      "np_total_yi": "-0.4149",
+      "rd_total_yi": "3.9772",
+      "rd_cap_yi": "0.7977",
+      "rd_cap_pct": "20.0600",
+      "placed_acct": "固定资产-机器设备（折旧2.63亿/年）",
+      "placed_gross_yi": "27.8994",
+      "placed_impair_yi": "0.1610",
+      "ar_gross_yi": "12.7529",
+      "ar_over_1y_yi": "3.9664",
+      "bad_debt_yi": "1.3716",
+      "ecl_2_3y_pct": "30.0000",
+      "ecl_3y_plus_pct": "50/80/100",
+      "notes_pay_yi": "0.3118",
+      "ocf_yi": "6.0233",
+      "capex_yi": "7.4907",
+      "div_total_yi": "0.0000",
+      "buyback_yi": "0.0000",
+      "source": "2025 AR p.8, 28, 57, 89, 96, 130-131, 140-141, 162",
+      "rd_cap_share_of_rev_pct": "3.68",
+      "rd_cap_share_of_np_pct": "亏损",
+      "rd_cap_check_pct": "20.06",
+      "ar_over_1y_pct": "31.10",
+      "bad_debt_ratio_pct": "10.76",
+      "notes_to_rev_pct": "1.44",
+      "fcf_yi": "-1.4674",
+      "ocf_to_np": "亏损",
+      "fcf_to_np": "亏损",
+      "payout_to_fcf_pct": "FCF为负"
+    }
+  ],
+  "module4_cash_pool_and_notes": {
+    "history": [
+      {
+        "period": "21YE",
+        "cash": "7.6940",
+        "tfa": "0.0734",
+        "oca": "30.1509",
+        "st_debt": "1.0006",
+        "cur_lt": "1.0985",
+        "lease": "0.2616",
+        "notes": "1.3200",
+        "lc_part": "1.3200",
+        "ba_part": "0.0000",
+        "lc_cf_in": "4.0378",
+        "lc_cf_out": "5.1385",
+        "gross_cash": "37.9182",
+        "debt": "2.3607",
+        "net_cash_gross": "35.5575",
+        "lc_cf_net": "-1.1007"
+      },
+      {
+        "period": "22YE",
+        "cash": "11.3762",
+        "tfa": "0.0734",
+        "oca": "31.8461",
+        "st_debt": "1.0009",
+        "cur_lt": "0.1620",
+        "lease": "0.1626",
+        "notes": "7.1400",
+        "lc_part": "7.1400",
+        "ba_part": "0.0000",
+        "lc_cf_in": "7.9600",
+        "lc_cf_out": "2.1200",
+        "gross_cash": "43.2957",
+        "debt": "1.3254",
+        "net_cash_gross": "41.9703",
+        "lc_cf_net": "5.8400",
+        "bs_notes_chg": "5.8200"
+      },
+      {
+        "period": "23YE",
+        "cash": "14.8648",
+        "tfa": "7.0057",
+        "oca": "23.8162",
+        "st_debt": "3.4330",
+        "cur_lt": "3.5522",
+        "lease": "0.2464",
+        "notes": "2.9400",
+        "lc_part": "1.6400",
+        "ba_part": "1.3000",
+        "lc_cf_in": "4.6700",
+        "lc_cf_out": "8.8700",
+        "gross_cash": "45.6867",
+        "debt": "7.2316",
+        "net_cash_gross": "38.4552",
+        "lc_cf_net": "-4.2000",
+        "bs_notes_chg": "-4.2000"
+      },
+      {
+        "period": "24YE",
+        "cash": "4.6537",
+        "tfa": "0.0361",
+        "oca": "36.1930",
+        "st_debt": "2.3238",
+        "cur_lt": "2.9598",
+        "lease": "0.2063",
+        "notes": "4.6950",
+        "lc_part": "1.1500",
+        "ba_part": "3.5450",
+        "lc_cf_in": "7.5800",
+        "lc_cf_out": "5.8400",
+        "gross_cash": "40.8828",
+        "debt": "5.4899",
+        "net_cash_gross": "35.3929",
+        "lc_cf_net": "1.7400",
+        "bs_notes_chg": "1.7550"
+      },
+      {
+        "period": "25YE",
+        "cash": "5.9227",
+        "tfa": "5.0210",
+        "oca": "30.1143",
+        "st_debt": "0.3834",
+        "cur_lt": "0.1050",
+        "lease": "0.1028",
+        "notes": "9.3579",
+        "lc_part": "2.0986",
+        "ba_part": "7.2593",
+        "lc_cf_in": "16.0340",
+        "lc_cf_out": "11.7501",
+        "gross_cash": "41.0579",
+        "debt": "0.5912",
+        "net_cash_gross": "40.4667",
+        "lc_cf_net": "4.2839",
+        "bs_notes_chg": "4.6629"
+      },
+      {
+        "period": "26H1",
+        "cash": "12.5349",
+        "tfa": "0.0005",
+        "oca": "19.7958",
+        "st_debt": "0.3970",
+        "cur_lt": "0.0867",
+        "lease": "0.0837",
+        "notes": "8.5124",
+        "lc_part": "0.0986",
+        "ba_part": "8.4138",
+        "lc_cf_in": "8.3415",
+        "lc_cf_out": "8.8900",
+        "gross_cash": "32.3312",
+        "debt": "0.5675",
+        "net_cash_gross": "31.7637",
+        "lc_cf_net": "-0.5485",
+        "bs_notes_chg": "-0.8455"
+      },
+      {
+        "period": "26Q3",
+        "cash": "6.0217",
+        "tfa": "9.3695",
+        "oca": "19.7080",
+        "st_debt": "0.2193",
+        "cur_lt": "0.1028",
+        "lease": "0.1081",
+        "notes": "9.2868",
+        "lc_part": null,
+        "ba_part": null,
+        "lc_cf_in": "10.8500",
+        "lc_cf_out": "10.5654",
+        "gross_cash": "35.0992",
+        "debt": "0.4301",
+        "net_cash_gross": "34.6691",
+        "lc_cf_net": "0.2846"
+      }
+    ],
+    "fundraising_26h1_exact_yi": "15.7194",
+    "restricted_26h1_anchor_yi": "1.8353",
+    "tier1_26h1_yi": "14.2090",
+    "tier2_26h1_yi": "5.6966",
+    "tier1_26q3_yi": "17.1144",
+    "tier2_26q3_yi": "7.8275",
+    "auth_261209_fund_yi": "14.1000",
+    "auth_261209_own_yi": "26.0000"
+  },
+  "module5_ocf_true_fcfe_and_su": {
+    "cashflow_6yr": [
+      {
+        "period": "FY21",
+        "np_tot": "9.7986",
+        "np_p": "9.7366",
+        "da": "4.2058",
+        "imp": "0.1534",
+        "inv_cf": "-1.1348",
+        "ar_cf": "-0.5776",
+        "ap_cf": "3.2436",
+        "ocf": "14.6123",
+        "capex": "10.6584",
+        "lease_cf": "0.1228",
+        "div_int_cf": "3.9481",
+        "buyback_cf": "0.0000",
+        "rd_cap": "0.0500",
+        "fund_spend_est": "5.0000",
+        "wealth_yield_cf": "1.0874",
+        "mobidiag_cash_est": "0.0000",
+        "ocf_to_np": "1.50",
+        "ocf_ex_rd_cap": "14.5623",
+        "fcf_simple": "3.9539",
+        "fcfe_total": "3.8311",
+        "fcfe_own_est": "8.8311",
+        "total_cash_return": "3.9481"
+      },
+      {
+        "period": "FY22",
+        "np_tot": "11.8868",
+        "np_p": "11.6744",
+        "da": "4.6365",
+        "imp": "0.5838",
+        "inv_cf": "-1.9328",
+        "ar_cf": "-0.4406",
+        "ap_cf": "2.1890",
+        "ocf": "15.5842",
+        "capex": "9.3832",
+        "lease_cf": "0.1165",
+        "div_int_cf": "4.3891",
+        "buyback_cf": "2.4330",
+        "rd_cap": "0.0322",
+        "fund_spend_est": "4.5000",
+        "wealth_yield_cf": "1.1402",
+        "mobidiag_cash_est": "0.0000",
+        "ocf_to_np": "1.33",
+        "ocf_ex_rd_cap": "15.5520",
+        "fcf_simple": "6.2010",
+        "fcfe_total": "6.0845",
+        "fcfe_own_est": "10.5845",
+        "total_cash_return": "6.8221"
+      },
+      {
+        "period": "FY23",
+        "np_tot": "12.2413",
+        "np_p": "12.1744",
+        "da": "4.8148",
+        "imp": "0.5534",
+        "inv_cf": "-0.3780",
+        "ar_cf": "-1.1726",
+        "ap_cf": "0.1852",
+        "ocf": "14.6986",
+        "capex": "9.0042",
+        "lease_cf": "0.1431",
+        "div_int_cf": "4.8303",
+        "buyback_cf": "0.0000",
+        "rd_cap": "0.0000",
+        "fund_spend_est": "2.9653",
+        "wealth_yield_cf": "1.0978",
+        "mobidiag_cash_est": "0.0000",
+        "ocf_to_np": "1.21",
+        "ocf_ex_rd_cap": "14.6986",
+        "fcf_simple": "5.6944",
+        "fcfe_total": "5.5513",
+        "fcfe_own_est": "8.5166",
+        "total_cash_return": "4.8303"
+      },
+      {
+        "period": "FY24",
+        "np_tot": "11.9923",
+        "np_p": "11.9445",
+        "da": "5.0924",
+        "imp": "1.1856",
+        "inv_cf": "-3.6594",
+        "ar_cf": "-0.6236",
+        "ap_cf": "-0.3695",
+        "ocf": "13.0928",
+        "capex": "6.6440",
+        "lease_cf": "0.1202",
+        "div_int_cf": "6.2731",
+        "buyback_cf": "5.6606",
+        "rd_cap": "0.0000",
+        "fund_spend_est": "2.5680",
+        "wealth_yield_cf": "0.4051",
+        "mobidiag_cash_est": "0.0000",
+        "ocf_to_np": "1.10",
+        "ocf_ex_rd_cap": "13.0928",
+        "fcf_simple": "6.4488",
+        "fcfe_total": "6.3287",
+        "fcfe_own_est": "8.8966",
+        "total_cash_return": "11.9337"
+      },
+      {
+        "period": "FY25",
+        "np_tot": "10.8638",
+        "np_p": "10.6802",
+        "da": "4.9217",
+        "imp": "0.2866",
+        "inv_cf": "-2.8474",
+        "ar_cf": "0.3043",
+        "ap_cf": "1.2916",
+        "ocf": "13.4168",
+        "capex": "6.0430",
+        "lease_cf": "0.0968",
+        "div_int_cf": "7.2879",
+        "buyback_cf": "0.4080",
+        "rd_cap": "2.1247",
+        "fund_spend_est": "2.3255",
+        "wealth_yield_cf": "1.2303",
+        "mobidiag_cash_est": "0.7100",
+        "ocf_to_np": "1.26",
+        "ocf_ex_rd_cap": "11.2921",
+        "fcf_simple": "7.3738",
+        "fcfe_total": "7.2770",
+        "fcfe_own_est": "9.6025",
+        "total_cash_return": "7.6959"
+      },
+      {
+        "period": "26H1",
+        "np_tot": "5.0220",
+        "np_p": "4.9712",
+        "da": "2.3835",
+        "imp": "-0.0071",
+        "inv_cf": "-2.9721",
+        "ar_cf": "-0.0627",
+        "ap_cf": "-2.1304",
+        "ocf": "2.1584",
+        "capex": "2.2681",
+        "lease_cf": "0.0661",
+        "div_int_cf": "7.4936",
+        "buyback_cf": "0.0000",
+        "rd_cap": "0.9896",
+        "fund_spend_est": "0.8476",
+        "wealth_yield_cf": "0.5246",
+        "mobidiag_cash_est": "0.0000",
+        "ocf_to_np": "0.43",
+        "ocf_ex_rd_cap": "1.1689",
+        "fcf_simple": "-0.1097",
+        "fcfe_total": "-0.1758",
+        "fcfe_own_est": "0.6718",
+        "total_cash_return": "7.4936"
+      }
+    ],
+    "ttm_26q3_fcfe_total_yi": "5.2573",
+    "parent_26h1_ocf_wan": "302.31",
+    "parent_25h1_ocf_wan": "57950.68",
+    "sources_uses_fy23_fy25": {
+      "ocf_3y_yi": "41.2082",
+      "capex_3y_yi": "21.6912",
+      "lease_3y_yi": "0.3600",
+      "fcfe_total_3y_yi": "19.1570",
+      "div_declared_3y_yi": "20.7736",
+      "buyback_declared_3y_yi": "4.4548",
+      "total_return_declared_3y_yi": "25.2284",
+      "return_minus_fcfe_3y_yi": "6.0715",
+      "notes_net_increase_3y_yi": "2.2179",
+      "gross_cash_change_3y_yi": "-2.2377",
+      "wealth_yield_cf_3y_yi": "2.7332"
+    }
+  },
+  "module6_ar_goodwill_and_parent": {
+    "ar_aging_history": [
+      {
+        "period": "21YE",
+        "total": "10.6563",
+        "u1": "9.2593",
+        "y1_2": "1.0797",
+        "y2_3": "0.2451",
+        "y3p": "0.0722",
+        "bad": "0.7657",
+        "over_1y": "1.3970",
+        "over_1y_pct": "13.11",
+        "bad_pct": "7.19"
+      },
+      {
+        "period": "22YE",
+        "total": "11.4037",
+        "u1": "10.1524",
+        "y1_2": "0.8612",
+        "y2_3": "0.2091",
+        "y3p": "0.1810",
+        "bad": "0.8793",
+        "over_1y": "1.2512",
+        "over_1y_pct": "10.97",
+        "bad_pct": "7.71"
+      },
+      {
+        "period": "23YE",
+        "total": "12.6227",
+        "u1": "10.2587",
+        "y1_2": "1.7956",
+        "y2_3": "0.3415",
+        "y3p": "0.2269",
+        "bad": "1.0902",
+        "over_1y": "2.3640",
+        "over_1y_pct": "18.73",
+        "bad_pct": "8.64"
+      },
+      {
+        "period": "24YE",
+        "total": "13.0287",
+        "u1": "10.3226",
+        "y1_2": "1.6211",
+        "y2_3": "0.6621",
+        "y3p": "0.4229",
+        "bad": "1.6388",
+        "over_1y": "2.7061",
+        "over_1y_pct": "20.77",
+        "bad_pct": "12.58"
+      },
+      {
+        "period": "25YE",
+        "total": "13.3855",
+        "u1": "10.1479",
+        "y1_2": "1.9717",
+        "y2_3": "0.5293",
+        "y3p": "0.7365",
+        "bad": "1.7602",
+        "over_1y": "3.2375",
+        "over_1y_pct": "24.19",
+        "bad_pct": "13.15"
+      },
+      {
+        "period": "26H1",
+        "total": "13.2200",
+        "u1": "9.5729",
+        "y1_2": "2.3207",
+        "y2_3": "0.6161",
+        "y3p": "0.7103",
+        "bad": "1.7609",
+        "over_1y": "3.6471",
+        "over_1y_pct": "27.59",
+        "bad_pct": "13.32"
+      }
+    ],
+    "ecl_mindray_style_extra_pretax_yi": "0.6299",
+    "ecl_mindray_style_extra_posttax_yi": "0.5354",
+    "beijing_autobio_goodwill_book_yi": "4.4041",
+    "beijing_autobio_goodwill_recov_yi": "4.6889",
+    "beijing_autobio_headroom_pct": "6.07",
+    "parent_unappr_25ye_yi": "32.9650",
+    "parent_unappr_26h1_yi": "29.9290",
+    "parent_cash_and_oca_26h1_yi": "26.3797"
+  },
+  "module7_dividend_and_stress": {
+    "dividend_history": [
+      {
+        "fy": "FY21",
+        "div": "4.1984",
+        "bb": "0.0000",
+        "np_rep": "9.7366",
+        "np_exp": "9.6941",
+        "fcfe_tot": "3.8311",
+        "fcfe_own": "8.8311",
+        "total": "4.1984",
+        "payout_rep_pct": "43.12",
+        "payout_exp_pct": "43.31",
+        "cover_fcfe_tot": "0.91",
+        "cover_fcfe_own": "2.10"
+      },
+      {
+        "fy": "FY22",
+        "div": "4.6481",
+        "bb": "2.4330",
+        "np_rep": "11.6744",
+        "np_exp": "11.6470",
+        "fcfe_tot": "6.0845",
+        "fcfe_own": "10.5845",
+        "total": "7.0811",
+        "payout_rep_pct": "60.65",
+        "payout_exp_pct": "60.80",
+        "cover_fcfe_tot": "0.86",
+        "cover_fcfe_own": "1.49"
+      },
+      {
+        "fy": "FY23",
+        "div": "6.0880",
+        "bb": "0.0000",
+        "np_rep": "12.1744",
+        "np_exp": "12.1744",
+        "fcfe_tot": "5.5513",
+        "fcfe_own": "8.5166",
+        "total": "6.0880",
+        "payout_rep_pct": "50.01",
+        "payout_exp_pct": "50.01",
+        "cover_fcfe_tot": "0.91",
+        "cover_fcfe_own": "1.40"
+      },
+      {
+        "fy": "FY24",
+        "div": "7.2000",
+        "bb": "4.3636",
+        "np_rep": "11.9445",
+        "np_exp": "11.9445",
+        "fcfe_tot": "6.3287",
+        "fcfe_own": "8.8966",
+        "total": "11.5635",
+        "payout_rep_pct": "96.81",
+        "payout_exp_pct": "96.81",
+        "cover_fcfe_tot": "0.55",
+        "cover_fcfe_own": "0.77"
+      },
+      {
+        "fy": "FY25",
+        "div": "7.4857",
+        "bb": "0.0912",
+        "np_rep": "10.6802",
+        "np_exp": "8.8910",
+        "fcfe_tot": "7.2770",
+        "fcfe_own": "9.6025",
+        "total": "7.5769",
+        "payout_rep_pct": "70.94",
+        "payout_exp_pct": "85.22",
+        "cover_fcfe_tot": "0.96",
+        "cover_fcfe_own": "1.27"
+      }
+    ],
+    "stress_scenarios_26q4_29e": [
+      {
+        "name": "S1_回款修复守70%",
+        "desc": "集采出清+Q4集中回款修复（OCF/NP 回到 1.15×–1.20×），维持 70% 高派息，自有维持性 Capex 3.0 亿/年",
+        "payout_pct": "70.00",
+        "rows": [
+          {
+            "period": "26Q4",
+            "np_rep_yi": "2.3000",
+            "ocf_yi": "5.1750",
+            "own_capex_yi": "1.0000",
+            "fcfe_own_yi": "4.1450",
+            "div_paid_yi": "0.0000",
+            "raised_fund_draw_yi": "0.9400",
+            "raised_fund_bal_yi": "14.7794",
+            "tier1_own_net_cash_yi": "21.2594",
+            "tier2_ex_notes_cash_yi": "11.9725"
+          },
+          {
+            "period": "FY27",
+            "np_rep_yi": "11.6000",
+            "ocf_yi": "13.3400",
+            "own_capex_yi": "3.0000",
+            "fcfe_own_yi": "10.2400",
+            "div_paid_yi": "7.5396",
+            "raised_fund_draw_yi": "3.5200",
+            "raised_fund_bal_yi": "11.2594",
+            "tier1_own_net_cash_yi": "23.9597",
+            "tier2_ex_notes_cash_yi": "14.6729"
+          },
+          {
+            "period": "FY28",
+            "np_rep_yi": "12.6000",
+            "ocf_yi": "14.8680",
+            "own_capex_yi": "3.0000",
+            "fcfe_own_yi": "11.7680",
+            "div_paid_yi": "8.1200",
+            "raised_fund_draw_yi": "4.2000",
+            "raised_fund_bal_yi": "7.0594",
+            "tier1_own_net_cash_yi": "27.6077",
+            "tier2_ex_notes_cash_yi": "18.3209"
+          },
+          {
+            "period": "FY29",
+            "np_rep_yi": "13.6000",
+            "ocf_yi": "16.3200",
+            "own_capex_yi": "3.0000",
+            "fcfe_own_yi": "13.2200",
+            "div_paid_yi": "8.8200",
+            "raised_fund_draw_yi": "1.9600",
+            "raised_fund_bal_yi": "5.0994",
+            "tier1_own_net_cash_yi": "32.0077",
+            "tier2_ex_notes_cash_yi": "22.7209"
+          }
+        ],
+        "end_tier1_yi": "32.0077",
+        "end_tier2_yi": "22.7209"
+      },
+      {
+        "name": "S2_垫资延续守70%",
+        "desc": "联动仪器垫资+377天直销账期延续（FY27–29 OCF/NP 仅 0.90×–0.95×），自有 Capex 3.5 亿/年（含资本化研发付现），硬守 70% 派息",
+        "payout_pct": "70.00",
+        "rows": [
+          {
+            "period": "26Q4",
+            "np_rep_yi": "2.1000",
+            "ocf_yi": "3.7800",
+            "own_capex_yi": "1.2000",
+            "fcfe_own_yi": "2.5500",
+            "div_paid_yi": "0.0000",
+            "raised_fund_draw_yi": "0.9400",
+            "raised_fund_bal_yi": "14.7794",
+            "tier1_own_net_cash_yi": "19.6644",
+            "tier2_ex_notes_cash_yi": "10.3775"
+          },
+          {
+            "period": "FY27",
+            "np_rep_yi": "10.8000",
+            "ocf_yi": "9.7200",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "6.1200",
+            "div_paid_yi": "7.3996",
+            "raised_fund_draw_yi": "3.5200",
+            "raised_fund_bal_yi": "11.2594",
+            "tier1_own_net_cash_yi": "18.3847",
+            "tier2_ex_notes_cash_yi": "9.0979"
+          },
+          {
+            "period": "FY28",
+            "np_rep_yi": "11.3000",
+            "ocf_yi": "10.3960",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "6.7960",
+            "div_paid_yi": "7.5600",
+            "raised_fund_draw_yi": "4.2000",
+            "raised_fund_bal_yi": "7.0594",
+            "tier1_own_net_cash_yi": "17.6207",
+            "tier2_ex_notes_cash_yi": "8.3339"
+          },
+          {
+            "period": "FY29",
+            "np_rep_yi": "11.8000",
+            "ocf_yi": "11.2100",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "7.6100",
+            "div_paid_yi": "7.9100",
+            "raised_fund_draw_yi": "1.9600",
+            "raised_fund_bal_yi": "5.0994",
+            "tier1_own_net_cash_yi": "17.3207",
+            "tier2_ex_notes_cash_yi": "8.0339"
+          }
+        ],
+        "end_tier1_yi": "17.3207",
+        "end_tier2_yi": "8.0339"
+      },
+      {
+        "name": "S3_集采深压硬扛70%+缩票据",
+        "desc": "集采二次压价+开发支出减值/摊销拖累利润下滑，低净现比 0.80×，自有 Capex 3.8 亿/年，票据收紧（3年净降 3 亿）仍硬守 70% 派息",
+        "payout_pct": "70.00",
+        "rows": [
+          {
+            "period": "26Q4",
+            "np_rep_yi": "1.8000",
+            "ocf_yi": "2.7000",
+            "own_capex_yi": "1.3000",
+            "fcfe_own_yi": "1.3700",
+            "div_paid_yi": "0.0000",
+            "raised_fund_draw_yi": "0.9400",
+            "raised_fund_bal_yi": "14.7794",
+            "tier1_own_net_cash_yi": "18.4844",
+            "tier2_ex_notes_cash_yi": "9.1975"
+          },
+          {
+            "period": "FY27",
+            "np_rep_yi": "9.2000",
+            "ocf_yi": "7.3600",
+            "own_capex_yi": "3.8000",
+            "fcfe_own_yi": "3.4600",
+            "div_paid_yi": "7.1896",
+            "raised_fund_draw_yi": "3.5200",
+            "raised_fund_bal_yi": "11.2594",
+            "tier1_own_net_cash_yi": "14.7547",
+            "tier2_ex_notes_cash_yi": "4.4679"
+          },
+          {
+            "period": "FY28",
+            "np_rep_yi": "8.8000",
+            "ocf_yi": "7.0400",
+            "own_capex_yi": "3.8000",
+            "fcfe_own_yi": "3.1400",
+            "div_paid_yi": "6.4400",
+            "raised_fund_draw_yi": "4.2000",
+            "raised_fund_bal_yi": "7.0594",
+            "tier1_own_net_cash_yi": "11.4547",
+            "tier2_ex_notes_cash_yi": "0.1679"
+          },
+          {
+            "period": "FY29",
+            "np_rep_yi": "8.6000",
+            "ocf_yi": "6.8800",
+            "own_capex_yi": "3.8000",
+            "fcfe_own_yi": "2.9800",
+            "div_paid_yi": "6.1600",
+            "raised_fund_draw_yi": "1.9600",
+            "raised_fund_bal_yi": "5.0994",
+            "tier1_own_net_cash_yi": "8.2747",
+            "tier2_ex_notes_cash_yi": "-4.0121"
+          }
+        ],
+        "end_tier1_yi": "8.2747",
+        "end_tier2_yi": "-4.0121"
+      },
+      {
+        "name": "S4_主动降派息至50%",
+        "desc": "同 S2 垫资偏弱基本面（自有 Capex 3.5 亿/年），但董事会主动将派息率由 70% 下调至 50% 以护住自有现金底盘",
+        "payout_pct": "50.00",
+        "rows": [
+          {
+            "period": "26Q4",
+            "np_rep_yi": "2.1000",
+            "ocf_yi": "3.7800",
+            "own_capex_yi": "1.2000",
+            "fcfe_own_yi": "2.5500",
+            "div_paid_yi": "0.0000",
+            "raised_fund_draw_yi": "0.9400",
+            "raised_fund_bal_yi": "14.7794",
+            "tier1_own_net_cash_yi": "19.6644",
+            "tier2_ex_notes_cash_yi": "10.3775"
+          },
+          {
+            "period": "FY27",
+            "np_rep_yi": "10.8000",
+            "ocf_yi": "9.7200",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "6.1200",
+            "div_paid_yi": "5.2855",
+            "raised_fund_draw_yi": "3.5200",
+            "raised_fund_bal_yi": "11.2594",
+            "tier1_own_net_cash_yi": "20.4989",
+            "tier2_ex_notes_cash_yi": "11.2121"
+          },
+          {
+            "period": "FY28",
+            "np_rep_yi": "11.3000",
+            "ocf_yi": "10.3960",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "6.7960",
+            "div_paid_yi": "5.4000",
+            "raised_fund_draw_yi": "4.2000",
+            "raised_fund_bal_yi": "7.0594",
+            "tier1_own_net_cash_yi": "21.8949",
+            "tier2_ex_notes_cash_yi": "12.6081"
+          },
+          {
+            "period": "FY29",
+            "np_rep_yi": "11.8000",
+            "ocf_yi": "11.2100",
+            "own_capex_yi": "3.5000",
+            "fcfe_own_yi": "7.6100",
+            "div_paid_yi": "5.6500",
+            "raised_fund_draw_yi": "1.9600",
+            "raised_fund_bal_yi": "5.0994",
+            "tier1_own_net_cash_yi": "23.8549",
+            "tier2_ex_notes_cash_yi": "14.5681"
+          }
+        ],
+        "end_tier1_yi": "23.8549",
+        "end_tier2_yi": "14.5681"
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "name": "跨章_立项总市值",
+      "actual": "229.198474",
+      "expected": "229.198500",
+      "diff": "0.000026",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_立项PB",
+      "actual": "2.539942",
+      "expected": "2.539900",
+      "diff": "0.000042",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch1_FY25营收",
+      "actual": "42.264100",
+      "expected": "42.264100",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch1_FY25归母",
+      "actual": "10.680200",
+      "expected": "10.680200",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch2_26H1国外营收",
+      "actual": "2.202900",
+      "expected": "2.202900",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "跨章_Ch2_26H1汇兑损失",
+      "actual": "1963.740000",
+      "expected": "1963.740000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "无形资产_25YE净值合计",
+      "actual": "168140468.860000",
+      "expected": "168140468.860000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "无形资产_25YE摊销合计",
+      "actual": "28181990.290000",
+      "expected": "28181990.290000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "特许权使用费_剩余年数",
+      "actual": "1.105572",
+      "expected": "1.105600",
+      "diff": "0.000028",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "开发支出_25FY内部增加",
+      "actual": "212468756.520000",
+      "expected": "212468756.520000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_25FY转无形",
+      "actual": "43800310.860000",
+      "expected": "43800310.860000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_25YE余额",
+      "actual": "168668445.660000",
+      "expected": "168668445.660000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_26H1内部增加",
+      "actual": "98955234.270000",
+      "expected": "98955234.270000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_26H1转无形",
+      "actual": "47212806.070000",
+      "expected": "47212806.070000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_26H1余额",
+      "actual": "220410873.860000",
+      "expected": "220410873.860000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "开发支出_26Q3净增",
+      "actual": "0.269712",
+      "expected": "0.269700",
+      "diff": "0.000012",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "研发还原_FY25税后净资本化",
+      "actual": "1.789155",
+      "expected": "1.789200",
+      "diff": "0.000045",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "研发还原_FY25全费用化归母",
+      "actual": "8.891010",
+      "expected": "8.891000",
+      "diff": "0.000010",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "研发还原_FY25表观净利增速%",
+      "actual": "-10.585084",
+      "expected": "-10.590000",
+      "diff": "0.004916",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "研发还原_FY25还原净利增速%",
+      "actual": "-25.563983",
+      "expected": "-25.560000",
+      "diff": "0.003983",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "研发还原_26H1税后净资本化",
+      "actual": "0.811114",
+      "expected": "0.811100",
+      "diff": "0.000014",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "研发还原_26H1还原归母",
+      "actual": "4.160086",
+      "expected": "4.160100",
+      "diff": "0.000014",
+      "tol": "0.0002",
+      "passed": true
+    },
+    {
+      "name": "研发_FY25总投入",
+      "actual": "7.675846",
+      "expected": "7.675800",
+      "diff": "0.000046",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "研发_FY25资本化率%",
+      "actual": "27.680174",
+      "expected": "27.680000",
+      "diff": "0.000174",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "研发_26H1总投入",
+      "actual": "4.013081",
+      "expected": "4.013100",
+      "diff": "0.000019",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "研发_26H1资本化率%",
+      "actual": "24.658172",
+      "expected": "24.660000",
+      "diff": "0.001828",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "估值_TTM表观PE",
+      "actual": "21.712831",
+      "expected": "21.710000",
+      "diff": "0.002831",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "估值_TTM还原PE",
+      "actual": "26.144078",
+      "expected": "26.140000",
+      "diff": "0.004078",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "估值_ExCash还原PE",
+      "actual": "24.191894",
+      "expected": "24.190000",
+      "diff": "0.001894",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "ROE_FY25表观%",
+      "actual": "12.176203",
+      "expected": "12.180000",
+      "diff": "0.003797",
+      "tol": "0.10",
+      "passed": true
+    },
+    {
+      "name": "ROE_FY25还原%",
+      "actual": "10.240876",
+      "expected": "10.240000",
+      "diff": "0.000876",
+      "tol": "0.10",
+      "passed": true
+    },
+    {
+      "name": "摊销模拟_5年2030净资本化趋近0",
+      "actual": "0.506200",
+      "expected": "0.315000",
+      "diff": "0.191200",
+      "tol": "0.20",
+      "passed": true
+    },
+    {
+      "name": "摊销模拟_10年2030仍留顺风",
+      "actual": "1.281200",
+      "expected": "1.300000",
+      "diff": "0.018800",
+      "tol": "0.15",
+      "passed": true
+    },
+    {
+      "name": "开发支出减值_20%税后冲击亿",
+      "actual": "0.420550",
+      "expected": "0.420500",
+      "diff": "0.000050",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "开发支出减值_40%税后冲击亿",
+      "actual": "0.841099",
+      "expected": "0.841100",
+      "diff": "0.000001",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_24YE净垫资亿",
+      "actual": "1.681279",
+      "expected": "1.681300",
+      "diff": "0.000021",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_25YE净垫资亿",
+      "actual": "4.990990",
+      "expected": "4.991000",
+      "diff": "0.000010",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_26H1净垫资亿",
+      "actual": "6.147355",
+      "expected": "6.147400",
+      "diff": "0.000045",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_21YE至26H1扩张倍数",
+      "actual": "14.979299",
+      "expected": "14.979300",
+      "diff": "0.000001",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_跨章_25YE净垫资",
+      "actual": "4.990990",
+      "expected": "4.991000",
+      "diff": "0.000010",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_跨章_26H1净垫资",
+      "actual": "6.147355",
+      "expected": "6.147400",
+      "diff": "0.000045",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "其他非流动_26H1勾稽",
+      "actual": "1166383171.040000",
+      "expected": "1166383171.040000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_26Q3估算毛额亿",
+      "actual": "11.457021",
+      "expected": "11.457000",
+      "diff": "0.000021",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "投放仪器_26Q3估算净垫资亿",
+      "actual": "6.618949",
+      "expected": "6.618900",
+      "diff": "0.000049",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "存货抽血破案_26H1表观变动亿",
+      "actual": "0.721961",
+      "expected": "0.722000",
+      "diff": "0.000039",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "存货抽血破案_26H1转列待结转亿",
+      "actual": "2.111461",
+      "expected": "2.111500",
+      "diff": "0.000039",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "存货抽血破案_解释度%",
+      "actual": "95.333664",
+      "expected": "95.330000",
+      "diff": "0.003664",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "存货抽血破案_FY25解释值亿",
+      "actual": "-2.867816",
+      "expected": "-2.867800",
+      "diff": "0.000016",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "存货抽血破案_FY25实际残差万",
+      "actual": "204.118011",
+      "expected": "204.140000",
+      "diff": "0.021989",
+      "tol": "0.50",
+      "passed": true
+    },
+    {
+      "name": "仪器减值_20%税后冲击亿",
+      "actual": "1.739500",
+      "expected": "1.739500",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "同业_安图研发资本化率最高",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业_新产业资本化率为0",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "同业_安图应付票据远超四家合计",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业_迈克FY25FCF为负",
+      "actual": "-1.467400",
+      "expected": "-1.467400",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "现金池_跨章24YE广义现金",
+      "actual": "40.882802",
+      "expected": "40.882800",
+      "diff": "0.000002",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "现金池_跨章25YE广义现金",
+      "actual": "41.057947",
+      "expected": "41.057900",
+      "diff": "0.000047",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "现金池_跨章26H1广义现金",
+      "actual": "32.331193",
+      "expected": "32.331200",
+      "diff": "0.000007",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "现金池_跨章26Q3广义现金",
+      "actual": "35.099160",
+      "expected": "35.099200",
+      "diff": "0.000040",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "现金池_跨章26Q3有息债",
+      "actual": "0.430106",
+      "expected": "0.430100",
+      "diff": "0.000006",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "募集资金_26H1专户+理财合计亿",
+      "actual": "15.719421",
+      "expected": "15.719400",
+      "diff": "0.000021",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "现金分层_跨章26H1扣票据前",
+      "actual": "14.208989",
+      "expected": "14.209000",
+      "diff": "0.000011",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "现金分层_跨章26H1扣票据后",
+      "actual": "5.696576",
+      "expected": "5.696500",
+      "diff": "0.000076",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "现金分层_跨章26Q3扣票据前",
+      "actual": "17.114351",
+      "expected": "17.114300",
+      "diff": "0.000051",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "现金分层_跨章26Q3扣票据后",
+      "actual": "7.827510",
+      "expected": "7.827500",
+      "diff": "0.000010",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "募资授权差额_26H1vs261209",
+      "actual": "1.619421",
+      "expected": "1.619400",
+      "diff": "0.000021",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "信用证CF_FY25净融资亿",
+      "actual": "4.283950",
+      "expected": "4.283900",
+      "diff": "0.000050",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "信用证CF_FY25应付票据变动亿",
+      "actual": "4.662900",
+      "expected": "4.662900",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "募资支出_FY23精确值万",
+      "actual": "29652.740000",
+      "expected": "29652.740000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "募资支出_FY24精确值万",
+      "actual": "25679.560000",
+      "expected": "25679.560000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "募资支出_FY25精确值万",
+      "actual": "23254.640000",
+      "expected": "23254.640000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "募资支出_26H1精确值万",
+      "actual": "8475.580000",
+      "expected": "8475.580000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "OCF_FY25剔资本化转移亿",
+      "actual": "11.292130",
+      "expected": "11.292100",
+      "diff": "0.000030",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "OCF_FY25净现比_表观",
+      "actual": "1.256237",
+      "expected": "1.256200",
+      "diff": "0.000037",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "OCF_FY25净现比_剔资本化",
+      "actual": "1.057299",
+      "expected": "1.057300",
+      "diff": "0.000001",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "OCF_26H1剔资本化转移亿",
+      "actual": "1.168867",
+      "expected": "1.168900",
+      "diff": "0.000033",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "OCF_26H1净现比_表观",
+      "actual": "0.434185",
+      "expected": "0.434200",
+      "diff": "0.000015",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "FCFE_total_FY25亿",
+      "actual": "7.276987",
+      "expected": "7.277000",
+      "diff": "0.000013",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "FCFE_total_26H1亿",
+      "actual": "-0.175784",
+      "expected": "-0.175800",
+      "diff": "0.000016",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "FCFE_total_TTM26Q3亿",
+      "actual": "5.257300",
+      "expected": "5.257300",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "三年分红回购_25ARp76精确核对",
+      "actual": "2522844439.350000",
+      "expected": "2522844439.350000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "三年分红回购_占均利%",
+      "actual": "217.492385",
+      "expected": "217.490000",
+      "diff": "0.002385",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "三年闭环_FCFE缺口亿",
+      "actual": "6.071475",
+      "expected": "6.071500",
+      "diff": "0.000025",
+      "tol": "0.005",
+      "passed": true
+    },
+    {
+      "name": "三年闭环_广义现金变动亿",
+      "actual": "-2.237744",
+      "expected": "-2.237800",
+      "diff": "0.000056",
+      "tol": "0.005",
+      "passed": true
+    },
+    {
+      "name": "母公司OCF_26H1同比%",
+      "actual": "-99.478335",
+      "expected": "-99.480000",
+      "diff": "0.001665",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "母公司采购付现_26H1同比%",
+      "actual": "84.161398",
+      "expected": "84.160000",
+      "diff": "0.001398",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_21YE",
+      "actual": "1065631844.960000",
+      "expected": "1065631844.960000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_22YE",
+      "actual": "1140366968.070000",
+      "expected": "1140366968.070000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_23YE",
+      "actual": "1262272319.470000",
+      "expected": "1262272319.470000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_24YE",
+      "actual": "1302871074.710000",
+      "expected": "1302871074.710000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_25YE",
+      "actual": "1338546931.300000",
+      "expected": "1338546931.300000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收账龄合计_26H1",
+      "actual": "1321999303.050000",
+      "expected": "1321999303.050000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收_21YE超1年占比%",
+      "actual": "13.109718",
+      "expected": "13.110000",
+      "diff": "0.000282",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收_25YE超1年占比%",
+      "actual": "24.186836",
+      "expected": "24.190000",
+      "diff": "0.003164",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收_26H1超1年占比%",
+      "actual": "27.587512",
+      "expected": "27.590000",
+      "diff": "0.002488",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收_26H1坏账率%",
+      "actual": "13.319637",
+      "expected": "13.320000",
+      "diff": "0.000363",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "应收ECL加严_税前补提亿",
+      "actual": "0.629885",
+      "expected": "0.629900",
+      "diff": "0.000015",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "应收ECL加严_税后冲击亿",
+      "actual": "0.535402",
+      "expected": "0.535400",
+      "diff": "0.000002",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "商誉_北京安图安全垫%",
+      "actual": "6.074725",
+      "expected": "6.070000",
+      "diff": "0.004725",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "母公司未分配_26H1覆盖7.49亿倍数",
+      "actual": "3.998170",
+      "expected": "3.998200",
+      "diff": "0.000030",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "分红覆盖_FY25表观派息率%",
+      "actual": "70.943635",
+      "expected": "70.940000",
+      "diff": "0.003635",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红覆盖_FY25还原派息率%",
+      "actual": "85.219755",
+      "expected": "85.220000",
+      "diff": "0.000245",
+      "tol": "0.05",
+      "passed": true
+    },
+    {
+      "name": "分红覆盖_FY25FCFE_total倍数",
+      "actual": "0.960418",
+      "expected": "0.960400",
+      "diff": "0.000018",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "压测_S1末Tier2自有现金>15亿",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "压测_S2_FY27_29累计自有现金流转负",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "压测_S2_29E低于26YE同季节",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "压测_S3极端击穿Tier2为负",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "压测_S4降派息护现金效果>5亿",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_21YE",
+      "actual": "3791823888.620000",
+      "expected": "3791823888.620000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_21YE",
+      "actual": "236074535.400000",
+      "expected": "236074535.400000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_21YE",
+      "actual": "3555749353.220000",
+      "expected": "3555749353.220000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_22YE",
+      "actual": "4329569028.310000",
+      "expected": "4329569028.310000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_22YE",
+      "actual": "132543330.460000",
+      "expected": "132543330.460000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_22YE",
+      "actual": "4197025697.850000",
+      "expected": "4197025697.850000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_23YE",
+      "actual": "4568674992.870000",
+      "expected": "4568674992.870000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_23YE",
+      "actual": "723156593.760000",
+      "expected": "723156593.760000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_23YE",
+      "actual": "3845518399.110000",
+      "expected": "3845518399.110000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_24YE",
+      "actual": "4088280248.790000",
+      "expected": "4088280248.790000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_24YE",
+      "actual": "548992823.390000",
+      "expected": "548992823.390000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_24YE",
+      "actual": "3539287425.400000",
+      "expected": "3539287425.400000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_25YE",
+      "actual": "4105794668.850000",
+      "expected": "4105794668.850000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_25YE",
+      "actual": "59123204.800000",
+      "expected": "59123204.800000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_25YE",
+      "actual": "4046671464.050000",
+      "expected": "4046671464.050000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_26H1",
+      "actual": "3233119298.270000",
+      "expected": "3233119298.270000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_26H1",
+      "actual": "56750108.740000",
+      "expected": "56750108.740000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_26H1",
+      "actual": "3176369189.530000",
+      "expected": "3176369189.530000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "资产现金勾稽_26Q3",
+      "actual": "3509916028.360000",
+      "expected": "3509916028.360000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "有息债务勾稽_26Q3",
+      "actual": "43010622.750000",
+      "expected": "43010622.750000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "净现金勾稽_26Q3",
+      "actual": "3466905405.610000",
+      "expected": "3466905405.610000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_FY21",
+      "actual": "395391371.000000",
+      "expected": "395391371.000000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_FY21",
+      "actual": "383112314.210000",
+      "expected": "383112314.210000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_FY21",
+      "actual": "883112314.210000",
+      "expected": "883112314.210000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_FY21",
+      "actual": "1456234843.420000",
+      "expected": "1456234843.420000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_FY22",
+      "actual": "620099054.690000",
+      "expected": "620099054.690000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_FY22",
+      "actual": "608447841.350000",
+      "expected": "608447841.350000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_FY22",
+      "actual": "1058447841.350000",
+      "expected": "1058447841.350000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_FY22",
+      "actual": "1555202046.450000",
+      "expected": "1555202046.450000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_FY23",
+      "actual": "569438069.470000",
+      "expected": "569438069.470000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_FY23",
+      "actual": "555132336.920000",
+      "expected": "555132336.920000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_FY23",
+      "actual": "851659736.920000",
+      "expected": "851659736.920000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_FY23",
+      "actual": "1469855864.220000",
+      "expected": "1469855864.220000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_FY24",
+      "actual": "644881196.820000",
+      "expected": "644881196.820000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_FY24",
+      "actual": "632865843.730000",
+      "expected": "632865843.730000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_FY24",
+      "actual": "889661443.730000",
+      "expected": "889661443.730000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_FY24",
+      "actual": "1309282741.120000",
+      "expected": "1309282741.120000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_FY25",
+      "actual": "737379491.590000",
+      "expected": "737379491.590000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_FY25",
+      "actual": "727698737.590000",
+      "expected": "727698737.590000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_FY25",
+      "actual": "960245137.590000",
+      "expected": "960245137.590000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_FY25",
+      "actual": "1129213006.230000",
+      "expected": "1129213006.230000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_简化FCF勾稽_26H1",
+      "actual": "-10967861.970000",
+      "expected": "-10967861.970000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_TrueFCFE勾稽_26H1",
+      "actual": "-17578440.250000",
+      "expected": "-17578440.250000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_自有FCFE勾稽_26H1",
+      "actual": "67177359.750000",
+      "expected": "67177359.750000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "CF_剔研发资本化勾稽_26H1",
+      "actual": "116886726.760000",
+      "expected": "116886726.760000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_20YE",
+      "actual": "13714680.770000",
+      "expected": "13714680.770000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_20YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_21YE",
+      "actual": "21618726.480000",
+      "expected": "21618726.480000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_21YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_22YE",
+      "actual": "29079747.630000",
+      "expected": "29079747.630000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_22YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_23YE",
+      "actual": "32893555.380000",
+      "expected": "32893555.380000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_23YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_24YE",
+      "actual": "168127891.890000",
+      "expected": "168127891.890000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_24YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_25YE",
+      "actual": "499098991.060000",
+      "expected": "499098991.060000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_25YE",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "投放净垫资勾稽_26H1",
+      "actual": "614735485.650000",
+      "expected": "614735485.650000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "投放零减值_26H1",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业研发率勾稽_安图生物",
+      "actual": "27.680502",
+      "expected": "27.680000",
+      "diff": "0.000502",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业FCF验证_安图生物",
+      "actual": "7.373800",
+      "expected": "7.373800",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业超1年应收非负_安图生物",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业研发率勾稽_迈瑞医疗",
+      "actual": "8.912763",
+      "expected": "8.910000",
+      "diff": "0.002763",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业FCF验证_迈瑞医疗",
+      "actual": "81.072300",
+      "expected": "81.072300",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业超1年应收非负_迈瑞医疗",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业研发率勾稽_新产业",
+      "actual": "0.000000",
+      "expected": "0.000000",
+      "diff": "0.000000",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业FCF验证_新产业",
+      "actual": "12.109600",
+      "expected": "12.109600",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业超1年应收非负_新产业",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业研发率勾稽_亚辉龙",
+      "actual": "0.651657",
+      "expected": "0.650000",
+      "diff": "0.001657",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业FCF验证_亚辉龙",
+      "actual": "0.626100",
+      "expected": "0.626100",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业超1年应收非负_亚辉龙",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业研发率勾稽_迈克生物",
+      "actual": "20.056824",
+      "expected": "20.060000",
+      "diff": "0.003176",
+      "tol": "0.02",
+      "passed": true
+    },
+    {
+      "name": "同业FCF验证_迈克生物",
+      "actual": "-1.467400",
+      "expected": "-1.467400",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "同业超1年应收非负_迈克生物",
+      "actual": "1.000000",
+      "expected": "1.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "分红总额勾稽_FY21",
+      "actual": "419842473.120000",
+      "expected": "419842473.120000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红率勾稽_FY21",
+      "actual": "43.120002",
+      "expected": "43.120002",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "分红总额勾稽_FY22",
+      "actual": "708109085.480000",
+      "expected": "708109085.480000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红率勾稽_FY22",
+      "actual": "60.654859",
+      "expected": "60.654859",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "分红总额勾稽_FY23",
+      "actual": "608800611.300000",
+      "expected": "608800611.300000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红率勾稽_FY23",
+      "actual": "50.006621",
+      "expected": "50.006621",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "分红总额勾稽_FY24",
+      "actual": "1156354571.730000",
+      "expected": "1156354571.730000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红率勾稽_FY24",
+      "actual": "96.810630",
+      "expected": "96.810630",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "分红总额勾稽_FY25",
+      "actual": "757689703.000000",
+      "expected": "757689703.000000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "分红率勾稽_FY25",
+      "actual": "70.943635",
+      "expected": "70.943635",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "情景_S1_回款修复守70%_26Q4_自有FCFE",
+      "actual": "4.145000",
+      "expected": "4.145000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S1_回款修复守70%_FY27_自有FCFE",
+      "actual": "10.240000",
+      "expected": "10.240000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S1_回款修复守70%_FY28_自有FCFE",
+      "actual": "11.768000",
+      "expected": "11.768000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S1_回款修复守70%_FY29_自有FCFE",
+      "actual": "13.220000",
+      "expected": "13.220000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S2_垫资延续守70%_26Q4_自有FCFE",
+      "actual": "2.550000",
+      "expected": "2.550000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S2_垫资延续守70%_FY27_自有FCFE",
+      "actual": "6.120000",
+      "expected": "6.120000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S2_垫资延续守70%_FY28_自有FCFE",
+      "actual": "6.796000",
+      "expected": "6.796000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S2_垫资延续守70%_FY29_自有FCFE",
+      "actual": "7.610000",
+      "expected": "7.610000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S3_集采深压硬扛70%+缩票据_26Q4_自有FCFE",
+      "actual": "1.370000",
+      "expected": "1.370000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S3_集采深压硬扛70%+缩票据_FY27_自有FCFE",
+      "actual": "3.460000",
+      "expected": "3.460000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S3_集采深压硬扛70%+缩票据_FY28_自有FCFE",
+      "actual": "3.140000",
+      "expected": "3.140000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S3_集采深压硬扛70%+缩票据_FY29_自有FCFE",
+      "actual": "2.980000",
+      "expected": "2.980000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S4_主动降派息至50%_26Q4_自有FCFE",
+      "actual": "2.550000",
+      "expected": "2.550000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S4_主动降派息至50%_FY27_自有FCFE",
+      "actual": "6.120000",
+      "expected": "6.120000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S4_主动降派息至50%_FY28_自有FCFE",
+      "actual": "6.796000",
+      "expected": "6.796000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "情景_S4_主动降派息至50%_FY29_自有FCFE",
+      "actual": "7.610000",
+      "expected": "7.610000",
+      "diff": "0.000000",
+      "tol": "0.0005",
+      "passed": true
+    }
+  ]
+}
