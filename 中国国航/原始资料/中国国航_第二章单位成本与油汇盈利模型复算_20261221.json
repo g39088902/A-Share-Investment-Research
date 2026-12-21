@@ -1,0 +1,1855 @@
+{
+  "meta": {
+    "company": "中国国航",
+    "codes": [
+      "601111.SH",
+      "00753.HK"
+    ],
+    "chapter": "第2章：单位成本曲线（CASK/非油CASK）、燃油附加费传导与非对称盈利模型",
+    "valuation_date": "2026-12-18",
+    "usd_cny": "6.7060",
+    "hkd_cny": "0.85591",
+    "price_a_rmb": "6.300",
+    "price_h_hkd": "3.625",
+    "price_h_rmb": "3.1027",
+    "mcap_full_a_yi": "1291.03",
+    "mcap_full_h_yi": "635.82",
+    "generated_by": "verify_ch2_20261221.py"
+  },
+  "checks_summary": {
+    "total": 82,
+    "passed": 82,
+    "failed": 0
+  },
+  "module_a_cask_series": {
+    "FY21": {
+      "total_yi": 858.44,
+      "fuel_yi": 207.04,
+      "non_fuel_yi": 651.4,
+      "ask_yi": 1524.45,
+      "total_cask": 0.5631,
+      "fuel_cask": 0.1358,
+      "non_fuel_cask": 0.4273,
+      "sga_cask": 0.0597,
+      "all_in_cask": 0.6228,
+      "all_in_non_fuel_cask": 0.487,
+      "catk": 3.5052,
+      "rask_pax": 0.3825,
+      "rask_minus_cask": -0.1806,
+      "item_cask": {
+        "fuel": 0.1358,
+        "landing": 0.0634,
+        "depr": 0.1273,
+        "mro": 0.0453,
+        "staff": 0.1244,
+        "catering": 0.0108,
+        "other_main": 0.0471,
+        "other_biz": 0.0089
+      },
+      "item_share_pct": {
+        "fuel": 24.12,
+        "landing": 11.26,
+        "depr": 22.6,
+        "mro": 8.05,
+        "staff": 22.1,
+        "catering": 1.92,
+        "other_main": 8.36,
+        "other_biz": 1.59
+      },
+      "mro_per_block_hour_rmb": 4346.0,
+      "mro_per_departure_rmb": 12076.0,
+      "util_h": 6.28,
+      "avg_age": 8.23,
+      "block_hours_k": 1590.15,
+      "departures": 572264,
+      "flight_km_m": 994.2,
+      "avg_stage_km": 1737.3
+    },
+    "FY22": {
+      "total_yi": 828.12,
+      "fuel_yi": 227.63,
+      "non_fuel_yi": 600.49,
+      "ask_yi": 962.12,
+      "total_cask": 0.8607,
+      "fuel_cask": 0.2366,
+      "non_fuel_cask": 0.6241,
+      "sga_cask": 0.0866,
+      "all_in_cask": 0.9473,
+      "all_in_non_fuel_cask": 0.7107,
+      "catk": 4.874,
+      "rask_pax": 0.398,
+      "rask_minus_cask": -0.4627,
+      "item_cask": {
+        "fuel": 0.2366,
+        "landing": 0.0676,
+        "depr": 0.2004,
+        "mro": 0.0586,
+        "staff": 0.2039,
+        "catering": 0.0091,
+        "other_main": 0.0707,
+        "other_biz": 0.0139
+      },
+      "item_share_pct": {
+        "fuel": 27.49,
+        "landing": 7.85,
+        "depr": 23.28,
+        "mro": 6.81,
+        "staff": 23.68,
+        "catering": 1.05,
+        "other_main": 8.21,
+        "other_biz": 1.62
+      },
+      "mro_per_block_hour_rmb": 5466.0,
+      "mro_per_departure_rmb": 15500.0,
+      "util_h": 3.95,
+      "avg_age": 8.59,
+      "block_hours_k": 1031.79,
+      "departures": 363886,
+      "flight_km_m": 664.31,
+      "avg_stage_km": 1825.6
+    },
+    "FY23": {
+      "total_yi": 1340.15,
+      "fuel_yi": 467.25,
+      "non_fuel_yi": 872.89,
+      "ask_yi": 2925.13,
+      "total_cask": 0.4581,
+      "fuel_cask": 0.1597,
+      "non_fuel_cask": 0.2984,
+      "sga_cask": 0.0369,
+      "all_in_cask": 0.495,
+      "all_in_non_fuel_cask": 0.3353,
+      "catk": 3.7224,
+      "rask_pax": 0.4462,
+      "rask_minus_cask": -0.012,
+      "item_cask": {
+        "fuel": 0.1597,
+        "landing": 0.0532,
+        "depr": 0.0839,
+        "mro": 0.0339,
+        "staff": 0.08,
+        "catering": 0.0103,
+        "other_main": 0.0335,
+        "other_biz": 0.0037
+      },
+      "item_share_pct": {
+        "fuel": 34.87,
+        "landing": 11.61,
+        "depr": 18.3,
+        "mro": 7.4,
+        "staff": 17.47,
+        "catering": 2.24,
+        "other_main": 7.31,
+        "other_biz": 0.8
+      },
+      "mro_per_block_hour_rmb": 3923.0,
+      "mro_per_departure_rmb": 10994.0,
+      "util_h": 8.14,
+      "avg_age": 9.36,
+      "block_hours_k": 2529.46,
+      "departures": 902517,
+      "flight_km_m": 1565.96,
+      "avg_stage_km": 1735.1
+    },
+    "FY24_orig": {
+      "total_yi": 1581.89,
+      "fuel_yi": 537.2,
+      "non_fuel_yi": 1044.68,
+      "ask_yi": 3561.04,
+      "total_cask": 0.4442,
+      "fuel_cask": 0.1509,
+      "non_fuel_cask": 0.2934,
+      "sga_cask": 0.0361,
+      "all_in_cask": 0.4803,
+      "all_in_non_fuel_cask": 0.3295,
+      "catk": 3.5368,
+      "rask_pax": 0.4262,
+      "rask_minus_cask": -0.018,
+      "item_cask": {
+        "fuel": 0.1509,
+        "landing": 0.0587,
+        "depr": 0.0741,
+        "mro": 0.0361,
+        "staff": 0.078,
+        "catering": 0.0117,
+        "other_main": 0.0301,
+        "other_biz": 0.0046
+      },
+      "item_share_pct": {
+        "fuel": 33.96,
+        "landing": 13.22,
+        "depr": 16.69,
+        "mro": 8.12,
+        "staff": 17.57,
+        "catering": 2.63,
+        "other_main": 6.77,
+        "other_biz": 1.04
+      },
+      "mro_per_block_hour_rmb": 4354.0,
+      "mro_per_departure_rmb": 12541.0,
+      "util_h": 8.9,
+      "avg_age": 9.9,
+      "block_hours_k": 2950.89,
+      "departures": 1024492,
+      "flight_km_m": 1856.98,
+      "avg_stage_km": 1812.6
+    },
+    "FY24_restated": {
+      "total_yi": 1581.89,
+      "fuel_yi": 537.2,
+      "non_fuel_yi": 1044.68,
+      "ask_yi": 3561.04,
+      "total_cask": 0.4442,
+      "fuel_cask": 0.1509,
+      "non_fuel_cask": 0.2934,
+      "sga_cask": 0.0361,
+      "all_in_cask": 0.4803,
+      "all_in_non_fuel_cask": 0.3295,
+      "catk": 3.5368,
+      "rask_pax": 0.4262,
+      "rask_minus_cask": -0.018,
+      "item_cask": {
+        "fuel": 0.1509,
+        "landing": 0.0587,
+        "depr": 0.0785,
+        "mro": 0.0361,
+        "staff": 0.078,
+        "catering": 0.0117,
+        "other_main": 0.0257,
+        "other_biz": 0.0046
+      },
+      "item_share_pct": {
+        "fuel": 33.96,
+        "landing": 13.22,
+        "depr": 17.68,
+        "mro": 8.12,
+        "staff": 17.57,
+        "catering": 2.63,
+        "other_main": 5.78,
+        "other_biz": 1.04
+      },
+      "mro_per_block_hour_rmb": 4354.0,
+      "mro_per_departure_rmb": 12541.0,
+      "util_h": 8.9,
+      "avg_age": 9.9,
+      "block_hours_k": 2950.89,
+      "departures": 1024492,
+      "flight_km_m": 1856.98,
+      "avg_stage_km": 1812.6
+    },
+    "FY25": {
+      "total_yi": 1626.47,
+      "fuel_yi": 500.41,
+      "non_fuel_yi": 1126.06,
+      "ask_yi": 3676.41,
+      "total_cask": 0.4424,
+      "fuel_cask": 0.1361,
+      "non_fuel_cask": 0.3063,
+      "sga_cask": 0.036,
+      "all_in_cask": 0.4784,
+      "all_in_non_fuel_cask": 0.3422,
+      "catk": 3.5311,
+      "rask_pax": 0.4212,
+      "rask_minus_cask": -0.0212,
+      "item_cask": {
+        "fuel": 0.1361,
+        "landing": 0.0598,
+        "depr": 0.0806,
+        "mro": 0.0403,
+        "staff": 0.0827,
+        "catering": 0.0123,
+        "other_main": 0.0261,
+        "other_biz": 0.0045
+      },
+      "item_share_pct": {
+        "fuel": 30.77,
+        "landing": 13.51,
+        "depr": 18.23,
+        "mro": 9.11,
+        "staff": 18.69,
+        "catering": 2.77,
+        "other_main": 5.91,
+        "other_biz": 1.02
+      },
+      "mro_per_block_hour_rmb": 4916.0,
+      "mro_per_departure_rmb": 14272.0,
+      "util_h": 8.89,
+      "avg_age": 10.36,
+      "block_hours_k": 3013.26,
+      "departures": 1037949,
+      "flight_km_m": 1909.34,
+      "avg_stage_km": 1839.5
+    },
+    "24H1": {
+      "total_yi": 774.7,
+      "fuel_yi": 271.32,
+      "non_fuel_yi": 503.37,
+      "ask_yi": 1717.91,
+      "total_cask": 0.451,
+      "fuel_cask": 0.1579,
+      "non_fuel_cask": 0.293,
+      "sga_cask": 0.0356,
+      "all_in_cask": 0.4865,
+      "all_in_non_fuel_cask": 0.3286,
+      "catk": null,
+      "rask_pax": 0.4257,
+      "rask_minus_cask": -0.0252,
+      "item_cask": {
+        "fuel": 0.1579,
+        "landing": 0.058,
+        "depr": 0.0789,
+        "mro": 0.0399,
+        "staff": 0.0808,
+        "catering": 0.0115,
+        "other_main": 0.0198,
+        "other_biz": 0.0041
+      },
+      "item_share_pct": {
+        "fuel": 35.02,
+        "landing": 12.86,
+        "depr": 17.5,
+        "mro": 8.86,
+        "staff": 17.92,
+        "catering": 2.55,
+        "other_main": 4.39,
+        "other_biz": 0.91
+      },
+      "mro_per_block_hour_rmb": 4771.0,
+      "mro_per_departure_rmb": 13763.0,
+      "util_h": 8.79,
+      "avg_age": null,
+      "block_hours_k": 1438.31,
+      "departures": 498613,
+      "flight_km_m": 896.88,
+      "avg_stage_km": 1798.7
+    },
+    "25H1": {
+      "total_yi": 783.49,
+      "fuel_yi": 243.27,
+      "non_fuel_yi": 540.22,
+      "ask_yi": 1775.76,
+      "total_cask": 0.4412,
+      "fuel_cask": 0.137,
+      "non_fuel_cask": 0.3042,
+      "sga_cask": 0.0357,
+      "all_in_cask": 0.4769,
+      "all_in_non_fuel_cask": 0.3399,
+      "catk": 3.4933,
+      "rask_pax": 0.4122,
+      "rask_minus_cask": -0.029,
+      "item_cask": {
+        "fuel": 0.137,
+        "landing": 0.0598,
+        "depr": 0.0808,
+        "mro": 0.0411,
+        "staff": 0.0824,
+        "catering": 0.0119,
+        "other_main": 0.024,
+        "other_biz": 0.0043
+      },
+      "item_share_pct": {
+        "fuel": 31.05,
+        "landing": 13.55,
+        "depr": 18.32,
+        "mro": 9.31,
+        "staff": 18.69,
+        "catering": 2.69,
+        "other_main": 5.43,
+        "other_biz": 0.97
+      },
+      "mro_per_block_hour_rmb": 4976.0,
+      "mro_per_departure_rmb": 14460.0,
+      "util_h": 8.76,
+      "avg_age": null,
+      "block_hours_k": 1465.36,
+      "departures": 504285,
+      "flight_km_m": 922.72,
+      "avg_stage_km": 1829.8
+    },
+    "26H1": {
+      "total_yi": 888.86,
+      "fuel_yi": 327.66,
+      "non_fuel_yi": 561.2,
+      "ask_yi": 1806.76,
+      "total_cask": 0.492,
+      "fuel_cask": 0.1814,
+      "non_fuel_cask": 0.3106,
+      "sga_cask": 0.0348,
+      "all_in_cask": 0.5268,
+      "all_in_non_fuel_cask": 0.3454,
+      "catk": 3.9201,
+      "rask_pax": 0.4446,
+      "rask_minus_cask": -0.0474,
+      "item_cask": {
+        "fuel": 0.1814,
+        "landing": 0.0582,
+        "depr": 0.0861,
+        "mro": 0.0438,
+        "staff": 0.0821,
+        "catering": 0.0117,
+        "other_main": 0.0249,
+        "other_biz": 0.0039
+      },
+      "item_share_pct": {
+        "fuel": 36.86,
+        "landing": 11.84,
+        "depr": 17.5,
+        "mro": 8.9,
+        "staff": 16.68,
+        "catering": 2.37,
+        "other_main": 5.06,
+        "other_biz": 0.79
+      },
+      "mro_per_block_hour_rmb": 5381.0,
+      "mro_per_departure_rmb": 15703.0,
+      "util_h": 8.59,
+      "avg_age": 10.6,
+      "block_hours_k": 1469.66,
+      "departures": 503561,
+      "flight_km_m": 934.55,
+      "avg_stage_km": 1855.9
+    }
+  },
+  "module_a_fy24_reclass": {
+    "depr_increase_k": 1563573,
+    "other_main_decrease_k": -1563573,
+    "note": "2025年报 p.18 将 FY24 同期列中 15.6357 亿元从其他主营业务成本重分类至折旧，总营业成本不变"
+  },
+  "module_a_ifrs_bridge": {
+    "FY25": {
+      "cas_op_cost_yi": 1626.47,
+      "cas_sga_rd_yi": 132.19,
+      "cas_all_op_ex_fin_yi": 1768.5,
+      "ifrs_op_exp_yi": 1771.43,
+      "ifrs_minus_cas_all_yi": 2.93,
+      "ifrs_minus_cas_op_cost_yi": 144.96,
+      "staff_gap_ifrs_minus_cas_yi": 66.45,
+      "sga_rd_staff_yi": 61.6,
+      "da_gap_ifrs_minus_cas_yi": 10.68,
+      "sga_depr_yi": 4.81,
+      "ifrs_cask": 0.4818,
+      "ifrs_non_fuel_cask": 0.3457
+    },
+    "26H1": {
+      "cas_op_cost_yi": 888.86,
+      "cas_sga_rd_yi": 62.94,
+      "cas_all_op_ex_fin_yi": 954.53,
+      "ifrs_op_exp_yi": 956.03,
+      "ifrs_minus_cas_all_yi": 1.5,
+      "ifrs_minus_cas_op_cost_yi": 67.17,
+      "staff_gap_ifrs_minus_cas_yi": 32.81,
+      "sga_rd_staff_yi": 30.27,
+      "da_gap_ifrs_minus_cas_yi": 2.51,
+      "sga_depr_yi": 2.36,
+      "ifrs_cask": 0.5291,
+      "ifrs_non_fuel_cask": 0.3478
+    }
+  },
+  "module_b_peer_comparison": {
+    "FY25": {
+      "中国国航": {
+        "ask_yi": 3676.41,
+        "plf_pct": 81.88,
+        "yield": 0.5144,
+        "cask": 0.4424,
+        "fuel_cask": 0.1361,
+        "non_fuel_cask": 0.3063,
+        "fuel_share_pct": 30.77,
+        "rask_pax": 0.4212,
+        "rask_tot": 0.4664,
+        "pax_spread": -0.0212,
+        "tot_spread": 0.024,
+        "util_h": 8.89,
+        "age": 10.36,
+        "fleet": 964,
+        "fuel_hedge": "零套保"
+      },
+      "南方航空": {
+        "ask_yi": 3864.29,
+        "plf_pct": 85.74,
+        "yield": 0.46,
+        "cask": 0.4238,
+        "fuel_cask": 0.1359,
+        "non_fuel_cask": 0.2879,
+        "fuel_share_pct": 32.07,
+        "rask_pax": 0.3976,
+        "rask_tot": 0.4716,
+        "pax_spread": -0.0262,
+        "tot_spread": 0.0478,
+        "util_h": 9.79,
+        "age": 9.3,
+        "fleet": 972,
+        "fuel_hedge": "零套保(无有效途径)"
+      },
+      "中国东航": {
+        "ask_yi": 3169.31,
+        "plf_pct": 85.86,
+        "yield": 0.493,
+        "cask": 0.4186,
+        "fuel_cask": 0.1379,
+        "non_fuel_cask": 0.2807,
+        "fuel_share_pct": 32.94,
+        "rask_pax": 0.4233,
+        "rask_tot": 0.4416,
+        "pax_spread": 0.0047,
+        "tot_spread": 0.023,
+        "util_h": 9.34,
+        "age": 9.4,
+        "fleet": 826,
+        "fuel_hedge": "小额试点(年末3.75M公允值)"
+      },
+      "春秋航空": {
+        "ask_yi": 617.49,
+        "plf_pct": 91.53,
+        "yield": 0.37,
+        "cask": 0.3003,
+        "fuel_cask": 0.1009,
+        "non_fuel_cask": 0.1994,
+        "fuel_share_pct": 33.59,
+        "rask_pax": 0.3391,
+        "rask_tot": 0.3475,
+        "pax_spread": 0.0388,
+        "tot_spread": 0.0472,
+        "util_h": 9.97,
+        "age": 8.2,
+        "fleet": 134,
+        "fuel_hedge": "零套保"
+      },
+      "吉祥航空": {
+        "ask_yi": 571.78,
+        "plf_pct": 85.63,
+        "yield": 0.45,
+        "cask": 0.3445,
+        "fuel_cask": 0.1135,
+        "non_fuel_cask": 0.231,
+        "fuel_share_pct": 32.94,
+        "rask_pax": 0.3746,
+        "rask_tot": 0.3935,
+        "pax_spread": 0.0301,
+        "tot_spread": 0.049,
+        "util_h": 9.64,
+        "age": 8.08,
+        "fleet": 129,
+        "fuel_hedge": "零套保"
+      }
+    },
+    "26H1": {
+      "中国国航": {
+        "ask_yi": 1806.76,
+        "plf_pct": 84.74,
+        "yield": 0.5247,
+        "cask": 0.492,
+        "fuel_cask": 0.1814,
+        "non_fuel_cask": 0.3106,
+        "fuel_share_pct": 36.86,
+        "rask_pax": 0.4446,
+        "rask_tot": 0.4941,
+        "pax_spread": -0.0474,
+        "tot_spread": 0.0021,
+        "util_h": 8.59,
+        "age": 10.6,
+        "fleet": 972,
+        "fuel_hedge": "零套保"
+      },
+      "南方航空": {
+        "ask_yi": 1924.99,
+        "plf_pct": 84.85,
+        "yield": 0.49,
+        "cask": 0.4798,
+        "fuel_cask": 0.1812,
+        "non_fuel_cask": 0.2986,
+        "fuel_share_pct": 37.77,
+        "rask_pax": 0.4128,
+        "rask_tot": 0.4918,
+        "pax_spread": -0.067,
+        "tot_spread": 0.012,
+        "util_h": null,
+        "age": 9.4,
+        "fleet": 973,
+        "fuel_hedge": "零套保"
+      },
+      "中国东航": {
+        "ask_yi": 1577.2,
+        "plf_pct": 86.94,
+        "yield": 0.516,
+        "cask": 0.4705,
+        "fuel_cask": 0.1849,
+        "non_fuel_cask": 0.2856,
+        "fuel_share_pct": 39.3,
+        "rask_pax": 0.4349,
+        "rask_tot": 0.4707,
+        "pax_spread": -0.0356,
+        "tot_spread": 0.0002,
+        "util_h": null,
+        "age": 9.6,
+        "fleet": 833,
+        "fuel_hedge": "期末0万桶已全部交割"
+      },
+      "春秋航空": {
+        "ask_yi": 338.11,
+        "plf_pct": 92.59,
+        "yield": 0.385,
+        "cask": 0.3269,
+        "fuel_cask": 0.1354,
+        "non_fuel_cask": 0.1915,
+        "fuel_share_pct": 41.41,
+        "rask_pax": 0.3568,
+        "rask_tot": 0.3649,
+        "pax_spread": 0.0299,
+        "tot_spread": 0.0379,
+        "util_h": 10.73,
+        "age": 8.7,
+        "fleet": 138,
+        "fuel_hedge": "零套保"
+      },
+      "吉祥航空": {
+        "ask_yi": 287.87,
+        "plf_pct": 87.0,
+        "yield": 0.48,
+        "cask": 0.3904,
+        "fuel_cask": 0.1559,
+        "non_fuel_cask": 0.2345,
+        "fuel_share_pct": 39.93,
+        "rask_pax": 0.3985,
+        "rask_tot": 0.4197,
+        "pax_spread": 0.0081,
+        "tot_spread": 0.0293,
+        "util_h": 9.64,
+        "age": 8.51,
+        "fleet": 130,
+        "fuel_hedge": "零套保"
+      }
+    }
+  },
+  "module_c_maintenance_and_utilization": {
+    "ret_maint_24ye_yi": "159.39",
+    "ret_maint_25ye_yi": "181.66",
+    "ret_maint_26h1_yi": "176.67",
+    "ret_maint_per_op_lease_ac_wan": "6199",
+    "base_nf_cask_26h1": "0.3106",
+    "base_util_26h1_h": "8.59",
+    "u_target_029_f50_h": "9.90",
+    "utilization_curve": [
+      {
+        "util_h": 8.0,
+        "ask_ann_yi": 3365.33,
+        "nf_cask_f45": 0.3209,
+        "save_yi_f45": -37.25,
+        "nf_cask_f50": 0.3221,
+        "save_yi_f50": -41.39,
+        "nf_cask_f55": 0.3232,
+        "save_yi_f55": -45.53
+      },
+      {
+        "util_h": 8.59,
+        "ask_ann_yi": 3613.52,
+        "nf_cask_f45": 0.3106,
+        "save_yi_f45": 0.0,
+        "nf_cask_f50": 0.3106,
+        "save_yi_f50": 0.0,
+        "nf_cask_f55": 0.3106,
+        "save_yi_f55": 0.0
+      },
+      {
+        "util_h": 8.89,
+        "ask_ann_yi": 3739.72,
+        "nf_cask_f45": 0.3059,
+        "save_yi_f45": 17.04,
+        "nf_cask_f50": 0.3054,
+        "save_yi_f50": 18.94,
+        "nf_cask_f55": 0.3048,
+        "save_yi_f55": 20.83
+      },
+      {
+        "util_h": 9.2,
+        "ask_ann_yi": 3870.13,
+        "nf_cask_f45": 0.3013,
+        "save_yi_f45": 33.49,
+        "nf_cask_f50": 0.3003,
+        "save_yi_f50": 37.21,
+        "nf_cask_f55": 0.2993,
+        "save_yi_f55": 40.93
+      },
+      {
+        "util_h": 9.5,
+        "ask_ann_yi": 3996.33,
+        "nf_cask_f45": 0.2972,
+        "save_yi_f45": 48.38,
+        "nf_cask_f50": 0.2957,
+        "save_yi_f50": 53.76,
+        "nf_cask_f55": 0.2942,
+        "save_yi_f55": 59.13
+      },
+      {
+        "util_h": 9.8,
+        "ask_ann_yi": 4122.53,
+        "nf_cask_f45": 0.2934,
+        "save_yi_f45": 62.36,
+        "nf_cask_f50": 0.2914,
+        "save_yi_f50": 69.29,
+        "nf_cask_f55": 0.2895,
+        "save_yi_f55": 76.22
+      },
+      {
+        "util_h": 10.0,
+        "ask_ann_yi": 4206.66,
+        "nf_cask_f45": 0.2909,
+        "save_yi_f45": 71.22,
+        "nf_cask_f50": 0.2887,
+        "save_yi_f50": 79.13,
+        "nf_cask_f55": 0.2865,
+        "save_yi_f55": 87.04
+      },
+      {
+        "util_h": 10.5,
+        "ask_ann_yi": 4417.0,
+        "nf_cask_f45": 0.2852,
+        "save_yi_f45": 91.88,
+        "nf_cask_f50": 0.2824,
+        "save_yi_f50": 102.08,
+        "nf_cask_f55": 0.2795,
+        "save_yi_f55": 112.29
+      }
+    ]
+  },
+  "module_d_surcharge_and_asymmetric_model": {
+    "surcharge_formula": {
+      "base_price_rmb_t": 5000,
+      "unit_rate": "0.00002908",
+      "threshold_rmb_t": 250,
+      "dist_short_km": 800,
+      "dist_long_km": 1500
+    },
+    "surcharge_schedule_2026": [
+      {
+        "eff": "2026-01-05",
+        "short": 10,
+        "long": 20,
+        "note": "2026年初低位",
+        "implied_jet_fuel_rmb_t_long": 5459.0,
+        "implied_jet_fuel_rmb_t_short": 5430.0
+      },
+      {
+        "eff": "2026-04-05",
+        "short": 60,
+        "long": 120,
+        "note": "中东冲突推高",
+        "implied_jet_fuel_rmb_t_long": 7751.0,
+        "implied_jet_fuel_rmb_t_short": 7579.0
+      },
+      {
+        "eff": "2026-05-16",
+        "short": 90,
+        "long": 170,
+        "note": "年内最高峰",
+        "implied_jet_fuel_rmb_t_long": 8897.0,
+        "implied_jet_fuel_rmb_t_short": 8869.0
+      },
+      {
+        "eff": "2026-06-05",
+        "short": 80,
+        "long": 150,
+        "note": "高位小幅回落",
+        "implied_jet_fuel_rmb_t_long": 8439.0,
+        "implied_jet_fuel_rmb_t_short": 8439.0
+      },
+      {
+        "eff": "2026-07-05",
+        "short": 50,
+        "long": 100,
+        "note": "暑运前显著回调",
+        "implied_jet_fuel_rmb_t_long": 7293.0,
+        "implied_jet_fuel_rmb_t_short": 7149.0
+      },
+      {
+        "eff": "2026-08-05",
+        "short": 40,
+        "long": 70,
+        "note": "年内次低点(延续至9月)",
+        "implied_jet_fuel_rmb_t_long": 6605.0,
+        "implied_jet_fuel_rmb_t_short": 6719.0
+      },
+      {
+        "eff": "2026-10-10",
+        "short": 50,
+        "long": 90,
+        "note": "节后重拾上调",
+        "implied_jet_fuel_rmb_t_long": 7063.0,
+        "implied_jet_fuel_rmb_t_short": 7149.0
+      },
+      {
+        "eff": "2026-11-05",
+        "short": 80,
+        "long": 140,
+        "note": "冬季油价再飙",
+        "implied_jet_fuel_rmb_t_long": 8210.0,
+        "implied_jet_fuel_rmb_t_short": 8439.0
+      },
+      {
+        "eff": "2026-12-05",
+        "short": 80,
+        "long": 150,
+        "note": "年末高位维持",
+        "implied_jet_fuel_rmb_t_long": 8439.0,
+        "implied_jet_fuel_rmb_t_short": 8439.0
+      }
+    ],
+    "empirical_25h1_to_26h1": {
+      "avg_surcharge_26h1_short": "40.44",
+      "avg_surcharge_26h1_long": "78.34",
+      "weighted_26h1_gross_pax": "68.87",
+      "weighted_26h1_eff_pax": "63.36",
+      "delta_surcharge_per_dom_pax": "44.96",
+      "dom_avg_haul_km": "1544.0",
+      "theo_dom_surcharge_inc_yi": "30.39",
+      "theo_dom_yield_inc": "0.0291",
+      "actual_dom_yield_inc": "0.0119",
+      "base_fare_crowding_out_yield": "0.0172",
+      "crowding_out_ratio_pct": "59.13",
+      "fuel_inc_26h1_yi": "84.39",
+      "fuel_vol_inc_yi": "4.25",
+      "fuel_price_inc_yi": "80.14",
+      "pax_yield_inc_yi": "21.43",
+      "cargo_yield_inc_yi": "6.33",
+      "rec_pax_price_only_pct": "26.74",
+      "rec_pax_total_fuel_pct": "25.39",
+      "rec_pax_cargo_price_only_pct": "34.64",
+      "rec_pax_cargo_total_fuel_pct": "32.90"
+    },
+    "asymmetric_params": {
+      "pass_up_pct": 27,
+      "pass_mid_down_pct": 40,
+      "pass_below_5000_pct": 0,
+      "break_threshold_pct": -30
+    },
+    "asymmetric_matrix": [
+      {
+        "df_pct": -35,
+        "cells": {
+          "y_-3%": {
+            "asym_np_075": 20.34,
+            "asym_np_100": 45.97,
+            "lin45_np_075": 1.9,
+            "diff_vs_lin45": 18.43,
+            "a_pe_075": 63.5,
+            "h_pe_075": 31.3
+          },
+          "y_+0%": {
+            "asym_np_075": 56.48,
+            "asym_np_100": 94.16,
+            "lin45_np_075": 38.05,
+            "diff_vs_lin45": 18.43,
+            "a_pe_075": 22.9,
+            "h_pe_075": 11.3
+          },
+          "y_+3%": {
+            "asym_np_075": 92.63,
+            "asym_np_100": 142.36,
+            "lin45_np_075": 74.2,
+            "diff_vs_lin45": 18.43,
+            "a_pe_075": 13.9,
+            "h_pe_075": 6.9
+          },
+          "y_+5%": {
+            "asym_np_075": 116.73,
+            "asym_np_100": 174.49,
+            "lin45_np_075": 98.3,
+            "diff_vs_lin45": 18.43,
+            "a_pe_075": 11.1,
+            "h_pe_075": 5.4
+          }
+        }
+      },
+      {
+        "df_pct": -25,
+        "cells": {
+          "y_-3%": {
+            "asym_np_075": -18.98,
+            "asym_np_100": -6.46,
+            "lin45_np_075": -25.13,
+            "diff_vs_lin45": 6.14,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+0%": {
+            "asym_np_075": 17.16,
+            "asym_np_100": 41.74,
+            "lin45_np_075": 11.02,
+            "diff_vs_lin45": 6.14,
+            "a_pe_075": 75.2,
+            "h_pe_075": 37.0
+          },
+          "y_+3%": {
+            "asym_np_075": 53.31,
+            "asym_np_100": 89.94,
+            "lin45_np_075": 47.17,
+            "diff_vs_lin45": 6.14,
+            "a_pe_075": 24.2,
+            "h_pe_075": 11.9
+          },
+          "y_+5%": {
+            "asym_np_075": 77.41,
+            "asym_np_100": 122.07,
+            "lin45_np_075": 71.27,
+            "diff_vs_lin45": 6.14,
+            "a_pe_075": 16.7,
+            "h_pe_075": 8.2
+          }
+        }
+      },
+      {
+        "df_pct": -15,
+        "cells": {
+          "y_-3%": {
+            "asym_np_075": -48.47,
+            "asym_np_100": -45.78,
+            "lin45_np_075": -52.16,
+            "diff_vs_lin45": 3.69,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+0%": {
+            "asym_np_075": -12.33,
+            "asym_np_100": 2.42,
+            "lin45_np_075": -16.01,
+            "diff_vs_lin45": 3.69,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+3%": {
+            "asym_np_075": 23.82,
+            "asym_np_100": 50.62,
+            "lin45_np_075": 20.14,
+            "diff_vs_lin45": 3.69,
+            "a_pe_075": 54.2,
+            "h_pe_075": 26.7
+          },
+          "y_+5%": {
+            "asym_np_075": 47.92,
+            "asym_np_100": 82.75,
+            "lin45_np_075": 44.24,
+            "diff_vs_lin45": 3.69,
+            "a_pe_075": 26.9,
+            "h_pe_075": 13.3
+          }
+        }
+      },
+      {
+        "df_pct": 0,
+        "cells": {
+          "y_-3%": {
+            "asym_np_075": -92.71,
+            "asym_np_100": -104.76,
+            "lin45_np_075": -92.71,
+            "diff_vs_lin45": 0.0,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+0%": {
+            "asym_np_075": -56.56,
+            "asym_np_100": -56.56,
+            "lin45_np_075": -56.56,
+            "diff_vs_lin45": 0.0,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+3%": {
+            "asym_np_075": -20.41,
+            "asym_np_100": -8.36,
+            "lin45_np_075": -20.41,
+            "diff_vs_lin45": 0.0,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+5%": {
+            "asym_np_075": 3.69,
+            "asym_np_100": 23.77,
+            "lin45_np_075": 3.69,
+            "diff_vs_lin45": 0.0,
+            "a_pe_075": 350.1,
+            "h_pe_075": 172.4
+          }
+        }
+      },
+      {
+        "df_pct": 15,
+        "cells": {
+          "y_-3%": {
+            "asym_np_075": -146.53,
+            "asym_np_100": -176.52,
+            "lin45_np_075": -133.26,
+            "diff_vs_lin45": -13.27,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+0%": {
+            "asym_np_075": -110.38,
+            "asym_np_100": -128.32,
+            "lin45_np_075": -97.11,
+            "diff_vs_lin45": -13.27,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+3%": {
+            "asym_np_075": -74.23,
+            "asym_np_100": -80.12,
+            "lin45_np_075": -60.96,
+            "diff_vs_lin45": -13.27,
+            "a_pe_075": null,
+            "h_pe_075": null
+          },
+          "y_+5%": {
+            "asym_np_075": -50.13,
+            "asym_np_100": -47.99,
+            "lin45_np_075": -36.86,
+            "diff_vs_lin45": -13.27,
+            "a_pe_075": null,
+            "h_pe_075": null
+          }
+        }
+      }
+    ]
+  },
+  "module_e_rates_fx_and_bridges": {
+    "debt_rate_26h1": {
+      "fixed_bank_other_yi": "258.63",
+      "fixed_bonds_scp_yi": "403.32",
+      "float_bank_other_yi": "702.21",
+      "loans_bonds_total_yi": "1364.17",
+      "lease_liab_implied_yi": "789.83",
+      "total_ibd_mgmt_yi": "2154.00",
+      "float_share_loans_pct": "51.48",
+      "fixed_share_loans_pct": "48.52",
+      "fixed_share_all_if_lease_fixed_pct": "67.40",
+      "float_share_loans_25ye_pct": "45.62",
+      "implied_net_float_0tax_yi": "724.00",
+      "implied_net_float_25tax_yi": "965.34",
+      "usd_ibd_share_pct": "10.32"
+    },
+    "fx_ir_sensitivity_track": [
+      {
+        "period": "2021YE",
+        "usd_1pct_yi": 3.17,
+        "ir_50bp_yi": -2.22
+      },
+      {
+        "period": "2022YE",
+        "usd_1pct_yi": 2.74,
+        "ir_50bp_yi": null
+      },
+      {
+        "period": "2023YE",
+        "usd_1pct_yi": 2.29,
+        "ir_50bp_yi": -2.88
+      },
+      {
+        "period": "2024YE",
+        "usd_1pct_yi": 1.78,
+        "ir_50bp_yi": -3.36
+      },
+      {
+        "period": "2025YE",
+        "usd_1pct_yi": 1.4,
+        "ir_50bp_yi": -3.75
+      },
+      {
+        "period": "2026H1",
+        "usd_1pct_yi": 1.51,
+        "ir_50bp_yi": -3.62
+      }
+    ],
+    "standard_elasticity": {
+      "fuel_up_10pct_asym_pbt_yi": -47.84,
+      "fuel_down_10pct_mid_asym_pbt_yi": 39.32,
+      "fuel_down_10pct_below5000_pbt_yi": 65.53,
+      "yield_1pct_pbt_yi": 16.07,
+      "yield_1pct_np075_yi": 12.05,
+      "plf_1pct_gross_pbt_yi": 18.96,
+      "util_plus_05h_f50_pbt_yi": 30.87,
+      "rmb_usd_1pct_stock_np_yi": 1.51,
+      "ir_50bp_np_yi": -3.62
+    },
+    "bridge_fy24_to_fy25": {
+      "period_pair": "FY24_restated -> FY25",
+      "pbt_start_yi": -16.05,
+      "pbt_end_yi": -15.97,
+      "pbt_change_yi": 0.08,
+      "pax_ask_vol_yi": 49.18,
+      "pax_plf_yi": 39.78,
+      "pax_yield_yi": -58.29,
+      "cargo_rev_yi": 3.65,
+      "other_rev_yi": 13.54,
+      "fuel_cost_impact_yi": 36.79,
+      "non_fuel_cost_impact_yi": -81.37,
+      "sga_rd_impact_yi": -3.65,
+      "fx_impact_yi": 10.87,
+      "int_exp_saving_yi": 8.46,
+      "int_inc_change_yi": 0.48,
+      "other_fin_impact_yi": -0.67,
+      "subsidy_change_yi": 2.22,
+      "inv_income_change_yi": 5.9,
+      "residual_tax_impair_disp_yi": -26.8
+    },
+    "bridge_25h1_to_26h1": {
+      "period_pair": "25H1 -> 26H1",
+      "pbt_start_yi": -27.89,
+      "pbt_end_yi": -31.31,
+      "pbt_change_yi": -3.42,
+      "pax_ask_vol_yi": 12.78,
+      "pax_plf_yi": 37.13,
+      "pax_yield_yi": 21.43,
+      "cargo_rev_yi": 7.68,
+      "other_rev_yi": 6.09,
+      "fuel_cost_impact_yi": -84.39,
+      "non_fuel_cost_impact_yi": -20.98,
+      "sga_rd_impact_yi": 0.4,
+      "fx_impact_yi": 4.75,
+      "int_exp_saving_yi": 4.82,
+      "int_inc_change_yi": -1.26,
+      "other_fin_impact_yi": -0.46,
+      "subsidy_change_yi": 3.7,
+      "inv_income_change_yi": 3.96,
+      "residual_tax_impair_disp_yi": 0.93
+    }
+  },
+  "checks": [
+    {
+      "name": "全A总市值",
+      "actual": "1291.03134489",
+      "expected": "1291.03",
+      "diff": "0.00134489",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "全H折算总市值",
+      "actual": "635.817311780539625",
+      "expected": "635.82",
+      "diff": "0.002688219460375",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "26H1年化航油成本",
+      "actual": "655.326",
+      "expected": "655.33",
+      "diff": "0.004",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY24重分类折旧增加",
+      "actual": "1563573",
+      "expected": "1563573",
+      "diff": "0",
+      "tol": "0",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY24重分类其他主营减少对冲",
+      "actual": "0",
+      "expected": "0",
+      "diff": "0",
+      "tol": "0",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY21_CAS营业成本8项闭合",
+      "actual": "85843595",
+      "expected": "85843595",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY21_分项CASK加总=总CASK",
+      "actual": "0.5631136453370940892401977296",
+      "expected": "0.5631136453370940892401977296",
+      "diff": "0E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY21_总CASK对账官方披露",
+      "actual": "0.5631136453370940892401977296",
+      "expected": "0.5631",
+      "diff": "0.0000136453370940892401977296",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY21_总CATK对账官方披露",
+      "actual": "3.505186511476922637191231684",
+      "expected": "3.5052",
+      "diff": "0.000013488523077362808768316",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY21_航油5%敏感性=0.05×航油成本",
+      "actual": "10.351890",
+      "expected": "10.35",
+      "diff": "0.001890",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY22_CAS营业成本8项闭合",
+      "actual": "82812265",
+      "expected": "82812265",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY22_分项CASK加总=总CASK",
+      "actual": "0.8607234993330900521232244621",
+      "expected": "0.8607234993330900521232244620",
+      "diff": "1E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY22_总CASK对账官方披露",
+      "actual": "0.8607234993330900521232244620",
+      "expected": "0.8607",
+      "diff": "0.0000234993330900521232244620",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY22_总CATK对账官方披露",
+      "actual": "4.873970320268946813319270755",
+      "expected": "4.8740",
+      "diff": "0.000029679731053186680729245",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY22_航油5%敏感性=0.05×航油成本",
+      "actual": "11.3814070",
+      "expected": "11.38",
+      "diff": "0.0014070",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY23_CAS营业成本8项闭合",
+      "actual": "134014682",
+      "expected": "134014682",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY23_分项CASK加总=总CASK",
+      "actual": "0.4581492401914498479316281017",
+      "expected": "0.4581492401914498479316281018",
+      "diff": "1E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY23_总CASK对账官方披露",
+      "actual": "0.4581492401914498479316281018",
+      "expected": "0.4581",
+      "diff": "0.0000492401914498479316281018",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY23_总CATK对账官方披露",
+      "actual": "3.722403609335987616308896764",
+      "expected": "3.7224",
+      "diff": "0.000003609335987616308896764",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY24_orig_CAS营业成本8项闭合",
+      "actual": "158188932",
+      "expected": "158188932",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY24_orig_分项CASK加总=总CASK",
+      "actual": "0.4442216341412086740370681993",
+      "expected": "0.4442216341412086740370681994",
+      "diff": "1E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY24_orig_总CASK对账官方披露",
+      "actual": "0.4442216341412086740370681994",
+      "expected": "0.4442",
+      "diff": "0.0000216341412086740370681994",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY24_orig_总CATK对账官方披露",
+      "actual": "3.536837148778900910206792007",
+      "expected": "3.5368",
+      "diff": "0.000037148778900910206792007",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY24_orig_航油5%敏感性=0.05×航油成本",
+      "actual": "26.8602180",
+      "expected": "26.86",
+      "diff": "0.0002180",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY24_restated_CAS营业成本8项闭合",
+      "actual": "158188932",
+      "expected": "158188932",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY24_restated_分项CASK加总=总CASK",
+      "actual": "0.4442216341412086740370681994",
+      "expected": "0.4442216341412086740370681994",
+      "diff": "0E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY24_restated_总CASK对账官方披露",
+      "actual": "0.4442216341412086740370681994",
+      "expected": "0.4442",
+      "diff": "0.0000216341412086740370681994",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY24_restated_总CATK对账官方披露",
+      "actual": "3.536837148778900910206792007",
+      "expected": "3.5368",
+      "diff": "0.000037148778900910206792007",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY24_restated_航油5%敏感性=0.05×航油成本",
+      "actual": "26.8602180",
+      "expected": "26.86",
+      "diff": "0.0002180",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY25_CAS营业成本8项闭合",
+      "actual": "162647280",
+      "expected": "162647280",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY25_分项CASK加总=总CASK",
+      "actual": "0.4424076277409807311595799841",
+      "expected": "0.4424076277409807311595799840",
+      "diff": "1E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY25_总CASK对账官方披露",
+      "actual": "0.4424076277409807311595799840",
+      "expected": "0.4424",
+      "diff": "0.0000076277409807311595799840",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "FY25_总CATK对账官方披露",
+      "actual": "3.531137051658587504190106659",
+      "expected": "3.5311",
+      "diff": "0.000037051658587504190106659",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "FY25_航油5%敏感性=0.05×航油成本",
+      "actual": "25.0207220",
+      "expected": "25.02",
+      "diff": "0.0007220",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "24H1_CAS营业成本8项闭合",
+      "actual": "77469569",
+      "expected": "77469569",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "24H1_分项CASK加总=总CASK",
+      "actual": "0.4509527193205646702220356387",
+      "expected": "0.4509527193205646702220356388",
+      "diff": "1E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "24H1_总CASK对账官方披露",
+      "actual": "0.4509527193205646702220356388",
+      "expected": "0.4510",
+      "diff": "0.0000472806794353297779643612",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "25H1_CAS营业成本8项闭合",
+      "actual": "78349274",
+      "expected": "78349274",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "25H1_分项CASK加总=总CASK",
+      "actual": "0.4412150979292600909108622363",
+      "expected": "0.4412150979292600909108622363",
+      "diff": "0E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "25H1_总CASK对账官方披露",
+      "actual": "0.4412150979292600909108622363",
+      "expected": "0.4412",
+      "diff": "0.0000150979292600909108622363",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "25H1_总CATK对账官方披露",
+      "actual": "3.493329796127651510929296757",
+      "expected": "3.4933",
+      "diff": "0.000029796127651510929296757",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "25H1_航油5%敏感性=0.05×航油成本",
+      "actual": "12.1637425",
+      "expected": "12.16",
+      "diff": "0.0037425",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "26H1_CAS营业成本8项闭合",
+      "actual": "88885919",
+      "expected": "88885919",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "26H1_分项CASK加总=总CASK",
+      "actual": "0.4919626852776465115980449881",
+      "expected": "0.4919626852776465115980449881",
+      "diff": "0E-28",
+      "tol": "0.00001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1_总CASK对账官方披露",
+      "actual": "0.4919626852776465115980449881",
+      "expected": "0.4920",
+      "diff": "0.0000373147223534884019550119",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1_总CATK对账官方披露",
+      "actual": "3.920089783836086945400243269",
+      "expected": "3.9201",
+      "diff": "0.000010216163913054599756731",
+      "tol": "0.0005",
+      "unit": "元/ATK",
+      "passed": true
+    },
+    {
+      "name": "26H1_航油5%敏感性=0.05×航油成本",
+      "actual": "16.38315",
+      "expected": "16.38",
+      "diff": "0.00315",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "FY25维修成本同比+15.30%",
+      "actual": "15.29669166818178421903369540",
+      "expected": "15.30",
+      "diff": "0.00330833181821578096630460",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY25员工薪酬同比+9.40%",
+      "actual": "9.404478577430984484985762600",
+      "expected": "9.40",
+      "diff": "0.004478577430984484985762600",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1航油成本同比+34.69%",
+      "actual": "34.68839873912161491415984840",
+      "expected": "34.69",
+      "diff": "0.00160126087838508584015160",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1航油CASK同比+32.4%",
+      "actual": "32.40875912408759124087591240",
+      "expected": "32.38",
+      "diff": "0.02875912408759124087591240",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1非油CASK同比+2.10%",
+      "actual": "2.100897431272546454179181800",
+      "expected": "2.10",
+      "diff": "0.000897431272546454179181800",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1维修成本同比+8.44%",
+      "actual": "8.441630125855809217540960600",
+      "expected": "8.44",
+      "diff": "0.001630125855809217540960600",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY25_IFRS经营费用14项闭合",
+      "actual": "177143143",
+      "expected": "177143143",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "26H1_IFRS经营费用14项闭合",
+      "actual": "95603088",
+      "expected": "95603088",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY25_IFRS单位ASK经营费用对账官方",
+      "actual": "0.4818",
+      "expected": "0.4818",
+      "diff": "0.0000",
+      "tol": "0.0002",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1_销管研工资占IFRS-CAS薪酬差额合理(>85%)",
+      "actual": "0.9225845778725998171289241085",
+      "expected": "0.9225",
+      "diff": "0.0000845778725998171289241085",
+      "tol": "0.05",
+      "unit": "比例",
+      "passed": true
+    },
+    {
+      "name": "26H1春秋官方披露CASK=0.327元",
+      "actual": "0.3269",
+      "expected": "0.327",
+      "diff": "0.0001",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1春秋官方披露非油CASK=0.192元",
+      "actual": "0.1915",
+      "expected": "0.192",
+      "diff": "0.0005",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1国航vs春秋非油CASK溢价",
+      "actual": "0.1191",
+      "expected": "0.1191",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1国航vs东航非油CASK溢价",
+      "actual": "0.0250",
+      "expected": "0.0250",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "26H1国航vs南航非油CASK溢价",
+      "actual": "0.0120",
+      "expected": "0.0120",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "利用率升至9.5h(50%固定)仍高于0.29元",
+      "actual": "0.2957",
+      "expected": "0.2957",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "利用率升至10.0h(50%固定)仍接近0.289元",
+      "actual": "0.2887",
+      "expected": "0.2887",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "unit": "元/ASK",
+      "passed": true
+    },
+    {
+      "name": "压至0.2900元(50%固定)所需日利用率",
+      "actual": "9.904301386788874159114705128",
+      "expected": "9.90",
+      "diff": "0.004301386788874159114705128",
+      "tol": "0.05",
+      "unit": "小时/天",
+      "passed": true
+    },
+    {
+      "name": "26H1日历天数闭合",
+      "actual": "181",
+      "expected": "181",
+      "diff": "0",
+      "tol": "0",
+      "unit": "天",
+      "passed": true
+    },
+    {
+      "name": "26H1官方客运收入增幅闭合",
+      "actual": "71.34",
+      "expected": "71.33556",
+      "diff": "0.00444",
+      "tol": "0.01",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "26H1纯客运实测净回收率≈26.74%",
+      "actual": "26.74029405832366318160611491",
+      "expected": "26.74",
+      "diff": "0.00029405832366318160611491",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1含货运实测净回收率≈34.64%",
+      "actual": "34.63885035273284600659756183",
+      "expected": "34.64",
+      "diff": "0.00114964726715399340243817",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1国内平均航距≈1544km",
+      "actual": "1543.978249633356794948149240",
+      "expected": "1544.0",
+      "diff": "0.021750366643205051850760",
+      "tol": "1.0",
+      "unit": "km",
+      "passed": true
+    },
+    {
+      "name": "线性45%复核(-25%,+3%)=+47.17亿",
+      "actual": "47.17",
+      "expected": "47.17",
+      "diff": "0.00",
+      "tol": "0.02",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "非对称修正(-25%,+3%)高于线性45%",
+      "actual": "6.14",
+      "expected": "6.14",
+      "diff": "0.00",
+      "tol": "0.05",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "非对称修正(+15%,0%)比线性45%更亏",
+      "actual": "-13.27",
+      "expected": "-13.27",
+      "diff": "0.00",
+      "tol": "0.05",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "破阈段(-35%,0%)相对-25%每10%释放加速",
+      "actual": "39.32",
+      "expected": "39.32",
+      "diff": "0.00",
+      "tol": "0.05",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "H股中报贷款+债券合计闭合",
+      "actual": "136417294",
+      "expected": "136417294",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "H股中报带息债币种闭合",
+      "actual": "215400254",
+      "expected": "215400254",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "26H1反推隐含净浮息敞口(0%税盾)接近浮息贷款702亿",
+      "actual": "724.004",
+      "expected": "724.00",
+      "diff": "0.004",
+      "tol": "0.05",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "25YE贷款+债券合计闭合",
+      "actual": "147818613",
+      "expected": "147818613",
+      "diff": "0",
+      "tol": "1",
+      "unit": "千元",
+      "passed": true
+    },
+    {
+      "name": "FY25财务费用变动桥闭合",
+      "actual": "-19.14",
+      "expected": "-19.13043",
+      "diff": "0.00957",
+      "tol": "0.02",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "26H1财务费用变动桥闭合",
+      "actual": "-7.85",
+      "expected": "-7.84769",
+      "diff": "0.00231",
+      "tol": "0.02",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "1%Yield年化税前弹性≈16.07亿",
+      "actual": "16.0659864",
+      "expected": "16.07",
+      "diff": "0.0040136",
+      "tol": "0.02",
+      "unit": "亿元",
+      "passed": true
+    },
+    {
+      "name": "1pct客座率年化毛收入弹性≈18.96亿",
+      "actual": "18.9601541316",
+      "expected": "18.96",
+      "diff": "0.0001541316",
+      "tol": "0.02",
+      "unit": "亿元",
+      "passed": true
+    }
+  ]
+}
