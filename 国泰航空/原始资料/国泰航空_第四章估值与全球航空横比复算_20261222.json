@@ -1,0 +1,910 @@
+{
+  "meta": {
+    "report": "国泰航空（00293.HK）第四章：估值体系、联营剥壳与全球航空龙头穿透横比",
+    "date": "2026-12-22",
+    "valuation_date": "2026-12-21",
+    "fx_safe_20261221": {
+      "CNY": "1",
+      "HKD": "0.85630",
+      "USD": "6.7083",
+      "SGD": "5.1510",
+      "EUR": "7.1627",
+      "JPY": "0.041475"
+    },
+    "checks_passed": 36,
+    "checks_failed": 0
+  },
+  "module_a_sotp_and_strip": {
+    "group_metrics": {
+      "mcap_hkdb": "887.24",
+      "mcap_rmbb": "759.74",
+      "ev_full_hkdb": "1359.99",
+      "ev_contract_hkdb": "1262.29",
+      "pb_26h1": "1.5292",
+      "pe_ttm_rep": "6.61",
+      "pe_ttm_und": "7.92",
+      "ev_ebitda_core_ex_haeco": "5.30",
+      "ev_ebitda_core_incl_haeco": "5.13",
+      "ev_ebitda_reported_pbt_fin_da": "4.60"
+    },
+    "strip_scenarios": [
+      {
+        "label": "100%盯市 + 国货航21.01%经济权益",
+        "assoc_deducted_hkdb": "206.26",
+        "assoc_pct_of_mcap": "23.25",
+        "ex_assoc_mcap_hkdb": "680.98",
+        "ex_assoc_ev_hkdb": "1153.73",
+        "ex_assoc_pe_core": "6.70",
+        "ex_assoc_ev_ebitda_core": "4.50",
+        "ex_assoc_pb_listed": "1.72",
+        "ex_assoc_pb_all": "1.74"
+      },
+      {
+        "label": "20%折价 + 国货航21.01%经济权益",
+        "assoc_deducted_hkdb": "165.01",
+        "assoc_pct_of_mcap": "18.60",
+        "ex_assoc_mcap_hkdb": "722.23",
+        "ex_assoc_ev_hkdb": "1194.98",
+        "ex_assoc_pe_core": "7.10",
+        "ex_assoc_ev_ebitda_core": "4.66",
+        "ex_assoc_pb_listed": "1.83",
+        "ex_assoc_pb_all": "1.84"
+      },
+      {
+        "label": "100%盯市 + 仅国货航10.72%直接持股",
+        "assoc_deducted_hkdb": "151.67",
+        "assoc_pct_of_mcap": "17.09",
+        "ex_assoc_mcap_hkdb": "735.56",
+        "ex_assoc_ev_hkdb": "1208.31",
+        "ex_assoc_pe_core": "7.24",
+        "ex_assoc_ev_ebitda_core": "4.71",
+        "ex_assoc_pb_listed": "1.86",
+        "ex_assoc_pb_all": "1.88"
+      },
+      {
+        "label": "30%折价 + 仅国货航10.72%直接持股",
+        "assoc_deducted_hkdb": "106.17",
+        "assoc_pct_of_mcap": "11.97",
+        "ex_assoc_mcap_hkdb": "781.07",
+        "ex_assoc_ev_hkdb": "1253.82",
+        "ex_assoc_pe_core": "7.68",
+        "ex_assoc_ev_ebitda_core": "4.89",
+        "ex_assoc_pb_listed": "1.98",
+        "ex_assoc_pb_all": "2.00"
+      }
+    ],
+    "pulse_normalized": [
+      {
+        "label": "TTM 基准 (ex-HAECO, 未剥离脉冲)",
+        "ebit_cut_hkdb": "0.00",
+        "norm_ebitda_hkdb": "256.49",
+        "norm_npat_core_hkdb": "101.66",
+        "group_ev_ebitda": "5.30",
+        "ex_assoc_ev_ebitda": "4.50",
+        "group_pe_und": "7.92",
+        "ex_assoc_pe_core": "6.70"
+      },
+      {
+        "label": "N1: 仅剥离 26H1 三高溢价区客运脉冲",
+        "ebit_cut_hkdb": "25.94",
+        "norm_ebitda_hkdb": "230.55",
+        "norm_npat_core_hkdb": "80.00",
+        "group_ev_ebitda": "5.90",
+        "ex_assoc_ev_ebitda": "5.00",
+        "group_pe_und": "9.82",
+        "ex_assoc_pe_core": "8.51"
+      },
+      {
+        "label": "N2: 三区客运 + 一半 AI 货运脉冲",
+        "ebit_cut_hkdb": "36.55",
+        "norm_ebitda_hkdb": "219.94",
+        "norm_npat_core_hkdb": "71.14",
+        "group_ev_ebitda": "6.18",
+        "ex_assoc_ev_ebitda": "5.25",
+        "group_pe_und": "10.88",
+        "ex_assoc_pe_core": "9.57"
+      },
+      {
+        "label": "N3: 极端全年化脉冲回吐情景",
+        "ebit_cut_hkdb": "52.00",
+        "norm_ebitda_hkdb": "204.49",
+        "norm_npat_core_hkdb": "58.24",
+        "group_ev_ebitda": "6.65",
+        "ex_assoc_ev_ebitda": "5.64",
+        "group_pe_und": "12.93",
+        "ex_assoc_pe_core": "11.69"
+      }
+    ],
+    "sotp_implied_co_ev_hkdb": "1029.73",
+    "sotp_implied_co_mult_fy25": "4.46",
+    "sotp_implied_co_mult_n2": "5.30",
+    "sotp_cases": {
+      "保守情景": {
+        "ev_gross_hkdb": "1198.36",
+        "equity_val_hkdb": "725.61",
+        "per_share_cond_hkd": "11.93",
+        "vs_spot_pct": "-18.22"
+      },
+      "中性情景": {
+        "ev_gross_hkdb": "1438.10",
+        "equity_val_hkdb": "965.35",
+        "per_share_cond_hkd": "15.87",
+        "vs_spot_pct": "8.80"
+      },
+      "景气情景": {
+        "ev_gross_hkdb": "1654.76",
+        "equity_val_hkdb": "1182.01",
+        "per_share_cond_hkd": "19.44",
+        "vs_spot_pct": "33.22"
+      }
+    }
+  },
+  "module_b_global_peers_20261221": {
+    "overseas4_median_ev_ebitda_ttm": "4.56",
+    "big3_h_median_ev_ebitda_ttm": "9.25",
+    "peers": [
+      {
+        "name": "国泰航空 (合并Core)",
+        "ticker": "00293.HK",
+        "group": "港股标杆",
+        "ccy": "HKD",
+        "px_20261221": "14.590",
+        "mcap_yi_rmb": "759.74",
+        "ev_yi_rmb": "1164.56",
+        "pb": "1.53",
+        "ev_ebitda_ttm": "5.30",
+        "ev_ebitda_fy25": "5.49",
+        "nd_ebitda_ttm": "1.84",
+        "fleet": 235,
+        "ev_per_fleet_yi_rmb": "4.96",
+        "true_fcf_yi_rmb": "125.65",
+        "true_fcf_yield_pct": "16.54",
+        "capex_ocf_pct": "33.84",
+        "roic_ttm_pct": "10.99",
+        "div_yield_gross_pct": "6.17",
+        "note": "Core剔HAECO/视同收益；True FCF扣净租约37.85亿(若扣43亿为15.96%)"
+      },
+      {
+        "name": "国泰航空 (纯主业剥壳)",
+        "ticker": "00293.HK*",
+        "group": "港股标杆",
+        "ccy": "HKD",
+        "px_20261221": "14.590",
+        "mcap_yi_rmb": "583.12",
+        "ev_yi_rmb": "987.94",
+        "pb": "1.74",
+        "ev_ebitda_ttm": "4.50",
+        "ev_ebitda_fy25": "4.66",
+        "nd_ebitda_ttm": "1.84",
+        "fleet": 235,
+        "ev_per_fleet_yi_rmb": "4.20",
+        "true_fcf_yi_rmb": "125.65",
+        "true_fcf_yield_pct": "21.55",
+        "capex_ocf_pct": "33.84",
+        "roic_ttm_pct": "13.39",
+        "div_yield_gross_pct": "0.00",
+        "note": "扣国航94.81+国货航111.44=206.25亿；净资产扣全联营188.69亿"
+      },
+      {
+        "name": "国泰 (纯主业N2常态)",
+        "ticker": "00293.HK**",
+        "group": "港股标杆",
+        "ccy": "HKD",
+        "px_20261221": "14.590",
+        "mcap_yi_rmb": "583.12",
+        "ev_yi_rmb": "987.94",
+        "pb": "1.74",
+        "ev_ebitda_ttm": "5.25",
+        "ev_ebitda_fy25": "4.66",
+        "nd_ebitda_ttm": "2.15",
+        "fleet": 235,
+        "ev_per_fleet_yi_rmb": "4.20",
+        "true_fcf_yi_rmb": "99.52",
+        "true_fcf_yield_pct": "17.07",
+        "capex_ocf_pct": "33.84",
+        "roic_ttm_pct": "9.86",
+        "div_yield_gross_pct": "0.00",
+        "note": "剥离三高溢价区+半数AI货运脉冲(-36.55亿EBIT)"
+      },
+      {
+        "name": "中国国航 A",
+        "ticker": "601111.SH",
+        "group": "三大航-A",
+        "ccy": "CNY",
+        "px_20261221": "6.290",
+        "mcap_yi_rmb": "1288.98",
+        "ev_yi_rmb": "3290.51",
+        "pb": "2.15",
+        "ev_ebitda_ttm": "11.56",
+        "ev_ebitda_fy25": "9.65",
+        "nd_ebitda_ttm": "7.03",
+        "fleet": 975,
+        "ev_per_fleet_yi_rmb": "3.37",
+        "true_fcf_yi_rmb": "-167.52",
+        "true_fcf_yield_pct": "-13.00",
+        "capex_ocf_pct": "93.14",
+        "roic_ttm_pct": "-0.35",
+        "div_yield_gross_pct": "0.00",
+        "note": "26Q3归母权益598.57亿"
+      },
+      {
+        "name": "中国国航 H",
+        "ticker": "00753.HK",
+        "group": "三大航-H",
+        "ccy": "HKD",
+        "px_20261221": "3.600",
+        "mcap_yi_rmb": "631.72",
+        "ev_yi_rmb": "2633.25",
+        "pb": "1.06",
+        "ev_ebitda_ttm": "9.25",
+        "ev_ebitda_fy25": "7.72",
+        "nd_ebitda_ttm": "7.03",
+        "fleet": 975,
+        "ev_per_fleet_yi_rmb": "2.70",
+        "true_fcf_yi_rmb": "-167.52",
+        "true_fcf_yield_pct": "-26.52",
+        "capex_ocf_pct": "93.14",
+        "roic_ttm_pct": "-0.35",
+        "div_yield_gross_pct": "0.00",
+        "note": "H股较A股折价50.99%"
+      },
+      {
+        "name": "南方航空 A",
+        "ticker": "600029.SH",
+        "group": "三大航-A",
+        "ccy": "CNY",
+        "px_20261221": "5.160",
+        "mcap_yi_rmb": "935.06",
+        "ev_yi_rmb": "3550.48",
+        "pb": "3.17",
+        "ev_ebitda_ttm": "10.10",
+        "ev_ebitda_fy25": "8.54",
+        "nd_ebitda_ttm": "6.83",
+        "fleet": 977,
+        "ev_per_fleet_yi_rmb": "3.63",
+        "true_fcf_yi_rmb": "-287.83",
+        "true_fcf_yield_pct": "-30.78",
+        "capex_ocf_pct": "120.05",
+        "roic_ttm_pct": "0.70",
+        "div_yield_gross_pct": "0.00",
+        "note": "并表南航物流20架全货机"
+      },
+      {
+        "name": "南方航空 H",
+        "ticker": "01055.HK",
+        "group": "三大航-H",
+        "ccy": "HKD",
+        "px_20261221": "2.825",
+        "mcap_yi_rmb": "438.36",
+        "ev_yi_rmb": "3053.78",
+        "pb": "1.49",
+        "ev_ebitda_ttm": "8.69",
+        "ev_ebitda_fy25": "7.34",
+        "nd_ebitda_ttm": "6.83",
+        "fleet": 977,
+        "ev_per_fleet_yi_rmb": "3.13",
+        "true_fcf_yi_rmb": "-287.83",
+        "true_fcf_yield_pct": "-65.66",
+        "capex_ocf_pct": "120.05",
+        "roic_ttm_pct": "0.70",
+        "div_yield_gross_pct": "0.00",
+        "note": "并表南航物流20架全货机"
+      },
+      {
+        "name": "中国东航 A",
+        "ticker": "600115.SH",
+        "group": "三大航-A",
+        "ccy": "CNY",
+        "px_20261221": "3.620",
+        "mcap_yi_rmb": "795.24",
+        "ev_yi_rmb": "2860.03",
+        "pb": "8.10",
+        "ev_ebitda_ttm": "10.56",
+        "ev_ebitda_fy25": "8.84",
+        "nd_ebitda_ttm": "7.58",
+        "fleet": 844,
+        "ev_per_fleet_yi_rmb": "3.39",
+        "true_fcf_yi_rmb": "-175.63",
+        "true_fcf_yield_pct": "-22.09",
+        "capex_ocf_pct": "93.65",
+        "roic_ttm_pct": "-0.43",
+        "div_yield_gross_pct": "0.00",
+        "note": "含255.91亿永续债，普通股权益98.21亿"
+      },
+      {
+        "name": "中国东航 H",
+        "ticker": "00670.HK",
+        "group": "三大航-H",
+        "ccy": "HKD",
+        "px_20261221": "2.505",
+        "mcap_yi_rmb": "471.22",
+        "ev_yi_rmb": "2536.01",
+        "pb": "4.80",
+        "ev_ebitda_ttm": "9.36",
+        "ev_ebitda_fy25": "7.84",
+        "nd_ebitda_ttm": "7.58",
+        "fleet": 844,
+        "ev_per_fleet_yi_rmb": "3.00",
+        "true_fcf_yi_rmb": "-175.63",
+        "true_fcf_yield_pct": "-37.27",
+        "capex_ocf_pct": "93.65",
+        "roic_ttm_pct": "-0.43",
+        "div_yield_gross_pct": "0.00",
+        "note": "含255.91亿永续债，普通股权益98.21亿"
+      },
+      {
+        "name": "春秋航空",
+        "ticker": "601021.SH",
+        "group": "民营航司",
+        "ccy": "CNY",
+        "px_20261221": "46.470",
+        "mcap_yi_rmb": "441.76",
+        "ev_yi_rmb": "613.97",
+        "pb": "2.44",
+        "ev_ebitda_ttm": "9.86",
+        "ev_ebitda_fy25": "9.30",
+        "nd_ebitda_ttm": "2.77",
+        "fleet": 141,
+        "ev_per_fleet_yi_rmb": "4.35",
+        "true_fcf_yi_rmb": "-12.97",
+        "true_fcf_yield_pct": "-2.94",
+        "capex_ocf_pct": "104.90",
+        "roic_ttm_pct": "6.06",
+        "div_yield_gross_pct": "1.85",
+        "note": "民营LCC龙头；26Q3库存股13.70亿"
+      },
+      {
+        "name": "吉祥航空",
+        "ticker": "603885.SH",
+        "group": "民营航司",
+        "ccy": "CNY",
+        "px_20261221": "10.690",
+        "mcap_yi_rmb": "218.74",
+        "ev_yi_rmb": "585.57",
+        "pb": "2.89",
+        "ev_ebitda_ttm": "11.01",
+        "ev_ebitda_fy25": "9.33",
+        "nd_ebitda_ttm": "6.90",
+        "fleet": 132,
+        "ev_per_fleet_yi_rmb": "4.44",
+        "true_fcf_yi_rmb": "1.10",
+        "true_fcf_yield_pct": "0.50",
+        "capex_ocf_pct": "33.16",
+        "roic_ttm_pct": "2.25",
+        "div_yield_gross_pct": "1.87",
+        "note": "混合全服务+LCC"
+      },
+      {
+        "name": "海航控股",
+        "ticker": "600221.SH",
+        "group": "其他内地",
+        "ccy": "CNY",
+        "px_20261221": "1.170",
+        "mcap_yi_rmb": "505.62",
+        "ev_yi_rmb": "1558.55",
+        "pb": "8.25",
+        "ev_ebitda_ttm": "10.02",
+        "ev_ebitda_fy25": "8.81",
+        "nd_ebitda_ttm": "6.77",
+        "fleet": 366,
+        "ev_per_fleet_yi_rmb": "4.26",
+        "true_fcf_yi_rmb": "18.07",
+        "true_fcf_yield_pct": "3.57",
+        "capex_ocf_pct": "18.42",
+        "roic_ttm_pct": "2.84",
+        "div_yield_gross_pct": "0.00",
+        "note": "逾百亿资金受限+110.6亿应付票据；高杠杆重整后"
+      },
+      {
+        "name": "华夏航空",
+        "ticker": "002928.SZ",
+        "group": "其他内地",
+        "ccy": "CNY",
+        "px_20261221": "6.640",
+        "mcap_yi_rmb": "84.47",
+        "ev_yi_rmb": "244.27",
+        "pb": "2.12",
+        "ev_ebitda_ttm": "10.36",
+        "ev_ebitda_fy25": "8.54",
+        "nd_ebitda_ttm": "6.78",
+        "fleet": 78,
+        "ev_per_fleet_yi_rmb": "3.13",
+        "true_fcf_yi_rmb": "-44.50",
+        "true_fcf_yield_pct": "-52.68",
+        "capex_ocf_pct": "234.98",
+        "roic_ttm_pct": "2.60",
+        "div_yield_gross_pct": "0.00",
+        "note": "支线独角兽；FY25政府补助16.84亿远超PBT"
+      },
+      {
+        "name": "新加坡航空",
+        "ticker": "C6L.SI",
+        "group": "海外全服务",
+        "ccy": "SGD",
+        "px_20261221": "6.78",
+        "mcap_yi_rmb": "1101.21",
+        "ev_yi_rmb": "1175.83",
+        "pb": "1.30",
+        "ev_ebitda_ttm": "4.77",
+        "ev_ebitda_fy25": "4.64",
+        "nd_ebitda_ttm": "0.22",
+        "fleet": 224,
+        "ev_per_fleet_yi_rmb": "5.25",
+        "true_fcf_yi_rmb": "121.12",
+        "true_fcf_yield_pct": "11.00",
+        "capex_ocf_pct": "51.41",
+        "roic_ttm_pct": "9.93",
+        "div_yield_gross_pct": "5.31",
+        "note": "亚太最可比双枢纽标杆；1HFY26/27截至2026-09"
+      },
+      {
+        "name": "达美航空(IFRS16)",
+        "ticker": "DAL",
+        "group": "海外全服务",
+        "ccy": "USD",
+        "px_20261221": "82.21",
+        "mcap_yi_rmb": "3628.32",
+        "ev_yi_rmb": "4637.78",
+        "pb": "2.40",
+        "ev_ebitda_ttm": "8.09",
+        "ev_ebitda_fy25": "6.72",
+        "nd_ebitda_ttm": "1.76",
+        "fleet": 1330,
+        "ev_per_fleet_yi_rmb": "3.49",
+        "true_fcf_yi_rmb": "195.08",
+        "true_fcf_yield_pct": "5.38",
+        "capex_ocf_pct": "62.23",
+        "roic_ttm_pct": "11.12",
+        "div_yield_gross_pct": "0.95",
+        "note": "US GAAP补加经营租约$59.84亿；自持炼厂"
+      },
+      {
+        "name": "德国汉莎",
+        "ticker": "LHA.DE",
+        "group": "海外全服务",
+        "ccy": "EUR",
+        "px_20261221": "8.78",
+        "mcap_yi_rmb": "755.97",
+        "ev_yi_rmb": "1183.01",
+        "pb": "0.75",
+        "ev_ebitda_ttm": "3.50",
+        "ev_ebitda_fy25": "3.39",
+        "nd_ebitda_ttm": "1.25",
+        "fleet": 744,
+        "ev_per_fleet_yi_rmb": "1.59",
+        "true_fcf_yi_rmb": "-146.48",
+        "true_fcf_yield_pct": "-19.38",
+        "capex_ocf_pct": "146.06",
+        "roic_ttm_pct": "5.71",
+        "div_yield_gross_pct": "3.76",
+        "note": "另背净养老金义务€13.59亿(未计入EV)"
+      },
+      {
+        "name": "全日空控股",
+        "ticker": "9202.T",
+        "group": "海外全服务",
+        "ccy": "JPY",
+        "px_20261221": "3518.0",
+        "mcap_yi_rmb": "622.90",
+        "ev_yi_rmb": "731.55",
+        "pb": "1.22",
+        "ev_ebitda_ttm": "4.35",
+        "ev_ebitda_fy25": "4.23",
+        "nd_ebitda_ttm": "0.14",
+        "fleet": 296,
+        "ev_per_fleet_yi_rmb": "2.47",
+        "true_fcf_yi_rmb": "38.92",
+        "true_fcf_yield_pct": "6.25",
+        "capex_ocf_pct": "76.20",
+        "roic_ttm_pct": "9.67",
+        "div_yield_gross_pct": "2.70",
+        "note": "J-GAAP不资本化经营租约；含¥1,950亿种类株式"
+      }
+    ]
+  },
+  "module_c_history_and_southbound": {
+    "hist_2018_2026": [
+      {
+        "year": "2018",
+        "close_unadj_hkd": "11.14",
+        "bvps_hkd": "16.25",
+        "pb": "0.69",
+        "ev_hkdb": "1024.12",
+        "ebitda_hkdb": "151.48",
+        "ev_ebitda": "6.76",
+        "roce_pct": "4.0"
+      },
+      {
+        "year": "2019",
+        "close_unadj_hkd": "11.52",
+        "bvps_hkd": "15.96",
+        "pb": "0.72",
+        "ev_hkdb": "1277.06",
+        "ebitda_hkdb": "193.12",
+        "ev_ebitda": "6.61",
+        "roce_pct": "3.5"
+      },
+      {
+        "year": "2020",
+        "close_unadj_hkd": "7.17",
+        "bvps_hkd": "8.32",
+        "pb": "0.86",
+        "ev_hkdb": "1396.46",
+        "ebitda_hkdb": "-62.41",
+        "ev_ebitda": "N/M",
+        "roce_pct": "-12.8"
+      },
+      {
+        "year": "2021",
+        "close_unadj_hkd": "6.39",
+        "bvps_hkd": "8.07",
+        "pb": "0.79",
+        "ev_hkdb": "1320.05",
+        "ebitda_hkdb": "93.29",
+        "ev_ebitda": "14.15",
+        "roce_pct": "-2.0"
+      },
+      {
+        "year": "2022",
+        "close_unadj_hkd": "8.52",
+        "bvps_hkd": "6.66",
+        "pb": "1.28",
+        "ev_hkdb": "1346.03",
+        "ebitda_hkdb": "90.11",
+        "ev_ebitda": "14.94",
+        "roce_pct": "-2.8"
+      },
+      {
+        "year": "2023",
+        "close_unadj_hkd": "8.16",
+        "bvps_hkd": "7.78",
+        "pb": "1.05",
+        "ev_hkdb": "1152.36",
+        "ebitda_hkdb": "259.44",
+        "ev_ebitda": "4.44",
+        "roce_pct": "10.6"
+      },
+      {
+        "year": "2024",
+        "close_unadj_hkd": "9.54",
+        "bvps_hkd": "8.15",
+        "pb": "1.17",
+        "ev_hkdb": "1193.95",
+        "ebitda_hkdb": "263.47",
+        "ev_ebitda": "4.53",
+        "roce_pct": "11.6"
+      },
+      {
+        "year": "2025",
+        "close_unadj_hkd": "12.43",
+        "bvps_hkd": "8.94",
+        "pb": "1.39",
+        "ev_hkdb": "1303.88",
+        "ebitda_hkdb": "272.98",
+        "ev_ebitda": "4.78",
+        "roce_pct": "12.4"
+      },
+      {
+        "year": "2026-12-21",
+        "close_unadj_hkd": "14.59",
+        "bvps_hkd": "9.54",
+        "pb": "1.53",
+        "ev_hkdb": "1359.99",
+        "ebitda_hkdb": "295.66",
+        "ev_ebitda": "4.60",
+        "roce_pct": "12.4+(TTM)"
+      }
+    ],
+    "pb_median": "1.05",
+    "pb_mean": "1.05",
+    "pb_current_pctile": "100.00",
+    "ev_ebitda_pos_median": "5.70",
+    "ev_ebitda_pos_mean": "7.60",
+    "float_shares": "2130297626",
+    "float_mcap_hkdb": "310.81",
+    "southbound_ref_shares": "136000000",
+    "southbound_pct_total": "2.24",
+    "southbound_pct_float": "6.38"
+  },
+  "module_d_tax_and_buyback": {
+    "div_yield_tiers_pct": {
+      "hk_or_overseas_exempt": "6.17",
+      "southbound_individual_20pct": "4.93",
+      "southbound_corp_12m_exempt": "6.17",
+      "redchip_wrong_28pct_warning": "4.44"
+    },
+    "spot_equal_buyback": {
+      "amount_hkdb": "54.73",
+      "shares_retired_m": "375.12",
+      "pct_shares_retired": "6.17",
+      "static_eps_accretion_pct": "6.57",
+      "bvps_before_hkd": "9.54",
+      "bvps_after_hkd": "9.21",
+      "bvps_change_pct": "-3.48"
+    },
+    "qatar_buyback_ref": {
+      "price_hkd": "10.8374",
+      "amount_hkdb": "69.69",
+      "pct_shares_retired": "9.56",
+      "static_eps_accretion_pct": "10.57"
+    }
+  },
+  "checks": [
+    {
+      "name": "0.1 国泰总市值 (亿港元)",
+      "actual": "887.2366",
+      "expected": "887.2400",
+      "diff": "0.0034",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "0.2 国泰总市值 (亿 RMB)",
+      "actual": "759.7407",
+      "expected": "759.7400",
+      "diff": "0.0007",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "0.3 国泰全口径 EV (亿港元)",
+      "actual": "1359.9866",
+      "expected": "1359.9900",
+      "diff": "0.0034",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "0.4 国泰契约口径 EV (亿港元)",
+      "actual": "1262.2866",
+      "expected": "1262.2900",
+      "diff": "0.0034",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "0.5 国泰 Core EBITDA ex-HAECO",
+      "actual": "256.4900",
+      "expected": "256.4900",
+      "diff": "0.0000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "0.6 国泰报表 PBT+Fin+D&A EBITDA",
+      "actual": "295.6600",
+      "expected": "295.6600",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.1 国航 H 股市值 (亿港元)",
+      "actual": "94.8141",
+      "expected": "94.8100",
+      "diff": "0.0041",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.2 国货航 21.01% 市值 (亿港元)",
+      "actual": "111.4434",
+      "expected": "111.4400",
+      "diff": "0.0034",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.3 国货航 10.72% 直接市值 (亿港元)",
+      "actual": "56.8589",
+      "expected": "56.8600",
+      "diff": "0.0011",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.4 剥壳1 纯主业 EV/Core EBITDA",
+      "actual": "4.5000",
+      "expected": "4.5000",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.5 剥壳1 纯主业经常 PE",
+      "actual": "6.7000",
+      "expected": "6.7000",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.6 剥壳1 纯主业 PB (扣全联营)",
+      "actual": "1.7400",
+      "expected": "1.7400",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.7 N1 剥离客运脉冲纯主业 EV/EBITDA",
+      "actual": "5.0000",
+      "expected": "5.0000",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.8 N2 剥离客货脉冲纯主业 EV/EBITDA",
+      "actual": "5.2500",
+      "expected": "5.2500",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.9 N3 极端回吐纯主业 EV/EBITDA",
+      "actual": "5.6400",
+      "expected": "5.6400",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.10 FY25 分部 Core EBITDA 合计 ex-HAECO",
+      "actual": "247.6500",
+      "expected": "247.6500",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "A.11 现价隐含本部 EV/FY25 EBITDA 落在 4.0×–5.0×",
+      "pass": true,
+      "detail": "4.46"
+    },
+    {
+      "name": "B.5 SIA 纯经营(ex-Air India) EV/EBITDA",
+      "actual": "4.7656",
+      "expected": "4.7700",
+      "diff": "0.0044",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "B.6 SIA 含联营亏损(PBT+Fin+D&A) EV/EBITDA",
+      "actual": "5.1758",
+      "expected": "5.1800",
+      "diff": "0.0042",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "B.7 三大航 H 股中位数 EV/EBITDA > 2× 国泰纯主业",
+      "pass": true,
+      "detail": "9.25 vs 4.50"
+    },
+    {
+      "name": "B.8 国泰 Capex/OCF (33.84%) 显著低于 SIA/DAL/ANA/三大航",
+      "pass": true,
+      "detail": "33.84"
+    },
+    {
+      "name": "B.9 国航 H ROIC < 0% 且 远低于国泰",
+      "pass": true,
+      "detail": "-0.35"
+    },
+    {
+      "name": "B.10 国泰纯主业 N2 常态化 ROIC (%)",
+      "actual": "9.8600",
+      "expected": "9.8600",
+      "diff": "0.0000",
+      "tol": "0.05",
+      "pass": true
+    },
+    {
+      "name": "B.11 2026-12-21 中国国航 A/H 溢价率 (%)",
+      "actual": "104.0432",
+      "expected": "104.0400",
+      "diff": "0.0032",
+      "tol": "0.1",
+      "pass": true
+    },
+    {
+      "name": "B.12 国泰合并 Core 较新航纯经营 EV/EBITDA 溢价 (%)",
+      "actual": "11.1111",
+      "expected": "11.1100",
+      "diff": "0.0011",
+      "tol": "0.2",
+      "pass": true
+    },
+    {
+      "name": "C.1 当前 PB 处于 2018-2026 历史最高 (100%分位)",
+      "actual": "100.0000",
+      "expected": "100.0000",
+      "diff": "0.0000",
+      "tol": "0.1",
+      "pass": true
+    },
+    {
+      "name": "C.2 2026-12-21 报表口径 EV/EBITDA",
+      "actual": "4.5998",
+      "expected": "4.6000",
+      "diff": "0.0002",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "C.3 公众流通盘市值 (亿港元)",
+      "actual": "310.8104",
+      "expected": "310.8100",
+      "diff": "0.0004",
+      "tol": "0.05",
+      "pass": true
+    },
+    {
+      "name": "C.4 南向参考持仓占总股本 (%)",
+      "actual": "2.2364",
+      "expected": "2.2400",
+      "diff": "0.0036",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "C.5 南向参考持仓占真实公众流通盘 (%)",
+      "actual": "6.3841",
+      "expected": "6.3800",
+      "diff": "0.0041",
+      "tol": "0.05",
+      "pass": true
+    },
+    {
+      "name": "D.1 税前股息率 (%)",
+      "actual": "6.1700",
+      "expected": "6.1700",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "D.2 港股通个人 20% 税后息率 (%)",
+      "actual": "4.9300",
+      "expected": "4.9300",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "D.3 现价等额回购注销股本占比 (%)",
+      "actual": "6.1686",
+      "expected": "6.1700",
+      "diff": "0.0014",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "D.4 现价等额回购静态 EPS 增厚 (%)",
+      "actual": "6.5741",
+      "expected": "6.5700",
+      "diff": "0.0041",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "D.5 现价等额回购 BVPS 稀释 (%)",
+      "actual": "-3.4793",
+      "expected": "-3.4700",
+      "diff": "0.0093",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "D.6 卡航回购静态 EPS 增厚 (%)",
+      "actual": "10.5749",
+      "expected": "10.5800",
+      "diff": "0.0051",
+      "tol": "0.02",
+      "pass": true
+    }
+  ]
+}
