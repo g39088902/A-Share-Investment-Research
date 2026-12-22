@@ -1,0 +1,1772 @@
+{
+  "meta": {
+    "company": "国泰航空",
+    "ticker": "00293.HK",
+    "chapter": "第2章：单位成本曲线（Cost/ATK）、航油套保机制与非对称盈利模型",
+    "valuation_date": "2026-12-21",
+    "close_hkd": "14.590",
+    "shares_total": "6081128038",
+    "mcap_hkdb": "887.24",
+    "fx_safe_20261221": {
+      "HKD_CNY": "0.85630",
+      "USD_CNY": "6.7083",
+      "SGD_CNY": "5.1510",
+      "EUR_CNY": "7.1627",
+      "100JPY_CNY": "4.1475",
+      "USD_HKD_implied": "7.8341",
+      "SGD_HKD_implied": "6.0154",
+      "EUR_HKD_implied": "8.3647"
+    },
+    "generated_by": "verify_ch2_20261222.py"
+  },
+  "checks_summary": {
+    "total": 94,
+    "passed": 94,
+    "failed": 0
+  },
+  "module_a_cost_atk": {
+    "group_opex_hkdm": {
+      "FY22": {
+        "staff": "10646",
+        "inflight": "694",
+        "landing": "5590",
+        "fuel": "10488",
+        "maint": "3206",
+        "ac_da_rent": "9884",
+        "other_da_rent": "2544",
+        "others": "4513",
+        "opex_total": "47565",
+        "net_fin": "2909"
+      },
+      "FY23": {
+        "staff": "14785",
+        "inflight": "3026",
+        "landing": "11190",
+        "fuel": "24989",
+        "maint": "7357",
+        "ac_da_rent": "9860",
+        "other_da_rent": "2578",
+        "others": "7701",
+        "opex_total": "81486",
+        "net_fin": "2733"
+      },
+      "FY24": {
+        "staff": "16840",
+        "inflight": "4175",
+        "landing": "14023",
+        "fuel": "28260",
+        "maint": "8498",
+        "ac_da_rent": "9801",
+        "other_da_rent": "2709",
+        "others": "6888",
+        "opex_total": "91194",
+        "net_fin": "3056"
+      },
+      "FY25": {
+        "staff": "20080",
+        "inflight": "5668",
+        "landing": "17203",
+        "fuel": "31344",
+        "maint": "9877",
+        "ac_da_rent": "9285",
+        "other_da_rent": "2819",
+        "others": "6417",
+        "opex_total": "102693",
+        "net_fin": "2677"
+      },
+      "25H1": {
+        "staff": "9382",
+        "inflight": "2583",
+        "landing": "8076",
+        "fuel": "14654",
+        "maint": "4295",
+        "ac_da_rent": "4589",
+        "other_da_rent": "1401",
+        "others": "3403",
+        "opex_total": "48383",
+        "net_fin": "1477"
+      },
+      "26H1": {
+        "staff": "10287",
+        "inflight": "3140",
+        "landing": "9367",
+        "fuel": "23224",
+        "maint": "5648",
+        "ac_da_rent": "4739",
+        "other_da_rent": "1522",
+        "others": "3539",
+        "opex_total": "61466",
+        "net_fin": "1088"
+      },
+      "TTM": {
+        "staff": "20985",
+        "inflight": "6225",
+        "landing": "18494",
+        "fuel": "39914",
+        "maint": "11230",
+        "ac_da_rent": "9435",
+        "other_da_rent": "2940",
+        "others": "6553",
+        "opex_total": "115776",
+        "net_fin": "2288"
+      }
+    },
+    "company_opex_hkdm": {
+      "FY23": {
+        "staff": "11839",
+        "inflight": "2986",
+        "landing": "10110",
+        "fuel": "22932",
+        "maint": "6270",
+        "ac_da_rent": "9152",
+        "other_da_rent": "1854",
+        "others": "8609",
+        "opex_total": "73752",
+        "net_fin": "1546",
+        "tot_incl_fin": "75298",
+        "atk_m": "21225",
+        "rtk_m": "15090",
+        "ask_m": "85607",
+        "off_with_fuel": "3.55",
+        "off_ex_fuel": "2.47",
+        "block_h_k": "492",
+        "departures_k": "90",
+        "util_h": "7.7",
+        "fuel_bbl_per_m_atk": "1241"
+      },
+      "FY24": {
+        "staff": "13406",
+        "inflight": "4122",
+        "landing": "12688",
+        "fuel": "25816",
+        "maint": "7367",
+        "ac_da_rent": "9229",
+        "other_da_rent": "1912",
+        "others": "8031",
+        "opex_total": "82571",
+        "net_fin": "1952",
+        "tot_incl_fin": "84523",
+        "atk_m": "24836",
+        "rtk_m": "17362",
+        "ask_m": "111789",
+        "off_with_fuel": "3.40",
+        "off_ex_fuel": "2.36",
+        "block_h_k": "611",
+        "departures_k": "114",
+        "util_h": "9.4",
+        "fuel_bbl_per_m_atk": "1289"
+      },
+      "FY25": {
+        "staff": "16114",
+        "inflight": "5597",
+        "landing": "15435",
+        "fuel": "28715",
+        "maint": "8508",
+        "ac_da_rent": "8582",
+        "other_da_rent": "2100",
+        "others": "8163",
+        "opex_total": "93214",
+        "net_fin": "2329",
+        "tot_incl_fin": "95543",
+        "atk_m": "28773",
+        "rtk_m": "20461",
+        "ask_m": "140681",
+        "off_with_fuel": "3.32",
+        "off_ex_fuel": "2.32",
+        "block_h_k": "737",
+        "departures_k": "134",
+        "util_h": "11.3",
+        "fuel_bbl_per_m_atk": "1327"
+      },
+      "25H1": {
+        "staff": "7444",
+        "inflight": "2548",
+        "landing": "7249",
+        "fuel": "13390",
+        "maint": "3679",
+        "ac_da_rent": "4257",
+        "other_da_rent": "1041",
+        "others": "4268",
+        "opex_total": "43876",
+        "net_fin": "1066",
+        "tot_incl_fin": "44942",
+        "atk_m": "13699",
+        "rtk_m": "9701",
+        "ask_m": "66792",
+        "off_with_fuel": "3.28",
+        "off_ex_fuel": "2.30",
+        "util_h": "10.8",
+        "fuel_bbl_per_m_atk": "1321"
+      },
+      "26H1": {
+        "staff": "8134",
+        "inflight": "3104",
+        "landing": "8530",
+        "fuel": "21299",
+        "maint": "4932",
+        "ac_da_rent": "4431",
+        "other_da_rent": "1113",
+        "others": "4482",
+        "opex_total": "56025",
+        "net_fin": "948",
+        "tot_incl_fin": "56973",
+        "atk_m": "14739",
+        "rtk_m": "10741",
+        "ask_m": "74662",
+        "off_with_fuel": "3.87",
+        "off_ex_fuel": "2.42",
+        "util_h": "11.9",
+        "fuel_bbl_per_m_atk": "1345"
+      },
+      "TTM": {
+        "staff": "16804",
+        "inflight": "6153",
+        "landing": "16716",
+        "fuel": "36624",
+        "maint": "9761",
+        "ac_da_rent": "8756",
+        "other_da_rent": "2172",
+        "others": "8377",
+        "opex_total": "105363",
+        "net_fin": "2211",
+        "tot_incl_fin": "107574",
+        "atk_m": "29813",
+        "rtk_m": "21501",
+        "ask_m": "148551"
+      }
+    },
+    "company_unit_atk": {
+      "FY23": {
+        "with_fuel_incl_fin": "3.5476",
+        "ex_fuel_incl_fin": "2.4672",
+        "with_fuel_op_only": "3.4748",
+        "ex_fuel_op_only": "2.3943",
+        "fuel_pct_incl_fin": "30.45",
+        "fuel_pct_op_only": "31.09",
+        "items_hkd_per_atk": {
+          "staff": "0.5578",
+          "inflight": "0.1407",
+          "landing": "0.4763",
+          "fuel": "1.0804",
+          "maint": "0.2954",
+          "ac_da_rent": "0.4312",
+          "other_da_rent": "0.0873",
+          "others": "0.4056",
+          "net_fin": "0.0728"
+        }
+      },
+      "FY24": {
+        "with_fuel_incl_fin": "3.4032",
+        "ex_fuel_incl_fin": "2.3638",
+        "with_fuel_op_only": "3.3246",
+        "ex_fuel_op_only": "2.2852",
+        "fuel_pct_incl_fin": "30.54",
+        "fuel_pct_op_only": "31.27",
+        "items_hkd_per_atk": {
+          "staff": "0.5398",
+          "inflight": "0.1660",
+          "landing": "0.5109",
+          "fuel": "1.0395",
+          "maint": "0.2966",
+          "ac_da_rent": "0.3716",
+          "other_da_rent": "0.0770",
+          "others": "0.3234",
+          "net_fin": "0.0786"
+        }
+      },
+      "FY25": {
+        "with_fuel_incl_fin": "3.3206",
+        "ex_fuel_incl_fin": "2.3226",
+        "with_fuel_op_only": "3.2396",
+        "ex_fuel_op_only": "2.2417",
+        "fuel_pct_incl_fin": "30.05",
+        "fuel_pct_op_only": "30.81",
+        "items_hkd_per_atk": {
+          "staff": "0.5600",
+          "inflight": "0.1945",
+          "landing": "0.5364",
+          "fuel": "0.9980",
+          "maint": "0.2957",
+          "ac_da_rent": "0.2983",
+          "other_da_rent": "0.0730",
+          "others": "0.2837",
+          "net_fin": "0.0809"
+        }
+      },
+      "25H1": {
+        "with_fuel_incl_fin": "3.2807",
+        "ex_fuel_incl_fin": "2.3032",
+        "with_fuel_op_only": "3.2029",
+        "ex_fuel_op_only": "2.2254",
+        "fuel_pct_incl_fin": "29.79",
+        "fuel_pct_op_only": "30.52",
+        "items_hkd_per_atk": {
+          "staff": "0.5434",
+          "inflight": "0.1860",
+          "landing": "0.5292",
+          "fuel": "0.9774",
+          "maint": "0.2686",
+          "ac_da_rent": "0.3108",
+          "other_da_rent": "0.0760",
+          "others": "0.3116",
+          "net_fin": "0.0778"
+        }
+      },
+      "26H1": {
+        "with_fuel_incl_fin": "3.8655",
+        "ex_fuel_incl_fin": "2.4204",
+        "with_fuel_op_only": "3.8011",
+        "ex_fuel_op_only": "2.3561",
+        "fuel_pct_incl_fin": "37.38",
+        "fuel_pct_op_only": "38.02",
+        "items_hkd_per_atk": {
+          "staff": "0.5519",
+          "inflight": "0.2106",
+          "landing": "0.5787",
+          "fuel": "1.4451",
+          "maint": "0.3346",
+          "ac_da_rent": "0.3006",
+          "other_da_rent": "0.0755",
+          "others": "0.3041",
+          "net_fin": "0.0643"
+        }
+      },
+      "TTM": {
+        "with_fuel_incl_fin": "3.6083",
+        "ex_fuel_incl_fin": "2.3798",
+        "with_fuel_op_only": "3.5341",
+        "ex_fuel_op_only": "2.3057",
+        "fuel_pct_incl_fin": "34.05",
+        "fuel_pct_op_only": "34.76",
+        "items_hkd_per_atk": {
+          "staff": "0.5636",
+          "inflight": "0.2064",
+          "landing": "0.5607",
+          "fuel": "1.2285",
+          "maint": "0.3274",
+          "ac_da_rent": "0.2937",
+          "other_da_rent": "0.0729",
+          "others": "0.2810",
+          "net_fin": "0.0742"
+        }
+      }
+    },
+    "ex_fuel_atk_bridge_25h1_to_26h1": {
+      "staff": {
+        "25H1": "0.5434",
+        "26H1": "0.5519",
+        "delta_hkd": "0.0085",
+        "pct_change": "1.6"
+      },
+      "inflight": {
+        "25H1": "0.1860",
+        "26H1": "0.2106",
+        "delta_hkd": "0.0246",
+        "pct_change": "13.2"
+      },
+      "landing": {
+        "25H1": "0.5292",
+        "26H1": "0.5787",
+        "delta_hkd": "0.0496",
+        "pct_change": "9.4"
+      },
+      "maint": {
+        "25H1": "0.2686",
+        "26H1": "0.3346",
+        "delta_hkd": "0.0661",
+        "pct_change": "24.6"
+      },
+      "ac_da_rent": {
+        "25H1": "0.3108",
+        "26H1": "0.3006",
+        "delta_hkd": "-0.0101",
+        "pct_change": "-3.3"
+      },
+      "other_da_rent": {
+        "25H1": "0.0760",
+        "26H1": "0.0755",
+        "delta_hkd": "-0.0005",
+        "pct_change": "-0.6"
+      },
+      "others": {
+        "25H1": "0.3116",
+        "26H1": "0.3041",
+        "delta_hkd": "-0.0075",
+        "pct_change": "-2.4"
+      },
+      "net_fin": {
+        "25H1": "0.0778",
+        "26H1": "0.0643",
+        "delta_hkd": "-0.0135",
+        "pct_change": "-17.3"
+      }
+    },
+    "comp_atk_per_ask_26h1": "0.1974",
+    "comp_atk_per_ask_fy25": "0.2045",
+    "comp_naive_cask_ex_hkc_for_reference_only": "47.8"
+  },
+  "module_b_global_peers": {
+    "track1_fsc": [
+      {
+        "name": "国泰本部 Cathay Pacific",
+        "period": "26H1",
+        "metric_raw": "HK$2.42/ATK (含净财务费)",
+        "raw_val": "2.42",
+        "unit_type": "ATK",
+        "ccy": "HKD",
+        "val_hkd_per_atk": "2.42",
+        "val_rmb_per_atk": "2.0722",
+        "note": "含全货机与腹舱，纯经营不含油 HK$2.36/ATK；25H1 HK$2.30/ATK",
+        "val_hkc_per_ask": null,
+        "val_rmb_per_ask": null
+      },
+      {
+        "name": "新加坡航空 SIA (母公司)",
+        "period": "1HFY26/27",
+        "metric_raw": "S¢6.0/ASK (ex-fuel)",
+        "raw_val": "6.0",
+        "unit_type": "ASK",
+        "ccy": "SGD",
+        "val_hkc_per_ask": "36.1",
+        "val_rmb_per_ask": "0.3091",
+        "note": "SIA 官方剔除货运分部之纯客运 ex-fuel unit cost（含油 S¢10.4）",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      },
+      {
+        "name": "汉莎 Network Airlines",
+        "period": "9M26",
+        "metric_raw": "€¢6.9/ASK (ex-fuel & ETS)",
+        "raw_val": "6.9",
+        "unit_type": "ASK",
+        "ccy": "EUR",
+        "val_hkc_per_ask": "57.7",
+        "val_rmb_per_ask": "0.4942",
+        "note": "不含燃油与欧盟碳排放 ETS 成本（含 RASK €¢9.8）",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      },
+      {
+        "name": "达美航空 Delta (DAL)",
+        "period": "9M26",
+        "metric_raw": "US¢14.39/ASM (CASM-Ex)",
+        "raw_val": "14.39",
+        "unit_type": "ASM",
+        "ccy": "USD",
+        "val_hkc_per_ask": "70.0",
+        "val_rmb_per_ask": "0.5998",
+        "note": "US GAAP 非 GAAP CASM-Ex（剔油与炼厂外销）；含油 CASM US¢22.88/ASM",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      },
+      {
+        "name": "中国国航 Air China",
+        "period": "26H1",
+        "metric_raw": "RMB 0.3106/ASK (非油)",
+        "raw_val": "0.3106",
+        "unit_type": "ASK",
+        "ccy": "CNY",
+        "val_hkc_per_ask": "36.3",
+        "val_rmb_per_ask": "0.3106",
+        "note": "CAS 营业成本口径；全口径含油 CASK 0.4920 元 / CATK 3.9201 元",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      },
+      {
+        "name": "南方航空 CSA",
+        "period": "26H1",
+        "metric_raw": "RMB 0.2986/ASK (非油)",
+        "raw_val": "0.2986",
+        "unit_type": "ASK",
+        "ccy": "CNY",
+        "val_hkc_per_ask": "34.9",
+        "val_rmb_per_ask": "0.2986",
+        "note": "并表南航物流 20 架全货机，分子含货机成本",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      },
+      {
+        "name": "中国东航 CEA",
+        "period": "26H1",
+        "metric_raw": "RMB 0.2856/ASK (非油)",
+        "raw_val": "0.2856",
+        "unit_type": "ASK",
+        "ccy": "CNY",
+        "val_hkc_per_ask": "33.4",
+        "val_rmb_per_ask": "0.2856",
+        "note": "纯客机腹舱模式",
+        "val_hkd_per_atk": null,
+        "val_rmb_per_atk": null
+      }
+    ],
+    "track2_lcc": [
+      {
+        "name": "HK Express (国泰旗下)",
+        "period": "26H1",
+        "raw": "HK¢32.3/ASK",
+        "val_hkc_per_ask": "32.3",
+        "val_rmb_per_ask": "0.2766",
+        "with_fuel_hkc": "47.1",
+        "rask_pax_hkc": "43.9",
+        "plf_pct": "80.9",
+        "note": "含油 CASK 47.1 > 总 RASK 46.3；主因航段短/香港人工起降贵"
+      },
+      {
+        "name": "酷航 Scoot (新航旗下)",
+        "period": "1HFY26/27",
+        "raw": "S¢4.3/ASK",
+        "val_hkc_per_ask": "25.9",
+        "val_rmb_per_ask": "0.2215",
+        "with_fuel_hkc": "42.7",
+        "rask_pax_hkc": "39.7",
+        "plf_pct": "90.8",
+        "note": "宽体机(787)拉长航距+90.8%高客座率"
+      },
+      {
+        "name": "春秋航空 Spring",
+        "period": "26H1",
+        "raw": "RMB 0.1915/ASK",
+        "val_hkc_per_ask": "22.4",
+        "val_rmb_per_ask": "0.1915",
+        "with_fuel_hkc": "38.2",
+        "rask_pax_hkc": "41.7",
+        "plf_pct": "92.59",
+        "note": "单一 A320 系列、10.73h 高日利用、内地低起降人工"
+      },
+      {
+        "name": "吉祥航空 Juneyao",
+        "period": "26H1",
+        "raw": "RMB 0.2345/ASK",
+        "val_hkc_per_ask": "27.4",
+        "val_rmb_per_ask": "0.2345",
+        "with_fuel_hkc": "45.6",
+        "rask_pax_hkc": "46.5",
+        "plf_pct": "87.00",
+        "note": "混合全服务/准低成本，含少量 787 宽体"
+      },
+      {
+        "name": "Eurowings (汉莎点对点)",
+        "period": "9M26",
+        "raw": "€¢5.8/ASK",
+        "val_hkc_per_ask": "48.5",
+        "val_rmb_per_ask": "0.4154",
+        "with_fuel_hkc": null,
+        "rask_pax_hkc": "68.6",
+        "plf_pct": "86.4",
+        "note": "不含燃油与 ETS，欧洲高人工与罢工成本显著"
+      }
+    ],
+    "cx_vs_ca_catk_26h1_rmb": {
+      "cx_incl_fin_rmb": "3.3139",
+      "cx_op_only_rmb": "3.2549",
+      "ca_cas_rmb": "3.9201"
+    }
+  },
+  "module_c_fuel_hedging": {
+    "fuel_history_group": {
+      "FY22": {
+        "gross_hkdm": "14127",
+        "hedge_loss_gain_hkdm": "-3639",
+        "net_hkdm": "10488",
+        "bbl_m": "13.3",
+        "gross_hkd_per_bbl": "1062.18",
+        "net_hkd_per_bbl": "788.57",
+        "gross_usd_per_bbl_780": "136.18",
+        "net_usd_per_bbl_780": "101.10"
+      },
+      "FY23": {
+        "gross_hkdm": "25683",
+        "hedge_loss_gain_hkdm": "-694",
+        "net_hkdm": "24989",
+        "bbl_m": "28.8",
+        "gross_hkd_per_bbl": "891.77",
+        "net_hkd_per_bbl": "867.67",
+        "gross_usd_per_bbl_780": "114.33",
+        "net_usd_per_bbl_780": "111.24"
+      },
+      "FY24": {
+        "gross_hkdm": "28295",
+        "hedge_loss_gain_hkdm": "-35",
+        "net_hkdm": "28260",
+        "bbl_m": "35.1",
+        "gross_hkd_per_bbl": "806.13",
+        "net_hkd_per_bbl": "805.13",
+        "gross_usd_per_bbl_780": "103.35",
+        "net_usd_per_bbl_780": "103.22"
+      },
+      "FY25": {
+        "gross_hkdm": "30637",
+        "hedge_loss_gain_hkdm": "707",
+        "net_hkdm": "31344",
+        "bbl_m": "41.7",
+        "gross_hkd_per_bbl": "734.70",
+        "net_hkd_per_bbl": "751.65",
+        "gross_usd_per_bbl_780": "94.19",
+        "net_usd_per_bbl_780": "96.37"
+      },
+      "25H1": {
+        "gross_hkdm": "14436",
+        "hedge_loss_gain_hkdm": "218",
+        "net_hkdm": "14654",
+        "bbl_m": "19.8",
+        "gross_hkd_per_bbl": "729.09",
+        "net_hkd_per_bbl": "740.10",
+        "gross_usd_per_bbl_780": "93.47",
+        "net_usd_per_bbl_780": "94.88"
+      },
+      "26H1": {
+        "gross_hkdm": "24102",
+        "hedge_loss_gain_hkdm": "-878",
+        "net_hkdm": "23224",
+        "bbl_m": "21.6",
+        "gross_hkd_per_bbl": "1115.83",
+        "net_hkd_per_bbl": "1075.19",
+        "gross_usd_per_bbl_780": "143.06",
+        "net_usd_per_bbl_780": "137.84"
+      }
+    },
+    "hedge_ladder_25ye_vector": [
+      {
+        "q": "1Q26",
+        "cover_pct": "30.30",
+        "strike_brent_usd": "73.01"
+      },
+      {
+        "q": "2Q26",
+        "cover_pct": "32.58",
+        "strike_brent_usd": "70.65"
+      },
+      {
+        "q": "3Q26",
+        "cover_pct": "32.99",
+        "strike_brent_usd": "68.52"
+      },
+      {
+        "q": "4Q26",
+        "cover_pct": "34.01",
+        "strike_brent_usd": "66.89"
+      },
+      {
+        "q": "1Q27",
+        "cover_pct": "30.60",
+        "strike_brent_usd": "65.68"
+      },
+      {
+        "q": "2Q27",
+        "cover_pct": "24.51",
+        "strike_brent_usd": "65.17"
+      },
+      {
+        "q": "3Q27",
+        "cover_pct": "16.49",
+        "strike_brent_usd": "64.66"
+      },
+      {
+        "q": "4Q27",
+        "cover_pct": "7.10",
+        "strike_brent_usd": "63.47"
+      }
+    ],
+    "hedge_summary": {
+      "avg_cover_y1_2026_pct": "32.47",
+      "wt_strike_y1_2026_usd": "69.67",
+      "avg_cover_y2_2027_pct": "19.68",
+      "wt_strike_y2_2027_usd": "65.11",
+      "note28_notional_bbl_m": "24.5",
+      "note28_fv_liability_hkdm": "-1330",
+      "implied_proj_annual_bbl_m": "47.0",
+      "implied_fwd_brent_from_fv_usd": "60.99",
+      "implied_fwd_brent_from_sens_posttax_usd": "61.79",
+      "deriv_net_25ye_hkdm": "-1629",
+      "deriv_net_26h1_hkdm": "666",
+      "deriv_swing_26h1_hkdm": "2295",
+      "cf_hedge_reserve_25ye_hkdm": "-1021",
+      "cf_hedge_reserve_26h1_hkdm": "1008",
+      "avg_cover_26h2_27_18m_pct": "24.28",
+      "avg_strike_26h2_27_18m_usd": "66.30",
+      "hedged_bbl_26h2_27_18m_m": "16.8",
+      "hedged_bbl_26h2_m": "7.7",
+      "avg_strike_26h2_usd": "67.69"
+    },
+    "crack_spread_matrix_26h2": [
+      {
+        "brent_usd": "55",
+        "hedge_gain_hkdm": "-763",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "70",
+            "gross_hkdm": "12558",
+            "hedge_gain_hkdm": "-763",
+            "net_hkdm": "13321",
+            "eff_offset_vs_85_pct": "28.3"
+          },
+          "crack_25": {
+            "jet_usd": "80",
+            "gross_hkdm": "14352",
+            "hedge_gain_hkdm": "-763",
+            "net_hkdm": "15115",
+            "eff_offset_vs_85_pct": "85.0"
+          },
+          "crack_40": {
+            "jet_usd": "95",
+            "gross_hkdm": "17043",
+            "hedge_gain_hkdm": "-763",
+            "net_hkdm": "17806",
+            "eff_offset_vs_85_pct": "-42.5"
+          },
+          "crack_60": {
+            "jet_usd": "115",
+            "gross_hkdm": "20631",
+            "hedge_gain_hkdm": "-763",
+            "net_hkdm": "21394",
+            "eff_offset_vs_85_pct": "-14.2"
+          }
+        }
+      },
+      {
+        "brent_usd": "60",
+        "hedge_gain_hkdm": "-462",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "75",
+            "gross_hkdm": "13455",
+            "hedge_gain_hkdm": "-462",
+            "net_hkdm": "13917",
+            "eff_offset_vs_85_pct": "25.8"
+          },
+          "crack_25": {
+            "jet_usd": "85",
+            "gross_hkdm": "15249",
+            "hedge_gain_hkdm": "-462",
+            "net_hkdm": "15711",
+            "eff_offset_vs_85_pct": "N/A"
+          },
+          "crack_40": {
+            "jet_usd": "100",
+            "gross_hkdm": "17940",
+            "hedge_gain_hkdm": "-462",
+            "net_hkdm": "18402",
+            "eff_offset_vs_85_pct": "-17.2"
+          },
+          "crack_60": {
+            "jet_usd": "120",
+            "gross_hkdm": "21528",
+            "hedge_gain_hkdm": "-462",
+            "net_hkdm": "21990",
+            "eff_offset_vs_85_pct": "-7.4"
+          }
+        }
+      },
+      {
+        "brent_usd": "65",
+        "hedge_gain_hkdm": "-162",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "80",
+            "gross_hkdm": "14352",
+            "hedge_gain_hkdm": "-162",
+            "net_hkdm": "14514",
+            "eff_offset_vs_85_pct": "18.0"
+          },
+          "crack_25": {
+            "jet_usd": "90",
+            "gross_hkdm": "16146",
+            "hedge_gain_hkdm": "-162",
+            "net_hkdm": "16308",
+            "eff_offset_vs_85_pct": "-18.0"
+          },
+          "crack_40": {
+            "jet_usd": "105",
+            "gross_hkdm": "18837",
+            "hedge_gain_hkdm": "-162",
+            "net_hkdm": "18999",
+            "eff_offset_vs_85_pct": "-4.5"
+          },
+          "crack_60": {
+            "jet_usd": "125",
+            "gross_hkdm": "22425",
+            "hedge_gain_hkdm": "-162",
+            "net_hkdm": "22587",
+            "eff_offset_vs_85_pct": "-2.3"
+          }
+        }
+      },
+      {
+        "brent_usd": "70",
+        "hedge_gain_hkdm": "139",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "85",
+            "gross_hkdm": "15249",
+            "hedge_gain_hkdm": "139",
+            "net_hkdm": "15110",
+            "eff_offset_vs_85_pct": "N/A"
+          },
+          "crack_25": {
+            "jet_usd": "95",
+            "gross_hkdm": "17043",
+            "hedge_gain_hkdm": "139",
+            "net_hkdm": "16904",
+            "eff_offset_vs_85_pct": "7.7"
+          },
+          "crack_40": {
+            "jet_usd": "110",
+            "gross_hkdm": "19734",
+            "hedge_gain_hkdm": "139",
+            "net_hkdm": "19595",
+            "eff_offset_vs_85_pct": "3.1"
+          },
+          "crack_60": {
+            "jet_usd": "130",
+            "gross_hkdm": "23322",
+            "hedge_gain_hkdm": "139",
+            "net_hkdm": "23183",
+            "eff_offset_vs_85_pct": "1.7"
+          }
+        }
+      },
+      {
+        "brent_usd": "80",
+        "hedge_gain_hkdm": "740",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "95",
+            "gross_hkdm": "17043",
+            "hedge_gain_hkdm": "740",
+            "net_hkdm": "16303",
+            "eff_offset_vs_85_pct": "41.2"
+          },
+          "crack_25": {
+            "jet_usd": "105",
+            "gross_hkdm": "18837",
+            "hedge_gain_hkdm": "740",
+            "net_hkdm": "18097",
+            "eff_offset_vs_85_pct": "20.6"
+          },
+          "crack_40": {
+            "jet_usd": "120",
+            "gross_hkdm": "21528",
+            "hedge_gain_hkdm": "740",
+            "net_hkdm": "20788",
+            "eff_offset_vs_85_pct": "11.8"
+          },
+          "crack_60": {
+            "jet_usd": "140",
+            "gross_hkdm": "25116",
+            "hedge_gain_hkdm": "740",
+            "net_hkdm": "24376",
+            "eff_offset_vs_85_pct": "7.5"
+          }
+        }
+      },
+      {
+        "brent_usd": "95",
+        "hedge_gain_hkdm": "1641",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "110",
+            "gross_hkdm": "19734",
+            "hedge_gain_hkdm": "1641",
+            "net_hkdm": "18093",
+            "eff_offset_vs_85_pct": "36.6"
+          },
+          "crack_25": {
+            "jet_usd": "120",
+            "gross_hkdm": "21528",
+            "hedge_gain_hkdm": "1641",
+            "net_hkdm": "19887",
+            "eff_offset_vs_85_pct": "26.1"
+          },
+          "crack_40": {
+            "jet_usd": "135",
+            "gross_hkdm": "24219",
+            "hedge_gain_hkdm": "1641",
+            "net_hkdm": "22578",
+            "eff_offset_vs_85_pct": "18.3"
+          },
+          "crack_60": {
+            "jet_usd": "155",
+            "gross_hkdm": "27807",
+            "hedge_gain_hkdm": "1641",
+            "net_hkdm": "26166",
+            "eff_offset_vs_85_pct": "13.1"
+          }
+        }
+      },
+      {
+        "brent_usd": "110",
+        "hedge_gain_hkdm": "2543",
+        "cells": {
+          "crack_15": {
+            "jet_usd": "125",
+            "gross_hkdm": "22425",
+            "hedge_gain_hkdm": "2543",
+            "net_hkdm": "19882",
+            "eff_offset_vs_85_pct": "35.4"
+          },
+          "crack_25": {
+            "jet_usd": "135",
+            "gross_hkdm": "24219",
+            "hedge_gain_hkdm": "2543",
+            "net_hkdm": "21676",
+            "eff_offset_vs_85_pct": "28.3"
+          },
+          "crack_40": {
+            "jet_usd": "150",
+            "gross_hkdm": "26910",
+            "hedge_gain_hkdm": "2543",
+            "net_hkdm": "24367",
+            "eff_offset_vs_85_pct": "21.8"
+          },
+          "crack_60": {
+            "jet_usd": "170",
+            "gross_hkdm": "30498",
+            "hedge_gain_hkdm": "2543",
+            "net_hkdm": "27955",
+            "eff_offset_vs_85_pct": "16.7"
+          }
+        }
+      }
+    ]
+  },
+  "module_d_recovery_and_asymmetric_model": {
+    "h1_26_yoy_decomposition": {
+      "gross_fuel_delta_hkdm": "9666",
+      "vol_effect_9pct_hkdm": "1299.2",
+      "pure_price_effect_hkdm": "8366.8",
+      "hedge_yoy_swing_hkdm": "1096",
+      "cx_pax_yield_rev_hkdm": "3724.0",
+      "cx_cargo_yield_rev_hkdm": "2121.6",
+      "hke_pax_yield_rev_hkdm": "846.2",
+      "grp_yield_rev_total_hkdm": "6691.8",
+      "me_3reg_pulse_hkdm": "2594.1",
+      "raw_yield_recovery_pct": "80.0",
+      "raw_total_recovery_incl_hedge_pct": "93.1",
+      "ex_me_yield_recovery_pct": "49.0",
+      "ex_me_total_recovery_incl_hedge_pct": "62.1",
+      "ex_me_ai50_yield_recovery_pct": "36.3",
+      "air_china_ch2_pax_recovery_pct": "26.74"
+    },
+    "asymmetric_ttm_matrix": [
+      {
+        "oil_chg_pct": "-25",
+        "buffer_pct": "50",
+        "cells": {
+          "y_-8": {
+            "np_asym_hkdb": "73.88",
+            "pe_asym": "12.01",
+            "np_lin45_hkdb": "78.05",
+            "diff_vs_lin45_hkdb": "-4.17",
+            "np_unhedged_hkdb": "115.54",
+            "pe_unhedged": "7.68"
+          },
+          "y_-4": {
+            "np_asym_hkdb": "113.79",
+            "pe_asym": "7.80",
+            "np_lin45_hkdb": "117.96",
+            "diff_vs_lin45_hkdb": "-4.17",
+            "np_unhedged_hkdb": "155.45",
+            "pe_unhedged": "5.71"
+          },
+          "y_0": {
+            "np_asym_hkdb": "153.70",
+            "pe_asym": "5.77",
+            "np_lin45_hkdb": "157.87",
+            "diff_vs_lin45_hkdb": "-4.17",
+            "np_unhedged_hkdb": "195.36",
+            "pe_unhedged": "4.54"
+          },
+          "y_4": {
+            "np_asym_hkdb": "193.61",
+            "pe_asym": "4.58",
+            "np_lin45_hkdb": "197.78",
+            "diff_vs_lin45_hkdb": "-4.17",
+            "np_unhedged_hkdb": "235.27",
+            "pe_unhedged": "3.77"
+          }
+        }
+      },
+      {
+        "oil_chg_pct": "-15",
+        "buffer_pct": "50",
+        "cells": {
+          "y_-8": {
+            "np_asym_hkdb": "57.22",
+            "pe_asym": "15.51",
+            "np_lin45_hkdb": "59.72",
+            "diff_vs_lin45_hkdb": "-2.50",
+            "np_unhedged_hkdb": "82.21",
+            "pe_unhedged": "10.79"
+          },
+          "y_-4": {
+            "np_asym_hkdb": "97.13",
+            "pe_asym": "9.13",
+            "np_lin45_hkdb": "99.63",
+            "diff_vs_lin45_hkdb": "-2.50",
+            "np_unhedged_hkdb": "122.12",
+            "pe_unhedged": "7.27"
+          },
+          "y_0": {
+            "np_asym_hkdb": "137.04",
+            "pe_asym": "6.47",
+            "np_lin45_hkdb": "139.54",
+            "diff_vs_lin45_hkdb": "-2.50",
+            "np_unhedged_hkdb": "162.03",
+            "pe_unhedged": "5.48"
+          },
+          "y_4": {
+            "np_asym_hkdb": "176.95",
+            "pe_asym": "5.01",
+            "np_lin45_hkdb": "179.45",
+            "diff_vs_lin45_hkdb": "-2.50",
+            "np_unhedged_hkdb": "201.94",
+            "pe_unhedged": "4.39"
+          }
+        }
+      },
+      {
+        "oil_chg_pct": "0",
+        "buffer_pct": "0",
+        "cells": {
+          "y_-8": {
+            "np_asym_hkdb": "32.22",
+            "pe_asym": "27.54",
+            "np_lin45_hkdb": "32.22",
+            "diff_vs_lin45_hkdb": "0.00",
+            "np_unhedged_hkdb": "32.22",
+            "pe_unhedged": "27.54"
+          },
+          "y_-4": {
+            "np_asym_hkdb": "72.13",
+            "pe_asym": "12.30",
+            "np_lin45_hkdb": "72.13",
+            "diff_vs_lin45_hkdb": "0.00",
+            "np_unhedged_hkdb": "72.13",
+            "pe_unhedged": "12.30"
+          },
+          "y_0": {
+            "np_asym_hkdb": "112.04",
+            "pe_asym": "7.92",
+            "np_lin45_hkdb": "112.04",
+            "diff_vs_lin45_hkdb": "0.00",
+            "np_unhedged_hkdb": "112.04",
+            "pe_unhedged": "7.92"
+          },
+          "y_4": {
+            "np_asym_hkdb": "151.95",
+            "pe_asym": "5.84",
+            "np_lin45_hkdb": "151.95",
+            "diff_vs_lin45_hkdb": "0.00",
+            "np_unhedged_hkdb": "151.95",
+            "pe_unhedged": "5.84"
+          }
+        }
+      },
+      {
+        "oil_chg_pct": "15",
+        "buffer_pct": "35",
+        "cells": {
+          "y_-8": {
+            "np_asym_hkdb": "-0.27",
+            "pe_asym": "亏损",
+            "np_lin45_hkdb": "4.72",
+            "diff_vs_lin45_hkdb": "-5.00",
+            "np_unhedged_hkdb": "-17.77",
+            "pe_unhedged": "亏损"
+          },
+          "y_-4": {
+            "np_asym_hkdb": "39.64",
+            "pe_asym": "22.39",
+            "np_lin45_hkdb": "44.63",
+            "diff_vs_lin45_hkdb": "-5.00",
+            "np_unhedged_hkdb": "22.14",
+            "pe_unhedged": "40.08"
+          },
+          "y_0": {
+            "np_asym_hkdb": "79.55",
+            "pe_asym": "11.15",
+            "np_lin45_hkdb": "84.54",
+            "diff_vs_lin45_hkdb": "-5.00",
+            "np_unhedged_hkdb": "62.05",
+            "pe_unhedged": "14.30"
+          },
+          "y_4": {
+            "np_asym_hkdb": "119.46",
+            "pe_asym": "7.43",
+            "np_lin45_hkdb": "124.45",
+            "diff_vs_lin45_hkdb": "-5.00",
+            "np_unhedged_hkdb": "101.96",
+            "pe_unhedged": "8.70"
+          }
+        }
+      },
+      {
+        "oil_chg_pct": "30",
+        "buffer_pct": "35",
+        "cells": {
+          "y_-8": {
+            "np_asym_hkdb": "-32.77",
+            "pe_asym": "亏损",
+            "np_lin45_hkdb": "-22.77",
+            "diff_vs_lin45_hkdb": "-10.00",
+            "np_unhedged_hkdb": "-67.76",
+            "pe_unhedged": "亏损"
+          },
+          "y_-4": {
+            "np_asym_hkdb": "7.14",
+            "pe_asym": "124.26",
+            "np_lin45_hkdb": "17.14",
+            "diff_vs_lin45_hkdb": "-10.00",
+            "np_unhedged_hkdb": "-27.85",
+            "pe_unhedged": "亏损"
+          },
+          "y_0": {
+            "np_asym_hkdb": "47.05",
+            "pe_asym": "18.86",
+            "np_lin45_hkdb": "57.05",
+            "diff_vs_lin45_hkdb": "-10.00",
+            "np_unhedged_hkdb": "12.06",
+            "pe_unhedged": "73.60"
+          },
+          "y_4": {
+            "np_asym_hkdb": "86.96",
+            "pe_asym": "10.20",
+            "np_lin45_hkdb": "96.96",
+            "diff_vs_lin45_hkdb": "-10.00",
+            "np_unhedged_hkdb": "51.97",
+            "pe_unhedged": "17.07"
+          }
+        }
+      }
+    ],
+    "normalized_yield_minus6_oil_table": [
+      {
+        "oil_chg_pct": "-25",
+        "np_hkdb": "93.84",
+        "pe": "9.46"
+      },
+      {
+        "oil_chg_pct": "-15",
+        "np_hkdb": "77.17",
+        "pe": "11.50"
+      },
+      {
+        "oil_chg_pct": "0",
+        "np_hkdb": "52.18",
+        "pe": "17.01"
+      },
+      {
+        "oil_chg_pct": "15",
+        "np_hkdb": "19.68",
+        "pe": "45.08"
+      }
+    ]
+  },
+  "module_e_maint_util_fx_ir_bridge": {
+    "maintenance_metrics": {
+      "FY23": {
+        "comp_maint_hkdm": "6270",
+        "grp_maint_hkdm": "7357",
+        "comp_maint_per_atk": "0.2954",
+        "util_h": "7.7",
+        "comp_maint_per_block_h_hkd": "12744",
+        "comp_maint_per_departure_hkd": "69667"
+      },
+      "FY24": {
+        "comp_maint_hkdm": "7367",
+        "grp_maint_hkdm": "8498",
+        "comp_maint_per_atk": "0.2966",
+        "util_h": "9.4",
+        "comp_maint_per_block_h_hkd": "12057",
+        "comp_maint_per_departure_hkd": "64623"
+      },
+      "FY25": {
+        "comp_maint_hkdm": "8508",
+        "grp_maint_hkdm": "9877",
+        "comp_maint_per_atk": "0.2957",
+        "util_h": "11.3",
+        "comp_maint_per_block_h_hkd": "11544",
+        "comp_maint_per_departure_hkd": "63493"
+      },
+      "25H1": {
+        "comp_maint_hkdm": "3679",
+        "grp_maint_hkdm": "4295",
+        "comp_maint_per_atk": "0.2686",
+        "util_h": "10.8"
+      },
+      "26H1": {
+        "comp_maint_hkdm": "4932",
+        "grp_maint_hkdm": "5648",
+        "comp_maint_per_atk": "0.3346",
+        "util_h": "11.9"
+      }
+    },
+    "comp_maint_per_atk_26h1_yoy_pct": "24.6",
+    "haeco_related_party": {
+      "fy25_assoc_hkdm": "685",
+      "fy25_other_rp_hkdm": "2369",
+      "fy25_share_of_grp_maint_pct": "30.9",
+      "26h1_assoc_hkdm": "85",
+      "26h1_other_rp_hkdm": "1399",
+      "26h1_share_of_grp_maint_pct": "26.3",
+      "26h1_other_rp_yoy_pct": "11.6",
+      "26h1_third_party_maint_hkdm": "4164",
+      "26h1_third_party_maint_yoy_pct": "63.2"
+    },
+    "return_maint_provision_25ye": {
+      "beg": "3161",
+      "add": "533",
+      "reversals": "-479",
+      "utilised": "-242",
+      "end": "2973"
+    },
+    "utilization_ceiling": {
+      "fixed_pool_26h1_hkdm": "9338.9",
+      "fixed_per_atk_26h1_hkd": "0.6336",
+      "scenarios": [
+        {
+          "util_h": "10.8",
+          "fixed_delta_hkd_per_atk": "0.0645",
+          "est_ex_fuel_cost_atk": "2.4849"
+        },
+        {
+          "util_h": "11.3",
+          "fixed_delta_hkd_per_atk": "0.0336",
+          "est_ex_fuel_cost_atk": "2.4540"
+        },
+        {
+          "util_h": "11.9",
+          "fixed_delta_hkd_per_atk": "0.0000",
+          "est_ex_fuel_cost_atk": "2.4204"
+        },
+        {
+          "util_h": "12.3",
+          "fixed_delta_hkd_per_atk": "-0.0206",
+          "est_ex_fuel_cost_atk": "2.3998"
+        },
+        {
+          "util_h": "12.8",
+          "fixed_delta_hkd_per_atk": "-0.0446",
+          "est_ex_fuel_cost_atk": "2.3758"
+        }
+      ]
+    },
+    "fx_forwards_25ye": {
+      "total_outgoing_hkdm": "24364",
+      "rmb_notional_hkdm": "10497",
+      "rmb_fwd_usd_cny": "6.98",
+      "rmb_spot_20261221_usd_cny": "6.7083",
+      "rmb_fwd_vs_spot_diff_pct": "-3.89",
+      "eur_fwd_usd_eur": "0.88",
+      "eur_spot_20261221_usd_eur": "0.9366",
+      "jpy_fwd_usd_jpy": "141.55",
+      "jpy_spot_20261221_usd_jpy": "161.74",
+      "non_usd_hkd_up5_pnl_hkdm": "15",
+      "non_usd_hkd_up5_oci_hkdm": "14367"
+    },
+    "interest_rate_sensitivity_25ye": {
+      "net_variable_exposure_hkdm": "-13045",
+      "plus_25bps_note28_pnl_hkdm": "-28",
+      "plus_25bps_est_posttax_hkdm": "-27.2",
+      "fixed_pct_25ye": "48%",
+      "fixed_pct_26h1": "46%"
+    },
+    "comp_pbt_bridge_25h1_to_26h1": {
+      "base_25h1_pbt": "4776",
+      "rev_pax_cargo": "11660",
+      "rev_other": "671",
+      "cost_employee": "-690",
+      "cost_inflight": "-556",
+      "cost_landing": "-1281",
+      "cost_fuel_net": "-7909",
+      "cost_maint": "-1253",
+      "cost_asset_fin": "-128",
+      "cost_others": "-214",
+      "end_26h1_pbt": "5076"
+    },
+    "comp_vol_vs_yield_rev_26h1": {
+      "pax_cargo_delta_hkdm": "11660",
+      "yield_effect_hkdm": "5845.6",
+      "volume_capacity_effect_hkdm": "5814.4"
+    },
+    "annualized_sens_26h1": {
+      "pax_yield_plus_1hkc_hkdm": "1307",
+      "cargo_yield_plus_1hkc_hkdm": "90",
+      "plf_plus_1pt_hkdm": "987",
+      "clf_plus_1pt_hkdm": "467",
+      "jet_fuel_plus_1usd_per_bbl_hkdm": "359"
+    }
+  },
+  "checks": [
+    {
+      "name": "anchor_hkd_cny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_usd_cny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_sgd_cny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_eur_cny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_mcap_hkdb",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grp_opex_sum_FY22",
+      "passed": true,
+      "detail": "47565 vs 47565"
+    },
+    {
+      "name": "grp_opex_sum_FY23",
+      "passed": true,
+      "detail": "81486 vs 81486"
+    },
+    {
+      "name": "grp_opex_sum_FY24",
+      "passed": true,
+      "detail": "91194 vs 91194"
+    },
+    {
+      "name": "grp_opex_sum_FY25",
+      "passed": true,
+      "detail": "102693 vs 102693"
+    },
+    {
+      "name": "grp_opex_sum_25H1",
+      "passed": true,
+      "detail": "48383 vs 48383"
+    },
+    {
+      "name": "grp_opex_sum_26H1",
+      "passed": true,
+      "detail": "61466 vs 61466"
+    },
+    {
+      "name": "grp_opex_sum_TTM",
+      "passed": true,
+      "detail": "115776 vs 115776"
+    },
+    {
+      "name": "grp_fy25_net_fuel_vs_setup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grp_26h1_net_fuel_vs_setup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grp_ttm_net_fuel_vs_setup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_opex_sum_FY23",
+      "passed": true,
+      "detail": "73752 vs 73752"
+    },
+    {
+      "name": "comp_tot_incl_fin_FY23",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_off_cost_atk_with_fuel_FY23",
+      "passed": true,
+      "detail": "3.55 vs 3.55"
+    },
+    {
+      "name": "comp_off_cost_atk_ex_fuel_FY23",
+      "passed": true,
+      "detail": "2.47 vs 2.47"
+    },
+    {
+      "name": "comp_opex_sum_FY24",
+      "passed": true,
+      "detail": "82571 vs 82571"
+    },
+    {
+      "name": "comp_tot_incl_fin_FY24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_off_cost_atk_with_fuel_FY24",
+      "passed": true,
+      "detail": "3.40 vs 3.40"
+    },
+    {
+      "name": "comp_off_cost_atk_ex_fuel_FY24",
+      "passed": true,
+      "detail": "2.36 vs 2.36"
+    },
+    {
+      "name": "comp_opex_sum_FY25",
+      "passed": true,
+      "detail": "93214 vs 93214"
+    },
+    {
+      "name": "comp_tot_incl_fin_FY25",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_off_cost_atk_with_fuel_FY25",
+      "passed": true,
+      "detail": "3.32 vs 3.32"
+    },
+    {
+      "name": "comp_off_cost_atk_ex_fuel_FY25",
+      "passed": true,
+      "detail": "2.32 vs 2.32"
+    },
+    {
+      "name": "comp_opex_sum_25H1",
+      "passed": true,
+      "detail": "43876 vs 43876"
+    },
+    {
+      "name": "comp_tot_incl_fin_25H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_off_cost_atk_with_fuel_25H1",
+      "passed": true,
+      "detail": "3.28 vs 3.28"
+    },
+    {
+      "name": "comp_off_cost_atk_ex_fuel_25H1",
+      "passed": true,
+      "detail": "2.30 vs 2.30"
+    },
+    {
+      "name": "comp_opex_sum_26H1",
+      "passed": true,
+      "detail": "56025 vs 56025"
+    },
+    {
+      "name": "comp_tot_incl_fin_26H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_off_cost_atk_with_fuel_26H1",
+      "passed": true,
+      "detail": "3.87 vs 3.87"
+    },
+    {
+      "name": "comp_off_cost_atk_ex_fuel_26H1",
+      "passed": true,
+      "detail": "2.42 vs 2.42"
+    },
+    {
+      "name": "comp_opex_sum_TTM",
+      "passed": true,
+      "detail": "105363 vs 105363"
+    },
+    {
+      "name": "comp_tot_incl_fin_TTM",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ex_fuel_atk_bridge_closed",
+      "passed": true,
+      "detail": "0.1171 vs 0.1171"
+    },
+    {
+      "name": "redline_cost_atk_ex_fuel_below_255",
+      "passed": true,
+      "detail": "2.4204"
+    },
+    {
+      "name": "comp_ex_fuel_26h1_matches_chair",
+      "passed": true,
+      "detail": "35674"
+    },
+    {
+      "name": "comp_ex_fuel_26h1_yoy_13_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_fuel_26h1_diff_7909",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_26h1_cask_ex_fuel_32_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_26h1_cask_with_fuel_47_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_26h1_fuel_cask_14_8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_ex_higher_than_scoot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_ex_higher_than_spring",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hke_ex_lower_than_eurowings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cx_vs_ca_catk_lower_in_rmb",
+      "passed": true,
+      "detail": "CX 3.3139 vs CA 3.9201"
+    },
+    {
+      "name": "fuel_net_closed_FY22",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fuel_net_closed_FY23",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fuel_net_closed_FY24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fuel_net_closed_FY25",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fuel_net_closed_25H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fuel_net_closed_26H1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_fuel_price_yoy_matches_53_2",
+      "passed": true,
+      "detail": "53.2%"
+    },
+    {
+      "name": "hedge_y1_strike_matches_note28",
+      "passed": true,
+      "detail": "69.67 vs 69.58"
+    },
+    {
+      "name": "hedge_y2_strike_matches_note28",
+      "passed": true,
+      "detail": "65.11 vs 64.68"
+    },
+    {
+      "name": "implied_proj_annual_bbl_reasonable",
+      "passed": true,
+      "detail": "46.98"
+    },
+    {
+      "name": "note28_brent_fv_reconciled",
+      "passed": true,
+      "detail": "from_FV=60.99, from_sens_posttax=61.79"
+    },
+    {
+      "name": "deriv_net_25ye",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "deriv_net_26h1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "deriv_swing_26h1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cf_hedge_reserve_oci_swing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "crack_blowout_dilutes_hedge_below_10pct",
+      "passed": true,
+      "detail": "offset=7.5%"
+    },
+    {
+      "name": "hedge_1q26_cover_30_30",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_2q26_cover_32_58",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_3q26_cover_32_99",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_4q26_cover_34_01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_1q27_cover_30_60",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_2q27_cover_24_51",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_3q27_cover_16_49",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_4q27_cover_7_10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_26h2_avg_strike_between_66_69",
+      "passed": true,
+      "detail": "67.69"
+    },
+    {
+      "name": "hedge_18m_hedged_bbl_positive",
+      "passed": true,
+      "detail": "16.76"
+    },
+    {
+      "name": "fuel_hist_fy22_fy25_vol_monotone_after_22",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "gross_fuel_delta_9666",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hedge_yoy_swing_1096",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ex_me_yield_recovery_higher_than_ca",
+      "passed": true,
+      "detail": "CX ex-ME 49.0% vs CA 26.74%"
+    },
+    {
+      "name": "ttm_base_np_vs_setup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_traffic_rev_119491",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "asym_matrix_base_112_04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "asym_matrix_base_pe_7_92",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "comp_maint_yoy_34_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grp_maint_yoy_31_5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "third_party_maint_yoy_faster_than_haeco",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ret_maint_rollforward_closed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fx_fwd_total_24364",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fx_sens_total_pnl_1423",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fx_sens_total_oci_13360",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ir_net_var_25ye_minus_13045",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ir_25bps_matches_note28_28m",
+      "passed": true,
+      "detail": "-27.23"
+    },
+    {
+      "name": "comp_pbt_bridge_25_26_closed",
+      "passed": true,
+      "detail": "5076"
+    },
+    {
+      "name": "comp_pax_cargo_delta_11660",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
