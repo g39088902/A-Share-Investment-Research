@@ -1,0 +1,1392 @@
+{
+  "meta": {
+    "company": "深圳机场（000089.SZ）",
+    "chapter": "第3章 资产负债表穿透（59.2亿类现金 vs 102.7亿债租墙）、非经还原与True FCFE审计",
+    "date": "2026-12-22",
+    "valuation_date": "2026-12-21",
+    "close_cny": 6.59,
+    "total_shares": 2050769509,
+    "mv_yi": 135.1457,
+    "bv_26q3_yi": 121.9881,
+    "bvps_26q3": 5.9484,
+    "assertions_total": 83,
+    "assertions_passed": 83,
+    "assertions_failed": 0
+  },
+  "bs_26q3_yi": {
+    "monetary": 33.8637,
+    "trading": 20.0365,
+    "one_yr_nc_asset": 5.3029,
+    "ar": 7.8839,
+    "lt_equity": 5.1517,
+    "other_nc_fin": 0.7679,
+    "inv_prop": 2.9091,
+    "fixed": 94.9009,
+    "cip": 1.6837,
+    "rou": 63.5866,
+    "intangible": 2.2844,
+    "goodwill": 0.9581,
+    "dta": 3.0066,
+    "other_nc_asset": 1.4533,
+    "total_assets": 244.0698,
+    "other_payable": 12.1906,
+    "one_yr_nc_liab": 5.1494,
+    "lt_debt_nc": 30.8657,
+    "lease_nc": 66.6593,
+    "dtl": 0.0531,
+    "total_liab": 121.0934,
+    "eq_parent": 121.9881,
+    "minority": 0.9883,
+    "total_eq": 122.9764
+  },
+  "cash_history": {
+    "2023-12-31": {
+      "monetary": 633725034.46,
+      "trading": 1209331545.53,
+      "one_yr_cd": 333888920.28,
+      "lt_cd": 1217441260.28,
+      "cash_like_short_yi": 21.7695,
+      "cash_like_incl_lt_yi": 33.9439
+    },
+    "2024-12-31": {
+      "monetary": 1526856205.68,
+      "trading": 1207807905.57,
+      "one_yr_cd": 995587636.86,
+      "lt_cd": 773222080.29,
+      "cash_like_short_yi": 37.3025,
+      "cash_like_incl_lt_yi": 45.0347
+    },
+    "2025-12-31": {
+      "monetary": 3285224865.17,
+      "trading": 1006678905.57,
+      "one_yr_cd": 268554562.04,
+      "lt_cd": 525093864.05,
+      "cash_like_short_yi": 45.6046,
+      "cash_like_incl_lt_yi": 50.8555
+    },
+    "2026-06-30": {
+      "monetary": 3920213885.6,
+      "trading": 1018326876.98,
+      "one_yr_cd": 527364942.7,
+      "lt_cd": 0.0,
+      "cash_like_short_yi": 54.6591,
+      "cash_like_incl_lt_yi": 54.6591
+    },
+    "2026-09-30": {
+      "monetary": 3386366085.82,
+      "trading": 2003647631.52,
+      "one_yr_cd": 530285312.61,
+      "lt_cd": 0.0,
+      "cash_like_short_yi": 59.203,
+      "cash_like_incl_lt_yi": 59.203
+    }
+  },
+  "cash_yield": {
+    "FY23": {
+      "deposit_int": 15605938.97,
+      "trading_inv": 18776486.95,
+      "trading_fv": 9134680.69,
+      "cd_int": 52854391.19,
+      "avg_cash_incl_lt": 3265803500.11,
+      "avg_monetary": 437748912.91,
+      "total_inc_yi": 0.9637,
+      "total_inc_wan": 9637.15,
+      "blended_yield_pct": 2.95,
+      "monetary_yield_pct": 3.57
+    },
+    "FY24": {
+      "deposit_int": 14090276.3,
+      "trading_inv": 17209719.97,
+      "trading_fv": 7640428.84,
+      "cd_int": 51265388.64,
+      "avg_cash_incl_lt": 3948930000.0,
+      "avg_monetary": 1080290620.07,
+      "total_inc_yi": 0.9021,
+      "total_inc_wan": 9020.58,
+      "blended_yield_pct": 2.28,
+      "monetary_yield_pct": 1.3
+    },
+    "FY25": {
+      "deposit_int": 26171850.9,
+      "trading_inv": 20014398.61,
+      "trading_fv": 6491422.97,
+      "cd_int": 21550680.17,
+      "avg_cash_incl_lt": 4794510000.0,
+      "avg_monetary": 2406040535.425,
+      "total_inc_yi": 0.7423,
+      "total_inc_wan": 7422.84,
+      "blended_yield_pct": 1.55,
+      "monetary_yield_pct": 1.09
+    },
+    "26H1_ann": {
+      "deposit_int": 27557725.34,
+      "trading_inv": 0.0,
+      "trading_fv": 23295942.82,
+      "cd_int": 18519603.08,
+      "avg_cash_incl_lt": 5275730000.0,
+      "avg_monetary": 3602719375.385,
+      "total_inc_yi": 0.6937,
+      "total_inc_wan": 6937.33,
+      "blended_yield_pct": 1.31,
+      "monetary_yield_pct": 0.76
+    }
+  },
+  "debt_detail": {
+    "batch_a_orig_yi": 13.7069,
+    "batch_b_orig_yi": 8.4027,
+    "batch_c_orig_yi": 22.2781,
+    "batch_a_26h1_yi": 6.5793,
+    "batch_b_26h1_yi": 5.2517,
+    "batch_c_26h1_yi": 22.2781,
+    "unpaid_int_25ye_wan": 4744.78,
+    "unpaid_int_26h1_wan": 413.24,
+    "eff_debt_rate_fy25_pct": 3.42,
+    "eff_debt_rate_26h1_pct": 3.51,
+    "spread_fy25_bps": 186.76,
+    "spread_26h1_bps": 220.31,
+    "debt_matched_drag_fy25_yi": 0.7064,
+    "debt_matched_drag_26h1_yi": 0.7524,
+    "a116_npv_loss_vs_debt_20y_yi": -0.386,
+    "a116_npv_loss_vs_debt_30y_yi": -0.5305,
+    "a116_annual_spread_vs_debt_wan": 436.1,
+    "schedule_2026_2035": [
+      {
+        "year": 2026,
+        "batch_a_pay_yi": 2.1931,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 0.0,
+        "total_pay_yi": 3.2434,
+        "end_principal_yi": 34.1091
+      },
+      {
+        "year": 2027,
+        "batch_a_pay_yi": 2.1931,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 0.0,
+        "total_pay_yi": 3.2434,
+        "end_principal_yi": 30.8657
+      },
+      {
+        "year": 2028,
+        "batch_a_pay_yi": 2.1931,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 1.1139,
+        "total_pay_yi": 4.3573,
+        "end_principal_yi": 26.5083
+      },
+      {
+        "year": 2029,
+        "batch_a_pay_yi": 2.1931,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 1.1139,
+        "total_pay_yi": 4.3573,
+        "end_principal_yi": 22.151
+      },
+      {
+        "year": 2030,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 4.3921,
+        "end_principal_yi": 17.7589
+      },
+      {
+        "year": 2031,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 1.0503,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 4.3921,
+        "end_principal_yi": 13.3669
+      },
+      {
+        "year": 2032,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 0.0,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 3.3417,
+        "end_principal_yi": 10.0252
+      },
+      {
+        "year": 2033,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 0.0,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 3.3417,
+        "end_principal_yi": 6.6834
+      },
+      {
+        "year": 2034,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 0.0,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 3.3417,
+        "end_principal_yi": 3.3417
+      },
+      {
+        "year": 2035,
+        "batch_a_pay_yi": 0.0,
+        "batch_b_pay_yi": 0.0,
+        "batch_c_pay_yi": 3.3417,
+        "total_pay_yi": 3.3417,
+        "end_principal_yi": 0.0
+      }
+    ]
+  },
+  "lease_audit": {
+    "history": {
+      "FY21": {
+        "rou_net_yi": 57.6683,
+        "lease_liab_yi": 58.4759,
+        "rou_dep_yi": 1.3984,
+        "lease_int_yi": 1.507,
+        "short_lease_yi": 0.0003,
+        "lease_cf_fin_yi": 2.193,
+        "lease_cf_total_yi": 2.193,
+        "undiscounted_yi": null,
+        "unrec_fin_yi": null,
+        "pl_total_yi": 2.9057,
+        "pl_minus_cf_yi": 0.7127
+      },
+      "FY22": {
+        "rou_net_yi": 60.5749,
+        "lease_liab_yi": 56.895,
+        "rou_dep_yi": 2.1156,
+        "lease_int_yi": 2.2505,
+        "short_lease_yi": 0.0068,
+        "lease_cf_fin_yi": 1.9873,
+        "lease_cf_total_yi": 1.9941,
+        "undiscounted_yi": null,
+        "unrec_fin_yi": null,
+        "pl_total_yi": 4.3729,
+        "pl_minus_cf_yi": 2.3788
+      },
+      "FY23": {
+        "rou_net_yi": 59.8573,
+        "lease_liab_yi": 57.0332,
+        "rou_dep_yi": 2.2135,
+        "lease_int_yi": 2.3079,
+        "short_lease_yi": 0.1007,
+        "lease_cf_fin_yi": 3.8336,
+        "lease_cf_total_yi": 3.9343,
+        "undiscounted_yi": null,
+        "unrec_fin_yi": null,
+        "pl_total_yi": 4.6221,
+        "pl_minus_cf_yi": 0.6878
+      },
+      "FY24": {
+        "rou_net_yi": 55.6,
+        "lease_liab_yi": 58.7144,
+        "rou_dep_yi": 1.9884,
+        "lease_int_yi": 2.0212,
+        "short_lease_yi": 0.2221,
+        "lease_cf_fin_yi": 4.6507,
+        "lease_cf_total_yi": 4.8929,
+        "undiscounted_yi": 93.8218,
+        "unrec_fin_yi": 35.1074,
+        "pl_total_yi": 4.2317,
+        "pl_minus_cf_yi": -0.6612
+      },
+      "FY25": {
+        "rou_net_yi": 63.9186,
+        "lease_liab_yi": 67.9453,
+        "rou_dep_yi": 2.1674,
+        "lease_int_yi": 2.1847,
+        "short_lease_yi": 0.0435,
+        "lease_cf_fin_yi": 3.8125,
+        "lease_cf_total_yi": 3.8559,
+        "undiscounted_yi": 109.8738,
+        "unrec_fin_yi": 41.9285,
+        "pl_total_yi": 4.3956,
+        "pl_minus_cf_yi": 0.5397
+      },
+      "26H1": {
+        "rou_net_yi": 64.2103,
+        "lease_liab_yi": 68.8462,
+        "rou_dep_yi": 1.236,
+        "lease_int_yi": 1.2235,
+        "short_lease_yi": 0.1049,
+        "lease_cf_fin_yi": 2.1069,
+        "lease_cf_total_yi": 2.1069,
+        "undiscounted_yi": 110.2877,
+        "unrec_fin_yi": 41.4415,
+        "pl_total_yi": 2.5644,
+        "pl_minus_cf_yi": 0.4575
+      }
+    },
+    "implied_disc_fy24_pct": 3.49,
+    "implied_disc_fy25_pct": 3.45,
+    "implied_disc_26h1_pct": 3.58,
+    "rp_lease_fy25_yi": {
+      "B1_B3_cargo": {
+        "paid": 0.1833,
+        "int": 0.1123,
+        "rou_add": 0.5507
+      },
+      "apron": {
+        "paid": 2.6992,
+        "int": 1.4982,
+        "rou_add": 5.3716
+      },
+      "office": {
+        "paid": 0.2194,
+        "int": 0.1773,
+        "rou_add": 2.0483
+      },
+      "terminal_land": {
+        "paid": 0.3075,
+        "int": 0.29,
+        "rou_add": 0.6918
+      },
+      "B2_cargo_log": {
+        "paid": 0.1612,
+        "int": 0.1072,
+        "rou_add": 0.0
+      }
+    },
+    "rp_paid_sum_yi": 3.5705,
+    "rp_int_sum_yi": 2.1851,
+    "rp_rou_add_sum_yi": 8.6624,
+    "express_lease_assumed_26h1_yi": 1.8708,
+    "lease_26h1_organic_adj_wan": -863.81,
+    "untitled_fixed_26h1_yi": 71.1306,
+    "untitled_inv_prop_26h1_yi": 0.7479,
+    "untitled_total_26h1_yi": 71.8784
+  },
+  "nonrec_and_reconciliations": {
+    "series": {
+      "FY21": {
+        "np": -34439109.75,
+        "nonrec": 41048378.31,
+        "ded": -75487488.06,
+        "eq_end": 11889127858.38,
+        "eq_beg": 11925087567.09,
+        "avg_eq": 11907107712.735,
+        "roe_pct": -0.29,
+        "ded_roe_pct": -0.63,
+        "nonrec_share_pct": null
+      },
+      "FY22": {
+        "np": -1142681442.75,
+        "nonrec": 117507944.82,
+        "ded": -1260189387.57,
+        "eq_end": 10683402731.4,
+        "eq_beg": 11889127858.38,
+        "avg_eq": 11286265294.89,
+        "roe_pct": -10.12,
+        "ded_roe_pct": -11.17,
+        "nonrec_share_pct": null
+      },
+      "FY23": {
+        "np": 396692272.66,
+        "nonrec": 553164701.37,
+        "ded": -156472428.71,
+        "eq_end": 11066845692.6,
+        "eq_beg": 10683402731.4,
+        "avg_eq": 10875124212.0,
+        "roe_pct": 3.65,
+        "ded_roe_pct": -1.44,
+        "nonrec_share_pct": 139.44
+      },
+      "FY24": {
+        "np": 443039612.74,
+        "nonrec": 88923534.59,
+        "ded": 354116078.15,
+        "eq_end": 11349992904.47,
+        "eq_beg": 11066845692.6,
+        "avg_eq": 11208419298.535,
+        "roe_pct": 3.95,
+        "ded_roe_pct": 3.16,
+        "nonrec_share_pct": 20.07
+      },
+      "FY25": {
+        "np": 525205361.13,
+        "nonrec": 101452982.51,
+        "ded": 423752378.62,
+        "eq_end": 11629147384.98,
+        "eq_beg": 11349992904.47,
+        "avg_eq": 11489570144.725,
+        "roe_pct": 4.57,
+        "ded_roe_pct": 3.69,
+        "nonrec_share_pct": 19.32
+      },
+      "26H1": {
+        "np": 736766609.67,
+        "nonrec": 468588500.1,
+        "ded": 268178109.57,
+        "eq_end": 12038127345.16,
+        "eq_beg": 11629147384.98,
+        "avg_eq": 11833637365.07,
+        "roe_pct": 6.23,
+        "ded_roe_pct": 2.27,
+        "nonrec_share_pct": 63.6
+      },
+      "9M26": {
+        "np": 897832943.53,
+        "nonrec": 494200045.7,
+        "ded": 403632897.83,
+        "eq_end": 12198813529.28,
+        "eq_beg": 11629147384.98,
+        "avg_eq": 11913980457.13,
+        "roe_pct": 7.54,
+        "ded_roe_pct": 3.39,
+        "nonrec_share_pct": 55.04
+      }
+    },
+    "ttm_ded_roe_pct": 3.48,
+    "t1_land_reconcile": {
+      "comp_yi": 8.6728,
+      "ann_bv_2512_yi": 4.7454,
+      "static_gain_yi": 3.9275,
+      "booked_gain_26h1_yi": 4.287,
+      "gain_diff_wan": 3595.24,
+      "prepaid_reversed_yi": 6.5,
+      "tail_cash_expected_yi": 2.1728,
+      "cf_disposal_26h1_yi": 2.1798,
+      "implied_bv_derecog_yi": 4.3859,
+      "fa_disp_net_yi": 3.8395,
+      "int_land_disp_net_yi": 0.6072,
+      "scrap_loss_net_yi": 0.051,
+      "reconciled_bv_yi": 4.3957
+    },
+    "express_consolidation": {
+      "cash_paid_wan": 380.74,
+      "prev_bv_yi": 0.8798,
+      "prev_fv_yi": 1.9037,
+      "reval_gain_yi": 1.0239,
+      "goodwill_yi": 0.9581,
+      "cash_on_hand_wan": 861.44,
+      "economic_net_cash_inflow_wan": 480.71
+    }
+  },
+  "tax_cliff": {
+    "series": {
+      "FY21": {
+        "ebt": -26585820.41,
+        "curr_tax": 109256388.43,
+        "def_tax": -115751526.18,
+        "loss_cf": null,
+        "loss_dta": null,
+        "tot_tax": -6495137.75,
+        "eff_tax_rate_pct": null,
+        "curr_cash_tax_rate_pct": null,
+        "def_share_of_tax_pct": null
+      },
+      "FY22": {
+        "ebt": -1436033997.13,
+        "curr_tax": 102429838.49,
+        "def_tax": -410202646.5,
+        "loss_cf": 2378645516.94,
+        "loss_dta": 594661379.24,
+        "tot_tax": -307772808.01,
+        "eff_tax_rate_pct": null,
+        "curr_cash_tax_rate_pct": null,
+        "def_share_of_tax_pct": null
+      },
+      "FY23": {
+        "ebt": 533262776.81,
+        "curr_tax": 40403511.74,
+        "def_tax": 93420445.34,
+        "loss_cf": 1723438129.65,
+        "loss_dta": 430859532.41,
+        "tot_tax": 133823957.08,
+        "eff_tax_rate_pct": 25.1,
+        "curr_cash_tax_rate_pct": 7.58,
+        "def_share_of_tax_pct": 69.81
+      },
+      "FY24": {
+        "ebt": 579463879.55,
+        "curr_tax": 22484895.71,
+        "def_tax": 114987092.55,
+        "loss_cf": 1274126325.1,
+        "loss_dta": 318531581.28,
+        "tot_tax": 137471988.26,
+        "eff_tax_rate_pct": 23.72,
+        "curr_cash_tax_rate_pct": 3.88,
+        "def_share_of_tax_pct": 83.64
+      },
+      "FY25": {
+        "ebt": 667859724.05,
+        "curr_tax": 41965736.64,
+        "def_tax": 101252671.67,
+        "loss_cf": 849223401.06,
+        "loss_dta": 212305850.27,
+        "tot_tax": 143218408.31,
+        "eff_tax_rate_pct": 21.44,
+        "curr_cash_tax_rate_pct": 6.28,
+        "def_share_of_tax_pct": 70.7
+      },
+      "26H1": {
+        "ebt": 942706069.26,
+        "curr_tax": 26878234.09,
+        "def_tax": 169827225.45,
+        "loss_cf": 167458823.69,
+        "loss_dta": 41864705.92,
+        "tot_tax": 196705459.54,
+        "eff_tax_rate_pct": 20.87,
+        "curr_cash_tax_rate_pct": 2.85,
+        "def_share_of_tax_pct": 86.34
+      }
+    },
+    "tax_cliff_2027_add_cash_yi": 1.0125,
+    "remaining_loss_dta_26h1_yi": 0.4186,
+    "tax_payable_25ye_yi": 0.4372,
+    "tax_payable_26q3_yi": 1.4998,
+    "tax_payable_jump_pct": 243.06
+  },
+  "cash_flow_closure": {
+    "series": {
+      "FY21": {
+        "cash_sales_yi": 34.0582,
+        "sales_to_rev_pct": 103.03,
+        "tax_paid_yi": 2.3852,
+        "ocf_yi": 9.9049,
+        "capex_yi": 15.7602,
+        "da_yi": 6.451,
+        "da_pct_of_ocf": 65.13,
+        "simple_fcf_yi": -5.8553,
+        "lease_cf_fin_yi": 2.193,
+        "true_fcf_yi": -8.0484,
+        "debt_int_cash_yi": 0.0646,
+        "minority_div_yi": 0.1511,
+        "true_fcfe_pre_debt_yi": -8.2641,
+        "debt_repay_yi": 0.4773,
+        "true_fcfe_post_debt_yi": -8.7414,
+        "common_div_paid_yi": 0.0,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "FY22": {
+        "cash_sales_yi": 28.9996,
+        "sales_to_rev_pct": 108.56,
+        "tax_paid_yi": 1.8342,
+        "ocf_yi": 3.0332,
+        "capex_yi": 7.8938,
+        "da_yi": 11.5992,
+        "da_pct_of_ocf": 382.41,
+        "simple_fcf_yi": -4.8606,
+        "lease_cf_fin_yi": 1.9873,
+        "true_fcf_yi": -6.8479,
+        "debt_int_cash_yi": 1.6092,
+        "minority_div_yi": 0.1603,
+        "true_fcfe_pre_debt_yi": -8.6175,
+        "debt_repay_yi": 0.0,
+        "true_fcfe_post_debt_yi": -8.6175,
+        "common_div_paid_yi": 0.6152,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "FY23": {
+        "cash_sales_yi": 40.1235,
+        "sales_to_rev_pct": 96.34,
+        "tax_paid_yi": 1.2238,
+        "ocf_yi": 11.5088,
+        "capex_yi": 5.8983,
+        "da_yi": 11.0002,
+        "da_pct_of_ocf": 95.58,
+        "simple_fcf_yi": 5.6105,
+        "lease_cf_fin_yi": 3.8336,
+        "true_fcf_yi": 1.7769,
+        "debt_int_cash_yi": 1.5296,
+        "minority_div_yi": 0.1045,
+        "true_fcfe_pre_debt_yi": 0.1429,
+        "debt_repay_yi": 1.6448,
+        "true_fcfe_post_debt_yi": -1.5019,
+        "common_div_paid_yi": 0.0,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "FY24": {
+        "cash_sales_yi": 49.5478,
+        "sales_to_rev_pct": 104.55,
+        "tax_paid_yi": 2.3874,
+        "ocf_yi": 19.057,
+        "capex_yi": 5.1626,
+        "da_yi": 10.1174,
+        "da_pct_of_ocf": 53.09,
+        "simple_fcf_yi": 13.8945,
+        "lease_cf_fin_yi": 4.6507,
+        "true_fcf_yi": 9.2437,
+        "debt_int_cash_yi": 1.4547,
+        "minority_div_yi": 0.025,
+        "true_fcfe_pre_debt_yi": 7.764,
+        "debt_repay_yi": 2.6952,
+        "true_fcfe_post_debt_yi": 5.0689,
+        "common_div_paid_yi": 2.0508,
+        "true_fcfe_yield_pre_debt_pct": 5.74
+      },
+      "FY25": {
+        "cash_sales_yi": 55.7438,
+        "sales_to_rev_pct": 108.7,
+        "tax_paid_yi": 3.0809,
+        "ocf_yi": 18.3604,
+        "capex_yi": 4.8154,
+        "da_yi": 10.7382,
+        "da_pct_of_ocf": 58.49,
+        "simple_fcf_yi": 13.545,
+        "lease_cf_fin_yi": 3.8125,
+        "true_fcf_yi": 9.7325,
+        "debt_int_cash_yi": 0.938,
+        "minority_div_yi": 0.1249,
+        "true_fcfe_pre_debt_yi": 8.6696,
+        "debt_repay_yi": 2.6952,
+        "true_fcfe_post_debt_yi": 5.9744,
+        "common_div_paid_yi": 2.4609,
+        "true_fcfe_yield_pre_debt_pct": 6.41
+      },
+      "26H1": {
+        "cash_sales_yi": 28.6956,
+        "sales_to_rev_pct": 106.96,
+        "tax_paid_yi": 1.2032,
+        "ocf_yi": 11.3646,
+        "capex_yi": 1.012,
+        "da_yi": 5.4682,
+        "da_pct_of_ocf": 48.12,
+        "simple_fcf_yi": 10.3526,
+        "lease_cf_fin_yi": 2.1069,
+        "true_fcf_yi": 8.2457,
+        "debt_int_cash_yi": 1.0608,
+        "minority_div_yi": 0.0,
+        "true_fcfe_pre_debt_yi": 7.1849,
+        "debt_repay_yi": 3.2434,
+        "true_fcfe_post_debt_yi": 3.9415,
+        "common_div_paid_yi": 3.2812,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "9M26": {
+        "cash_sales_yi": 43.7658,
+        "sales_to_rev_pct": 108.38,
+        "tax_paid_yi": 1.5869,
+        "ocf_yi": 17.7211,
+        "capex_yi": 2.0654,
+        "da_yi": null,
+        "da_pct_of_ocf": null,
+        "simple_fcf_yi": 15.6557,
+        "lease_cf_fin_yi": 3.2528,
+        "true_fcf_yi": 12.4029,
+        "debt_int_cash_yi": 1.1715,
+        "minority_div_yi": 0.2949,
+        "true_fcfe_pre_debt_yi": 10.9365,
+        "debt_repay_yi": 3.2434,
+        "true_fcfe_post_debt_yi": 7.693,
+        "common_div_paid_yi": 3.2812,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "9M25": {
+        "cash_sales_yi": 41.7575,
+        "sales_to_rev_pct": 108.76,
+        "tax_paid_yi": 1.5679,
+        "ocf_yi": 15.2755,
+        "capex_yi": 2.7288,
+        "da_yi": null,
+        "da_pct_of_ocf": null,
+        "simple_fcf_yi": 12.5467,
+        "lease_cf_fin_yi": 2.8243,
+        "true_fcf_yi": 9.7224,
+        "debt_int_cash_yi": 0.8366,
+        "minority_div_yi": 0.1249,
+        "true_fcfe_pre_debt_yi": 8.7608,
+        "debt_repay_yi": 2.6952,
+        "true_fcfe_post_debt_yi": 6.0656,
+        "common_div_paid_yi": 2.4609,
+        "true_fcfe_yield_pre_debt_pct": null
+      },
+      "TTM_26Q3": {
+        "cash_sales_yi": 57.7521,
+        "sales_to_rev_pct": 108.41,
+        "tax_paid_yi": 3.0999,
+        "ocf_yi": 20.806,
+        "capex_yi": 4.152,
+        "da_yi": null,
+        "da_pct_of_ocf": null,
+        "simple_fcf_yi": 16.654,
+        "lease_cf_fin_yi": 4.241,
+        "true_fcf_yi": 12.413,
+        "debt_int_cash_yi": 1.2729,
+        "minority_div_yi": 0.2949,
+        "true_fcfe_pre_debt_yi": 10.8453,
+        "debt_repay_yi": 3.2434,
+        "true_fcfe_post_debt_yi": 7.6018,
+        "common_div_paid_yi": 3.2812,
+        "true_fcfe_yield_pre_debt_pct": 8.02
+      }
+    },
+    "ttm_true_fcfe_normalized_yi": 10.8681,
+    "cum_fy21_fy25": {
+      "ocf_yi": 61.8643,
+      "capex_yi": 39.5302,
+      "lease_cf_yi": 16.4771,
+      "true_fcf_yi": 5.8569
+    }
+  },
+  "impairment_and_governance": {
+    "targets": {
+      "express_goodwill_yi": 0.9581,
+      "shuangliu_lt_eq_yi": 3.2925,
+      "yuanzhi_fund_26h1_yi": 1.3164,
+      "yuanzhi_fund_26q3_yi": 0.7679,
+      "rail_gov_receiv_26h1_yi": 1.4533
+    },
+    "scenarios": [
+      {
+        "scenario": "轻度减值（商誉50%+双流0%+远致0%+轨道0%）",
+        "loss_yi": 0.479,
+        "loss_pct_of_eq": 0.39,
+        "loss_pct_of_ttm_ded": 11.28,
+        "bvps_after": 5.925,
+        "bvps_drop_yuan": 0.0234,
+        "pb_after_at_659": 1.1122
+      },
+      {
+        "scenario": "中度减值（商誉100%+双流30%+远致20%+轨道0%）",
+        "loss_yi": 2.0994,
+        "loss_pct_of_eq": 1.72,
+        "loss_pct_of_ttm_ded": 49.43,
+        "bvps_after": 5.846,
+        "bvps_drop_yuan": 0.1024,
+        "pb_after_at_659": 1.1273
+      },
+      {
+        "scenario": "重度联合减值（商誉100%+双流50%+远致20%+轨道50%）",
+        "loss_yi": 3.4846,
+        "loss_pct_of_eq": 2.86,
+        "loss_pct_of_ttm_ded": 82.05,
+        "bvps_after": 5.7785,
+        "bvps_drop_yuan": 0.1699,
+        "pb_after_at_659": 1.1404
+      },
+      {
+        "scenario": "极端全额清零（商誉100%+双流100%+轨道100%）",
+        "loss_yi": 5.7039,
+        "loss_pct_of_eq": 4.68,
+        "loss_pct_of_ttm_ded": 134.31,
+        "bvps_after": 5.6703,
+        "bvps_drop_yuan": 0.2781,
+        "pb_after_at_659": 1.1622
+      }
+    ],
+    "ar_stats_26h1": {
+      "within_1y_pct": 96.53,
+      "overall_prov_pct": 6.77,
+      "single_prov_pct": 92.08,
+      "top5_pct": 42.04
+    },
+    "parent_div_check": {
+      "monetary_yi": 38.9108,
+      "trading_yi": 10.1833,
+      "one_yr_cd_yi": 5.2736,
+      "other_payable_parent_yi": 21.8639,
+      "other_payable_consol_yi": 12.3074,
+      "ret_earn_25ye_yi": 53.1174,
+      "ret_earn_26h1_yi": 55.2846,
+      "fy25_div_yi": 3.2812
+    },
+    "parent_div_cover_yrs": 16.85
+  },
+  "dividends_and_stress": {
+    "history": [
+      {
+        "year": "FY21",
+        "dps": 0.03,
+        "div_yi": 0.6152,
+        "np_yi": -0.3444,
+        "ded_yi": -0.7549,
+        "true_fcf_yi": -8.0484,
+        "payout_np_pct": null,
+        "payout_ded_pct": null,
+        "payout_true_fcf_pct": null
+      },
+      {
+        "year": "FY22",
+        "dps": 0.0,
+        "div_yi": 0.0,
+        "np_yi": -11.4268,
+        "ded_yi": -12.6019,
+        "true_fcf_yi": -6.8479,
+        "payout_np_pct": null,
+        "payout_ded_pct": null,
+        "payout_true_fcf_pct": null
+      },
+      {
+        "year": "FY23",
+        "dps": 0.1,
+        "div_yi": 2.0508,
+        "np_yi": 3.9669,
+        "ded_yi": -1.5647,
+        "true_fcf_yi": 1.7769,
+        "payout_np_pct": 51.7,
+        "payout_ded_pct": null,
+        "payout_true_fcf_pct": 115.41
+      },
+      {
+        "year": "FY24",
+        "dps": 0.12,
+        "div_yi": 2.4609,
+        "np_yi": 4.4304,
+        "ded_yi": 3.5412,
+        "true_fcf_yi": 9.2437,
+        "payout_np_pct": 55.55,
+        "payout_ded_pct": 69.49,
+        "payout_true_fcf_pct": 26.62
+      },
+      {
+        "year": "FY25",
+        "dps": 0.16,
+        "div_yi": 3.2812,
+        "np_yi": 5.2521,
+        "ded_yi": 4.2375,
+        "true_fcf_yi": 9.7325,
+        "payout_np_pct": 62.48,
+        "payout_ded_pct": 77.43,
+        "payout_true_fcf_pct": 33.71
+      }
+    ],
+    "matrix_2027_2029": [
+      {
+        "ocf_yi": 13.0,
+        "cells": [
+          {
+            "capex_yi": 3.5,
+            "fcfe_pre_debt_yi": 3.8,
+            "surplus_vs_328_pre_debt_yi": 0.52,
+            "surplus_vs_328_post_debt_yi": -3.84,
+            "cash_29e_approx_yi": 48.8
+          },
+          {
+            "capex_yi": 5.5,
+            "fcfe_pre_debt_yi": 1.8,
+            "surplus_vs_328_pre_debt_yi": -1.48,
+            "surplus_vs_328_post_debt_yi": -5.84,
+            "cash_29e_approx_yi": 42.8
+          },
+          {
+            "capex_yi": 7.5,
+            "fcfe_pre_debt_yi": -0.2,
+            "surplus_vs_328_pre_debt_yi": -3.48,
+            "surplus_vs_328_post_debt_yi": -7.84,
+            "cash_29e_approx_yi": 36.8
+          },
+          {
+            "capex_yi": 10.0,
+            "fcfe_pre_debt_yi": -2.7,
+            "surplus_vs_328_pre_debt_yi": -5.98,
+            "surplus_vs_328_post_debt_yi": -10.34,
+            "cash_29e_approx_yi": 29.3
+          }
+        ]
+      },
+      {
+        "ocf_yi": 16.0,
+        "cells": [
+          {
+            "capex_yi": 3.5,
+            "fcfe_pre_debt_yi": 6.8,
+            "surplus_vs_328_pre_debt_yi": 3.52,
+            "surplus_vs_328_post_debt_yi": -0.84,
+            "cash_29e_approx_yi": 57.8
+          },
+          {
+            "capex_yi": 5.5,
+            "fcfe_pre_debt_yi": 4.8,
+            "surplus_vs_328_pre_debt_yi": 1.52,
+            "surplus_vs_328_post_debt_yi": -2.84,
+            "cash_29e_approx_yi": 51.8
+          },
+          {
+            "capex_yi": 7.5,
+            "fcfe_pre_debt_yi": 2.8,
+            "surplus_vs_328_pre_debt_yi": -0.48,
+            "surplus_vs_328_post_debt_yi": -4.84,
+            "cash_29e_approx_yi": 45.8
+          },
+          {
+            "capex_yi": 10.0,
+            "fcfe_pre_debt_yi": 0.3,
+            "surplus_vs_328_pre_debt_yi": -2.98,
+            "surplus_vs_328_post_debt_yi": -7.34,
+            "cash_29e_approx_yi": 38.3
+          }
+        ]
+      },
+      {
+        "ocf_yi": 19.0,
+        "cells": [
+          {
+            "capex_yi": 3.5,
+            "fcfe_pre_debt_yi": 9.8,
+            "surplus_vs_328_pre_debt_yi": 6.52,
+            "surplus_vs_328_post_debt_yi": 2.16,
+            "cash_29e_approx_yi": 66.8
+          },
+          {
+            "capex_yi": 5.5,
+            "fcfe_pre_debt_yi": 7.8,
+            "surplus_vs_328_pre_debt_yi": 4.52,
+            "surplus_vs_328_post_debt_yi": 0.16,
+            "cash_29e_approx_yi": 60.8
+          },
+          {
+            "capex_yi": 7.5,
+            "fcfe_pre_debt_yi": 5.8,
+            "surplus_vs_328_pre_debt_yi": 2.52,
+            "surplus_vs_328_post_debt_yi": -1.84,
+            "cash_29e_approx_yi": 54.8
+          },
+          {
+            "capex_yi": 10.0,
+            "fcfe_pre_debt_yi": 3.3,
+            "surplus_vs_328_pre_debt_yi": 0.02,
+            "surplus_vs_328_post_debt_yi": -4.34,
+            "cash_29e_approx_yi": 47.3
+          }
+        ]
+      },
+      {
+        "ocf_yi": 22.0,
+        "cells": [
+          {
+            "capex_yi": 3.5,
+            "fcfe_pre_debt_yi": 12.8,
+            "surplus_vs_328_pre_debt_yi": 9.52,
+            "surplus_vs_328_post_debt_yi": 5.16,
+            "cash_29e_approx_yi": 75.8
+          },
+          {
+            "capex_yi": 5.5,
+            "fcfe_pre_debt_yi": 10.8,
+            "surplus_vs_328_pre_debt_yi": 7.52,
+            "surplus_vs_328_post_debt_yi": 3.16,
+            "cash_29e_approx_yi": 69.8
+          },
+          {
+            "capex_yi": 7.5,
+            "fcfe_pre_debt_yi": 8.8,
+            "surplus_vs_328_pre_debt_yi": 5.52,
+            "surplus_vs_328_post_debt_yi": 1.16,
+            "cash_29e_approx_yi": 63.8
+          },
+          {
+            "capex_yi": 10.0,
+            "fcfe_pre_debt_yi": 6.3,
+            "surplus_vs_328_pre_debt_yi": 3.02,
+            "surplus_vs_328_post_debt_yi": -1.34,
+            "cash_29e_approx_yi": 56.3
+          }
+        ]
+      }
+    ]
+  },
+  "assertions_sample": [
+    {
+      "name": "cross_price",
+      "ok": true,
+      "detail": "6.59"
+    },
+    {
+      "name": "cross_shares",
+      "ok": true,
+      "detail": "2050769509"
+    },
+    {
+      "name": "cross_mv",
+      "ok": true,
+      "detail": "135.1457"
+    },
+    {
+      "name": "cross_bv_26q3",
+      "ok": true,
+      "detail": "121.9881352928"
+    },
+    {
+      "name": "cross_bvps_26q3",
+      "ok": true,
+      "detail": "5.9484"
+    },
+    {
+      "name": "cross_cash_like_26q3",
+      "ok": true,
+      "detail": "59.2030"
+    },
+    {
+      "name": "cross_debt_lease_26q3",
+      "ok": true,
+      "detail": "102.6745"
+    },
+    {
+      "name": "cross_gw",
+      "ok": true,
+      "detail": "0.9581"
+    },
+    {
+      "name": "bs_26q3_eq_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bs_26q3_balance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bs_26q3_cash_like_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bs_26q3_debt_lease_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "24ye_trading_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_cash_inc_wan",
+      "ok": true,
+      "detail": "3468.663562"
+    },
+    {
+      "name": "fy23_yield_range",
+      "ok": true,
+      "detail": "2.95"
+    },
+    {
+      "name": "fy24_yield_range",
+      "ok": true,
+      "detail": "2.28"
+    },
+    {
+      "name": "fy25_yield_range",
+      "ok": true,
+      "detail": "1.55"
+    },
+    {
+      "name": "26h1_yield_range",
+      "ok": true,
+      "detail": "1.31"
+    },
+    {
+      "name": "lt_debt_25ye_exact",
+      "ok": true,
+      "detail": "3782705825.38"
+    },
+    {
+      "name": "lt_debt_26h1_exact",
+      "ok": true,
+      "detail": "3415046245.99"
+    },
+    {
+      "name": "26h1_debt_repaid_exact",
+      "ok": true,
+      "detail": "324344152.80"
+    },
+    {
+      "name": "26h1_debt_int_cash_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_debt_total_cash_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_debt_int_vs_cf_note",
+      "ok": true,
+      "detail": "134595078.91"
+    },
+    {
+      "name": "fy25_debt_int_cash_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "eff_debt_rate_fy25_band",
+      "ok": true,
+      "detail": "3.42"
+    },
+    {
+      "name": "eff_debt_rate_26h1_band",
+      "ok": true,
+      "detail": "3.51"
+    },
+    {
+      "name": "debt_2026_pay_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "debt_2027_pay_vs_25ar_p185_1_2y",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "debt_2028_pay_vs_25ar_p185_2_3y",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "debt_2029_2035_vs_25ar_p185_3yplus",
+      "ok": true,
+      "detail": "calc=2650830000.0000, 25AR=2650834842.43"
+    },
+    {
+      "name": "debt_2035_end_zero",
+      "ok": true,
+      "detail": "0.0000"
+    },
+    {
+      "name": "fy22_lease_cf_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy23_lease_cf_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_lease_cf_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy24_undiscounted_bridge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_undiscounted_bridge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_undiscounted_bridge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "implied_lease_disc_band",
+      "ok": true,
+      "detail": "3.45"
+    },
+    {
+      "name": "26h1_lease_roll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_express_explains_noncash",
+      "ok": true,
+      "detail": "-8638145.52"
+    },
+    {
+      "name": "rp_lease_pct_of_total_paid",
+      "ok": true,
+      "detail": "93.65"
+    },
+    {
+      "name": "rp_lease_pct_of_total_int",
+      "ok": true,
+      "detail": "100.02"
+    },
+    {
+      "name": "untitled_share_of_fixed_pct",
+      "ok": true,
+      "detail": "73.83"
+    },
+    {
+      "name": "untitled_group_land_fixed_pct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nonrec_bridge_FY21",
+      "ok": true,
+      "detail": "-75487488.06 vs -75487488.06"
+    },
+    {
+      "name": "nonrec_bridge_FY22",
+      "ok": true,
+      "detail": "-1260189387.57 vs -1260189387.57"
+    },
+    {
+      "name": "nonrec_bridge_FY23",
+      "ok": true,
+      "detail": "-156472428.71 vs -156472428.71"
+    },
+    {
+      "name": "nonrec_bridge_FY24",
+      "ok": true,
+      "detail": "354116078.15 vs 354116078.15"
+    },
+    {
+      "name": "nonrec_bridge_FY25",
+      "ok": true,
+      "detail": "423752378.62 vs 423752378.62"
+    },
+    {
+      "name": "nonrec_bridge_26H1",
+      "ok": true,
+      "detail": "268178109.57 vs 268178109.57"
+    },
+    {
+      "name": "nonrec_bridge_9M26",
+      "ok": true,
+      "detail": "403632897.83 vs 403632897.83"
+    },
+    {
+      "name": "ttm_ded_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_ded_roe_anchor",
+      "ok": true,
+      "detail": "3.48"
+    },
+    {
+      "name": "t1_tail_cash_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t1_bv_reconcile_within_1m",
+      "ok": true,
+      "detail": "reconciled=439571408.84, implied=438585377.42, diff=986031.42"
+    },
+    {
+      "name": "exp_reval_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "exp_gw_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "exp_implied_val_100pct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_loss_cf_drop_pct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_def_tax_share",
+      "ok": true,
+      "detail": "86.34"
+    },
+    {
+      "name": "fy24_25_tax_shield_annual",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26q3_tax_payable_jump",
+      "ok": true,
+      "detail": "243.06"
+    },
+    {
+      "name": "fy23_debt_int_cf_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy24_debt_int_cf_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_debt_int_cf_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26h1_debt_int_cf_near",
+      "ok": true,
+      "detail": "430420049.26"
+    },
+    {
+      "name": "9m26_debt_int_cf_check",
+      "ok": true,
+      "detail": "11077773.00"
+    },
+    {
+      "name": "ttm_ocf_vs_setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_capex_vs_setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_lease_cf_vs_setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_true_fcf_vs_setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_true_fcf_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_true_fcf_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_fcfe_norm_range",
+      "ok": true,
+      "detail": "10.8681"
+    },
+    {
+      "name": "yuanzhi_q3_drop_pct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ar_within_1y_high",
+      "ok": true,
+      "detail": "96.53"
+    },
+    {
+      "name": "parent_other_payable_pooling",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "parent_div_cover_over_16y",
+      "ok": true,
+      "detail": "16.85"
+    },
+    {
+      "name": "fy25_payout_np_exact",
+      "ok": true,
+      "detail": "62.48"
+    },
+    {
+      "name": "fy23_25_div_sum_exact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "matrix_extreme_cell",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "matrix_base_cell",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

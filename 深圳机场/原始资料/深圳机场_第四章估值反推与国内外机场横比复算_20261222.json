@@ -1,0 +1,1111 @@
+{
+  "meta": {
+    "ticker": "000089.SZ",
+    "name": "深圳机场",
+    "chapter": "第 4 章｜估值体系、6.59 元现价反推、梦想期权分层与国内外机场穿透横比",
+    "as_of_date": "2026-12-21",
+    "close_cny": "6.59",
+    "total_shares": "2050769509",
+    "market_cap_yi": "135.1457",
+    "bvps_26q3": "5.9484",
+    "pb_26q3": "1.1079",
+    "cfets_fx_20261221": {
+      "CNY": "1",
+      "HKD": "0.85630",
+      "USD": "6.7083",
+      "EUR": "7.1627",
+      "NZD": "3.5946"
+    },
+    "thb_ref_note": "100 CNY = 510.44 THB (THB/CNY ≈ 0.19591，未选用 AOT)",
+    "disclaimer": "仅供研究参考，不构成投资建议；不设目标价、不分配主观概率。"
+  },
+  "four_ruler_bridge": {
+    "ebitda_fy25_yi": "20.9475",
+    "da_fy25_yi": "10.7382",
+    "da_pct_of_ebitda": "51.26",
+    "int_fy25_yi": "3.5307",
+    "int_pct_of_ebitda": "16.85",
+    "ebt_fy25_yi": "6.6786",
+    "ebt_pct_of_ebitda": "31.88",
+    "tax_fy25_yi": "1.4322",
+    "tax_pct_of_ebitda": "6.84",
+    "nonrec_fy25_yi": "1.0145",
+    "nonrec_pct_of_ebitda": "4.84",
+    "kfe_fy25_yi": "4.2375",
+    "kfe_pct_of_ebitda": "20.23",
+    "da_over_capex_fy25_x": "2.23",
+    "da_over_capex_26h1_x": "5.40",
+    "true_fcf_fy25_yi": "9.7325",
+    "true_fcf_over_kfe_fy25_x": "2.30",
+    "ttm_true_fcf_yi": "12.4130",
+    "ttm_true_fcfe_norm_yi": "10.8681",
+    "ttm_true_fcfe_over_kfe_x": "2.56",
+    "discount_drivers_ch3": {
+      "neg_spread_bps": "-220.31",
+      "neg_spread_pretax_loss_yi": "0.7524",
+      "tax_cliff_2027_ocf_drag_yi": "1.0125",
+      "a116_irr_pct": "2.62",
+      "a116_npv_loss_range_yi": [
+        "-0.3860",
+        "-0.5305"
+      ],
+      "split_title_assets_yi": "71.8784"
+    }
+  },
+  "pb_band_10y": {
+    "sample": "2016-01 to 2026-12-21 (unadjusted month-end close / point-in-time statutory BVPS)",
+    "n_months": 132,
+    "min": "1.0634",
+    "min_date": "2026-06-30",
+    "p10": "1.1801",
+    "p25": "1.2585",
+    "median": "1.3562",
+    "mean": "1.4091",
+    "p75": "1.5680",
+    "p90": "1.7040",
+    "max": "1.9402",
+    "max_date": "2019-09-30",
+    "current_pb": "1.1079",
+    "current_pct_rank": "4.55",
+    "regimes": [
+      {
+        "period": "2016-2019",
+        "months": 48,
+        "min": "1.3579",
+        "p25": "1.5382",
+        "median": "1.6567",
+        "mean": "1.6288",
+        "p75": "1.7218",
+        "max": "1.9402",
+        "kfe_roe_context": "疫前高ROE平台：5.23%–5.84%（轻租赁旧准则）"
+      },
+      {
+        "period": "2020-2022",
+        "months": 36,
+        "min": "1.0901",
+        "p25": "1.2343",
+        "median": "1.3170",
+        "mean": "1.3246",
+        "p75": "1.3900",
+        "max": "1.6967",
+        "kfe_roe_context": "疫情亏损与新租赁准则切入期：-11.17%–+0.10%"
+      },
+      {
+        "period": "2023-2026",
+        "months": 48,
+        "min": "1.0634",
+        "p25": "1.2022",
+        "median": "1.2652",
+        "mean": "1.2529",
+        "p75": "1.3008",
+        "max": "1.4252",
+        "kfe_roe_context": "疫后重租赁低ROE期：-1.44%–+3.69%（TTM 3.48%）"
+      }
+    ],
+    "annual_kfe_roe": {
+      "2016": {
+        "kfe_yi": "5.4899",
+        "avg_eq_yi": "104.5238",
+        "kfe_roe_pct": "5.25"
+      },
+      "2017": {
+        "kfe_yi": "6.3843",
+        "avg_eq_yi": "109.2475",
+        "kfe_roe_pct": "5.84"
+      },
+      "2018": {
+        "kfe_yi": "6.2471",
+        "avg_eq_yi": "114.0355",
+        "kfe_roe_pct": "5.48"
+      },
+      "2019": {
+        "kfe_yi": "6.1956",
+        "avg_eq_yi": "118.5016",
+        "kfe_roe_pct": "5.23"
+      },
+      "2020": {
+        "kfe_yi": "0.1135",
+        "avg_eq_yi": "119.9384",
+        "kfe_roe_pct": "0.09"
+      },
+      "2021": {
+        "kfe_yi": "-0.7549",
+        "avg_eq_yi": "119.0711",
+        "kfe_roe_pct": "-0.63"
+      },
+      "2022": {
+        "kfe_yi": "-12.6019",
+        "avg_eq_yi": "113.0453",
+        "kfe_roe_pct": "-11.15"
+      },
+      "2023": {
+        "kfe_yi": "-1.5647",
+        "avg_eq_yi": "109.1753",
+        "kfe_roe_pct": "-1.43"
+      },
+      "2024": {
+        "kfe_yi": "3.5412",
+        "avg_eq_yi": "112.3333",
+        "kfe_roe_pct": "3.15"
+      },
+      "2025": {
+        "kfe_yi": "4.2375",
+        "avg_eq_yi": "114.9035",
+        "kfe_roe_pct": "3.69"
+      }
+    },
+    "share_count_constant_check": true
+  },
+  "shareholder_migration": {
+    "holder_count": {
+      "25YE": 56795,
+      "26H1": 54180,
+      "26Q3": 54960
+    },
+    "group_pct": "56.97",
+    "free_float_pct": "43.03",
+    "northbound_pct": {
+      "25YE": "2.21",
+      "26H1": "1.13",
+      "26Q3": "1.33",
+      "delta_25ye_to_26q3_pct": "-39.95"
+    },
+    "exited_top10_in_26q3": [
+      "基本养老保险基金一零零三组合（26H1: 1.14% / 2,345.76万股 → 26Q3 退出前十）",
+      "阿布达比投资局-自有资金（26H1: 0.88% / 1,814.83万股 → 26Q3 退出前十）",
+      "汇金资管计划（25YE: 0.63% → 26H1 退出前十）"
+    ],
+    "new_inst_in_26q3": "华夏基金-新华人寿分红高股息策略单一资管计划（0.40% / 829.79万股）",
+    "top10_individuals_26q3": {
+      "柴长茂": "58241084",
+      "张林兵": "21302100",
+      "李泽": "18371200",
+      "应洁": "11606700",
+      "陈慧民": "7791824"
+    },
+    "top10_individuals_sum_shares": "117312908",
+    "top10_individuals_pct_total": "5.72",
+    "top10_individuals_pct_free_float": "13.29",
+    "chai_25ye_to_26q3_add_pct": "124.00"
+  },
+  "global_peers_10": [
+    {
+      "code": "000089.SZ",
+      "name": "深圳机场",
+      "market": "A",
+      "ccy": "CNY",
+      "close_20261221": "6.59",
+      "shares": "2050769509",
+      "mv_cny_yi": "135.15",
+      "eq_parent_cny_yi": "121.99",
+      "minority_cny_yi": "0.99",
+      "broad_cash_cny_yi": "59.20",
+      "fin_debt_cny_yi": "34.15",
+      "lease_debt_cny_yi": "68.52",
+      "net_debt_full_cny_yi": "43.47",
+      "net_cash_fin_cny_yi": "25.05",
+      "ev_full_cny_yi": "179.61",
+      "ev_fin_cny_yi": "111.08",
+      "pb": "1.11",
+      "np_ttm_cny_yi": "9.55",
+      "kfe_ttm_cny_yi": "4.25",
+      "pe_ttm_head": "14.15",
+      "pe_ttm_kfe": "31.82",
+      "roe_ttm_pct": "3.48",
+      "ebitda_fy25_cny_yi": "20.95",
+      "ev_full_ebitda_x": "8.57",
+      "net_debt_ebitda_x": "2.08",
+      "true_fcf_fy25_cny_yi": "9.73",
+      "true_fcf_yield_pct": "7.20",
+      "div_fy25_cny_yi": "3.28",
+      "div_yield_pct": "2.43",
+      "pax_wan": "6648.52",
+      "intl_pax_pct": "9.54%",
+      "cargo_wan_t": "205.08",
+      "ev_per_pax_cny": "270.14",
+      "ev_per_cargo_wan_t_cny": "0.88",
+      "period_tag": "BS/TTM: 26Q3; EBITDA/FCF: FY25",
+      "note": "含 T1 土地整备+快件并表非经 5.30 亿；68.52 亿关联租赁债 + 34.15 亿转贷债"
+    },
+    {
+      "code": "600009.SH",
+      "name": "上海机场",
+      "market": "A",
+      "ccy": "CNY",
+      "close_20261221": "24.45",
+      "shares": "2488313040",
+      "mv_cny_yi": "608.39",
+      "eq_parent_cny_yi": "431.09",
+      "minority_cny_yi": "19.09",
+      "broad_cash_cny_yi": "162.92",
+      "fin_debt_cny_yi": "0.07",
+      "lease_debt_cny_yi": "189.16",
+      "net_debt_full_cny_yi": "26.31",
+      "net_cash_fin_cny_yi": "162.85",
+      "ev_full_cny_yi": "653.79",
+      "ev_fin_cny_yi": "464.63",
+      "pb": "1.41",
+      "np_ttm_cny_yi": "23.47",
+      "kfe_ttm_cny_yi": "21.87",
+      "pe_ttm_head": "25.93",
+      "pe_ttm_kfe": "27.81",
+      "roe_ttm_pct": "5.07",
+      "ebitda_fy25_cny_yi": "65.90",
+      "ev_full_ebitda_x": "9.92",
+      "net_debt_ebitda_x": "0.40",
+      "true_fcf_fy25_cny_yi": "27.73",
+      "true_fcf_yield_pct": "4.56",
+      "div_fy25_cny_yi": "11.69",
+      "div_yield_pct": "1.92",
+      "pax_wan": "13514.55",
+      "intl_pax_pct": "30.63%",
+      "cargo_wan_t": "453.72",
+      "ev_per_pax_cny": "483.77",
+      "ev_per_cargo_wan_t_cny": "1.44",
+      "period_tag": "BS/TTM: 26Q3; EBITDA/FCF: FY25",
+      "note": "含 189.16 亿租赁负债；未扣 1.52 亿库存股；25AR 短期应付债券 20.12 亿已于 26Q3 偿还"
+    },
+    {
+      "code": "600004.SH",
+      "name": "白云机场",
+      "market": "A",
+      "ccy": "CNY",
+      "close_20261221": "8.14",
+      "shares": "2577244598",
+      "mv_cny_yi": "209.79",
+      "eq_parent_cny_yi": "209.66",
+      "minority_cny_yi": "3.18",
+      "broad_cash_cny_yi": "84.51",
+      "fin_debt_cny_yi": "0.00",
+      "lease_debt_cny_yi": "15.52",
+      "net_debt_full_cny_yi": "-68.99",
+      "net_cash_fin_cny_yi": "84.51",
+      "ev_full_cny_yi": "143.98",
+      "ev_fin_cny_yi": "128.46",
+      "pb": "1.00",
+      "np_ttm_cny_yi": "10.63",
+      "kfe_ttm_cny_yi": "7.71",
+      "pe_ttm_head": "19.73",
+      "pe_ttm_kfe": "27.22",
+      "roe_ttm_pct": "3.68",
+      "ebitda_fy25_cny_yi": "33.11",
+      "ev_full_ebitda_x": "4.35",
+      "net_debt_ebitda_x": "-2.08",
+      "true_fcf_fy25_cny_yi": "18.61",
+      "true_fcf_yield_pct": "8.87",
+      "div_fy25_cny_yi": "7.35",
+      "div_yield_pct": "3.50",
+      "pax_wan": "8358.30",
+      "intl_pax_pct": "20.87%",
+      "cargo_wan_t": "243.92",
+      "ev_per_pax_cny": "172.26",
+      "ev_per_cargo_wan_t_cny": "0.59",
+      "period_tag": "BS/TTM: 26Q3; EBITDA/FCF: FY25",
+      "note": "全口径净现金 68.99 亿！EBITDA 已剔 FY25 资产处置收益 3.79 亿（未调为 36.89 亿）；注：未入表三期T3折旧/租金待后续观察"
+    },
+    {
+      "code": "600897.SH",
+      "name": "厦门空港",
+      "market": "A",
+      "ccy": "CNY",
+      "close_20261221": "14.14",
+      "shares": "416934000",
+      "mv_cny_yi": "58.95",
+      "eq_parent_cny_yi": "43.10",
+      "minority_cny_yi": "3.84",
+      "broad_cash_cny_yi": "28.72",
+      "fin_debt_cny_yi": "2.08",
+      "lease_debt_cny_yi": "0.26",
+      "net_debt_full_cny_yi": "-26.38",
+      "net_cash_fin_cny_yi": "26.64",
+      "ev_full_cny_yi": "36.42",
+      "ev_fin_cny_yi": "36.15",
+      "pb": "1.37",
+      "np_ttm_cny_yi": "5.35",
+      "kfe_ttm_cny_yi": "4.91",
+      "pe_ttm_head": "11.03",
+      "pe_ttm_kfe": "12.01",
+      "roe_ttm_pct": "11.39",
+      "ebitda_fy25_cny_yi": "10.07",
+      "ev_full_ebitda_x": "3.62",
+      "net_debt_ebitda_x": "-2.62",
+      "true_fcf_fy25_cny_yi": "6.71",
+      "true_fcf_yield_pct": "11.39",
+      "div_fy25_cny_yi": "1.58",
+      "div_yield_pct": "2.69",
+      "pax_wan": "2919.37",
+      "intl_pax_pct": "14.38%",
+      "cargo_wan_t": "37.72",
+      "ev_per_pax_cny": "124.74",
+      "ev_per_cargo_wan_t_cny": "0.97",
+      "period_tag": "BS/TTM: 26Q3(同控过渡); EBITDA/FCF: FY25(原)",
+      "note": "⚠️ 高崎机场计划 2026 年底翔安投用后同步关闭！拟按“专业化经营+买+租”参与翔安；TTM 用 25Q4(原)+9M26(并表兆翔)"
+    },
+    {
+      "code": "600515.SH",
+      "name": "海南机场",
+      "market": "A",
+      "ccy": "CNY",
+      "close_20261221": "2.35",
+      "shares": "11425309602",
+      "mv_cny_yi": "268.49",
+      "eq_parent_cny_yi": "242.99",
+      "minority_cny_yi": "28.95",
+      "broad_cash_cny_yi": "39.08",
+      "fin_debt_cny_yi": "239.38",
+      "lease_debt_cny_yi": "7.20",
+      "net_debt_full_cny_yi": "207.50",
+      "net_cash_fin_cny_yi": "-200.30",
+      "ev_full_cny_yi": "504.95",
+      "ev_fin_cny_yi": "497.74",
+      "pb": "1.10",
+      "np_ttm_cny_yi": "1.40",
+      "kfe_ttm_cny_yi": "-3.67",
+      "pe_ttm_head": "191.27",
+      "pe_ttm_kfe": "亏损",
+      "roe_ttm_pct": "-1.51",
+      "ebitda_fy25_cny_yi": "14.74",
+      "ev_full_ebitda_x": "34.26",
+      "net_debt_ebitda_x": "14.08",
+      "true_fcf_fy25_cny_yi": "-5.97",
+      "true_fcf_yield_pct": "-2.23",
+      "div_fy25_cny_yi": "0.57",
+      "div_yield_pct": "0.21",
+      "pax_wan": "5000.00",
+      "intl_pax_pct": "4.93%",
+      "cargo_wan_t": "33.60",
+      "ev_per_pax_cny": "1009.89",
+      "ev_per_cargo_wan_t_cny": "15.03",
+      "period_tag": "BS/TTM: 26Q3; EBITDA/FCF: FY25",
+      "note": "⚠️ 混合地产股（存货+投房 271 亿占总资产 44.7%），扣非持续亏损，25AR 岛内三场旅客“首破 5,000 万”（取锚）"
+    },
+    {
+      "code": "00694.HK",
+      "name": "首都机场股份",
+      "market": "HK",
+      "ccy": "HKD",
+      "close_20261221": "1.265",
+      "shares": "4579178977",
+      "mv_cny_yi": "49.60",
+      "eq_parent_cny_yi": "128.80",
+      "minority_cny_yi": "0.00",
+      "broad_cash_cny_yi": "19.18",
+      "fin_debt_cny_yi": "100.54",
+      "lease_debt_cny_yi": "6.62",
+      "net_debt_full_cny_yi": "87.98",
+      "net_cash_fin_cny_yi": "-81.36",
+      "ev_full_cny_yi": "137.58",
+      "ev_fin_cny_yi": "130.96",
+      "pb": "0.39",
+      "np_ttm_cny_yi": "-4.49",
+      "kfe_ttm_cny_yi": null,
+      "pe_ttm_head": "亏损",
+      "pe_ttm_kfe": "不适用",
+      "roe_ttm_pct": "-3.49",
+      "ebitda_fy25_cny_yi": "13.28",
+      "ev_full_ebitda_x": "10.36",
+      "net_debt_ebitda_x": "6.63",
+      "true_fcf_fy25_cny_yi": "8.80",
+      "true_fcf_yield_pct": "17.74",
+      "div_fy25_cny_yi": "0.00",
+      "div_yield_pct": "0.00",
+      "pax_wan": "7074.27",
+      "intl_pax_pct": "未单拆",
+      "cargo_wan_t": "155.09",
+      "ev_per_pax_cny": "194.48",
+      "ev_per_cargo_wan_t_cny": "0.89",
+      "period_tag": "BS/TTM: 26H1; EBITDA/FCF: FY25",
+      "note": "港股半年报制；市值按总股本 45.79 亿股（内资+H股）计；100.54 亿金融债压顶，连续亏损破净至 0.39× PB"
+    },
+    {
+      "code": "00357.HK",
+      "name": "美兰空港",
+      "market": "HK",
+      "ccy": "HKD",
+      "close_20261221": "3.320",
+      "shares": "473213000",
+      "mv_cny_yi": "13.45",
+      "eq_parent_cny_yi": "37.58",
+      "minority_cny_yi": "0.04",
+      "broad_cash_cny_yi": "5.44",
+      "fin_debt_cny_yi": "40.91",
+      "lease_debt_cny_yi": "12.11",
+      "net_debt_full_cny_yi": "47.58",
+      "net_cash_fin_cny_yi": "-35.47",
+      "ev_full_cny_yi": "61.07",
+      "ev_fin_cny_yi": "48.96",
+      "pb": "0.36",
+      "np_ttm_cny_yi": "-2.76",
+      "kfe_ttm_cny_yi": null,
+      "pe_ttm_head": "亏损",
+      "pe_ttm_kfe": "不适用",
+      "roe_ttm_pct": "-7.34",
+      "ebitda_fy25_cny_yi": "7.13",
+      "ev_full_ebitda_x": "8.56",
+      "net_debt_ebitda_x": "6.67",
+      "true_fcf_fy25_cny_yi": "-4.85",
+      "true_fcf_yield_pct": "-36.08",
+      "div_fy25_cny_yi": "0.00",
+      "div_yield_pct": "0.00",
+      "pax_wan": "2685.11",
+      "intl_pax_pct": "5.70%",
+      "cargo_wan_t": "21.58",
+      "ev_per_pax_cny": "227.44",
+      "ev_per_cargo_wan_t_cny": "2.83",
+      "period_tag": "BS/TTM: 26H1; EBITDA/FCF: FY25",
+      "note": "港股半年报制；市值按总股本 4.73 亿股计；25年租赁总流出 8.24 亿致 True FCF 为 -4.85 亿，26H1 新租约再推升租赁负债至 12.11 亿"
+    },
+    {
+      "code": "AENA.MC",
+      "name": "Aena（西班牙）",
+      "market": "ES",
+      "ccy": "EUR",
+      "close_20261221": "28.22",
+      "shares": "1500000000",
+      "mv_local_m": "42330.00",
+      "mv_cny_yi": "3031.97",
+      "eq_parent_cny_yi": "659.68",
+      "minority_cny_yi": "0.00",
+      "broad_cash_cny_yi": "N/D",
+      "fin_debt_cny_yi": "N/D",
+      "lease_debt_cny_yi": "N/D",
+      "net_debt_full_cny_yi": "394.59",
+      "net_cash_fin_cny_yi": "N/D",
+      "ev_full_cny_yi": "3426.56",
+      "ev_fin_cny_yi": "N/D",
+      "pb": "4.60",
+      "np_ttm_cny_yi": "153.05",
+      "kfe_ttm_cny_yi": null,
+      "pe_ttm_head": "19.81",
+      "pe_ttm_kfe": "不适用",
+      "roe_ttm_pct": "23.20",
+      "ebitda_fy25_cny_yi": "271.11",
+      "ev_full_ebitda_x": "12.64",
+      "net_debt_ebitda_x": "1.46",
+      "true_fcf_fy25_cny_yi": "148.07",
+      "true_fcf_yield_pct": "4.88",
+      "div_fy25_cny_yi": "117.11",
+      "div_yield_pct": "3.86",
+      "pax_wan": "38480.00",
+      "intl_pax_pct": "全球网络",
+      "cargo_wan_t": "153.39",
+      "ev_per_pax_cny": "890.48",
+      "ev_per_cargo_wan_t_cny": "22.34",
+      "period_tag": "FY25（截至 2025-12-31）",
+      "note": "全球最大上市机场集团（2025 拆股 1 拆 10 后 15 亿股），EBITDA 率 59.3%、ROE 23.2%、派息率 80%"
+    },
+    {
+      "code": "FRA.DE",
+      "name": "Fraport（法兰克福）",
+      "market": "DE",
+      "ccy": "EUR",
+      "close_20261221": "63.20",
+      "shares": "92468704",
+      "mv_local_m": "5844.02",
+      "mv_cny_yi": "418.59",
+      "eq_parent_cny_yi": "371.26",
+      "minority_cny_yi": "24.12",
+      "broad_cash_cny_yi": "N/D",
+      "fin_debt_cny_yi": "N/D",
+      "lease_debt_cny_yi": "N/D",
+      "net_debt_full_cny_yi": "586.66",
+      "net_cash_fin_cny_yi": "N/D",
+      "ev_full_cny_yi": "1029.37",
+      "ev_fin_cny_yi": "N/D",
+      "pb": "1.13",
+      "np_ttm_cny_yi": "33.53",
+      "kfe_ttm_cny_yi": null,
+      "pe_ttm_head": "12.48",
+      "pe_ttm_kfe": "不适用",
+      "roe_ttm_pct": "9.03",
+      "ebitda_fy25_cny_yi": "102.92",
+      "ev_full_ebitda_x": "10.00",
+      "net_debt_ebitda_x": "5.70",
+      "true_fcf_fy25_cny_yi": "1.75",
+      "true_fcf_yield_pct": "0.42",
+      "div_fy25_cny_yi": "6.62",
+      "div_yield_pct": "1.58",
+      "pax_wan": "18370.00",
+      "intl_pax_pct": "全球组合",
+      "cargo_wan_t": "210.00",
+      "ev_per_pax_cny": "560.36",
+      "ev_per_cargo_wan_t_cny": "4.90",
+      "period_tag": "FY25（截至 2025-12-31）",
+      "note": "欧洲货运枢纽+重基建周期锚，Net Debt/EBITDA 达 5.70×，FY25 FCF 首次转正（€24.4M）"
+    },
+    {
+      "code": "AIA.NZ",
+      "name": "奥克兰机场",
+      "market": "NZ",
+      "ccy": "NZD",
+      "close_20261221": "9.24",
+      "shares": "1704603694",
+      "mv_local_m": "15750.54",
+      "mv_cny_yi": "566.17",
+      "eq_parent_cny_yi": "389.67",
+      "minority_cny_yi": "0.00",
+      "broad_cash_cny_yi": "N/D",
+      "fin_debt_cny_yi": "N/D",
+      "lease_debt_cny_yi": "N/D",
+      "net_debt_full_cny_yi": "97.56",
+      "net_cash_fin_cny_yi": "N/D",
+      "ev_full_cny_yi": "663.73",
+      "ev_fin_cny_yi": "N/D",
+      "pb": "1.45",
+      "np_ttm_cny_yi": "11.11",
+      "kfe_ttm_cny_yi": null,
+      "pe_ttm_head": "50.97",
+      "pe_ttm_kfe": "不适用",
+      "roe_ttm_pct": "2.85",
+      "ebitda_fy25_cny_yi": "26.03",
+      "ev_full_ebitda_x": "25.50",
+      "net_debt_ebitda_x": "3.75",
+      "true_fcf_fy25_cny_yi": "-20.28",
+      "true_fcf_yield_pct": "-3.58",
+      "div_fy25_cny_yi": "8.08",
+      "div_yield_pct": "1.43",
+      "pax_wan": "1904.00",
+      "intl_pax_pct": "54.99%",
+      "cargo_wan_t": "17.39",
+      "ev_per_pax_cny": "3485.96",
+      "ev_per_cargo_wan_t_cny": "38.17",
+      "period_tag": "FY26（截至 2026-06-30）",
+      "note": "监管公用事业+大型扩建 Capex 周期锚（FY26 Capex NZ$1.07B）；净利取 Underlying NZ$309.0M（表观含重估 NZ$334.7M）"
+    }
+  ],
+  "pb_roe_matrix": {
+    "ke_7.50pct": {
+      "g_0pct": "8.31",
+      "g_1pct": "8.20",
+      "g_2pct": "8.09",
+      "g_3pct": "7.99"
+    },
+    "ke_8.50pct": {
+      "g_0pct": "9.42",
+      "g_1pct": "9.31",
+      "g_2pct": "9.20",
+      "g_3pct": "9.09"
+    },
+    "ke_9.50pct": {
+      "g_0pct": "10.52",
+      "g_1pct": "10.42",
+      "g_2pct": "10.31",
+      "g_3pct": "10.20"
+    },
+    "ke_10.50pct": {
+      "g_0pct": "11.63",
+      "g_1pct": "11.52",
+      "g_2pct": "11.42",
+      "g_3pct": "11.31"
+    }
+  },
+  "adjusted_pb_table": [
+    {
+      "scenario": "账面静态（26Q3）",
+      "impairment_yi": "0.0000",
+      "cash_discount_yi": "0.0000",
+      "adj_equity_yi": "121.99",
+      "adj_bvps": "5.9484",
+      "adj_pb": "1.1079"
+    },
+    {
+      "scenario": "中度减值（快件/双流/远致）",
+      "impairment_yi": "2.0994",
+      "cash_discount_yi": "0.0000",
+      "adj_equity_yi": "119.89",
+      "adj_bvps": "5.8460",
+      "adj_pb": "1.1273"
+    },
+    {
+      "scenario": "重度减值（+轨道预留50%）",
+      "impairment_yi": "3.4846",
+      "cash_discount_yi": "0.0000",
+      "adj_equity_yi": "118.50",
+      "adj_bvps": "5.7785",
+      "adj_pb": "1.1404"
+    },
+    {
+      "scenario": "负利差现金池折价（59.20亿×20%）",
+      "impairment_yi": "0.0000",
+      "cash_discount_yi": "11.8406",
+      "adj_equity_yi": "110.15",
+      "adj_bvps": "5.3710",
+      "adj_pb": "1.2270"
+    },
+    {
+      "scenario": "中度减值 + 现金池20%治理折价",
+      "impairment_yi": "2.0994",
+      "cash_discount_yi": "11.8406",
+      "adj_equity_yi": "108.05",
+      "adj_bvps": "5.2687",
+      "adj_pb": "1.2508"
+    },
+    {
+      "scenario": "重度减值 + 现金池30%治理折价",
+      "impairment_yi": "3.4846",
+      "cash_discount_yi": "17.7609",
+      "adj_equity_yi": "100.74",
+      "adj_bvps": "4.9124",
+      "adj_pb": "1.3415"
+    }
+  ],
+  "reverse_dcf_two_stage": {
+    "A_TTM_pre_tax_cliff": {
+      "fcfe0_yi": "10.8681",
+      "implied_10y_cagr_pct": {
+        "ke_7.50pct": {
+          "g_0pct": "-0.95",
+          "g_1pct": "-1.95",
+          "g_2pct": "-3.14"
+        },
+        "ke_8.50pct": {
+          "g_0pct": "0.78",
+          "g_1pct": "-0.09",
+          "g_2pct": "-1.10"
+        },
+        "ke_9.50pct": {
+          "g_0pct": "2.41",
+          "g_1pct": "1.64",
+          "g_2pct": "0.77"
+        },
+        "ke_10.50pct": {
+          "g_0pct": "3.96",
+          "g_1pct": "3.28",
+          "g_2pct": "2.51"
+        }
+      }
+    },
+    "B_post_tax_cliff_capex5": {
+      "fcfe0_yi": "9.0076",
+      "implied_10y_cagr_pct": {
+        "ke_7.50pct": {
+          "g_0pct": "1.59",
+          "g_1pct": "0.54",
+          "g_2pct": "-0.71"
+        },
+        "ke_8.50pct": {
+          "g_0pct": "3.39",
+          "g_1pct": "2.47",
+          "g_2pct": "1.40"
+        },
+        "ke_9.50pct": {
+          "g_0pct": "5.08",
+          "g_1pct": "4.27",
+          "g_2pct": "3.35"
+        },
+        "ke_10.50pct": {
+          "g_0pct": "6.70",
+          "g_1pct": "5.98",
+          "g_2pct": "5.16"
+        }
+      }
+    },
+    "B2_post_tax_cliff_capex5_5": {
+      "fcfe0_yi": "8.5076",
+      "implied_10y_cagr_pct": {
+        "ke_7.50pct": {
+          "g_0pct": "2.36",
+          "g_1pct": "1.29",
+          "g_2pct": "0.02"
+        },
+        "ke_8.50pct": {
+          "g_0pct": "4.18",
+          "g_1pct": "3.25",
+          "g_2pct": "2.16"
+        },
+        "ke_9.50pct": {
+          "g_0pct": "5.89",
+          "g_1pct": "5.07",
+          "g_2pct": "4.13"
+        },
+        "ke_10.50pct": {
+          "g_0pct": "7.53",
+          "g_1pct": "6.79",
+          "g_2pct": "5.96"
+        }
+      }
+    },
+    "C_stress_rwy_or_cargo_drag": {
+      "fcfe0_yi": "6.5076",
+      "implied_10y_cagr_pct": {
+        "ke_7.50pct": {
+          "g_0pct": "5.95",
+          "g_1pct": "4.80",
+          "g_2pct": "3.44"
+        },
+        "ke_8.50pct": {
+          "g_0pct": "7.86",
+          "g_1pct": "6.86",
+          "g_2pct": "5.70"
+        },
+        "ke_9.50pct": {
+          "g_0pct": "9.66",
+          "g_1pct": "8.78",
+          "g_2pct": "7.77"
+        },
+        "ke_10.50pct": {
+          "g_0pct": "11.39",
+          "g_1pct": "10.59",
+          "g_2pct": "9.70"
+        }
+      }
+    }
+  },
+  "reverse_dcf_single_stage_implied_fcfe_yi": {
+    "ke_7.50pct": {
+      "g_0pct": "10.14",
+      "g_1pct": "8.70",
+      "g_2pct": "7.29"
+    },
+    "ke_8.50pct": {
+      "g_0pct": "11.49",
+      "g_1pct": "10.04",
+      "g_2pct": "8.61"
+    },
+    "ke_9.50pct": {
+      "g_0pct": "12.84",
+      "g_1pct": "11.37",
+      "g_2pct": "9.94"
+    },
+    "ke_10.50pct": {
+      "g_0pct": "14.19",
+      "g_1pct": "12.71",
+      "g_2pct": "11.26"
+    }
+  },
+  "sotp_post_lease_no_double_count": [
+    {
+      "label": "保守（货运承压+广告萎缩+现金折价）",
+      "comm_val_yi": "24.20",
+      "ads_val_yi": "17.50",
+      "log_val_yi": "18.50",
+      "av_core_val_yi": "10.00",
+      "shuangliu_val_yi": "0.00",
+      "yuanzhi_val_yi": "0.61",
+      "ops_and_assoc_yi": "70.81",
+      "pure_fin_net_cash_yi": "25.05",
+      "cash_gov_disc_yi": "-11.84",
+      "equity_val_yi": "84.02",
+      "implied_per_share": "4.10",
+      "gap_vs_mv_yi": "51.12"
+    },
+    {
+      "label": "中性（维持存量底盘+合理折价）",
+      "comm_val_yi": "31.45",
+      "ads_val_yi": "24.18",
+      "log_val_yi": "27.60",
+      "av_core_val_yi": "18.00",
+      "shuangliu_val_yi": "1.00",
+      "yuanzhi_val_yi": "0.69",
+      "ops_and_assoc_yi": "102.93",
+      "pure_fin_net_cash_yi": "25.05",
+      "cash_gov_disc_yi": "-5.92",
+      "equity_val_yi": "122.06",
+      "implied_per_share": "5.95",
+      "gap_vs_mv_yi": "13.09"
+    },
+    {
+      "label": "乐观（修复至 FY25 峰+零现金折价）",
+      "comm_val_yi": "38.71",
+      "ads_val_yi": "29.56",
+      "log_val_yi": "36.34",
+      "av_core_val_yi": "26.00",
+      "shuangliu_val_yi": "1.65",
+      "yuanzhi_val_yi": "0.77",
+      "ops_and_assoc_yi": "133.03",
+      "pure_fin_net_cash_yi": "25.05",
+      "cash_gov_disc_yi": "0.00",
+      "equity_val_yi": "158.08",
+      "implied_per_share": "7.71",
+      "gap_vs_mv_yi": "-22.94"
+    }
+  ],
+  "ev_ebitda_crosscheck": [
+    {
+      "ev_ebitda_x": "7.00",
+      "ev_full_yi": "146.63",
+      "equity_val_yi": "102.17",
+      "implied_per_share": "4.98",
+      "implied_pb": "0.84"
+    },
+    {
+      "ev_ebitda_x": "8.00",
+      "ev_full_yi": "167.58",
+      "equity_val_yi": "123.12",
+      "implied_per_share": "6.00",
+      "implied_pb": "1.01"
+    },
+    {
+      "ev_ebitda_x": "8.57",
+      "ev_full_yi": "179.52",
+      "equity_val_yi": "135.06",
+      "implied_per_share": "6.59",
+      "implied_pb": "1.11"
+    },
+    {
+      "ev_ebitda_x": "9.50",
+      "ev_full_yi": "199.00",
+      "equity_val_yi": "154.54",
+      "implied_per_share": "7.54",
+      "implied_pb": "1.27"
+    },
+    {
+      "ev_ebitda_x": "10.50",
+      "ev_full_yi": "219.95",
+      "equity_val_yi": "175.49",
+      "implied_per_share": "8.56",
+      "implied_pb": "1.44"
+    },
+    {
+      "ev_ebitda_x": "11.50",
+      "ev_full_yi": "240.90",
+      "equity_val_yi": "196.44",
+      "implied_per_share": "9.58",
+      "implied_pb": "1.61"
+    }
+  ],
+  "dream_options": {
+    "category_a_new_biz": {
+      "bear": {
+        "np_yi": "0.05",
+        "mult": "10×",
+        "eq_yi": "0.50",
+        "per_share": "0.02",
+        "pct_of_mv": "0.37"
+      },
+      "base": {
+        "np_yi": "0.35",
+        "mult": "12×",
+        "eq_yi": "4.20",
+        "per_share": "0.20",
+        "pct_of_mv": "3.11"
+      },
+      "bull": {
+        "np_yi": "0.93",
+        "mult": "15×",
+        "eq_yi": "13.95",
+        "per_share": "0.68",
+        "pct_of_mv": "10.32"
+      }
+    },
+    "category_b_hub_bidirectional": {
+      "rwy3_70slots_rent3_0_yi": "-0.97",
+      "rwy3_75slots_rent1_5_yi": "1.44",
+      "rwy3_80slots_rent1_5_yi": "2.72",
+      "t1_east_hub_note": "长期空铁联运商业增量 vs 潜在重资产 Capex/高租金转租负期权，远期净值未定，严防盲目计正"
+    },
+    "implied_market_pricing_vs_sotp": {
+      "current_mv_yi": "135.15",
+      "vs_bear_sotp_gap_yi": "51.13",
+      "vs_base_sotp_gap_yi": "13.09",
+      "vs_bull_sotp_gap_yi": "-22.93"
+    }
+  },
+  "assertions_summary": {
+    "total": 109,
+    "passed": 109,
+    "failed": 0
+  },
+  "assertions_sample": [
+    {
+      "name": "sz_mv_yi",
+      "lhs": "135.1457106431",
+      "rhs": "135.1457106431",
+      "diff": "0E-10",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_bvps_26q3",
+      "lhs": "5.948407890669492102342350556",
+      "rhs": "5.9484",
+      "diff": "0.000007890669492102342350556",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_pb_26q3",
+      "lhs": "1.107859467797575131621366303",
+      "rhs": "1.1079",
+      "diff": "0.000040532202424868378633697",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_total_debt_yi",
+      "lhs": "102.6745",
+      "rhs": "102.6745",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_net_cash_fin_yi",
+      "lhs": "25.0525",
+      "rhs": "25.0525",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_net_debt_full_yi",
+      "lhs": "43.4715",
+      "rhs": "43.4715",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "sz_ev_full_yi",
+      "lhs": "179.6055106431",
+      "rhs": "179.6055",
+      "diff": "0.0000106431",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "sz_ev_pure_yi",
+      "lhs": "111.0815106431",
+      "rhs": "111.0815",
+      "diff": "0.0000106431",
+      "tol": "0.0005",
+      "passed": true
+    },
+    {
+      "name": "sz_ev_bridge_diff_is_lease",
+      "lhs": "68.5240000000",
+      "rhs": "68.5240",
+      "diff": "0E-10",
+      "tol": "0.0001",
+      "passed": true
+    },
+    {
+      "name": "fy25_ebitda_identity",
+      "lhs": "20.9475",
+      "rhs": "20.9475",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "fy25_ebt_to_np_parent",
+      "lhs": "5.2520",
+      "rhs": "5.2521",
+      "diff": "0.0001",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "fy25_np_to_kfe",
+      "lhs": "4.2376",
+      "rhs": "4.2375",
+      "diff": "0.0001",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "fy25_true_fcf",
+      "lhs": "9.7325",
+      "rhs": "9.7325",
+      "diff": "0.0000",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "sz_ev_ebitda_fy25",
+      "lhs": "8.574078560358037952022914429",
+      "rhs": "8.57",
+      "diff": "0.004078560358037952022914429",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "sz_ev_ebitda_26h1_ann",
+      "lhs": "7.849891199436188811188811189",
+      "rhs": "7.85",
+      "diff": "0.000108800563811188811188811",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "rdcf_sol_check_f6.51_ke0.1050_g0.0000",
+      "lhs": "135.1457106431000000000000003",
+      "rhs": "135.1457106431",
+      "diff": "3E-25",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "rdcf_sol_check_f6.51_ke0.1050_g0.0100",
+      "lhs": "135.1457106430999999999999999",
+      "rhs": "135.1457106431",
+      "diff": "1E-25",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "rdcf_sol_check_f6.51_ke0.1050_g0.0200",
+      "lhs": "135.1457106430999999999999993",
+      "rhs": "135.1457106431",
+      "diff": "7E-25",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "ev_crosscheck_current",
+      "lhs": "135.1457106431000000000000000",
+      "rhs": "135.1457106431",
+      "diff": "0E-25",
+      "tol": "0.001",
+      "passed": true
+    },
+    {
+      "name": "opt_a_np_sums",
+      "lhs": "0.05",
+      "rhs": "0.05",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "opt_a_np_base",
+      "lhs": "0.35",
+      "rhs": "0.35",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "opt_a_np_bull",
+      "lhs": "0.93",
+      "rhs": "0.93",
+      "diff": "0.00",
+      "tol": "0",
+      "passed": true
+    },
+    {
+      "name": "rwy3_75_rent1_5",
+      "lhs": "1.440750",
+      "rhs": "1.44",
+      "diff": "0.000750",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "rwy3_70_rent3_0",
+      "lhs": "-0.967125",
+      "rhs": "-0.97",
+      "diff": "0.002875",
+      "tol": "0.01",
+      "passed": true
+    },
+    {
+      "name": "rwy3_80_rent1_5",
+      "lhs": "2.723625",
+      "rhs": "2.72",
+      "diff": "0.003625",
+      "tol": "0.01",
+      "passed": true
+    }
+  ]
+}

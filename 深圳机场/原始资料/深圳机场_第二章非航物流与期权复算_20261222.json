@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "ticker": "000089.SZ",
+    "name": "深圳市机场股份有限公司",
+    "chapter": "第 2 章｜非航商业去魅、航空物流奶牛与跨境电商/低空期权审计",
+    "generated_at": "2026-12-22",
+    "price_anchor_date": "2026-12-21",
+    "close_price_cny": "6.59",
+    "market_cap_yi": "135.1457",
+    "ttm_core_np_yi": "4.2469",
+    "precision": "28-digit Decimal",
+    "checks_passed": 46,
+    "checks_total": 46,
+    "checks_failed": 0
+  },
+  "non_aero_reconciliation": {
+    "fy24_rent_concession_yi": "9.6369",
+    "fy24_comm_lease_seg_yi": "5.0845",
+    "fy24_reclassified_to_av_yi": "4.5524",
+    "fy25_rent_concession_yi": "10.1686",
+    "fy25_comm_lease_seg_yi": "5.1665",
+    "fy25_reclassified_to_av_yi": "5.0021",
+    "26h1_rent_concession_yi": "5.2836",
+    "26h1_comm_lease_seg_yi": "2.8981",
+    "26h1_reclassified_to_av_yi": "2.3855",
+    "fy25_non_aero_3op_yi": "8.7911",
+    "peer_unit_econ_fy25": {
+      "SH_PVG_SHA": {
+        "name": "上海机场（浦东+虹桥）",
+        "intl_hkmo_share_pct": "30.63",
+        "non_aero_share_pct": "55.12",
+        "rev_per_pax_cny": "98.75",
+        "aero_per_pax_cny": "44.32",
+        "non_aero_per_pax_cny": "54.44",
+        "comm_or_rent_per_pax_cny": "16.32",
+        "duty_free_per_intl_pax_cny": "30.36",
+        "duty_free_rev_share_pct": "9.42",
+        "ad_per_pax_cny": "4.77",
+        "logistics_per_pax_cny": "13.54"
+      },
+      "BY_CAN": {
+        "name": "白云机场（广州）",
+        "intl_hkmo_share_pct": "20.87",
+        "non_aero_share_pct": "59.12",
+        "rev_per_pax_cny": "95.17",
+        "aero_per_pax_cny": "38.91",
+        "non_aero_per_pax_cny": "56.27",
+        "comm_or_rent_per_pax_cny": "22.80",
+        "ad_sub_per_pax_cny": "4.30"
+      },
+      "SZ_SZX": {
+        "name": "深圳机场（宝安）",
+        "intl_hkmo_share_pct": "9.54",
+        "non_aero_share_pct": "56.06",
+        "rev_per_pax_cny": "77.14",
+        "aero_per_pax_cny": "33.89",
+        "non_aero_per_pax_cny": "43.25",
+        "rent_concession_per_pax_cny": "15.29",
+        "comm_lease_seg_per_pax_cny": "7.77",
+        "duty_free_per_intl_pax_cny": "12.44",
+        "duty_free_rev_share_pct": "1.54",
+        "ad_per_pax_cny": "5.60",
+        "logistics_per_pax_cny": "8.47"
+      }
+    }
+  },
+  "advertising_jcdecaux": {
+    "orig_contract_period": "2024-02-01 至 2030-01-31（6年）",
+    "orig_y1_price_yi": "4.0180",
+    "orig_y2_base_yi": "4.1385",
+    "orig_y2_actual_pax_est_yi": "4.1847",
+    "orig_y3_base_yi": "4.2627",
+    "new_y2_mg_yi": "3.6100",
+    "new_y2_threshold_yi": "4.1515",
+    "y2_gap_vs_orig_base_yi": "0.5285",
+    "y2_gap_vs_orig_base_pct": "-12.77",
+    "y2_breakeven_jcdecaux_sales_yi": "4.8755",
+    "new_y3_mg_yi": "3.7183",
+    "new_y3_threshold_yi": "4.2760",
+    "y3_gap_vs_orig_base_yi": "0.5444",
+    "y3_breakeven_jcdecaux_sales_yi": "5.0218",
+    "jcdecaux_fy24_sales_yi": "3.6300",
+    "jcdecaux_fy25_sales_yi": "3.6647",
+    "jcdecaux_fy25_share_of_ad_pct": "98.47",
+    "sz_ad_25h1_yi": "2.0520",
+    "sz_ad_25h2_yi": "1.6696",
+    "sz_ad_26h1_yi": "2.0449",
+    "gtc_mgmt_fy25_yi": "0.3825",
+    "gtc_mgmt_26h1_yi": "0.1986",
+    "ad_fy25_non_jcdecaux_wan": "568.53",
+    "y3_mg_half_yi": "1.8592",
+    "new_y3_mg_fy25pax_yi": "3.7752",
+    "y3_growth_fy25pax_pct": "4.58",
+    "ad_26h1_calendar_mg_3pct_yi": "1.8501",
+    "ad_26h1_calendar_mg_fy25pax_yi": "1.8738",
+    "ad_26h1_gap_vs_3pct_yi": "0.1948",
+    "ad_26h1_gap_vs_fy25pax_yi": "0.1711",
+    "y2_sales_payoff_table": [
+      {
+        "jcdecaux_sales_yi": "3.8000",
+        "sz_fee_yi": "3.6100",
+        "sz_excess_share_yi": "0.0000",
+        "vs_orig_y2_yi": "-0.5285",
+        "vs_orig_y2_pct": "-12.77"
+      },
+      {
+        "jcdecaux_sales_yi": "4.1515",
+        "sz_fee_yi": "3.6100",
+        "sz_excess_share_yi": "0.0000",
+        "vs_orig_y2_yi": "-0.5285",
+        "vs_orig_y2_pct": "-12.77"
+      },
+      {
+        "jcdecaux_sales_yi": "4.5000",
+        "sz_fee_yi": "3.8644",
+        "sz_excess_share_yi": "0.2544",
+        "vs_orig_y2_yi": "-0.2741",
+        "vs_orig_y2_pct": "-6.62"
+      },
+      {
+        "jcdecaux_sales_yi": "4.8755",
+        "sz_fee_yi": "4.1385",
+        "sz_excess_share_yi": "0.5285",
+        "vs_orig_y2_yi": "0.0000",
+        "vs_orig_y2_pct": "0.00"
+      },
+      {
+        "jcdecaux_sales_yi": "5.2000",
+        "sz_fee_yi": "4.2846",
+        "sz_excess_share_yi": "0.6746",
+        "vs_orig_y2_yi": "0.1460",
+        "vs_orig_y2_pct": "3.53"
+      },
+      {
+        "jcdecaux_sales_yi": "5.8000",
+        "sz_fee_yi": "4.4909",
+        "sz_excess_share_yi": "0.8809",
+        "vs_orig_y2_yi": "0.3523",
+        "vs_orig_y2_pct": "8.51"
+      }
+    ]
+  },
+  "duty_free_pengsheng": {
+    "area_inbound_sqm": "377.00",
+    "area_outbound_sqm": "1818.73",
+    "area_total_sqm": "2195.73",
+    "mg_rate_sqm_month_cny": "3280",
+    "annual_mg_gross_wan": "8642.39",
+    "annual_mg_ex_vat9_wan": "7928.80",
+    "fy25_actual_rpt_exvat_wan": "7890.08",
+    "fy26e_rpt_wan": "8641.00",
+    "fy26h1_actual_rpt_exvat_wan": "4227.11",
+    "ps_fy25_sales_per_sqm_yr_cny": "105792.29",
+    "ps_26h1_ann_sales_per_sqm_yr_cny": "113264.93",
+    "ps_fy25_sales_per_intl_pax_cny": "36.63",
+    "ps_breakeven_sales_for_mg_yi": "3.17",
+    "pengsheng_history": {
+      "FY23": {
+        "rev_yi": "0.277547",
+        "np_yi": "-0.009198",
+        "na_yi": "0.990802",
+        "eq_inc_yi": "-0.004507"
+      },
+      "FY24": {
+        "rev_yi": "2.133530",
+        "np_yi": "-0.355456",
+        "na_yi": "0.635346",
+        "eq_inc_yi": "-0.174173"
+      },
+      "FY25": {
+        "rev_yi": "2.322913",
+        "np_yi": "0.017303",
+        "na_yi": "0.652649",
+        "eq_inc_yi": "0.008478"
+      },
+      "26H1": {
+        "rev_yi": "1.243496",
+        "np_yi": "0.106419",
+        "na_yi": "0.759068",
+        "eq_inc_yi": "0.052145"
+      }
+    },
+    "renewal_2027_11_sensitivity": [
+      {
+        "rent_change_pct": "-30.00",
+        "delta_rent_yi": "-0.2367",
+        "direct_after_tax_yi": "-0.1775",
+        "ps_49pct_offset_yi": "0.0870",
+        "net_attributable_yi": "-0.0905",
+        "pct_of_ttm_core_np": "-2.13"
+      },
+      {
+        "rent_change_pct": "-20.00",
+        "delta_rent_yi": "-0.1578",
+        "direct_after_tax_yi": "-0.1184",
+        "ps_49pct_offset_yi": "0.0580",
+        "net_attributable_yi": "-0.0604",
+        "pct_of_ttm_core_np": "-1.42"
+      },
+      {
+        "rent_change_pct": "0.00",
+        "delta_rent_yi": "0.0000",
+        "direct_after_tax_yi": "0.0000",
+        "ps_49pct_offset_yi": "0.0000",
+        "net_attributable_yi": "0.0000",
+        "pct_of_ttm_core_np": "0.00"
+      },
+      {
+        "rent_change_pct": "20.00",
+        "delta_rent_yi": "0.1578",
+        "direct_after_tax_yi": "0.1184",
+        "ps_49pct_offset_yi": "-0.0580",
+        "net_attributable_yi": "0.0604",
+        "pct_of_ttm_core_np": "1.42"
+      },
+      {
+        "rent_change_pct": "40.00",
+        "delta_rent_yi": "0.3156",
+        "direct_after_tax_yi": "0.2367",
+        "ps_49pct_offset_yi": "-0.1160",
+        "net_attributable_yi": "0.1207",
+        "pct_of_ttm_core_np": "2.84"
+      }
+    ]
+  },
+  "logistics_cow_and_express": {
+    "fy25_total_attr_np_yi": "2.5956",
+    "fy25_pct_of_deducted_np": "61.25",
+    "fy25_iccs_rent_yi": "0.8823",
+    "26h1_total_attr_np_yi": "1.1999",
+    "26h1_pct_of_deducted_np": "44.74",
+    "26h1_iccs_rent_yi": "0.5137",
+    "iccs_26h1_rev_yoy_pct": "-5.54",
+    "iccs_26h1_np_yoy_pct": "-10.23",
+    "iccs_init_cap_yi": "0.1600",
+    "iccs_cum_div_fy21_26h1_yi": "3.5270",
+    "iccs_cum_eq_fy21_26h1_yi": "3.6003",
+    "iccs_div_to_cap_multiple": "22.04",
+    "iccs_payout_vs_eq_pct": "97.96",
+    "h2_renewal_total_yi": "1.5012",
+    "express_center_merger": {
+      "cash_1pct_wan": "380.74",
+      "implied_100pct_yi": "3.8074",
+      "reval_gain_yi": "1.0239",
+      "goodwill_yi": "0.9581",
+      "acq_pe_2024": "7.89",
+      "acq_pe_2025": "6.34",
+      "acq_pb_2024": "2.32",
+      "acq_ar_yi": "1.5364",
+      "acq_bv_na_yi": "1.7595",
+      "acq_ar_to_bv_na_pct": "87.32",
+      "26h1_np_wan": "1935.38",
+      "26h1_ocf_wan": "-472.13",
+      "26h1_ann_np_wan": "3870.76",
+      "26h1_ann_vs_fy25_pct": "-35.58",
+      "26h1_ann_pe": "9.84",
+      "impairment_breakeven_np": {
+        "WACC_9pct_wan": "3426.63",
+        "WACC_10pct_wan": "3807.37",
+        "WACC_11pct_wan": "4188.10"
+      }
+    },
+    "intl_cargo_x_iccs_renewal_matrix": [
+      {
+        "intl_vol_shock_pct": "0.00",
+        "cells": [
+          {
+            "iccs_scenario": "维持 50% 权益（零折价）",
+            "delta_attr_np_yi": "0.0000",
+            "pct_of_ttm_core_np": "0.00"
+          },
+          {
+            "iccs_scenario": "续约让利/分成降 20%",
+            "delta_attr_np_yi": "-0.1616",
+            "pct_of_ttm_core_np": "-3.80"
+          },
+          {
+            "iccs_scenario": "股比降至 30% 或让利 40%",
+            "delta_attr_np_yi": "-0.3231",
+            "pct_of_ttm_core_np": "-7.61"
+          },
+          {
+            "iccs_scenario": "汉莎退出/过渡震荡（降 60%）",
+            "delta_attr_np_yi": "-0.4847",
+            "pct_of_ttm_core_np": "-11.41"
+          }
+        ]
+      },
+      {
+        "intl_vol_shock_pct": "-15.00",
+        "cells": [
+          {
+            "iccs_scenario": "维持 50% 权益（零折价）",
+            "delta_attr_np_yi": "-0.3391",
+            "pct_of_ttm_core_np": "-7.99"
+          },
+          {
+            "iccs_scenario": "续约让利/分成降 20%",
+            "delta_attr_np_yi": "-0.4619",
+            "pct_of_ttm_core_np": "-10.88"
+          },
+          {
+            "iccs_scenario": "股比降至 30% 或让利 40%",
+            "delta_attr_np_yi": "-0.5847",
+            "pct_of_ttm_core_np": "-13.77"
+          },
+          {
+            "iccs_scenario": "汉莎退出/过渡震荡（降 60%）",
+            "delta_attr_np_yi": "-0.7075",
+            "pct_of_ttm_core_np": "-16.66"
+          }
+        ]
+      },
+      {
+        "intl_vol_shock_pct": "-30.00",
+        "cells": [
+          {
+            "iccs_scenario": "维持 50% 权益（零折价）",
+            "delta_attr_np_yi": "-0.6782",
+            "pct_of_ttm_core_np": "-15.97"
+          },
+          {
+            "iccs_scenario": "续约让利/分成降 20%",
+            "delta_attr_np_yi": "-0.7623",
+            "pct_of_ttm_core_np": "-17.95"
+          },
+          {
+            "iccs_scenario": "股比降至 30% 或让利 40%",
+            "delta_attr_np_yi": "-0.8463",
+            "pct_of_ttm_core_np": "-19.93"
+          },
+          {
+            "iccs_scenario": "汉莎退出/过渡震荡（降 60%）",
+            "delta_attr_np_yi": "-0.9303",
+            "pct_of_ttm_core_np": "-21.90"
+          }
+        ]
+      },
+      {
+        "intl_vol_shock_pct": "-45.00",
+        "cells": [
+          {
+            "iccs_scenario": "维持 50% 权益（零折价）",
+            "delta_attr_np_yi": "-1.0174",
+            "pct_of_ttm_core_np": "-23.96"
+          },
+          {
+            "iccs_scenario": "续约让利/分成降 20%",
+            "delta_attr_np_yi": "-1.0626",
+            "pct_of_ttm_core_np": "-25.02"
+          },
+          {
+            "iccs_scenario": "股比降至 30% 或让利 40%",
+            "delta_attr_np_yi": "-1.1078",
+            "pct_of_ttm_core_np": "-26.09"
+          },
+          {
+            "iccs_scenario": "汉莎退出/过渡震荡（降 60%）",
+            "delta_attr_np_yi": "-1.1531",
+            "pct_of_ttm_core_np": "-27.15"
+          }
+        ]
+      }
+    ]
+  },
+  "associates_drag_and_options": {
+    "chengdu_shuangliu_21pct": {
+      "history": {
+        "FY21": {
+          "np_yi": "-1.178281",
+          "eq_yi": "-0.247439",
+          "bv_end_yi": "5.947583"
+        },
+        "FY22": {
+          "np_yi": "-6.453684",
+          "eq_yi": "-1.355274",
+          "bv_end_yi": "4.592310"
+        },
+        "FY23": {
+          "np_yi": "-2.786855",
+          "eq_yi": "-0.585240",
+          "bv_end_yi": "4.007070"
+        },
+        "FY24": {
+          "np_yi": "-1.819229",
+          "eq_yi": "-0.382038",
+          "bv_end_yi": "3.625032"
+        },
+        "FY25": {
+          "np_yi": "-1.280595",
+          "eq_yi": "-0.268925",
+          "bv_end_yi": "3.356107"
+        },
+        "26H1": {
+          "np_yi": "-0.302694",
+          "eq_yi": "-0.063566",
+          "bv_end_yi": "3.292541"
+        }
+      },
+      "cum_loss_eq_fy21_26h1_yi": "-2.9025",
+      "bv_drop_pct_vs_21beg": "-46.85"
+    },
+    "yuanzhi_ruixin_fund": {
+      "cost_yi": "2.000000",
+      "fy25_cash_redeemed_yi": "0.8867",
+      "26h1_fv_gain_yi": "0.1969",
+      "26h1_nav_yi": "1.3164",
+      "cum_total_gain_yi": "0.2478",
+      "cum_roi_pct": "12.39"
+    },
+    "dream_options_layers": [
+      {
+        "option": "1. 低空经济适航检测中心（三方协议：中机认检+集团低空产服+股份）",
+        "current_base_yi": "0.0000",
+        "note": "截至 2026-12 仍属框架协议（未公告合资出资）；若落地大概率以参股合资/场地出租切入",
+        "conservative_yi": "0.00",
+        "base_yi": "0.08",
+        "optimistic_yi": "0.25",
+        "opt_pct_of_ttm_core": "5.89"
+      },
+      {
+        "option": "2. 瑞鹏科技 49% 智能空港装备出海（快捷尾销/轮椅桥/道面吊运机）",
+        "current_base_yi": "0.0247",
+        "note": "FY25 营收 6,794 万、利润总额 613 万（同比 -29.9%）；具专利与 CE 认证但体量极小",
+        "conservative_yi": "0.00",
+        "base_yi": "0.05",
+        "optimistic_yi": "0.18",
+        "opt_pct_of_ttm_core": "4.24"
+      },
+      {
+        "option": "3. 市内免税提货点（深业上城）+ T3 重奢首店（LV/爱马仕）商业增量",
+        "current_base_yi": "0.08",
+        "note": "严格剔除已入表重奢基数，仅计增量坪效与提货点佣金（受国际客流仅占 9.54% 天花板制约）",
+        "conservative_yi": "0.05",
+        "base_yi": "0.22",
+        "optimistic_yi": "0.50",
+        "opt_pct_of_ttm_core": "11.77"
+      }
+    ],
+    "dream_options_total_yi": {
+      "conservative": "0.05",
+      "base": "0.35",
+      "optimistic": "0.93",
+      "optimistic_pct_of_ttm_core": "21.90"
+    }
+  },
+  "assertions_sample": [
+    {
+      "name": "anchor_mv",
+      "ok": true,
+      "detail": "a=135.1457106431, b=135.1457, diff=0.0000106431, tol=0.001"
+    },
+    {
+      "name": "anchor_ttm_deducted",
+      "ok": true,
+      "detail": "a=4.2469, b=4.2469, diff=0.0000, tol=0.001"
+    },
+    {
+      "name": "fy25_rent_diff_yi",
+      "ok": true,
+      "detail": "a=5.0021026186, b=5.0021, diff=0.0000026186, tol=0.0005"
+    },
+    {
+      "name": "26h1_rent_diff_yi",
+      "ok": true,
+      "detail": "a=2.3854544366, b=2.3855, diff=0.0000455634, tol=0.0005"
+    },
+    {
+      "name": "fy25_seg_op_sum",
+      "ok": true,
+      "detail": "a=657792683.29, b=657792683.29, diff=0.00, tol=1"
+    },
+    {
+      "name": "fy25_non_aero_3op_yi",
+      "ok": true,
+      "detail": "a=8.7911015286, b=8.7911, diff=0.0000015286, tol=0.0005"
+    },
+    {
+      "name": "sh_pax_sum",
+      "ok": true,
+      "detail": "a=13514.55, b=13514.55, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "sh_rev_sum",
+      "ok": true,
+      "detail": "a=133.4620, b=133.4619, diff=0.0001, tol=0.001"
+    },
+    {
+      "name": "by_rev_sum",
+      "ok": true,
+      "detail": "a=79.5500, b=79.5500, diff=0.0000, tol=0.001"
+    },
+    {
+      "name": "by_non_aero_sum",
+      "ok": true,
+      "detail": "a=47.0315, b=47.0315, diff=0.0000, tol=0.001"
+    },
+    {
+      "name": "cd_eq_FY24",
+      "ok": true,
+      "detail": "a=-0.38203809, b=-0.382038, diff=9E-8, tol=0.0002"
+    },
+    {
+      "name": "cd_eq_FY25",
+      "ok": true,
+      "detail": "a=-0.26892495, b=-0.268925, diff=5E-8, tol=0.0002"
+    },
+    {
+      "name": "cd_eq_26H1",
+      "ok": true,
+      "detail": "a=-0.06356574, b=-0.063566, diff=2.6E-7, tol=0.0002"
+    },
+    {
+      "name": "fund_fy25_redeem_vs_cf",
+      "ok": true,
+      "detail": "a=0.886654, b=0.886654, diff=0.000000, tol=0.0002"
+    },
+    {
+      "name": "fund_26h1_fv_exact",
+      "ok": true,
+      "detail": "a=0.196926, b=0.196926, diff=0.000000, tol=0.0001"
+    }
+  ]
+}
