@@ -1,0 +1,2133 @@
+{
+  "meta": {
+    "chapter": "第四章｜估值体系、35.95元现价反推、梦想期权分层与海内外芯片同业横比",
+    "as_of_close_date": "2026-12-22",
+    "fx_usd_cny": 6.706,
+    "fx_usd_twd": 33.0157,
+    "fx_twd_cny": 0.2031,
+    "maxio_close": 35.95,
+    "maxio_shares": 460000000,
+    "maxio_mv_yi": 165.37,
+    "maxio_nonop_total_yi": 8.6267,
+    "maxio_ev_core_yi": 156.7433,
+    "self_contained": true,
+    "checks_passed": 176,
+    "checks_total": 176
+  },
+  "module1_valuation_history_and_holders": {
+    "trading_days_total": 501,
+    "w52_trading_days": 242,
+    "ipo_issue_px": 11.25,
+    "ipo_first_close": 50.98,
+    "ath_px": 93.8,
+    "ath_date": "2026-05-21",
+    "atl_px": 31.1,
+    "atl_date": "2026-11-26",
+    "dd_from_ath_pct": -61.67,
+    "reb_from_atl_pct": 15.59,
+    "gain_vs_ipo_issue_pct": 219.56,
+    "ath_vs_ipo_issue_pct": 733.78,
+    "phases": [
+      {
+        "phase": "P1_上市首日冲高回落",
+        "start": "2024-11-29",
+        "end": "2025-01-13",
+        "trading_days": 31,
+        "phase_high": 70.01,
+        "phase_high_date": "2024-11-29",
+        "phase_low": 39.0,
+        "phase_low_date": "2025-01-13",
+        "phase_end_close": 40.19,
+        "key_date": "2024-11-29",
+        "key_px": 70.01,
+        "key_mv_yi": 322.05,
+        "ttm_ref_period": "2024-12-31",
+        "ttm_rev_yi": 11.74,
+        "ttm_core_np_yi": 0.44,
+        "ttm_gaap_np_yi": 1.18,
+        "key_ps_ttm": 27.44,
+        "key_pe_core_ttm": 730.79,
+        "key_pe_gaap_ttm": 272.78,
+        "driver": "科创板次新情绪+国产SSD主控稀缺首日高开70.01元(发行11.25元)"
+      },
+      {
+        "phase": "P2_DeepSeek脉冲与关税回调",
+        "start": "2025-01-14",
+        "end": "2025-05-29",
+        "trading_days": 88,
+        "phase_high": 63.96,
+        "phase_high_date": "2025-02-25",
+        "phase_low": 35.9,
+        "phase_low_date": "2025-05-29",
+        "phase_end_close": 38.26,
+        "key_date": "2025-02-25",
+        "key_px": 63.96,
+        "key_mv_yi": 294.22,
+        "ttm_ref_period": "2024-12-31",
+        "ttm_rev_yi": 11.74,
+        "ttm_core_np_yi": 0.44,
+        "ttm_gaap_np_yi": 1.18,
+        "key_ps_ttm": 25.07,
+        "key_pe_core_ttm": 667.64,
+        "key_pe_gaap_ttm": 249.21,
+        "driver": "2025Q1 AI端侧催化拉至63.96元，随后4月关税冲击跌至35.90元"
+      },
+      {
+        "phase": "P3_存储复苏与解禁消化",
+        "start": "2025-05-30",
+        "end": "2025-12-05",
+        "trading_days": 129,
+        "phase_high": 69.0,
+        "phase_high_date": "2025-10-09",
+        "phase_low": 36.6,
+        "phase_low_date": "2025-06-03",
+        "phase_end_close": 44.32,
+        "key_date": "2025-10-09",
+        "key_px": 69.0,
+        "key_mv_yi": 317.4,
+        "ttm_ref_period": "2025-09-30",
+        "ttm_rev_yi": 12.69,
+        "ttm_core_np_yi": 0.81,
+        "ttm_gaap_np_yi": 1.35,
+        "key_ps_ttm": 25.0,
+        "key_pe_core_ttm": 394.26,
+        "key_pe_gaap_ttm": 235.23,
+        "driver": "25H2 NAND涨价预期冲69.00元，12-01首波2.23亿股解禁打压至42.50元"
+      },
+      {
+        "phase": "P4_盛合战配+定增叙事主升浪",
+        "start": "2025-12-06",
+        "end": "2026-07-02",
+        "trading_days": 136,
+        "phase_high": 93.8,
+        "phase_high_date": "2026-05-21",
+        "phase_low": 41.2,
+        "phase_low_date": "2026-04-03",
+        "phase_end_close": 81.68,
+        "key_date": "2026-05-21",
+        "key_px": 93.8,
+        "key_mv_yi": 431.48,
+        "ttm_ref_period": "2025-12-31",
+        "ttm_rev_yi": 13.27,
+        "ttm_core_np_yi": 1.02,
+        "ttm_gaap_np_yi": 1.42,
+        "key_ps_ttm": 32.51,
+        "key_pe_core_ttm": 424.9,
+        "key_pe_gaap_ttm": 303.52,
+        "driver": "4月定增预案+盛合晶微上市暴涨催化情绪冲顶93.80元(较发行价+733.8%)"
+      },
+      {
+        "phase": "P5_盛合回撤+高研发失血戴维斯双杀",
+        "start": "2026-07-03",
+        "end": "2026-12-22",
+        "trading_days": 117,
+        "phase_high": 88.77,
+        "phase_high_date": "2026-07-10",
+        "phase_low": 31.1,
+        "phase_low_date": "2026-11-26",
+        "phase_end_close": 35.95,
+        "key_date": "2026-11-26",
+        "key_px": 31.1,
+        "key_mv_yi": 143.06,
+        "ttm_ref_period": "2026-09-30",
+        "ttm_rev_yi": 17.75,
+        "ttm_core_np_yi": 1.09,
+        "ttm_gaap_np_yi": 3.78,
+        "key_ps_ttm": 8.06,
+        "key_pe_core_ttm": 130.69,
+        "key_pe_gaap_ttm": 37.8,
+        "driver": "Q3盛合公允-2.07亿砸出单季巨亏、研发率41.2%、总经理离任探底31.10元"
+      }
+    ],
+    "holder_counts": {
+      "24YE": 24918,
+      "25YE": 19164,
+      "26Q1": 21298,
+      "26H1": 27186,
+      "26Q3": 22727
+    },
+    "holders_evolution": [
+      {
+        "name": "杭州弘菱投资（方小玲平台）",
+        "status": "锁至2027-11-29",
+        "sh_24ye": 87400432,
+        "sh_25ye": 87400432,
+        "sh_26h1": 87400432,
+        "sh_261125": 87400432
+      },
+      {
+        "name": "海康威视数字技术",
+        "status": "25-12-01解禁，零减持",
+        "sh_24ye": 80751886,
+        "sh_25ye": 80751886,
+        "sh_26h1": 80751886,
+        "sh_261125": 80751886
+      },
+      {
+        "name": "海康威视科技",
+        "status": "25-12-01解禁，零减持",
+        "sh_24ye": 53828336,
+        "sh_25ye": 53828336,
+        "sh_26h1": 53828336,
+        "sh_261125": 53828336
+      },
+      {
+        "name": "方小玲（实控人个人）",
+        "status": "锁至2027-11-29",
+        "sh_24ye": 30263308,
+        "sh_25ye": 30263308,
+        "sh_26h1": 30263308,
+        "sh_261125": 30263308
+      },
+      {
+        "name": "杭州同进投资（方小玲平台）",
+        "status": "锁至2027-11-29",
+        "sh_24ye": 30263308,
+        "sh_25ye": 30263308,
+        "sh_26h1": 30263308,
+        "sh_261125": 30263308
+      },
+      {
+        "name": "杭州芯享投资（方小玲平台）",
+        "status": "锁至2027-11-29",
+        "sh_24ye": 14868817,
+        "sh_25ye": 14868817,
+        "sh_26h1": 14868817,
+        "sh_261125": 14868817
+      },
+      {
+        "name": "西藏远识创投",
+        "status": "25-12-01解禁，零减持",
+        "sh_24ye": 15428587,
+        "sh_25ye": 15428587,
+        "sh_26h1": 15428587,
+        "sh_261125": 15428587
+      },
+      {
+        "name": "国新央企运营基金",
+        "status": "大幅减持",
+        "sh_24ye": 17267033,
+        "sh_25ye": 12767033,
+        "sh_26h1": 7954444,
+        "sh_261125": 4315503
+      },
+      {
+        "name": "长存资本（武汉）",
+        "status": "大幅减持",
+        "sh_24ye": 10212766,
+        "sh_25ye": 4819970,
+        "sh_26h1": 4552766,
+        "sh_261125": 4552766
+      },
+      {
+        "name": "西藏鸿胤企管",
+        "status": "退出前十",
+        "sh_24ye": 13994157,
+        "sh_25ye": 7524657,
+        "sh_26h1": null,
+        "sh_261125": null
+      },
+      {
+        "name": "陈勇（自然人）",
+        "status": "新进流通前十并加仓",
+        "sh_24ye": null,
+        "sh_25ye": null,
+        "sh_26h1": 3983358,
+        "sh_261125": 4272887
+      },
+      {
+        "name": "嘉实科创板芯片ETF",
+        "status": "被动加仓",
+        "sh_24ye": null,
+        "sh_25ye": 2089536,
+        "sh_26h1": 2763855,
+        "sh_261125": 3039143
+      },
+      {
+        "name": "香港中央结算（北向）",
+        "status": "新进并加仓",
+        "sh_24ye": null,
+        "sh_25ye": null,
+        "sh_26h1": 1805688,
+        "sh_261125": 2787641
+      },
+      {
+        "name": "南方中证1000ETF",
+        "status": "新进前十",
+        "sh_24ye": null,
+        "sh_25ye": null,
+        "sh_26h1": null,
+        "sh_261125": 1737268
+      }
+    ],
+    "fang_group_pct": 35.39,
+    "hik_group_pct": 29.26,
+    "guoxin_chg_pct": -75.01,
+    "ymtc_chg_pct": -55.42,
+    "true_active_float_ex_top_strat_pct": 32.0
+  },
+  "module2_global_and_ashare_peers": {
+    "peers": [
+      {
+        "code": "688449.SH",
+        "name": "联芸科技",
+        "tier": "T1_Controller",
+        "currency": "CNY",
+        "close_1222": 35.95,
+        "mv_yi_cny": 165.37,
+        "net_cash_yi_cny": 4.74,
+        "nonop_eq_yi_cny": 3.88,
+        "ev_std_yi_cny": 160.63,
+        "ev_core_yi_cny": 156.74,
+        "rev_ttm_yi": 17.75,
+        "rev_9m26_yoy_pct": 48.7,
+        "gp_ttm_yi": 8.95,
+        "gm_pct": 50.4,
+        "rd_ttm_yi": 6.54,
+        "rd_pct": 36.84,
+        "sbc_fy25_pct": 4.04,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 1.05,
+        "ebit_pct": 5.93,
+        "ebit_plus_rd_yi": 7.59,
+        "gaap_np_ttm_yi": 3.78,
+        "core_np_ttm_yi": 1.09,
+        "core_nm_pct": 6.17,
+        "fv_ttm_yi": 2.52,
+        "ocf_ttm_yi": 0.07,
+        "capex_ttm_yi": 4.95,
+        "fcf_ttm_yi": -4.87,
+        "fcf_margin_pct": -27.44,
+        "inv_prep_yi": 8.98,
+        "inv_prep_assets_pct": 29.59,
+        "eq_26q3_yi": 22.57,
+        "eq_core_yi": 18.69,
+        "roe_ttm_core_pct": 5.34,
+        "ev_core_sales": 8.83,
+        "ev_std_sales": 9.05,
+        "ev_core_gp": 17.52,
+        "ev_core_ebit_rd": 20.64,
+        "pe_core_ttm": 151.07,
+        "pe_gaap_ttm": 43.69,
+        "pb_26q3": 7.33,
+        "pb_core_ex_eq": 8.64,
+        "dy_fy25_pct": 0.14,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "盛合晶微15%税后3.4848+仁芯0.4000(晶存0.0510FVOCI尾差未扣)"
+      },
+      {
+        "code": "SIMO.OQ",
+        "name": "慧荣科技",
+        "tier": "T1_Controller",
+        "currency": "USD",
+        "close_1222": 157.17,
+        "mv_yi_cny": 357.39,
+        "net_cash_yi_cny": -18.82,
+        "nonop_eq_yi_cny": 3.32,
+        "ev_std_yi_cny": 376.2,
+        "ev_core_yi_cny": 372.88,
+        "rev_ttm_yi": 109.43,
+        "rev_9m26_yoy_pct": 122.9,
+        "gp_ttm_yi": 55.3,
+        "gm_pct": 50.54,
+        "rd_ttm_yi": 25.94,
+        "rd_pct": 23.7,
+        "sbc_fy25_pct": 2.97,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 23.31,
+        "ebit_pct": 21.3,
+        "ebit_plus_rd_yi": 49.25,
+        "gaap_np_ttm_yi": 21.19,
+        "core_np_ttm_yi": 22.05,
+        "core_nm_pct": 20.15,
+        "fv_ttm_yi": 2.87,
+        "ocf_ttm_yi": -23.44,
+        "capex_ttm_yi": 3.8,
+        "fcf_ttm_yi": -27.25,
+        "fcf_margin_pct": -24.9,
+        "inv_prep_yi": 69.76,
+        "inv_prep_assets_pct": 37.77,
+        "eq_26q3_yi": 75.83,
+        "eq_core_yi": 72.51,
+        "roe_ttm_core_pct": 33.48,
+        "ev_core_sales": 3.41,
+        "ev_std_sales": 3.44,
+        "ev_core_gp": 6.74,
+        "ev_core_ebit_rd": 7.57,
+        "pe_core_ttm": 16.21,
+        "pe_gaap_ttm": 16.87,
+        "pb_26q3": 4.71,
+        "pb_core_ex_eq": null,
+        "dy_fy25_pct": 1.27,
+        "dy_basis": "年度现金分红$2.00/ADS(季派$0.50)",
+        "source": "SEC EDGAR 6-K Ex99.1 (FY25, 25Q3, 26Q3)",
+        "note": "含11.27亿美元0%可转债(2031到期);现金未含受限1.04亿美元;腾讯参考PE 16.92×精确对应GAAP TTM"
+      },
+      {
+        "code": "8299.TWO",
+        "name": "群联电子",
+        "tier": "T1_Controller",
+        "currency": "TWD",
+        "close_1222": 1600.0,
+        "mv_yi_cny": 719.65,
+        "net_cash_yi_cny": 4.19,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 715.46,
+        "ev_core_yi_cny": 715.46,
+        "rev_ttm_yi": 442.24,
+        "rev_9m26_yoy_pct": 290.9,
+        "gp_ttm_yi": 264.62,
+        "gm_pct": 59.84,
+        "rd_ttm_yi": 88.61,
+        "rd_pct": 20.04,
+        "sbc_fy25_pct": null,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 157.3,
+        "ebit_pct": 35.57,
+        "ebit_plus_rd_yi": 245.91,
+        "gaap_np_ttm_yi": 155.52,
+        "core_np_ttm_yi": 155.52,
+        "core_nm_pct": 35.17,
+        "fv_ttm_yi": null,
+        "ocf_ttm_yi": null,
+        "capex_ttm_yi": null,
+        "fcf_ttm_yi": null,
+        "fcf_margin_pct": null,
+        "inv_prep_yi": 227.03,
+        "inv_prep_assets_pct": 47.11,
+        "eq_26q3_yi": 242.76,
+        "eq_core_yi": 242.76,
+        "roe_ttm_core_pct": 64.06,
+        "ev_core_sales": 1.62,
+        "ev_std_sales": 1.62,
+        "ev_core_gp": 2.7,
+        "ev_core_ebit_rd": 2.91,
+        "pe_core_ttm": 4.63,
+        "pe_gaap_ttm": 4.63,
+        "pb_26q3": 2.96,
+        "pb_core_ex_eq": null,
+        "dy_fy25_pct": null,
+        "dy_ref_26h1_supercycle_pct": 3.78,
+        "dy_basis": "2026-12-15除息NT$60.47(2026超级周期中期高派息，非FY25常规口径)",
+        "source": "Phison 26H1核阅PDF + 3Q26/FY25官方公告及MOPS汇总",
+        "note": "主控+模组/Pascari企业级混合模式;9M26 R&D 20.0%(26H1 237.7亿+3Q26 152.9亿台币);9M26 OCF -114.82亿台币;26Q3含权益法收益"
+      },
+      {
+        "code": "688008.SH",
+        "name": "澜起科技",
+        "tier": "T2_Design",
+        "currency": "CNY",
+        "close_1222": 141.45,
+        "mv_yi_cny": 1726.45,
+        "net_cash_yi_cny": 187.42,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 1539.03,
+        "ev_core_yi_cny": 1539.03,
+        "rev_ttm_yi": 68.13,
+        "rev_9m26_yoy_pct": 33.4,
+        "gp_ttm_yi": 44.85,
+        "gm_pct": 65.82,
+        "rd_ttm_yi": 10.21,
+        "rd_pct": 14.99,
+        "sbc_fy25_pct": 7.9,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 29.12,
+        "ebit_pct": 42.74,
+        "ebit_plus_rd_yi": 39.33,
+        "gaap_np_ttm_yi": 38.4,
+        "core_np_ttm_yi": 28.81,
+        "core_nm_pct": 42.29,
+        "fv_ttm_yi": 6.5,
+        "ocf_ttm_yi": 33.2,
+        "capex_ttm_yi": 4.4,
+        "fcf_ttm_yi": 28.79,
+        "fcf_margin_pct": 42.26,
+        "inv_prep_yi": 13.43,
+        "inv_prep_assets_pct": 5.61,
+        "eq_26q3_yi": 221.5,
+        "eq_core_yi": 221.5,
+        "roe_ttm_core_pct": 16.75,
+        "ev_core_sales": 22.59,
+        "ev_std_sales": 22.59,
+        "ev_core_gp": 34.32,
+        "ev_core_ebit_rd": 39.13,
+        "pe_core_ttm": 59.92,
+        "pe_gaap_ttm": 44.95,
+        "pb_26q3": 7.79,
+        "pb_core_ex_eq": 7.79,
+        "dy_fy25_pct": 0.42,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "2026H1中期0.20+25YE 0.39(另H股上市增厚现金)"
+      },
+      {
+        "code": "603986.SH",
+        "name": "兆易创新",
+        "tier": "T2_Design",
+        "currency": "CNY",
+        "close_1222": 212.9,
+        "mv_yi_cny": 1498.76,
+        "net_cash_yi_cny": 196.17,
+        "nonop_eq_yi_cny": 517.65,
+        "ev_std_yi_cny": 1302.58,
+        "ev_core_yi_cny": 784.94,
+        "rev_ttm_yi": 226.69,
+        "rev_9m26_yoy_pct": 197.1,
+        "gp_ttm_yi": 145.07,
+        "gm_pct": 63.99,
+        "rd_ttm_yi": 14.63,
+        "rd_pct": 6.45,
+        "sbc_fy25_pct": 1.48,
+        "rd_cap_fy25_pct": 20.45,
+        "ebit_ttm_yi": 115.57,
+        "ebit_pct": 50.98,
+        "ebit_plus_rd_yi": 130.19,
+        "gaap_np_ttm_yi": 116.3,
+        "core_np_ttm_yi": 98.61,
+        "core_nm_pct": 43.5,
+        "fv_ttm_yi": 20.2,
+        "ocf_ttm_yi": 104.57,
+        "capex_ttm_yi": 17.38,
+        "fcf_ttm_yi": 87.19,
+        "fcf_margin_pct": 38.46,
+        "inv_prep_yi": 64.32,
+        "inv_prep_assets_pct": 7.34,
+        "eq_26q3_yi": 768.29,
+        "eq_core_yi": 250.64,
+        "roe_ttm_core_pct": 20.76,
+        "ev_core_sales": 3.46,
+        "ev_std_sales": 5.75,
+        "ev_core_gp": 5.41,
+        "ev_core_ebit_rd": 6.03,
+        "pe_core_ttm": 15.2,
+        "pe_gaap_ttm": 12.89,
+        "pb_26q3": 1.95,
+        "pb_core_ex_eq": 3.91,
+        "dy_fy25_pct": 0.35,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "OtherEqInv含长鑫科技~1.88%股权(OCI，2026-07科创板IPO)"
+      },
+      {
+        "code": "300672.SZ",
+        "name": "国科微",
+        "tier": "T2_Design",
+        "currency": "CNY",
+        "close_1222": 116.45,
+        "mv_yi_cny": 252.82,
+        "net_cash_yi_cny": 8.3,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 244.52,
+        "ev_core_yi_cny": 244.52,
+        "rev_ttm_yi": 29.95,
+        "rev_9m26_yoy_pct": 102.7,
+        "gp_ttm_yi": 10.98,
+        "gm_pct": 36.67,
+        "rd_ttm_yi": 7.53,
+        "rd_pct": 25.14,
+        "sbc_fy25_pct": 1.38,
+        "rd_cap_fy25_pct": 19.17,
+        "ebit_ttm_yi": 1.63,
+        "ebit_pct": 5.44,
+        "ebit_plus_rd_yi": 9.16,
+        "gaap_np_ttm_yi": 1.84,
+        "core_np_ttm_yi": 1.54,
+        "core_nm_pct": 5.15,
+        "fv_ttm_yi": 0.02,
+        "ocf_ttm_yi": 9.26,
+        "capex_ttm_yi": 3.9,
+        "fcf_ttm_yi": 5.36,
+        "fcf_margin_pct": 17.91,
+        "inv_prep_yi": 9.35,
+        "inv_prep_assets_pct": 15.5,
+        "eq_26q3_yi": 42.52,
+        "eq_core_yi": 42.52,
+        "roe_ttm_core_pct": 3.71,
+        "ev_core_sales": 8.16,
+        "ev_std_sales": 8.16,
+        "ev_core_gp": 22.26,
+        "ev_core_ebit_rd": 26.7,
+        "pe_core_ttm": 163.89,
+        "pe_gaap_ttm": 137.06,
+        "pb_26q3": 5.95,
+        "pb_core_ex_eq": 5.95,
+        "dy_fy25_pct": 0.0,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "SBC=权益结算2059.44万+现金结算419.93万"
+      },
+      {
+        "code": "688018.SH",
+        "name": "乐鑫科技",
+        "tier": "T2_Design",
+        "currency": "CNY",
+        "close_1222": 169.5,
+        "mv_yi_cny": 397.28,
+        "net_cash_yi_cny": 21.67,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 375.61,
+        "ev_core_yi_cny": 375.61,
+        "rev_ttm_yi": 30.23,
+        "rev_9m26_yoy_pct": 23.9,
+        "gp_ttm_yi": 14.98,
+        "gm_pct": 49.54,
+        "rd_ttm_yi": 6.98,
+        "rd_pct": 23.1,
+        "sbc_fy25_pct": 1.71,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 5.91,
+        "ebit_pct": 19.55,
+        "ebit_plus_rd_yi": 12.89,
+        "gaap_np_ttm_yi": 6.74,
+        "core_np_ttm_yi": 6.26,
+        "core_nm_pct": 20.71,
+        "fv_ttm_yi": 0.11,
+        "ocf_ttm_yi": 5.31,
+        "capex_ttm_yi": 1.53,
+        "fcf_ttm_yi": 3.78,
+        "fcf_margin_pct": 12.5,
+        "inv_prep_yi": 9.41,
+        "inv_prep_assets_pct": 17.89,
+        "eq_26q3_yi": 46.33,
+        "eq_core_yi": 46.33,
+        "roe_ttm_core_pct": 13.99,
+        "ev_core_sales": 12.43,
+        "ev_std_sales": 12.43,
+        "ev_core_gp": 25.08,
+        "ev_core_ebit_rd": 29.13,
+        "pe_core_ttm": 63.47,
+        "pe_gaap_ttm": 58.94,
+        "pb_26q3": 8.58,
+        "pb_core_ex_eq": 8.58,
+        "dy_fy25_pct": 0.21,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "FY25每10派5转4，除权折现股本DPS=0.50/1.4"
+      },
+      {
+        "code": "688608.SH",
+        "name": "恒玄科技",
+        "tier": "T2_Design",
+        "currency": "CNY",
+        "close_1222": 132.2,
+        "mv_yi_cny": 314.33,
+        "net_cash_yi_cny": 49.75,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 264.57,
+        "ev_core_yi_cny": 264.57,
+        "rev_ttm_yi": 27.38,
+        "rev_9m26_yoy_pct": -26.8,
+        "gp_ttm_yi": 11.42,
+        "gm_pct": 41.69,
+        "rd_ttm_yi": 7.04,
+        "rd_pct": 25.7,
+        "sbc_fy25_pct": 1.02,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 2.57,
+        "ebit_pct": 9.37,
+        "ebit_plus_rd_yi": 9.6,
+        "gaap_np_ttm_yi": 3.08,
+        "core_np_ttm_yi": 2.43,
+        "core_nm_pct": 8.88,
+        "fv_ttm_yi": 0.08,
+        "ocf_ttm_yi": 4.18,
+        "capex_ttm_yi": 2.04,
+        "fcf_ttm_yi": 2.14,
+        "fcf_margin_pct": 7.82,
+        "inv_prep_yi": 9.1,
+        "inv_prep_assets_pct": 12.01,
+        "eq_26q3_yi": 70.61,
+        "eq_core_yi": 70.61,
+        "roe_ttm_core_pct": 3.48,
+        "ev_core_sales": 9.66,
+        "ev_std_sales": 9.66,
+        "ev_core_gp": 23.18,
+        "ev_core_ebit_rd": 27.55,
+        "pe_core_ttm": 129.22,
+        "pe_gaap_ttm": 102.07,
+        "pb_26q3": 4.45,
+        "pb_core_ex_eq": 4.45,
+        "dy_fy25_pct": 0.76,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "FY25每10派14转4，除权折现股本DPS=1.40/1.4"
+      },
+      {
+        "code": "301308.SZ",
+        "name": "江波龙",
+        "tier": "T3_Module",
+        "currency": "CNY",
+        "close_1222": 184.03,
+        "mv_yi_cny": 845.91,
+        "net_cash_yi_cny": -40.77,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 886.67,
+        "ev_core_yi_cny": 886.67,
+        "rev_ttm_yi": 447.5,
+        "rev_9m26_yoy_pct": 131.4,
+        "gp_ttm_yi": 225.93,
+        "gm_pct": 50.49,
+        "rd_ttm_yi": 18.5,
+        "rd_pct": 4.14,
+        "sbc_fy25_pct": 0.4,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 183.56,
+        "ebit_pct": 41.02,
+        "ebit_plus_rd_yi": 202.07,
+        "gaap_np_ttm_yi": 150.32,
+        "core_np_ttm_yi": 150.2,
+        "core_nm_pct": 33.56,
+        "fv_ttm_yi": 0.54,
+        "ocf_ttm_yi": -43.98,
+        "capex_ttm_yi": 8.23,
+        "fcf_ttm_yi": -52.21,
+        "fcf_margin_pct": -11.67,
+        "inv_prep_yi": 306.66,
+        "inv_prep_assets_pct": 53.52,
+        "eq_26q3_yi": 311.76,
+        "eq_core_yi": 311.76,
+        "roe_ttm_core_pct": 77.62,
+        "ev_core_sales": 1.98,
+        "ev_std_sales": 1.98,
+        "ev_core_gp": 3.92,
+        "ev_core_ebit_rd": 4.39,
+        "pe_core_ttm": 5.63,
+        "pe_gaap_ttm": 5.63,
+        "pb_26q3": 2.71,
+        "pb_core_ex_eq": 2.71,
+        "dy_fy25_pct": 0.19,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "2026中三季大额派息另计(FY25年报口径0.3468元)"
+      },
+      {
+        "code": "001309.SZ",
+        "name": "德明利",
+        "tier": "T3_Module",
+        "currency": "CNY",
+        "close_1222": 159.1,
+        "mv_yi_cny": 508.67,
+        "net_cash_yi_cny": -193.59,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 702.27,
+        "ev_core_yi_cny": 702.27,
+        "rev_ttm_yi": 326.85,
+        "rev_9m26_yoy_pct": 328.8,
+        "gp_ttm_yi": 129.2,
+        "gm_pct": 39.53,
+        "rd_ttm_yi": 5.94,
+        "rd_pct": 1.82,
+        "sbc_fy25_pct": 0.88,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 116.64,
+        "ebit_pct": 35.69,
+        "ebit_plus_rd_yi": 122.58,
+        "gaap_np_ttm_yi": 94.61,
+        "core_np_ttm_yi": 94.1,
+        "core_nm_pct": 28.79,
+        "fv_ttm_yi": -0.07,
+        "ocf_ttm_yi": -144.37,
+        "capex_ttm_yi": 8.32,
+        "fcf_ttm_yi": -152.69,
+        "fcf_margin_pct": -46.71,
+        "inv_prep_yi": 291.37,
+        "inv_prep_assets_pct": 72.44,
+        "eq_26q3_yi": 120.27,
+        "eq_core_yi": 120.27,
+        "roe_ttm_core_pct": 130.0,
+        "ev_core_sales": 2.15,
+        "ev_std_sales": 2.15,
+        "ev_core_gp": 5.44,
+        "ev_core_ebit_rd": 5.73,
+        "pe_core_ttm": 5.41,
+        "pe_gaap_ttm": 5.38,
+        "pb_26q3": 4.23,
+        "pb_core_ex_eq": 4.23,
+        "dy_fy25_pct": 0.18,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "12月期权行权扩股至3.1972亿;25YE每10派4/26H1每10派15转4"
+      },
+      {
+        "code": "688525.SH",
+        "name": "佰维存储",
+        "tier": "T3_Module",
+        "currency": "CNY",
+        "close_1222": 137.09,
+        "mv_yi_cny": 652.02,
+        "net_cash_yi_cny": -187.52,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 839.53,
+        "ev_core_yi_cny": 839.53,
+        "rev_ttm_yi": 264.45,
+        "rev_9m26_yoy_pct": 230.3,
+        "gp_ttm_yi": 126.75,
+        "gm_pct": 47.93,
+        "rd_ttm_yi": 8.36,
+        "rd_pct": 3.16,
+        "sbc_fy25_pct": 2.25,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 110.55,
+        "ebit_pct": 41.8,
+        "ebit_plus_rd_yi": 118.9,
+        "gaap_np_ttm_yi": 95.9,
+        "core_np_ttm_yi": 92.7,
+        "core_nm_pct": 35.06,
+        "fv_ttm_yi": 3.8,
+        "ocf_ttm_yi": -105.23,
+        "capex_ttm_yi": 20.05,
+        "fcf_ttm_yi": -125.28,
+        "fcf_margin_pct": -47.37,
+        "inv_prep_yi": 314.29,
+        "inv_prep_assets_pct": 70.81,
+        "eq_26q3_yi": 140.29,
+        "eq_core_yi": 140.29,
+        "roe_ttm_core_pct": 99.12,
+        "ev_core_sales": 3.17,
+        "ev_std_sales": 3.17,
+        "ev_core_gp": 6.62,
+        "ev_core_ebit_rd": 7.06,
+        "pe_core_ttm": 7.03,
+        "pe_gaap_ttm": 6.8,
+        "pb_26q3": 4.65,
+        "pb_core_ex_eq": 4.65,
+        "dy_fy25_pct": 0.16,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "存储模组+先进封测;FY25 100%研发费用化"
+      },
+      {
+        "code": "002415.SZ",
+        "name": "海康威视",
+        "tier": "Ref_Hik",
+        "currency": "CNY",
+        "close_1222": 35.95,
+        "mv_yi_cny": 3294.77,
+        "net_cash_yi_cny": 320.16,
+        "nonop_eq_yi_cny": 0.0,
+        "ev_std_yi_cny": 2974.61,
+        "ev_core_yi_cny": 2974.61,
+        "rev_ttm_yi": 1007.94,
+        "rev_9m26_yoy_pct": 12.6,
+        "gp_ttm_yi": 493.56,
+        "gm_pct": 48.97,
+        "rd_ttm_yi": 123.61,
+        "rd_pct": 12.26,
+        "sbc_fy25_pct": 0.0,
+        "rd_cap_fy25_pct": 0.0,
+        "ebit_ttm_yi": 205.08,
+        "ebit_pct": 20.35,
+        "ebit_plus_rd_yi": 328.69,
+        "gaap_np_ttm_yi": 177.88,
+        "core_np_ttm_yi": 174.28,
+        "core_nm_pct": 17.29,
+        "fv_ttm_yi": 0.53,
+        "ocf_ttm_yi": 188.56,
+        "capex_ttm_yi": 27.69,
+        "fcf_ttm_yi": 160.86,
+        "fcf_margin_pct": 15.96,
+        "inv_prep_yi": 342.15,
+        "inv_prep_assets_pct": 24.2,
+        "eq_26q3_yi": 842.75,
+        "eq_core_yi": 842.75,
+        "roe_ttm_core_pct": 21.43,
+        "ev_core_sales": 2.95,
+        "ev_std_sales": 2.95,
+        "ev_core_gp": 6.03,
+        "ev_core_ebit_rd": 9.05,
+        "pe_core_ttm": 18.91,
+        "pe_gaap_ttm": 18.52,
+        "pb_26q3": 3.91,
+        "pb_core_ex_eq": 3.91,
+        "dy_fy25_pct": 3.2,
+        "dy_basis": "FY25常规派现(除权折现股本)",
+        "source": "EastMoney F10 + CNINFO 2025AR/2026Q3 PDF",
+        "note": "二股东参照(25H1 0.40+25YE 0.75=1.15;不计入设计均值)"
+      }
+    ],
+    "tier_stats": {
+      "T1_Global_ExMaxio": {
+        "n": 2,
+        "median_gm_pct": 55.19,
+        "median_rd_pct": 21.87,
+        "median_ev_core_sales": 2.52,
+        "median_ev_core_gp": 4.72,
+        "median_ev_core_ebit_rd": 5.24,
+        "median_pe_core": 10.42,
+        "median_pb": 3.83
+      },
+      "T2_AShare_Design_All": {
+        "n": 5,
+        "median_gm_pct": 49.54,
+        "median_rd_pct": 23.1,
+        "median_ev_core_sales": 9.66,
+        "median_ev_core_gp": 23.18,
+        "median_ev_core_ebit_rd": 27.55,
+        "median_pe_core": 63.47,
+        "median_pb": 5.95
+      },
+      "T2_AShare_Design_ExGiga": {
+        "n": 4,
+        "median_gm_pct": 45.61,
+        "median_rd_pct": 24.12,
+        "median_ev_core_sales": 11.04,
+        "median_ev_core_gp": 24.13,
+        "median_ev_core_ebit_rd": 28.34,
+        "median_pe_core": 96.34,
+        "median_pb": 6.87
+      },
+      "T3_Storage_Modules": {
+        "n": 3,
+        "median_gm_pct": 47.93,
+        "median_rd_pct": 3.16,
+        "median_ev_core_sales": 2.15,
+        "median_ev_core_gp": 5.44,
+        "median_ev_core_ebit_rd": 5.73,
+        "median_pe_core": 5.63,
+        "median_pb": 4.23
+      }
+    }
+  },
+  "module3_accounting_normalization": {
+    "rd_norm_scenarios": [
+      {
+        "rd_pct": 36.84,
+        "rd_yi": 6.54,
+        "rd_saved_yi": 0.0,
+        "adj_core_np_yi": 1.1,
+        "adj_nm_pct": 6.17,
+        "implied_pe_at_165": 151.01,
+        "implied_pe_at_ev_core": 143.13,
+        "rev_needed_for_ch2_rd_wall_728_yi": 19.76
+      },
+      {
+        "rd_pct": 28.0,
+        "rd_yi": 4.97,
+        "rd_saved_yi": 1.57,
+        "adj_core_np_yi": 2.43,
+        "adj_nm_pct": 13.68,
+        "implied_pe_at_165": 68.08,
+        "implied_pe_at_ev_core": 64.53,
+        "rev_needed_for_ch2_rd_wall_728_yi": 26.0
+      },
+      {
+        "rd_pct": 24.0,
+        "rd_yi": 4.26,
+        "rd_saved_yi": 2.28,
+        "adj_core_np_yi": 3.03,
+        "adj_nm_pct": 17.08,
+        "implied_pe_at_165": 54.53,
+        "implied_pe_at_ev_core": 51.68,
+        "rev_needed_for_ch2_rd_wall_728_yi": 30.33
+      },
+      {
+        "rd_pct": 20.0,
+        "rd_yi": 3.55,
+        "rd_saved_yi": 2.99,
+        "adj_core_np_yi": 3.64,
+        "adj_nm_pct": 20.48,
+        "implied_pe_at_165": 45.48,
+        "implied_pe_at_ev_core": 43.1,
+        "rev_needed_for_ch2_rd_wall_728_yi": 36.4
+      },
+      {
+        "rd_pct": 15.0,
+        "rd_yi": 2.66,
+        "rd_saved_yi": 3.88,
+        "adj_core_np_yi": 4.39,
+        "adj_nm_pct": 24.73,
+        "implied_pe_at_165": 37.66,
+        "implied_pe_at_ev_core": 35.7,
+        "rev_needed_for_ch2_rd_wall_728_yi": 48.53
+      }
+    ],
+    "fy25_ex_sbc_np_yi": 1.957,
+    "fy25_ex_sbc_pe": 84.5,
+    "cap_20pct_saved_yi": 1.31,
+    "cap_20pct_np_0tax_yi": 2.4,
+    "cap_20pct_pe_0tax": 68.82,
+    "cap_20pct_np_15tax_yi": 2.21,
+    "cap_20pct_pe_15tax": 74.94
+  },
+  "module4_sotp_and_option_reverse": {
+    "ttm_split_est_yi": {
+      "cssd_rev": 14.73,
+      "ent_base_rev": 0.48,
+      "aiot_rev": 2.27,
+      "other_rev": 0.27
+    },
+    "existing_core_and_implied_option": {
+      "conservative": {
+        "cssd_mult_sales": 4.0,
+        "cssd_ev_yi": 58.93,
+        "aiot_mult_sales": 1.5,
+        "aiot_ev_yi": 3.4,
+        "other_ev_yi": 0.0,
+        "existing_core_ev_yi": 62.33,
+        "implied_dream_option_ev_yi": 94.42,
+        "implied_option_share_of_ev_core_pct": 60.24,
+        "implied_option_per_share_yuan": 20.53
+      },
+      "neutral": {
+        "cssd_mult_sales": 5.0,
+        "cssd_ev_yi": 73.66,
+        "aiot_mult_sales": 2.0,
+        "aiot_ev_yi": 4.53,
+        "other_ev_yi": 0.27,
+        "existing_core_ev_yi": 78.47,
+        "implied_dream_option_ev_yi": 78.28,
+        "implied_option_share_of_ev_core_pct": 49.94,
+        "implied_option_per_share_yuan": 17.02
+      },
+      "optimistic": {
+        "cssd_mult_sales": 6.0,
+        "cssd_ev_yi": 88.39,
+        "aiot_mult_sales": 2.5,
+        "aiot_ev_yi": 5.67,
+        "other_ev_yi": 0.41,
+        "existing_core_ev_yi": 94.47,
+        "implied_dream_option_ev_yi": 62.28,
+        "implied_option_share_of_ev_core_pct": 39.73,
+        "implied_option_per_share_yuan": 13.54
+      }
+    },
+    "dream_options_forward_pv": {
+      "conservative": {
+        "rev_2028_30_yi": 3.8,
+        "gp_2028_30_yi": 1.78,
+        "terminal_ps": 3.5,
+        "terminal_ev_yi": 13.3,
+        "pv_gross_10pct_yi": 9.99,
+        "pv_gross_12pct_yi": 9.47,
+        "pv_rd_ticket_10pct_yi": 13.77,
+        "pv_net_after_ticket_10pct_yi": -3.78
+      },
+      "neutral": {
+        "rev_2028_30_yi": 11.5,
+        "gp_2028_30_yi": 5.84,
+        "terminal_ps": 4.5,
+        "terminal_ev_yi": 51.75,
+        "pv_gross_10pct_yi": 38.88,
+        "pv_gross_12pct_yi": 36.83,
+        "pv_rd_ticket_10pct_yi": 13.77,
+        "pv_net_after_ticket_10pct_yi": 25.11
+      },
+      "optimistic": {
+        "rev_2028_30_yi": 23.0,
+        "gp_2028_30_yi": 12.45,
+        "terminal_ps": 5.5,
+        "terminal_ev_yi": 126.5,
+        "pv_gross_10pct_yi": 95.04,
+        "pv_gross_12pct_yi": 90.04,
+        "pv_rd_ticket_10pct_yi": 13.77,
+        "pv_net_after_ticket_10pct_yi": 81.27
+      }
+    },
+    "equity_bridge_anti_double_count": {
+      "conservative": {
+        "existing_core_ev_yi": 62.33,
+        "option_pv_gross_yi": 9.99,
+        "option_ticket_pv_yi": 13.77,
+        "option_pv_net_yi": -3.78,
+        "nonop_assets_once_yi": 8.63,
+        "total_eq_net_yi": 67.18,
+        "total_eq_gross_yi": 80.95,
+        "vs_current_mv_net_pct": -59.38,
+        "vs_current_mv_gross_pct": -51.05,
+        "cond_val_per_sh_460m_net": 14.6,
+        "cond_val_per_sh_506m_at_2876": 15.89,
+        "cond_val_per_sh_506m_at_3595": 16.54,
+        "cond_val_per_sh_506m_at_4482": 17.35
+      },
+      "neutral": {
+        "existing_core_ev_yi": 78.47,
+        "option_pv_gross_yi": 38.88,
+        "option_ticket_pv_yi": 13.77,
+        "option_pv_net_yi": 25.11,
+        "nonop_assets_once_yi": 8.63,
+        "total_eq_net_yi": 112.21,
+        "total_eq_gross_yi": 125.98,
+        "vs_current_mv_net_pct": -32.15,
+        "vs_current_mv_gross_pct": -23.82,
+        "cond_val_per_sh_460m_net": 24.39,
+        "cond_val_per_sh_506m_at_2876": 24.79,
+        "cond_val_per_sh_506m_at_3595": 25.44,
+        "cond_val_per_sh_506m_at_4482": 26.25
+      },
+      "optimistic": {
+        "existing_core_ev_yi": 94.47,
+        "option_pv_gross_yi": 95.04,
+        "option_ticket_pv_yi": 13.77,
+        "option_pv_net_yi": 81.27,
+        "nonop_assets_once_yi": 8.63,
+        "total_eq_net_yi": 184.37,
+        "total_eq_gross_yi": 198.14,
+        "vs_current_mv_net_pct": 11.49,
+        "vs_current_mv_gross_pct": 19.81,
+        "cond_val_per_sh_460m_net": 40.08,
+        "cond_val_per_sh_506m_at_2876": 39.05,
+        "cond_val_per_sh_506m_at_3595": 39.7,
+        "cond_val_per_sh_506m_at_4482": 40.51
+      }
+    },
+    "implied_option_vs_opt_gross_pct": 82.37
+  },
+  "module5_reverse_pricing_and_dilution_matrix": {
+    "exit_year": "2029YE (3.0y)",
+    "rows": [
+      {
+        "rev_yi": 20,
+        "cells": [
+          {
+            "nm_pct": 5,
+            "np_yi": 1.0,
+            "exit_mv_25x_yi": 25.0,
+            "irr_25x_nodil_pct": -46.7,
+            "irr_25x_dil10_pct": -48.4,
+            "irr_18x_nodil_pct": -52.3
+          },
+          {
+            "nm_pct": 10,
+            "np_yi": 2.0,
+            "exit_mv_25x_yi": 50.0,
+            "irr_25x_nodil_pct": -32.9,
+            "irr_25x_dil10_pct": -35.0,
+            "irr_18x_nodil_pct": -39.8
+          },
+          {
+            "nm_pct": 15,
+            "np_yi": 3.0,
+            "exit_mv_25x_yi": 75.0,
+            "irr_25x_nodil_pct": -23.2,
+            "irr_25x_dil10_pct": -25.6,
+            "irr_18x_nodil_pct": -31.1
+          },
+          {
+            "nm_pct": 20,
+            "np_yi": 4.0,
+            "exit_mv_25x_yi": 100.0,
+            "irr_25x_nodil_pct": -15.4,
+            "irr_25x_dil10_pct": -18.1,
+            "irr_18x_nodil_pct": -24.2
+          }
+        ]
+      },
+      {
+        "rev_yi": 30,
+        "cells": [
+          {
+            "nm_pct": 5,
+            "np_yi": 1.5,
+            "exit_mv_25x_yi": 37.5,
+            "irr_25x_nodil_pct": -39.0,
+            "irr_25x_dil10_pct": -40.9,
+            "irr_18x_nodil_pct": -45.3
+          },
+          {
+            "nm_pct": 10,
+            "np_yi": 3.0,
+            "exit_mv_25x_yi": 75.0,
+            "irr_25x_nodil_pct": -23.2,
+            "irr_25x_dil10_pct": -25.6,
+            "irr_18x_nodil_pct": -31.1
+          },
+          {
+            "nm_pct": 15,
+            "np_yi": 4.5,
+            "exit_mv_25x_yi": 112.5,
+            "irr_25x_nodil_pct": -12.1,
+            "irr_25x_dil10_pct": -14.8,
+            "irr_18x_nodil_pct": -21.2
+          },
+          {
+            "nm_pct": 20,
+            "np_yi": 6.0,
+            "exit_mv_25x_yi": 150.0,
+            "irr_25x_nodil_pct": -3.2,
+            "irr_25x_dil10_pct": -6.2,
+            "irr_18x_nodil_pct": -13.2
+          }
+        ]
+      },
+      {
+        "rev_yi": 45,
+        "cells": [
+          {
+            "nm_pct": 5,
+            "np_yi": 2.25,
+            "exit_mv_25x_yi": 56.25,
+            "irr_25x_nodil_pct": -30.2,
+            "irr_25x_dil10_pct": -32.4,
+            "irr_18x_nodil_pct": -37.4
+          },
+          {
+            "nm_pct": 10,
+            "np_yi": 4.5,
+            "exit_mv_25x_yi": 112.5,
+            "irr_25x_nodil_pct": -12.1,
+            "irr_25x_dil10_pct": -14.8,
+            "irr_18x_nodil_pct": -21.2
+          },
+          {
+            "nm_pct": 15,
+            "np_yi": 6.75,
+            "exit_mv_25x_yi": 168.75,
+            "irr_25x_nodil_pct": 0.7,
+            "irr_25x_dil10_pct": -2.5,
+            "irr_18x_nodil_pct": -9.8
+          },
+          {
+            "nm_pct": 20,
+            "np_yi": 9.0,
+            "exit_mv_25x_yi": 225.0,
+            "irr_25x_nodil_pct": 10.8,
+            "irr_25x_dil10_pct": 7.3,
+            "irr_18x_nodil_pct": -0.7
+          }
+        ]
+      },
+      {
+        "rev_yi": 60,
+        "cells": [
+          {
+            "nm_pct": 5,
+            "np_yi": 3.0,
+            "exit_mv_25x_yi": 75.0,
+            "irr_25x_nodil_pct": -23.2,
+            "irr_25x_dil10_pct": -25.6,
+            "irr_18x_nodil_pct": -31.1
+          },
+          {
+            "nm_pct": 10,
+            "np_yi": 6.0,
+            "exit_mv_25x_yi": 150.0,
+            "irr_25x_nodil_pct": -3.2,
+            "irr_25x_dil10_pct": -6.2,
+            "irr_18x_nodil_pct": -13.2
+          },
+          {
+            "nm_pct": 15,
+            "np_yi": 9.0,
+            "exit_mv_25x_yi": 225.0,
+            "irr_25x_nodil_pct": 10.8,
+            "irr_25x_dil10_pct": 7.3,
+            "irr_18x_nodil_pct": -0.7
+          },
+          {
+            "nm_pct": 20,
+            "np_yi": 12.0,
+            "exit_mv_25x_yi": 300.0,
+            "irr_25x_nodil_pct": 22.0,
+            "irr_25x_dil10_pct": 18.1,
+            "irr_18x_nodil_pct": 9.3
+          }
+        ]
+      }
+    ]
+  },
+  "module6_capital_allocation_comparison": {
+    "maxio_vs_simo": {
+      "maxio_mv_vs_simo_pct": 46.27,
+      "maxio_ev_vs_simo_ev_pct": 42.04,
+      "maxio_rev_vs_simo_rev_pct": 16.22,
+      "maxio_gp_vs_simo_gp_pct": 16.18,
+      "maxio_core_np_vs_simo_ng_pct": 4.96,
+      "maxio_ebit_vs_simo_ebit_pct": 4.52,
+      "maxio_rd_vs_simo_rd_pct": 25.22,
+      "maxio_ev_core_buys_pct_of_simo_mv": 43.86,
+      "simo_slice_rev_yi": 47.99,
+      "simo_slice_gp_yi": 24.25,
+      "simo_slice_ng_np_yi": 9.67,
+      "simo_slice_ebit_yi": 10.22,
+      "simo_slice_div_yi": 1.99,
+      "maxio_100pct_rev_yi": 17.75,
+      "maxio_100pct_gp_yi": 8.95,
+      "maxio_100pct_core_np_yi": 1.09,
+      "maxio_100pct_ebit_yi": 1.05,
+      "maxio_100pct_div_yi": 0.23
+    }
+  },
+  "checks": [
+    {
+      "name": "anchor_mv_match_setup",
+      "ok": true,
+      "detail": "165.3700000000"
+    },
+    {
+      "name": "anchor_ev_core_match_setup",
+      "ok": true,
+      "detail": "156.7433210000"
+    },
+    {
+      "name": "anchor_ev_core_match_ch3",
+      "ok": true,
+      "detail": "156.7433210000"
+    },
+    {
+      "name": "anchor_usd_cny_match",
+      "ok": true,
+      "detail": "6.7060"
+    },
+    {
+      "name": "anchor_twd_cny_range",
+      "ok": true,
+      "detail": "0.2031"
+    },
+    {
+      "name": "anchor_nonop_sum",
+      "ok": true,
+      "detail": "8.6267"
+    },
+    {
+      "name": "kline_len_501",
+      "ok": true,
+      "detail": "501"
+    },
+    {
+      "name": "kline_first_date",
+      "ok": true,
+      "detail": "['2024-11-29', '66.660', '50.980', '70.010', '50.930', '49749311.000']"
+    },
+    {
+      "name": "kline_last_date",
+      "ok": true,
+      "detail": "['2026-12-22', '37.630', '35.950', '38.150', '35.910', '8804043.000']"
+    },
+    {
+      "name": "kline_last_close_3595",
+      "ok": true,
+      "detail": "['2026-12-22', '37.630', '35.950', '38.150', '35.910', '8804043.000']"
+    },
+    {
+      "name": "ath_20260521_9380",
+      "ok": true,
+      "detail": "['2026-05-21', '91.980', '84.160', '93.800', '84.000', '33030722.000']"
+    },
+    {
+      "name": "atl_20261126_3110",
+      "ok": true,
+      "detail": "['2026-11-26', '32.500', '31.550', '32.890', '31.100', '5841468.000']"
+    },
+    {
+      "name": "w52_count_242",
+      "ok": true,
+      "detail": "242"
+    },
+    {
+      "name": "phase_P1_rev_pos",
+      "ok": true,
+      "detail": "11.7378392329"
+    },
+    {
+      "name": "phase_P1_core_pos",
+      "ok": true,
+      "detail": "0.4406791258"
+    },
+    {
+      "name": "phase_P2_rev_pos",
+      "ok": true,
+      "detail": "11.7378392329"
+    },
+    {
+      "name": "phase_P2_core_pos",
+      "ok": true,
+      "detail": "0.4406791258"
+    },
+    {
+      "name": "phase_P3_rev_pos",
+      "ok": true,
+      "detail": "12.6941334725"
+    },
+    {
+      "name": "phase_P3_core_pos",
+      "ok": true,
+      "detail": "0.8050582353"
+    },
+    {
+      "name": "phase_P4_rev_pos",
+      "ok": true,
+      "detail": "13.2712944163"
+    },
+    {
+      "name": "phase_P4_core_pos",
+      "ok": true,
+      "detail": "1.0154782864"
+    },
+    {
+      "name": "phase_P5_rev_pos",
+      "ok": true,
+      "detail": "17.7534105456"
+    },
+    {
+      "name": "phase_P5_core_pos",
+      "ok": true,
+      "detail": "1.0946263193"
+    },
+    {
+      "name": "phase_days_sum_501",
+      "ok": true,
+      "detail": "501"
+    },
+    {
+      "name": "dd_from_ath_match",
+      "ok": true,
+      "detail": "-61.67"
+    },
+    {
+      "name": "reb_from_atl_match",
+      "ok": true,
+      "detail": "15.59"
+    },
+    {
+      "name": "p4_mv_at_high_43148",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p5_mv_at_low_14306",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fang_pct_3539",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hik_pct_2926",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "guoxin_chg_7501",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ymtc_chg_5542",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "true_active_float_32",
+      "ok": true,
+      "detail": "32.0"
+    },
+    {
+      "name": "p_688449_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688449_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688449_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688449_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688449_ev_pos",
+      "ok": true,
+      "detail": "156.74332100000"
+    },
+    {
+      "name": "p_688449_rev_pos",
+      "ok": true,
+      "detail": "17.7534105456"
+    },
+    {
+      "name": "p_688449_pb_pos",
+      "ok": true,
+      "detail": "7.326516414760733072717024422"
+    },
+    {
+      "name": "p_688008_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688008_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688008_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688008_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688008_ev_pos",
+      "ok": true,
+      "detail": "1539.02688488330"
+    },
+    {
+      "name": "p_688008_rev_pos",
+      "ok": true,
+      "detail": "68.1304448429"
+    },
+    {
+      "name": "p_688008_pb_pos",
+      "ok": true,
+      "detail": "7.794289413944349086797936956"
+    },
+    {
+      "name": "p_603986_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_603986_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_603986_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_603986_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_603986_ev_pos",
+      "ok": true,
+      "detail": "784.93652384880"
+    },
+    {
+      "name": "p_603986_rev_pos",
+      "ok": true,
+      "detail": "226.6920005730"
+    },
+    {
+      "name": "p_603986_pb_pos",
+      "ok": true,
+      "detail": "1.950779306237241144998220408"
+    },
+    {
+      "name": "p_300672_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_300672_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_300672_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_300672_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_300672_ev_pos",
+      "ok": true,
+      "detail": "244.51736861680"
+    },
+    {
+      "name": "p_300672_rev_pos",
+      "ok": true,
+      "detail": "29.9491753372"
+    },
+    {
+      "name": "p_300672_pb_pos",
+      "ok": true,
+      "detail": "5.945718243279837152757390838"
+    },
+    {
+      "name": "p_688018_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688018_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688018_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688018_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688018_ev_pos",
+      "ok": true,
+      "detail": "375.61396881170"
+    },
+    {
+      "name": "p_688018_rev_pos",
+      "ok": true,
+      "detail": "30.2301691063"
+    },
+    {
+      "name": "p_688018_pb_pos",
+      "ok": true,
+      "detail": "8.575475655062657070645036587"
+    },
+    {
+      "name": "p_688608_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688608_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688608_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688608_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688608_ev_pos",
+      "ok": true,
+      "detail": "264.57441374220"
+    },
+    {
+      "name": "p_688608_rev_pos",
+      "ok": true,
+      "detail": "27.3820393464"
+    },
+    {
+      "name": "p_688608_pb_pos",
+      "ok": true,
+      "detail": "4.451349239517402894445729250"
+    },
+    {
+      "name": "p_301308_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_301308_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_301308_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_301308_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_301308_ev_pos",
+      "ok": true,
+      "detail": "886.67314405940"
+    },
+    {
+      "name": "p_301308_rev_pos",
+      "ok": true,
+      "detail": "447.5006985898"
+    },
+    {
+      "name": "p_301308_pb_pos",
+      "ok": true,
+      "detail": "2.713336735960713492265083347"
+    },
+    {
+      "name": "p_001309_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_001309_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_001309_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_001309_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_001309_ev_pos",
+      "ok": true,
+      "detail": "702.26638917160"
+    },
+    {
+      "name": "p_001309_rev_pos",
+      "ok": true,
+      "detail": "326.8525066607"
+    },
+    {
+      "name": "p_001309_pb_pos",
+      "ok": true,
+      "detail": "4.229311213564341539529716268"
+    },
+    {
+      "name": "p_688525_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688525_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688525_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688525_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_688525_ev_pos",
+      "ok": true,
+      "detail": "839.53234780350"
+    },
+    {
+      "name": "p_688525_rev_pos",
+      "ok": true,
+      "detail": "264.4457215927"
+    },
+    {
+      "name": "p_688525_pb_pos",
+      "ok": true,
+      "detail": "4.647687449628484811233670318"
+    },
+    {
+      "name": "p_002415_ttm_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_002415_ttm_ebit_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_002415_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_002415_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "p_002415_ev_pos",
+      "ok": true,
+      "detail": "2974.60712553840"
+    },
+    {
+      "name": "p_002415_rev_pos",
+      "ok": true,
+      "detail": "1007.9434630181"
+    },
+    {
+      "name": "p_002415_pb_pos",
+      "ok": true,
+      "detail": "3.909556345269895232216622711"
+    },
+    {
+      "name": "maxio_rev_ttm_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_core_np_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_pe_core_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_core_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_sales_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_gp_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_ebit_rd_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_mv_yi_check",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_gp_ttm_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_ebit_ttm_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_ev_core_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_rev_yoy_gt_122",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_fcf_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_pe_nongaap_lt_17",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_rev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_gp_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_oi_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_ni_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_ev_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_9m26_rd_eq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phison_pe_lt_6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "peers_count_12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t1_exmaxio_n_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t2_all_n_5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t2_exgiga_n_4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t3_n_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_gp_vs_t1_gt_3x",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_ev_sales_lt_t2_exgiga",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rd_norm_base_pe_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rd_norm_24_pe_gt_50",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rd_norm_20_pe_gt_45",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rd_norm_15_rev_wall_gt_48",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fy25_ex_sbc_pe_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cap20_pe_0tax_gt_68",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cap20_pe_15tax_gt_74",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ttm_split_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sotp_ex_conservative_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sotp_ex_neutral_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sotp_ex_optimistic_sum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pv_ticket_10_range",
+      "ok": true,
+      "detail": "13.77"
+    },
+    {
+      "name": "opt_ch2_match_conservative",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opt_ch2_match_neutral",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opt_ch2_match_optimistic",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opt_cons_net_neg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opt_neut_net_pos",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opt_opt_net_gt_80",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bridge_conservative_no_dbl_cnt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bridge_neutral_no_dbl_cnt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bridge_optimistic_no_dbl_cnt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "neutral_implied_opt_near_opt_pv",
+      "ok": true,
+      "detail": "82.37"
+    },
+    {
+      "name": "irr_20_5_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_20_10_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_20_15_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_20_20_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_30_5_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_30_10_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_30_15_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_30_20_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_45_5_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_45_10_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_45_15_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_45_20_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_60_5_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_60_10_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_60_15_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_60_20_dil_lt_nodil",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_45_15_spot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "irr_60_20_spot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_slice_profit_ratio_gt_8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "simo_slice_div_ratio_gt_8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gigadevice_cxmt_517",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gigadevice_ev_core_lt_std",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "maxio_pe_gt_t2_median",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

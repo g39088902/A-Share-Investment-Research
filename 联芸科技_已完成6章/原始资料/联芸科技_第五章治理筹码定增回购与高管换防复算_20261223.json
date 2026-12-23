@@ -1,0 +1,1430 @@
+{
+  "meta": {
+    "company": "联芸科技（杭州）股份有限公司",
+    "ticker": "688449.SH",
+    "chapter": "第 5 章｜实控人治理、海康筹码、“定增抽水 vs 贷款回购”与总经理突变审计",
+    "generated_date": "2026-12-23",
+    "price_anchor_date": "2026-12-22",
+    "close_price_yuan": 35.95,
+    "total_shares": 460000000,
+    "market_cap_yi": 165.37,
+    "ev_core_yi": 156.7433,
+    "bvps_26q3_yuan": 4.9068,
+    "usd_cny_cfets": 6.706,
+    "assertions_passed": 161,
+    "assertions_failed": 0
+  },
+  "module1_control_vs_economics": {
+    "fang_bloc_voting_shares": 162795865,
+    "fang_bloc_voting_pct": 35.3904,
+    "fang_econ_shares": 104653582,
+    "fang_econ_pct": 22.7508,
+    "fang_econ_mcap_yi_at_spot": 37.623,
+    "control_cashflow_leverage_x": 1.5556,
+    "voting_premium_pct_pts": 12.6396,
+    "hik_bloc_shares": 134580222,
+    "hik_bloc_pct": 29.2566,
+    "hik_bloc_mcap_yi_at_spot": 48.3816,
+    "hik_minus_fang_econ_pct_pts": 6.5058,
+    "hik_minus_fang_econ_shares_wan": 2992.66,
+    "fang_vote_minus_hik_pct_pts": 6.1338,
+    "fang_vote_minus_hik_shares_wan": 2821.56,
+    "exec_and_related_lookthrough": [
+      {
+        "name": "方雪玲",
+        "role": "实控人之妹（弘菱 11.5225%）",
+        "pre_ipo_pct": 2.7974,
+        "approx_shares": 10070640,
+        "approx_shares_wan": 1007.06,
+        "post_ipo_pct": 2.1893,
+        "mcap_at_35_95_wan": 36203.95,
+        "mcap_at_93_80_wan": 94462.6
+      },
+      {
+        "name": "赵凌云",
+        "role": "弘菱自然人 LP（7.7509%）",
+        "pre_ipo_pct": 1.8817,
+        "approx_shares": 6774290,
+        "approx_shares_wan": 677.43,
+        "post_ipo_pct": 1.4727,
+        "mcap_at_35_95_wan": 24353.57,
+        "mcap_at_93_80_wan": 63542.84
+      },
+      {
+        "name": "许伟",
+        "role": "副总/核心技术（同进 23.3333%）",
+        "pre_ipo_pct": 1.9612,
+        "approx_shares": 7060320,
+        "approx_shares_wan": 706.03,
+        "post_ipo_pct": 1.5349,
+        "mcap_at_35_95_wan": 25381.85,
+        "mcap_at_93_80_wan": 66225.8
+      },
+      {
+        "name": "陈炳军",
+        "role": "新任总经理/拟任董事（同进+弘风）",
+        "pre_ipo_pct": 1.7146,
+        "approx_shares": 6172560,
+        "approx_shares_wan": 617.26,
+        "post_ipo_pct": 1.3419,
+        "mcap_at_35_95_wan": 22190.35,
+        "mcap_at_93_80_wan": 57898.61
+      },
+      {
+        "name": "李国阳",
+        "role": "离任总经理（同进+弘明，另行任用）",
+        "pre_ipo_pct": 1.023,
+        "approx_shares": 3682800,
+        "approx_shares_wan": 368.28,
+        "post_ipo_pct": 0.8006,
+        "mcap_at_35_95_wan": 13239.67,
+        "mcap_at_93_80_wan": 34544.66
+      },
+      {
+        "name": "王琛銮",
+        "role": "核心技术人员（同进 6.0000%）",
+        "pre_ipo_pct": 0.5044,
+        "approx_shares": 1815840,
+        "approx_shares_wan": 181.58,
+        "post_ipo_pct": 0.3947,
+        "mcap_at_35_95_wan": 6527.94,
+        "mcap_at_93_80_wan": 17032.58
+      },
+      {
+        "name": "朱建银",
+        "role": "核心技术人员（苏州联芸总经理/弘清）",
+        "pre_ipo_pct": 0.3808,
+        "approx_shares": 1370880,
+        "approx_shares_wan": 137.09,
+        "post_ipo_pct": 0.298,
+        "mcap_at_35_95_wan": 4928.31,
+        "mcap_at_93_80_wan": 12858.85
+      },
+      {
+        "name": "梁力",
+        "role": "前监事/综合管理总监（同进+弘清+弘溢）",
+        "pre_ipo_pct": 0.3739,
+        "approx_shares": 1346040,
+        "approx_shares_wan": 134.6,
+        "post_ipo_pct": 0.2926,
+        "mcap_at_35_95_wan": 4839.01,
+        "mcap_at_93_80_wan": 12625.86
+      },
+      {
+        "name": "王英",
+        "role": "新任职工董事/副总/核心技术（弘月）",
+        "pre_ipo_pct": 0.3705,
+        "approx_shares": 1333800,
+        "approx_shares_wan": 133.38,
+        "post_ipo_pct": 0.29,
+        "mcap_at_35_95_wan": 4795.01,
+        "mcap_at_93_80_wan": 12511.04
+      },
+      {
+        "name": "陈正亮",
+        "role": "核心技术人员（同进 3.3333%）",
+        "pre_ipo_pct": 0.2799,
+        "approx_shares": 1007640,
+        "approx_shares_wan": 100.76,
+        "post_ipo_pct": 0.2191,
+        "mcap_at_35_95_wan": 3622.47,
+        "mcap_at_93_80_wan": 9451.66
+      },
+      {
+        "name": "钱晓飞",
+        "role": "新任副总/董秘/CFO（同进+享域）",
+        "pre_ipo_pct": 0.2388,
+        "approx_shares": 859680,
+        "approx_shares_wan": 85.97,
+        "post_ipo_pct": 0.1869,
+        "mcap_at_35_95_wan": 3090.55,
+        "mcap_at_93_80_wan": 8063.8
+      },
+      {
+        "name": "陈军",
+        "role": "核心技术人员（弘月）",
+        "pre_ipo_pct": 0.2386,
+        "approx_shares": 858960,
+        "approx_shares_wan": 85.9,
+        "post_ipo_pct": 0.1867,
+        "mcap_at_35_95_wan": 3087.96,
+        "mcap_at_93_80_wan": 8057.04
+      }
+    ]
+  },
+  "module2_lock_extension_and_cliffs": {
+    "listing_6m_low_yuan": 35.9,
+    "ipo_price_yuan": 11.25,
+    "broken_issue_lock_triggered": false,
+    "kf_fy23_wan": 3104.58,
+    "kf_50pct_threshold_wan": 1552.29,
+    "kf_fy24_vs_fy23_pct": 41.95,
+    "kf_fy25_vs_fy23_pct": 227.09,
+    "kf_9m26_vs_fy23_pct": 225.66,
+    "q4_26_max_loss_before_ext_wan": -5453.58,
+    "post_pp_total_shares": 506000000,
+    "post_pp_fang_vote_pct": 32.1731,
+    "post_pp_fang_econ_pct": 20.6825,
+    "post_pp_hik_pct": 26.5969,
+    "vote_gap_pre_pp_pct_pts": 6.1338,
+    "vote_gap_post_pp_pct_pts": 5.5762,
+    "pp_single_max_new_pct": 9.0909,
+    "governance_calendar": [
+      {
+        "event": "同进一期 5 年服务期满（注：改自2022-01-04起5年）",
+        "date": "2027-01-04",
+        "days_from_2026_12_22": 13,
+        "days_from_li_resign_2026_11_10": 55
+      },
+      {
+        "event": "同进二期 & 芯享一期 5 年服务期满",
+        "date": "2027-01-31",
+        "days_from_2026_12_22": 40,
+        "days_from_li_resign_2026_11_10": 82
+      },
+      {
+        "event": "盛合晶微 304.88 万股战配解禁",
+        "date": "2027-04-21",
+        "days_from_2026_12_22": 120,
+        "days_from_li_resign_2026_11_10": 162
+      },
+      {
+        "event": "海康/实控人 6 个月无减持承诺到期（自11-24起）",
+        "date": "2027-05-24",
+        "days_from_2026_12_22": 153,
+        "days_from_li_resign_2026_11_10": 195
+      },
+      {
+        "event": "芯享二期 5 年服务期满",
+        "date": "2027-06-15",
+        "days_from_2026_12_22": 175,
+        "days_from_li_resign_2026_11_10": 217
+      },
+      {
+        "event": "20.62 亿定增证监会批复 12 个月到期",
+        "date": "2027-08-20",
+        "days_from_2026_12_22": 241,
+        "days_from_li_resign_2026_11_10": 283
+      },
+      {
+        "event": "芯享三期 5 年服务期满",
+        "date": "2027-08-20",
+        "days_from_2026_12_22": 241,
+        "days_from_li_resign_2026_11_10": 283
+      },
+      {
+        "event": "实控人/平台 35.39% 解禁 + 海康不谋求控制权承诺到期",
+        "date": "2027-11-29",
+        "days_from_2026_12_22": 342,
+        "days_from_li_resign_2026_11_10": 384
+      },
+      {
+        "event": "方小玲/海康首发锁满后两年减持承诺窗口结束",
+        "date": "2029-11-29",
+        "days_from_2026_12_22": 1073,
+        "days_from_li_resign_2026_11_10": 1115
+      }
+    ]
+  },
+  "module3_chips_unlock_and_cost": {
+    "unlock_batches": {
+      "ipo_unrestricted": 65097497,
+      "batch_6m_20250529": 4902503,
+      "batch_12m_pre_20251201": 197204135,
+      "batch_12m_strat_20251201": 26000000,
+      "batch_24m_csc_20261130": 4000000,
+      "batch_36m_ctrl_20271129": 162795865
+    },
+    "true_active_free_float_shares": 147195326,
+    "true_active_free_float_pct": 31.999,
+    "true_active_free_float_mcap_yi": 52.9167,
+    "narrow_active_free_float_pct": 29.6984,
+    "cost_anchors": [
+      {
+        "round": "2019-04 芯享平台底层增资（注：非员工授予公允价）",
+        "total_wan": 1385.0,
+        "shares": 14868817,
+        "cost_per_sh": 0.9315,
+        "mult_at_35_95": 38.59,
+        "mult_at_93_80": 100.7
+      },
+      {
+        "round": "2019-12 增资（国新/西藏鸿胤/辰途/正海/毓芊）",
+        "total_wan": 26000.0,
+        "shares": 45481061,
+        "cost_per_sh": 5.7167,
+        "mult_at_35_95": 6.29,
+        "mult_at_93_80": 16.41
+      },
+      {
+        "round": "2021-12 增资（西藏远识/信悦科技）",
+        "total_wan": 15000.0,
+        "shares": 17142852,
+        "cost_per_sh": 8.75,
+        "mult_at_35_95": 4.11,
+        "mult_at_93_80": 10.72
+      },
+      {
+        "round": "2024-11 IPO 战配及首发价（长存/共赢35/36/佰维/德明利/中信建投）",
+        "total_wan": 33750.0,
+        "shares": 30000000,
+        "cost_per_sh": 11.25,
+        "mult_at_35_95": 3.2,
+        "mult_at_93_80": 8.34
+      }
+    ],
+    "institution_reductions": {
+      "guoxin_cut_pct": -75.01,
+      "changcun_cut_pct": -55.42,
+      "gongying35_26q1_cut_pct": -16.6,
+      "gongying36_25ye_cut_pct": -25.15,
+      "xizang_hongyin_25ye_cut_pct": -46.23,
+      "chentu7_25ye_cut_pct": -42.07,
+      "yuqian_26h1_cut_pct": -4.86
+    }
+  },
+  "module4_shareholder_votes": {
+    "agm_2025_date": "2026-05-11",
+    "agm_2025_attendance": 299856828,
+    "agm_2025_attendance_pct": 65.1863,
+    "agm_2025_small_shares": 2480741,
+    "proposal_7_recused_exact_hik": 134580222,
+    "proposal_4_lt50_against_pct": 7.5863,
+    "proposal_4_gt50_against_pct": 4.3448,
+    "agm_key_proposals": [
+      {
+        "proposal": "议案 4｜2025 利润分配预案",
+        "small_for": 2349400,
+        "small_against": 119783,
+        "small_abstain": 11558,
+        "small_against_pct": 4.8285,
+        "small_abstain_pct": 0.4659,
+        "small_for_pct": 94.7056
+      },
+      {
+        "proposal": "议案 5｜续聘会计师事务所",
+        "small_for": 2386533,
+        "small_against": 54197,
+        "small_abstain": 40011,
+        "small_against_pct": 2.1847,
+        "small_abstain_pct": 1.6129,
+        "small_for_pct": 96.2024
+      },
+      {
+        "proposal": "议案 6｜董事 2026 薪酬方案",
+        "small_for": 2271630,
+        "small_against": 198900,
+        "small_abstain": 10211,
+        "small_against_pct": 8.0178,
+        "small_abstain_pct": 0.4116,
+        "small_for_pct": 91.5706
+      },
+      {
+        "proposal": "议案 7｜2026 日常关联交易预计",
+        "small_for": 2393980,
+        "small_against": 46750,
+        "small_abstain": 40011,
+        "small_against_pct": 1.8845,
+        "small_abstain_pct": 1.6129,
+        "small_for_pct": 96.5026
+      },
+      {
+        "proposal": "议案 8｜符合定增发行条件",
+        "small_for": 2276291,
+        "small_against": 194239,
+        "small_abstain": 10211,
+        "small_against_pct": 7.8299,
+        "small_abstain_pct": 0.4116,
+        "small_for_pct": 91.7585
+      },
+      {
+        "proposal": "议案 9.01｜定增股票种类面值",
+        "small_for": 2245670,
+        "small_against": 234860,
+        "small_abstain": 211,
+        "small_against_pct": 9.4673,
+        "small_abstain_pct": 0.0085,
+        "small_for_pct": 90.5242
+      },
+      {
+        "proposal": "议案 9.03｜定增发行对象及认购",
+        "small_for": 2243534,
+        "small_against": 235149,
+        "small_abstain": 2058,
+        "small_against_pct": 9.479,
+        "small_abstain_pct": 0.083,
+        "small_for_pct": 90.4381
+      },
+      {
+        "proposal": "议案 9.05｜定增发行数量",
+        "small_for": 2245723,
+        "small_against": 234807,
+        "small_abstain": 211,
+        "small_against_pct": 9.4652,
+        "small_abstain_pct": 0.0085,
+        "small_for_pct": 90.5263
+      },
+      {
+        "proposal": "议案 10｜2026 定增预案",
+        "small_for": 2235070,
+        "small_against": 233460,
+        "small_abstain": 12211,
+        "small_against_pct": 9.4109,
+        "small_abstain_pct": 0.4922,
+        "small_for_pct": 90.0969
+      },
+      {
+        "proposal": "议案 14｜定增摊薄即期回报措施",
+        "small_for": 2247570,
+        "small_against": 232960,
+        "small_abstain": 211,
+        "small_against_pct": 9.3907,
+        "small_abstain_pct": 0.0085,
+        "small_for_pct": 90.6008
+      },
+      {
+        "proposal": "议案 15｜前次募集资金使用报告",
+        "small_for": 2237070,
+        "small_against": 72951,
+        "small_abstain": 170720,
+        "small_against_pct": 2.9407,
+        "small_abstain_pct": 6.8818,
+        "small_for_pct": 90.1775
+      },
+      {
+        "proposal": "议案 17｜三年分红回报规划",
+        "small_for": 2374872,
+        "small_against": 105658,
+        "small_abstain": 211,
+        "small_against_pct": 4.2591,
+        "small_abstain_pct": 0.0085,
+        "small_for_pct": 95.7324
+      }
+    ],
+    "egm3_2026_date": "2026-12-04",
+    "egm3_2026_attendance": 302729383,
+    "egm3_2026_small_shares": 5353296,
+    "egm3_2026_small_against_pct": 1.0184,
+    "hik_voted_yes_for_chen_bingjun": true
+  },
+  "module5_capital_allocation": {
+    "pp_target_yi": 20.6168,
+    "pp_max_shares": 46000000,
+    "pp_min_full_price_yuan": 44.819,
+    "pp_min_full_ma20_yuan": 56.0238,
+    "pp_scenarios": [
+      {
+        "scenario": "现价 8 折（28.76 元）",
+        "issue_price": 28.76,
+        "ma20_required_at_80pct": 35.95,
+        "ma20_vs_spot_pct": 0.0,
+        "actual_shares_wan": 4600.0,
+        "dilution_vs_pre_pct": 10.0,
+        "actual_proceeds_yi": 13.23,
+        "gap_yi": -7.39,
+        "post_bvps_yuan": 7.08,
+        "bvps_accretion_pct": 44.19
+      },
+      {
+        "scenario": "现价平发（35.95 元）",
+        "issue_price": 35.95,
+        "ma20_required_at_80pct": 44.94,
+        "ma20_vs_spot_pct": 25.0,
+        "actual_shares_wan": 4600.0,
+        "dilution_vs_pre_pct": 10.0,
+        "actual_proceeds_yi": 16.54,
+        "gap_yi": -4.08,
+        "post_bvps_yuan": 7.73,
+        "bvps_accretion_pct": 57.51
+      },
+      {
+        "scenario": "满募临界（44.82 元）",
+        "issue_price": 44.82,
+        "ma20_required_at_80pct": 56.02,
+        "ma20_vs_spot_pct": 55.84,
+        "actual_shares_wan": 4600.0,
+        "dilution_vs_pre_pct": 10.0,
+        "actual_proceeds_yi": 20.62,
+        "gap_yi": 0.0,
+        "post_bvps_yuan": 8.54,
+        "bvps_accretion_pct": 73.95
+      },
+      {
+        "scenario": "高位发行（56.02 元）",
+        "issue_price": 56.02,
+        "ma20_required_at_80pct": 70.03,
+        "ma20_vs_spot_pct": 94.8,
+        "actual_shares_wan": 3680.0,
+        "dilution_vs_pre_pct": 8.0,
+        "actual_proceeds_yi": 20.62,
+        "gap_yi": 0.0,
+        "post_bvps_yuan": 8.69,
+        "bvps_accretion_pct": 77.17
+      }
+    ],
+    "buyback_range_wan": [
+      2500.0,
+      5000.0
+    ],
+    "buyback_loan_max_wan": 4500.0,
+    "buyback_loan_pct_of_max": 90.0,
+    "buyback_self_cash_min_wan": [
+      250.0,
+      500.0
+    ],
+    "buyback_pct_of_pp": [
+      1.21,
+      2.43
+    ],
+    "buyback_pct_of_mcap": [
+      0.15,
+      0.3
+    ],
+    "buyback_shares_at_cap_wan": [
+      39.9,
+      79.81
+    ],
+    "buyback_shares_at_spot_wan": [
+      69.54,
+      139.08
+    ],
+    "dividend_fy24_wan": 0.0,
+    "dividend_fy25_wan": 2300.0,
+    "dividend_cum_wan": 2300.0,
+    "static_dividend_yield_pct": 0.1391,
+    "fy25_payout_gaap_pct": 16.18,
+    "fy25_payout_kf_pct": 22.65,
+    "div_to_ipo_net_pct": 2.23,
+    "div_to_ipo_plus_pp_pct": 0.74
+  },
+  "module6_incentive_and_sbc": {
+    "total_adj_shares_wan": 199.4,
+    "first_grant_shares_wan": 168.9,
+    "first_grant_headcount": 194,
+    "first_grant_price_yuan": 26.41,
+    "first_grant_mkt_price_yuan": 46.51,
+    "first_grant_discount_pct": -43.22,
+    "first_grant_avg_shares": 8706.0,
+    "first_grant_avg_gain_at_spot_wan": 8.31,
+    "reserved_granted_shares_wan": 29.0,
+    "reserved_headcount": 27,
+    "reserved_price_yuan": 26.36,
+    "reserved_mkt_price_yuan": 64.19,
+    "reserved_discount_pct": -58.93,
+    "reserved_avg_shares": 10741.0,
+    "reserved_avg_gain_at_spot_wan": 10.3,
+    "reserved_ungranted_shares_wan": 1.5,
+    "revenue_hurdles_yi": {
+      "2026": 15.9256,
+      "2027": 18.5798,
+      "2028": 21.2341
+    },
+    "hurdle_ease_metrics": {
+      "h26_done_9m_pct": 85.97,
+      "h26_remain_q4_yi": 2.2347,
+      "h26_q4_vs_26q3_pct": 43.39,
+      "h26_q4_vs_25q4_pct": 55.01,
+      "h27_vs_ttm_pct": 4.65,
+      "h28_cagr_3y_pct": 16.96
+    },
+    "new_sbc_amort_merged_wan": {
+      "2026": 1643.72,
+      "2027": 1926.13,
+      "2028": 943.5,
+      "2029": 261.48,
+      "total": 4774.83
+    },
+    "hist_sbc_wan": {
+      "FY22": 3438.35,
+      "FY23": 4874.32,
+      "FY24": 3932.19,
+      "FY25": 5358.14,
+      "26H1": 3133.49
+    },
+    "est_new_in_26h1_wan": 456.29,
+    "est_old_in_26h1_wan": 2677.2,
+    "est_old_per_quarter_wan": 1338.6,
+    "est_old_annualized_wan": 5354.39
+  },
+  "module7_compensation_and_rpt": {
+    "key_mgmt_compensation_wan": {
+      "FY24": {
+        "sbc": 2148.46,
+        "cash": 711.79,
+        "family": 153.15,
+        "total": 3013.4
+      },
+      "FY25": {
+        "sbc": 2427.41,
+        "cash": 692.75,
+        "family": 161.52,
+        "total": 3281.68
+      },
+      "25H1": {
+        "sbc": 952.24,
+        "cash": 319.3,
+        "family": 73.84
+      },
+      "26H1": {
+        "sbc": 1194.86,
+        "cash": 303.06,
+        "family": 87.83
+      }
+    },
+    "km_sbc_pct_of_total": {
+      "FY25": 45.3,
+      "26H1": 38.13
+    },
+    "family_pay_26h1_yoy_pct": 18.94,
+    "rpt_sales_hikvision": [
+      {
+        "period": "FY24",
+        "alias": "客户一",
+        "sales_cap_wan": 43900.0,
+        "sales_actual_wan": 27980.69,
+        "exec_rate_pct": 63.74,
+        "share_of_total_rev_pct": 23.84,
+        "service_cap_wan": 1000.0,
+        "service_actual_wan": 0.0
+      },
+      {
+        "period": "FY25",
+        "alias": "客户三",
+        "sales_cap_wan": 35000.0,
+        "sales_actual_wan": 16346.55,
+        "exec_rate_pct": 46.7,
+        "share_of_total_rev_pct": 12.32,
+        "service_cap_wan": 1000.0,
+        "service_actual_wan": 0.0
+      },
+      {
+        "period": "26H1",
+        "alias": "客户二",
+        "sales_cap_wan": 40000.0,
+        "sales_actual_wan": 11284.73,
+        "exec_rate_pct": 28.21,
+        "share_of_total_rev_pct": 13.21,
+        "service_cap_wan": 6000.0,
+        "service_actual_wan": 0.0
+      }
+    ],
+    "rpt_26h1_yoy_pct": 24.23,
+    "rpt_govt_subsidy_passthrough_wan": {
+      "FY24_hik_collected_for_lianyun": 4007.91,
+      "FY24_lianyun_collected_for_hik": 755.63,
+      "FY25_hik_collected_for_lianyun": 4851.09,
+      "FY25_lianyun_collected_for_hik": 1064.38,
+      "25H1_hik_collected_for_lianyun": 3073.59,
+      "25H1_lianyun_collected_for_hik": 674.38,
+      "26H1_hik_collected_for_lianyun": 0.0,
+      "26H1_lianyun_collected_for_hik": 0.0
+    }
+  },
+  "assertions": [
+    {
+      "name": "IPO 总股本闭环",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "总市值 = 165.3700 亿元",
+      "ok": true,
+      "detail": "a=165.37, b=165.3700, diff=0.0000, tol=0.0001"
+    },
+    {
+      "name": "26Q3 BVPS ≈ 4.9068",
+      "ok": true,
+      "detail": "a=4.906826086956521739130434783, b=4.9068, diff=0.000026086956521739130434783, tol=0.0002"
+    },
+    {
+      "name": "TTM 营收 = FY25 + 9M26 - 9M25（交叉核对）",
+      "ok": true,
+      "detail": "a=177534.11, b=177534.11, diff=0.00, tol=0.05"
+    },
+    {
+      "name": "实控人阵营股数 = 162,795,865",
+      "ok": true,
+      "detail": "162795865"
+    },
+    {
+      "name": "海康阵营股数 = 134,580,222",
+      "ok": true,
+      "detail": "134580222"
+    },
+    {
+      "name": "弘菱出资闭环",
+      "ok": true,
+      "detail": "a=722.50, b=722.5, diff=0.00, tol=0.0001"
+    },
+    {
+      "name": "同进出资闭环",
+      "ok": true,
+      "detail": "a=390.00, b=390.00, diff=0.00, tol=0.0001"
+    },
+    {
+      "name": "芯享出资闭环",
+      "ok": true,
+      "detail": "a=1385.0000, b=1385.00, diff=0.0000, tol=0.0001"
+    },
+    {
+      "name": "方小玲弘菱穿透 vs 招股书 p.79 双口径",
+      "ok": true,
+      "detail": "a=0.1533813809658492553031442756, b=0.1533811304347826086956521739, diff=2.505310666466074921017E-7, tol=0.00001"
+    },
+    {
+      "name": "方小玲同进穿透 vs 招股书 p.79 双口径",
+      "ok": true,
+      "detail": "a=0.008333374666666666666666666670, b=0.008333217391304347826086956522, diff=1.57275362318840579710148E-7, tol=0.00001"
+    },
+    {
+      "name": "方小玲芯享穿透 vs 招股书 p.79 双口径",
+      "ok": true,
+      "detail": "a=0.000003232351521739130434782608696, b=0.000003130434782608695652173913044, diff=1.01916739130434782608695652E-7, tol=0.00001"
+    },
+    {
+      "name": "海康经济权益 > 方小玲经济权益",
+      "ok": true,
+      "detail": "+6.5058 pct"
+    },
+    {
+      "name": "方小玲表决权 > 海康表决权",
+      "ok": true,
+      "detail": "+6.1338 pct"
+    },
+    {
+      "name": "控制权-现金流权分离杠杆 ≈ 1.5556x",
+      "ok": true,
+      "detail": "a=1.555568965281560409537655467, b=1.5556, diff=0.000031034718439590462344533, tol=0.001"
+    },
+    {
+      "name": "方小玲阵营表决权 ≈ 35.3904%",
+      "ok": true,
+      "detail": "a=35.39040543478260869565217391, b=35.3904, diff=0.00000543478260869565217391, tol=0.001"
+    },
+    {
+      "name": "海康表决权 ≈ 29.2566%",
+      "ok": true,
+      "detail": "a=29.2565700, b=29.2566, diff=0.0000300, tol=0.001"
+    },
+    {
+      "name": "方小玲经济穿透 ≈ 22.7508%",
+      "ok": true,
+      "detail": "a=22.75077879840376611002457250, b=22.7508, diff=0.00002120159623388997542750, tol=0.001"
+    },
+    {
+      "name": "方雪玲出资额交叉验算",
+      "ok": true,
+      "detail": "a=10070640, b=10070707.21660899653979238754, diff=67.21660899653979238754, tol=5000"
+    },
+    {
+      "name": "许伟同进出资交叉验算",
+      "ok": true,
+      "detail": "a=7060320, b=7061438.533333333333333333332, diff=1118.533333333333333333332, tol=5000"
+    },
+    {
+      "name": "陈炳军同进+弘风交叉验算",
+      "ok": true,
+      "detail": "a=6172560, b=6171365.051780385078219013238, diff=1194.948219614921780986762, tol=5000"
+    },
+    {
+      "name": "李国阳同进+弘明交叉验算",
+      "ok": true,
+      "detail": "a=3682800, b=3682843.556282001444043321300, diff=43.556282001444043321300, tol=5000"
+    },
+    {
+      "name": "王英弘月交叉验算",
+      "ok": true,
+      "detail": "a=1333800, b=1333911.053049409386281588448, diff=111.053049409386281588448, tol=5000"
+    },
+    {
+      "name": "钱晓飞同进+享域交叉验算",
+      "ok": true,
+      "detail": "a=859680, b=860639.6155907629362214199758, diff=959.6155907629362214199758, tol=5000"
+    },
+    {
+      "name": "陈炳军现价间接市值 > 2.2 亿",
+      "ok": true,
+      "detail": "22190.35"
+    },
+    {
+      "name": "李国阳现价间接市值 > 1.3 亿",
+      "ok": true,
+      "detail": "13239.67"
+    },
+    {
+      "name": "许伟现价间接市值 > 2.5 亿",
+      "ok": true,
+      "detail": "25381.85"
+    },
+    {
+      "name": "王英现价间接市值 ≈ 4,795 万",
+      "ok": true,
+      "detail": "4795.01"
+    },
+    {
+      "name": "钱晓飞现价间接市值 ≈ 3,091 万",
+      "ok": true,
+      "detail": "3090.55"
+    },
+    {
+      "name": "6 个月破发延锁未触发（35.90 > 11.25）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FY24 扣非未触发延锁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FY25 扣非未触发延锁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "9M26 扣非已远超 50% 门槛",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26Q4 触发延锁需单季扣非亏超 -5,453.58 万",
+      "ok": true,
+      "detail": "a=-5453.580, b=-5453.58, diff=0.000, tol=0.05"
+    },
+    {
+      "name": "定增后总股本 = 5.06 亿",
+      "ok": true,
+      "detail": "a=506000000, b=506000000, diff=0, tol=0"
+    },
+    {
+      "name": "定增后方小玲表决权 ≈ 32.1731%",
+      "ok": true,
+      "detail": "a=32.17309584980237154150197628, b=32.1731, diff=0.00000415019762845849802372, tol=0.001"
+    },
+    {
+      "name": "定增后海康表决权 ≈ 26.5969%",
+      "ok": true,
+      "detail": "a=26.59688181818181818181818182, b=26.5969, diff=0.00001818181818181818181818, tol=0.001"
+    },
+    {
+      "name": "控股权安全垫由 6.1338 pct 收窄至 5.5762 pct",
+      "ok": true,
+      "detail": "a=5.57621403162055335968379446, b=5.5762, diff=0.00001403162055335968379446, tol=0.001"
+    },
+    {
+      "name": "定增满发新股东占发行后 9.0909%",
+      "ok": true,
+      "detail": "a=9.090909090909090909090909091, b=9.0909, diff=0.000009090909090909090909091, tol=0.001"
+    },
+    {
+      "name": "李国阳离任距同进一期满期 = 55 天",
+      "ok": true,
+      "detail": "55"
+    },
+    {
+      "name": "李国阳离任距同进二期/芯享一期满期 = 82 天",
+      "ok": true,
+      "detail": "82"
+    },
+    {
+      "name": "定增批复距基准日 = 241 天",
+      "ok": true,
+      "detail": "241"
+    },
+    {
+      "name": "2027-11-29 大解禁距基准日 = 342 天",
+      "ok": true,
+      "detail": "342"
+    },
+    {
+      "name": "四批解禁 + 首发无锁 = 460,000,000 股",
+      "ok": true,
+      "detail": "460000000"
+    },
+    {
+      "name": "首发限售合计 = 394,902,503 股",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2025-12-01 解禁合计 = 223,204,135 股",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2026-11-30 后无限售流通股 = 297,204,135 股（对齐回购报告书 p.5）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "11 名首发限售明细加总 = 197,204,135",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "7 名战配限售明细加总 = 26,000,000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "真实活跃自由流通盘 = 147,195,326 股",
+      "ok": true,
+      "detail": "a=147195326, b=147195326, diff=0, tol=0"
+    },
+    {
+      "name": "真实活跃自由流通比例 ≈ 31.9990%",
+      "ok": true,
+      "detail": "a=31.99898391304347826086956522, b=31.9990, diff=0.00001608695652173913043478, tol=0.001"
+    },
+    {
+      "name": "真实活跃流通市值 ≈ 52.9167 亿",
+      "ok": true,
+      "detail": "a=52.916719697, b=52.9167, diff=0.000019697, tol=0.001"
+    },
+    {
+      "name": "极窄活跃盘约 29.70%",
+      "ok": true,
+      "detail": "29.6984"
+    },
+    {
+      "name": "2019-12 增资合计 45,481,061 股",
+      "ok": true,
+      "detail": "a=45481061, b=45481061, diff=0, tol=0"
+    },
+    {
+      "name": "2019-12 增资成本 ≈ 5.7167 元/股",
+      "ok": true,
+      "detail": "a=5.716665229071942714792867299, b=5.7167, diff=0.000034770928057285207132701, tol=0.001"
+    },
+    {
+      "name": "2021-12 增资合计 17,142,852 股",
+      "ok": true,
+      "detail": "a=17142852, b=17142852, diff=0, tol=0"
+    },
+    {
+      "name": "2021-12 增资成本 ≈ 8.7500 元/股",
+      "ok": true,
+      "detail": "a=8.750002625000787500236250071, b=8.7500, diff=0.000002625000787500236250071, tol=0.001"
+    },
+    {
+      "name": "芯享底层注册成本 ≈ 0.9315 元/股",
+      "ok": true,
+      "detail": "a=0.9314796193940647732768518168, b=0.9315, diff=0.0000203806059352267231481832, tol=0.001"
+    },
+    {
+      "name": "国新央企累计减持 ≈ -75.01%",
+      "ok": true,
+      "detail": "a=-75.00726963341067339131163993, b=-75.01, diff=0.00273036658932660868836007, tol=0.01"
+    },
+    {
+      "name": "长存资本累计减持 ≈ -55.42%",
+      "ok": true,
+      "detail": "a=-55.42083310241319540661168581, b=-55.42, diff=0.00083310241319540661168581, tol=0.01"
+    },
+    {
+      "name": "国新26H1公告单期减持核验",
+      "ok": true,
+      "detail": "a=4812589, b=4812589, diff=0, tol=0"
+    },
+    {
+      "name": "长存26H1公告单期减持核验",
+      "ok": true,
+      "detail": "a=267204, b=267204, diff=0, tol=0"
+    },
+    {
+      "name": "共赢35号26Q1累计减持 ≈ -16.60%",
+      "ok": true,
+      "detail": "a=-16.60062865627087198014291672, b=-16.60, diff=0.00062865627087198014291672, tol=0.01"
+    },
+    {
+      "name": "共赢36号25YE累计减持 ≈ -25.15%",
+      "ok": true,
+      "detail": "a=-25.14582466588175763229190618, b=-25.15, diff=0.00417533411824236770809382, tol=0.01"
+    },
+    {
+      "name": "西藏鸿胤25YE累计减持 ≈ -46.23%",
+      "ok": true,
+      "detail": "a=-46.23000871006377876137876687, b=-46.23, diff=0.00000871006377876137876687, tol=0.01"
+    },
+    {
+      "name": "2025 AGM 出席率 = 65.1862%",
+      "ok": true,
+      "detail": "a=65.18626695652173913043478261, b=65.1862, diff=0.00006695652173913043478261, tol=0.0002"
+    },
+    {
+      "name": "2025 AGM 中小股东出席 = 2,480,741（零股差校验）",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "议案 7 回避票数 === 海康威视系精确股数 134,580,222（零股差铁证！）",
+      "ok": true,
+      "detail": "recused=134580222, hik=134580222"
+    },
+    {
+      "name": "议案 7 参与表决 = 方小玲阵营 + 中小股东（零股差）",
+      "ok": true,
+      "detail": "165276606"
+    },
+    {
+      "name": "议案 7 中小赞成 + 反对 + 弃权 = 2,480,741",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "议案 4 中小合计 = 2,480,741",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "议案 4 <50万+>50万 同意闭环",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "议案 4 <50万+>50万 反对闭环",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "议案 4 <50万+>50万 弃权闭环",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "议案 4 <50万散户反对率 = 7.5863%",
+      "ok": true,
+      "detail": "a=7.586346629205894668593735226, b=7.5863, diff=0.000046629205894668593735226, tol=0.0005"
+    },
+    {
+      "name": "议案 4 >50万中小反对率 = 4.3448%",
+      "ok": true,
+      "detail": "a=4.344832879744676334801494947, b=4.3448, diff=0.000032879744676334801494947, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 4｜2025 利润分配预案 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 4｜2025 利润分配预案 反对率",
+      "ok": true,
+      "detail": "a=4.828516963278310795040675347, b=4.8285, diff=0.000016963278310795040675347, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 5｜续聘会计师事务所 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 5｜续聘会计师事务所 反对率",
+      "ok": true,
+      "detail": "a=2.184710132980428025335978242, b=2.1847, diff=0.000010132980428025335978242, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 6｜董事 2026 薪酬方案 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 6｜董事 2026 薪酬方案 反对率",
+      "ok": true,
+      "detail": "a=8.017765659534792225387495107, b=8.0177, diff=0.000065659534792225387495107, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 7｜2026 日常关联交易预计 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 7｜2026 日常关联交易预计 反对率",
+      "ok": true,
+      "detail": "a=1.884517569548775950411590730, b=1.8845, diff=0.000017569548775950411590730, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 8｜符合定增发行条件 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 8｜符合定增发行条件 反对率",
+      "ok": true,
+      "detail": "a=7.829878250087373087315443249, b=7.8298, diff=0.000078250087373087315443249, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 9.01｜定增股票种类面值 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 9.01｜定增股票种类面值 反对率",
+      "ok": true,
+      "detail": "a=9.467332542978085983180025646, b=9.4673, diff=0.000032542978085983180025646, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 9.03｜定增发行对象及认购 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 9.03｜定增发行对象及认购 反对率",
+      "ok": true,
+      "detail": "a=9.478982287953478416328024570, b=9.4789, diff=0.000082287953478416328024570, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 9.05｜定增发行数量 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 9.05｜定增发行数量 反对率",
+      "ok": true,
+      "detail": "a=9.465196084556993253225548334, b=9.4651, diff=0.000096084556993253225548334, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 10｜2026 定增预案 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 10｜2026 定增预案 反对率",
+      "ok": true,
+      "detail": "a=9.410897792232240286269304212, b=9.4108, diff=0.000097792232240286269304212, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 14｜定增摊薄即期回报措施 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 14｜定增摊薄即期回报措施 反对率",
+      "ok": true,
+      "detail": "a=9.390742524108723965944046557, b=9.3907, diff=0.000042524108723965944046557, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 15｜前次募集资金使用报告 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 15｜前次募集资金使用报告 反对率",
+      "ok": true,
+      "detail": "a=2.940693929757278168095742361, b=2.9406, diff=0.000093929757278168095742361, tol=0.0005"
+    },
+    {
+      "name": "2025 AGM 议案 17｜三年分红回报规划 中小票数闭环",
+      "ok": true,
+      "detail": "2480741"
+    },
+    {
+      "name": "2025 AGM 议案 17｜三年分红回报规划 反对率",
+      "ok": true,
+      "detail": "a=4.259130638788974745852146597, b=4.2591, diff=0.000030638788974745852146597, tol=0.0005"
+    },
+    {
+      "name": "2026 EGM3 出席 = 方小玲 + 海康 + 中小（零股差！证明海康 100% 投赞成支持陈炳军）",
+      "ok": true,
+      "detail": "total=302729383, sum=302729383"
+    },
+    {
+      "name": "2026 EGM3 总赞成 = 方小玲 + 海康 + 中小赞成",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2026 EGM3 中小反对率 = 1.0184%",
+      "ok": true,
+      "detail": "a=1.018363266294260582639181543, b=1.0184, diff=0.000036733705739417360818457, tol=0.0005"
+    },
+    {
+      "name": "定增满募最低发行价 ≈ 44.8190 元/股",
+      "ok": true,
+      "detail": "a=44.81904347826086956521739130, b=44.8190, diff=0.00004347826086956521739130, tol=0.0002"
+    },
+    {
+      "name": "8 折满募要求 20 日均价 ≈ 56.0238 元/股",
+      "ok": true,
+      "detail": "a=56.02380434782608695652173912, b=56.0238, diff=0.00000434782608695652173912, tol=0.0002"
+    },
+    {
+      "name": "现价 8 折满发实募 ≈ 13.2296 亿",
+      "ok": true,
+      "detail": "a=13.23, b=13.23, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "现价平发满发实募 ≈ 16.5370 亿",
+      "ok": true,
+      "detail": "a=16.54, b=16.54, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "贷款占回购上限 = 90.00%",
+      "ok": true,
+      "detail": "a=90.0, b=90.00, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "回购占定增额度（下/上限） = 1.21% / 2.43%",
+      "ok": true,
+      "detail": "a=1.212605666457775130524873938, b=1.21, diff=0.002605666457775130524873938, tol=0.01"
+    },
+    {
+      "name": "回购上限占定增额度 = 2.43%",
+      "ok": true,
+      "detail": "a=2.425211332915550261049747875, b=2.43, diff=0.004788667084449738950252125, tol=0.01"
+    },
+    {
+      "name": "回购占总市值下限 = 0.15%",
+      "ok": true,
+      "detail": "a=0.1511761504505049283425046865, b=0.15, diff=0.0011761504505049283425046865, tol=0.01"
+    },
+    {
+      "name": "回购占总市值上限 = 0.30%",
+      "ok": true,
+      "detail": "a=0.3023523009010098566850093729, b=0.30, diff=0.0023523009010098566850093729, tol=0.01"
+    },
+    {
+      "name": "回购上限价下限股数 ≈ 39.90 万股",
+      "ok": true,
+      "detail": "a=39.90422984836392657621707901, b=39.90, diff=0.00422984836392657621707901, tol=0.01"
+    },
+    {
+      "name": "回购上限价上限股数 ≈ 79.81 万股",
+      "ok": true,
+      "detail": "a=79.80845969672785315243415802, b=79.81, diff=0.00154030327214684756584198, tol=0.01"
+    },
+    {
+      "name": "FY25 派现占归母 = 16.18%",
+      "ok": true,
+      "detail": "a=16.17912400595110387349331908, b=16.18, diff=0.00087599404889612650668092, tol=0.01"
+    },
+    {
+      "name": "FY25 派现占扣非 = 22.65%",
+      "ok": true,
+      "detail": "a=22.64943209010928843362436212, b=22.65, diff=0.00056790989071156637563788, tol=0.01"
+    },
+    {
+      "name": "静态股息率 ≈ 0.1391%",
+      "ok": true,
+      "detail": "a=0.1390820584144645340751043115, b=0.1391, diff=0.0000179415855354659248956885, tol=0.001"
+    },
+    {
+      "name": "上市后累计分红 / IPO 募净 ≈ 2.23%",
+      "ok": true,
+      "detail": "a=2.225727474186399837425123625, b=2.23, diff=0.004272525813600162574876375, tol=0.01"
+    },
+    {
+      "name": "上市后累计分红 / (IPO+定增目标) ≈ 0.74%",
+      "ok": true,
+      "detail": "a=0.7431230424362028868068519822, b=0.74, diff=0.0031230424362028868068519822, tol=0.01"
+    },
+    {
+      "name": "定增总投 25.45 亿远超 25YE 净资产 50%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "激励股数闭环 = 199.40 万股",
+      "ok": true,
+      "detail": "a=199.40, b=199.40, diff=0.00, tol=0"
+    },
+    {
+      "name": "预留未授余量 = 1.50 万股",
+      "ok": true,
+      "detail": "a=1.50, b=1.50, diff=0.00, tol=0"
+    },
+    {
+      "name": "调整后激励占总股本 = 0.4335%",
+      "ok": true,
+      "detail": "a=0.4334782608695652173913043478, b=0.4335, diff=0.0000217391304347826086956522, tol=0.001"
+    },
+    {
+      "name": "除息调价校验：26.41 - 0.05 = 26.36",
+      "ok": true,
+      "detail": "a=26.36, b=26.36, diff=0.00, tol=0"
+    },
+    {
+      "name": "首次授予日折价 ≈ -43.22%",
+      "ok": true,
+      "detail": "a=-43.21651257794022790797677919, b=-43.22, diff=0.00348742205977209202322081, tol=0.01"
+    },
+    {
+      "name": "预留授予日折价 ≈ -58.93%",
+      "ok": true,
+      "detail": "a=-58.93441346004050475151892818, b=-58.93, diff=0.00441346004050475151892818, tol=0.01"
+    },
+    {
+      "name": "现价较首次授价浮盈 ≈ +36.12%",
+      "ok": true,
+      "detail": "a=36.12268080272624006058311250, b=36.12, diff=0.00268080272624006058311250, tol=0.01"
+    },
+    {
+      "name": "现价较预留授价浮盈 ≈ +36.38%",
+      "ok": true,
+      "detail": "a=36.38088012139605462822458270, b=36.38, diff=0.00088012139605462822458270, tol=0.01"
+    },
+    {
+      "name": "2026 门槛 ≈ 15.9256 亿",
+      "ok": true,
+      "detail": "a=15.9255528, b=15.9256, diff=0.0000472, tol=0.0005"
+    },
+    {
+      "name": "2027 门槛 ≈ 18.5798 亿",
+      "ok": true,
+      "detail": "a=18.5798116, b=18.5798, diff=0.0000116, tol=0.0005"
+    },
+    {
+      "name": "2028 门槛 ≈ 21.2341 亿",
+      "ok": true,
+      "detail": "a=21.2340704, b=21.2341, diff=0.0000296, tol=0.0005"
+    },
+    {
+      "name": "9M26 已完成 2026 门槛 ≈ 85.97%",
+      "ok": true,
+      "detail": "a=85.96788552294398220198673417, b=85.97, diff=0.00211447705601779801326583, tol=0.01"
+    },
+    {
+      "name": "26Q4 达标仅需 ≈ 2.2347 亿",
+      "ok": true,
+      "detail": "a=2.2346918, b=2.2347, diff=0.0000082, tol=0.0005"
+    },
+    {
+      "name": "26Q4 达标仅需 26Q3 的 ≈ 43.39%",
+      "ok": true,
+      "detail": "a=43.39403705060830907495426492, b=43.39, diff=0.00403705060830907495426492, tol=0.02"
+    },
+    {
+      "name": "26Q4 达标仅需 25Q4 的 ≈ 55.01%",
+      "ok": true,
+      "detail": "a=55.00712114312439231517150558, b=55.01, diff=0.00287885687560768482849442, tol=0.02"
+    },
+    {
+      "name": "2027 门槛仅需较 TTM 增 ≈ +4.65%",
+      "ok": true,
+      "detail": "a=4.654883503795411484587384400, b=4.65, diff=0.004883503795411484587384400, tol=0.02"
+    },
+    {
+      "name": "2028 门槛相对 FY25 三年 CAGR ≈ +16.96%",
+      "ok": true,
+      "detail": "a=16.96070952851464262027149440, b=16.96, diff=0.00070952851464262027149440, tol=0.02"
+    },
+    {
+      "name": "首次授予 SBC 明细合计 ≈ 3,645.95 万",
+      "ok": true,
+      "detail": "a=3645.96, b=3645.95, diff=0.01, tol=0.02"
+    },
+    {
+      "name": "预留授予 SBC 明细合计 ≈ 1,128.88 万",
+      "ok": true,
+      "detail": "a=1128.87, b=1128.88, diff=0.01, tol=0.02"
+    },
+    {
+      "name": "2026 新激励 SBC = 1,643.72 万",
+      "ok": true,
+      "detail": "a=1643.72, b=1643.72, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "2027 新激励 SBC = 1,926.13 万",
+      "ok": true,
+      "detail": "a=1926.13, b=1926.13, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "2028 新激励 SBC = 943.50 万",
+      "ok": true,
+      "detail": "a=943.50, b=943.50, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "2029 新激励 SBC = 261.48 万",
+      "ok": true,
+      "detail": "a=261.48, b=261.48, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "2026-2029 新激励 SBC 合计 = 4,774.83 万",
+      "ok": true,
+      "detail": "a=4774.83, b=4774.83, diff=0.00, tol=0.02"
+    },
+    {
+      "name": "FY25 SBC 按类别闭环",
+      "ok": true,
+      "detail": "a=5358.142726, b=5358.14, diff=0.002726, tol=0.01"
+    },
+    {
+      "name": "26H1 SBC 按类别闭环",
+      "ok": true,
+      "detail": "a=3133.487909, b=3133.49, diff=0.002091, tol=0.01"
+    },
+    {
+      "name": "累计资本公积 SBC 钩稽（25YE + 26H1 === 26H1 余额）",
+      "ok": true,
+      "detail": "a=21823.581142, b=21823.581142, diff=0.000000, tol=0.001"
+    },
+    {
+      "name": "26H1 老平台隐含摊销约 2,600-2,750 万",
+      "ok": true,
+      "detail": "2677.1970"
+    },
+    {
+      "name": "26H1 老平台年化 ≈ FY25 5,358 万（极度吻合！）",
+      "ok": true,
+      "detail": "est_old_ann=5354.3940, FY25=5358.14"
+    },
+    {
+      "name": "FY24 关键管理人员报酬闭环",
+      "ok": true,
+      "detail": "a=3013.404211, b=3013.404211, diff=0.000000, tol=0.001"
+    },
+    {
+      "name": "FY25 关键管理人员报酬闭环",
+      "ok": true,
+      "detail": "a=3281.680981, b=3281.680981, diff=0.000000, tol=0.001"
+    },
+    {
+      "name": "FY25 董高现金薪酬核对（692.75 - 前监事梁力 30.62 = 662.13 ≈ 662.14 万）",
+      "ok": true,
+      "detail": "a=662.131841, b=662.14, diff=0.008159, tol=0.05"
+    },
+    {
+      "name": "FY25 关键管理人员 SBC 占全公司 ≈ 45.30%",
+      "ok": true,
+      "detail": "a=45.30314680094211797377448144, b=45.30, diff=0.00314680094211797377448144, tol=0.02"
+    },
+    {
+      "name": "26H1 关键管理人员 SBC 占全公司 ≈ 38.13%",
+      "ok": true,
+      "detail": "a=38.13192954182078130136046389, b=38.13, diff=0.00192954182078130136046389, tol=0.02"
+    },
+    {
+      "name": "RPT 应收坏账计提率 = 0.10%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FY24 海康关联销售执行率 ≈ 63.74%",
+      "ok": true,
+      "detail": "a=63.74, b=63.74, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "FY25 海康关联销售执行率 ≈ 46.70%",
+      "ok": true,
+      "detail": "a=46.7, b=46.70, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "26H1 海康关联销售半年执行率 ≈ 28.21%",
+      "ok": true,
+      "detail": "a=28.21, b=28.21, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "26H1 海康关联销售同比 ≈ +24.23%",
+      "ok": true,
+      "detail": "a=24.22875420578884731743566690, b=24.23, diff=0.00124579421115268256433310, tol=0.01"
+    },
+    {
+      "name": "26H1 海康占总营收 ≈ 13.21%",
+      "ok": true,
+      "detail": "a=13.21, b=13.21, diff=0.00, tol=0.01"
+    },
+    {
+      "name": "脚本断言数达标 (>=120)",
+      "ok": true,
+      "detail": "passed=160"
+    }
+  ]
+}
