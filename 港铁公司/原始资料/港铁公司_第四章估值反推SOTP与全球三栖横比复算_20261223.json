@@ -1,0 +1,1550 @@
+{
+  "meta": {
+    "company": "港铁公司（MTR Corporation Limited）",
+    "code": "00066.HK",
+    "chapter": "第 4 章｜估值体系、31.100 港元现价反推、防双计 SOTP 与全球三栖龙头横比",
+    "date": "2026-12-23",
+    "price_hkd": "31.100",
+    "mcap_hkdm": "193592.00",
+    "fx_cfets_20261223": {
+      "HKD_CNY": "0.85629",
+      "USD_CNY": "6.7081",
+      "EUR_CNY": "7.1768",
+      "AUD_CNY": "4.3619",
+      "GBP_CNY": "8.5807",
+      "JPY100_CNY": "4.1493",
+      "SGD_CNY": "5.1557"
+    },
+    "total_checks": 55,
+    "passed": 55,
+    "failed": 0
+  },
+  "module1_valuation_rulers": {
+    "mcap_hkdm": "193592.00",
+    "pb_reported_total_eq": "0.8474",
+    "pb_true_ordinary_eq": "0.9477",
+    "pe_reported_ttm": "8.48",
+    "pe_underlying_ttm": "8.25",
+    "pe_recurrent_ttm": "33.99",
+    "pe_recurrent_fy25": "34.25",
+    "ev_l3_hkdm": "267244.00",
+    "ev_l3_incl_ncil_hkdm": "267373.00",
+    "ev_l4_hkdm": "283973.00",
+    "ev_l4_incl_ncil_hkdm": "284102.00",
+    "ev_l3_ebitda_pre_vap": "15.00",
+    "ev_l3_ebitda_post_vap": "18.66",
+    "ev_l4_ebitda_pre_vap": "15.93",
+    "ev_l4_ebitda_post_vap": "19.83",
+    "true_fcfe_t1_yield_pct": "-1.98",
+    "true_fcfe_t1_ex_trc_yield_pct": "-1.69",
+    "true_fcfe_t2_yield_pct": "-1.36",
+    "true_fcfe_t3_yield_pct": "-5.57",
+    "dy_pretax_pct": "4.21",
+    "dy_sc_net20_pct": "3.37",
+    "rec_div_coverage_pct": "69.85"
+  },
+  "module2_history_108m": {
+    "months": 108,
+    "pb_stats": {
+      "min": "0.8142",
+      "p10": "0.8975",
+      "p25": "0.9830",
+      "p50": "1.3491",
+      "mean": "1.2611",
+      "p75": "1.4634",
+      "p90": "1.5406",
+      "max": "1.7623"
+    },
+    "pb_current_pctile": "20.37",
+    "dy_stats": {
+      "min": "2.2814",
+      "p10": "2.5757",
+      "p25": "2.7663",
+      "p50": "3.1750",
+      "mean": "3.5294",
+      "p75": "4.2554",
+      "p90": "4.9501",
+      "max": "5.3799"
+    },
+    "dy_current_pctile": "73.15",
+    "stages": {
+      "2018_2019": {
+        "months": 24,
+        "pb_min": "1.3056",
+        "pb_median": "1.5165",
+        "pb_max": "1.7623",
+        "dy_min": "2.28",
+        "dy_median": "2.58",
+        "dy_max": "2.95"
+      },
+      "2020_2023": {
+        "months": 48,
+        "pb_min": "0.9755",
+        "pb_median": "1.4230",
+        "pb_max": "1.6236",
+        "dy_min": "2.64",
+        "dy_median": "3.05",
+        "dy_max": "4.68"
+      },
+      "2024_2026": {
+        "months": 36,
+        "pb_min": "0.8142",
+        "pb_median": "0.9287",
+        "pb_max": "1.1845",
+        "dy_min": "3.51",
+        "dy_median": "4.64",
+        "dy_max": "5.38"
+      }
+    },
+    "year_end_spreads": [
+      {
+        "year": 2018,
+        "close_hkd": "41.20",
+        "bvps_ord": "29.3912",
+        "pb_ord": "1.4018",
+        "dps_rolling": "1.12",
+        "dy_pretax_pct": "2.72",
+        "dy_sc_net20_pct": "2.17",
+        "ust10_pct": "2.69",
+        "spread_pretax_vs_ust10_bps": 3,
+        "spread_net20_vs_ust10_bps": -52,
+        "cgb10_pct": "3.23",
+        "spread_net20_vs_cgb10_bps": -106
+      },
+      {
+        "year": 2019,
+        "close_hkd": "46.05",
+        "bvps_ord": "30.3032",
+        "pb_ord": "1.5196",
+        "dps_rolling": "1.20",
+        "dy_pretax_pct": "2.61",
+        "dy_sc_net20_pct": "2.08",
+        "ust10_pct": "1.92",
+        "spread_pretax_vs_ust10_bps": 69,
+        "spread_net20_vs_ust10_bps": 16,
+        "cgb10_pct": "3.14",
+        "spread_net20_vs_cgb10_bps": -106
+      },
+      {
+        "year": 2020,
+        "close_hkd": "43.35",
+        "bvps_ord": "28.6022",
+        "pb_ord": "1.5156",
+        "dps_rolling": "1.23",
+        "dy_pretax_pct": "2.84",
+        "dy_sc_net20_pct": "2.27",
+        "ust10_pct": "0.93",
+        "spread_pretax_vs_ust10_bps": 191,
+        "spread_net20_vs_ust10_bps": 134,
+        "cgb10_pct": "3.15",
+        "spread_net20_vs_cgb10_bps": -88
+      },
+      {
+        "year": 2021,
+        "close_hkd": "41.85",
+        "bvps_ord": "29.0168",
+        "pb_ord": "1.4423",
+        "dps_rolling": "1.23",
+        "dy_pretax_pct": "2.94",
+        "dy_sc_net20_pct": "2.35",
+        "ust10_pct": "1.52",
+        "spread_pretax_vs_ust10_bps": 142,
+        "spread_net20_vs_ust10_bps": 83,
+        "cgb10_pct": "2.78",
+        "spread_net20_vs_cgb10_bps": -43
+      },
+      {
+        "year": 2022,
+        "close_hkd": "41.35",
+        "bvps_ord": "28.9075",
+        "pb_ord": "1.4304",
+        "dps_rolling": "1.27",
+        "dy_pretax_pct": "3.07",
+        "dy_sc_net20_pct": "2.46",
+        "ust10_pct": "3.88",
+        "spread_pretax_vs_ust10_bps": -81,
+        "spread_net20_vs_ust10_bps": -142,
+        "cgb10_pct": "2.84",
+        "spread_net20_vs_cgb10_bps": -38
+      },
+      {
+        "year": 2023,
+        "close_hkd": "30.30",
+        "bvps_ord": "28.6856",
+        "pb_ord": "1.0563",
+        "dps_rolling": "1.31",
+        "dy_pretax_pct": "4.32",
+        "dy_sc_net20_pct": "3.46",
+        "ust10_pct": "3.88",
+        "spread_pretax_vs_ust10_bps": 44,
+        "spread_net20_vs_ust10_bps": -42,
+        "cgb10_pct": "2.56",
+        "spread_net20_vs_cgb10_bps": 90
+      },
+      {
+        "year": 2024,
+        "close_hkd": "27.10",
+        "bvps_ord": "29.8201",
+        "pb_ord": "0.9088",
+        "dps_rolling": "1.31",
+        "dy_pretax_pct": "4.83",
+        "dy_sc_net20_pct": "3.87",
+        "ust10_pct": "4.58",
+        "spread_pretax_vs_ust10_bps": 25,
+        "spread_net20_vs_ust10_bps": -71,
+        "cgb10_pct": "1.77",
+        "spread_net20_vs_cgb10_bps": 210
+      },
+      {
+        "year": 2025,
+        "close_hkd": "29.80",
+        "bvps_ord": "30.8788",
+        "pb_ord": "0.9651",
+        "dps_rolling": "1.31",
+        "dy_pretax_pct": "4.40",
+        "dy_sc_net20_pct": "3.52",
+        "ust10_pct": "4.18",
+        "spread_pretax_vs_ust10_bps": 22,
+        "spread_net20_vs_ust10_bps": -66,
+        "cgb10_pct": "1.83",
+        "spread_net20_vs_cgb10_bps": 169
+      },
+      {
+        "year": "2026-12-23",
+        "close_hkd": "31.10",
+        "bvps_ord": "32.8160",
+        "pb_ord": "0.9477",
+        "dps_rolling": "1.31",
+        "dy_pretax_pct": "4.21",
+        "dy_sc_net20_pct": "3.37",
+        "ust10_pct": "5.02",
+        "spread_pretax_vs_ust10_bps": -81,
+        "spread_net20_vs_ust10_bps": -165,
+        "cgb10_pct": "1.53",
+        "spread_net20_vs_cgb10_bps": 184
+      }
+    ],
+    "pb_min_rec": {
+      "date": "2025-01-28",
+      "px": "24.35",
+      "pb": "0.8142"
+    },
+    "pb_max_rec": {
+      "date": "2019-06-28",
+      "px": "52.60",
+      "pb": "1.7623"
+    },
+    "dy_min_rec": {
+      "date": "2019-06-28",
+      "px": "52.60",
+      "dy": "2.28"
+    },
+    "dy_max_rec": {
+      "date": "2025-01-28",
+      "px": "24.35",
+      "dy": "5.38"
+    }
+  },
+  "module3_reverse_valuation": {
+    "pb_roe": [
+      {
+        "ke_pct": "7.5",
+        "implied_roe_g1_pct": "7.16",
+        "implied_roe_g2_pct": "7.21"
+      },
+      {
+        "ke_pct": "8.0",
+        "implied_roe_g1_pct": "7.63",
+        "implied_roe_g2_pct": "7.69"
+      },
+      {
+        "ke_pct": "8.5",
+        "implied_roe_g1_pct": "8.11",
+        "implied_roe_g2_pct": "8.16"
+      },
+      {
+        "ke_pct": "9.0",
+        "implied_roe_g1_pct": "8.58",
+        "implied_roe_g2_pct": "8.63"
+      }
+    ],
+    "roe_benchmarks": {
+      "ttm_recurrent_roe_pct": "2.79",
+      "norm_roe_incl_7y_pd_pct": "6.50",
+      "ttm_underlying_roe_pct": "11.49"
+    },
+    "residual_rp": [
+      {
+        "scenario": "底盘偏严(-25%投房/10x车站)",
+        "core_non_rp_ev_hkdm": "112133.54",
+        "implied_rp_net_ex_ird_hkdm": "157360.46",
+        "implied_rp_net_ird_win_hkdm": "154060.46",
+        "implied_rp_net_ird_lose_hkdm": "167876.46",
+        "implied_rp_ps_win_hkd": "24.75",
+        "implied_rp_ps_lose_hkd": "26.97"
+      },
+      {
+        "scenario": "底盘中性(-15%投房/12x车站)",
+        "core_non_rp_ev_hkdm": "129965.03",
+        "implied_rp_net_ex_ird_hkdm": "139528.97",
+        "implied_rp_net_ird_win_hkdm": "136228.97",
+        "implied_rp_net_ird_lose_hkdm": "150044.97",
+        "implied_rp_ps_win_hkd": "21.88",
+        "implied_rp_ps_lose_hkd": "24.10"
+      },
+      {
+        "scenario": "底盘满价(0%投房/15x车站)",
+        "core_non_rp_ev_hkdm": "156180.58",
+        "implied_rp_net_ex_ird_hkdm": "113313.43",
+        "implied_rp_net_ird_win_hkdm": "110013.43",
+        "implied_rp_net_ird_lose_hkdm": "123829.43",
+        "implied_rp_ps_win_hkd": "17.67",
+        "implied_rp_ps_lose_hkd": "19.89"
+      }
+    ],
+    "ddm": [
+      {
+        "ke_pct": "7.5",
+        "implied_g_pretax_pct": "3.15",
+        "implied_g_sc_net20_pct": "4.00"
+      },
+      {
+        "ke_pct": "8.0",
+        "implied_g_pretax_pct": "3.63",
+        "implied_g_sc_net20_pct": "4.48"
+      },
+      {
+        "ke_pct": "8.5",
+        "implied_g_pretax_pct": "4.11",
+        "implied_g_sc_net20_pct": "4.96"
+      },
+      {
+        "ke_pct": "9.0",
+        "implied_g_pretax_pct": "4.59",
+        "implied_g_sc_net20_pct": "5.45"
+      }
+    ],
+    "scrip_dilution": {
+      "fsi_only_cash_saved_hkdm": "6071",
+      "fsi_only_annual_dilution_pct": "3.14",
+      "fsi_plus_30pct_retail_dilution_pct": "3.46",
+      "net_real_yield_sc_after_fsi_scrip_pct": "0.23",
+      "net_real_yield_sc_after_fsi_30r_scrip_pct": "-0.09"
+    }
+  },
+  "module4_sotp_and_options": [
+    {
+      "scenario": "保守",
+      "hk_ip_val": "80710.69",
+      "hk_pm_val": "1920.00",
+      "hk_sc_val": "27181.76",
+      "hk_rail_econ": "-15000.00",
+      "octopus_val": "5100.00",
+      "ex_oct_assoc": "2500.00",
+      "intl_val": "5072.00",
+      "ml_sub_and_ip": "-2000.00",
+      "sec_equity_bonds": "1244.00",
+      "awarded_rp": "10000.00",
+      "hq_drag": "-4438.86",
+      "debt_nci_settle_bridge": "-76031.00",
+      "base_ex_opt_win_hkdm": "39558.59",
+      "base_ex_opt_win_ps": "6.35",
+      "base_ex_opt_lose_hkdm": "25742.79",
+      "base_ex_opt_lose_ps": "4.14",
+      "opt_land": "-18000.00",
+      "opt_hsr_ai": "0.00",
+      "opt_intl": "-2000.00",
+      "opt_total": "-20000.00",
+      "full_win_hkdm": "19558.59",
+      "full_win_ps": "3.14",
+      "full_win_vs_px_pct": "-89.90",
+      "full_lose_hkdm": "5742.79",
+      "full_lose_ps": "0.92",
+      "full_lose_vs_px_pct": "-97.03",
+      "book_track_rail_val": "46349.70",
+      "book_track_win_ps": "13.00",
+      "book_track_lose_ps": "10.78"
+    },
+    {
+      "scenario": "基准",
+      "hk_ip_val": "92481.00",
+      "hk_pm_val": "1920.00",
+      "hk_sc_val": "36242.34",
+      "hk_rail_econ": "0.00",
+      "octopus_val": "6375.00",
+      "ex_oct_assoc": "4500.00",
+      "intl_val": "6340.00",
+      "ml_sub_and_ip": "0.00",
+      "sec_equity_bonds": "1244.00",
+      "awarded_rp": "16000.00",
+      "hq_drag": "-4438.86",
+      "debt_nci_settle_bridge": "-76031.00",
+      "base_ex_opt_win_hkdm": "87932.48",
+      "base_ex_opt_win_ps": "14.13",
+      "base_ex_opt_lose_hkdm": "74116.68",
+      "base_ex_opt_lose_ps": "11.91",
+      "opt_land": "12000.00",
+      "opt_hsr_ai": "3000.00",
+      "opt_intl": "1500.00",
+      "opt_total": "16500.00",
+      "full_win_hkdm": "104432.48",
+      "full_win_ps": "16.78",
+      "full_win_vs_px_pct": "-46.06",
+      "full_lose_hkdm": "90616.68",
+      "full_lose_ps": "14.56",
+      "full_lose_vs_px_pct": "-53.19",
+      "book_track_rail_val": "77249.50",
+      "book_track_win_ps": "29.19",
+      "book_track_lose_ps": "26.97"
+    },
+    {
+      "scenario": "乐观",
+      "hk_ip_val": "103234.60",
+      "hk_pm_val": "1920.00",
+      "hk_sc_val": "45302.93",
+      "hk_rail_econ": "10000.00",
+      "octopus_val": "7650.00",
+      "ex_oct_assoc": "6500.00",
+      "intl_val": "7608.00",
+      "ml_sub_and_ip": "1500.00",
+      "sec_equity_bonds": "1244.00",
+      "awarded_rp": "24000.00",
+      "hq_drag": "-3699.05",
+      "debt_nci_settle_bridge": "-76031.00",
+      "base_ex_opt_win_hkdm": "132529.48",
+      "base_ex_opt_win_ps": "21.29",
+      "base_ex_opt_lose_hkdm": "118713.68",
+      "base_ex_opt_lose_ps": "19.07",
+      "opt_land": "45000.00",
+      "opt_hsr_ai": "8000.00",
+      "opt_intl": "4000.00",
+      "opt_total": "57000.00",
+      "full_win_hkdm": "189529.48",
+      "full_win_ps": "30.45",
+      "full_win_vs_px_pct": "-2.10",
+      "full_lose_hkdm": "175713.68",
+      "full_lose_ps": "28.23",
+      "full_lose_vs_px_pct": "-9.24",
+      "book_track_rail_val": "108149.30",
+      "book_track_win_ps": "46.21",
+      "book_track_lose_ps": "44.00"
+    }
+  ],
+  "module5_global_peers": [
+    {
+      "name": "港铁公司",
+      "code": "00066.HK",
+      "group": "基准标的",
+      "ccy": "HKD",
+      "px": "31.100",
+      "mcap_hkdb": "193.59",
+      "perp_pct_eq": "10.32",
+      "pb_ord": "0.95",
+      "pe_rec": "33.99",
+      "ev_ebitda": "18.66",
+      "capex_ocf_pct": "161.9",
+      "fcf_yield_pct": "-4.24",
+      "dy_pretax_pct": "4.21",
+      "dy_net_pct": "3.37",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/TTM",
+      "ebitda_note": "Post-VAP 14,319M (Pre-VAP 17,821M)"
+    },
+    {
+      "name": "中电控股",
+      "code": "00002.HK",
+      "group": "香港公用",
+      "ccy": "HKD",
+      "px": "76.550",
+      "mcap_hkdb": "193.40",
+      "perp_pct_eq": "3.39",
+      "pb_ord": "1.75",
+      "pe_rec": "17.73",
+      "ev_ebitda": "10.51",
+      "capex_ocf_pct": "63.7",
+      "fcf_yield_pct": "4.57",
+      "dy_pretax_pct": "4.18",
+      "dy_net_pct": "3.34",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25",
+      "ebitda_note": "FY25 Consolidated EBITDAF (incl. JV/Assoc)"
+    },
+    {
+      "name": "中华煤气",
+      "code": "00003.HK",
+      "group": "香港公用",
+      "ccy": "HKD",
+      "px": "7.215",
+      "mcap_hkdb": "134.63",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "2.24",
+      "pe_rec": "22.44",
+      "ev_ebitda": "16.72",
+      "capex_ocf_pct": "48.4",
+      "fcf_yield_pct": "4.04",
+      "dy_pretax_pct": "4.85",
+      "dy_net_pct": "3.88",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25",
+      "ebitda_note": "FY25 Adjusted EBITDA (ex. JV/Assoc)"
+    },
+    {
+      "name": "长江基建",
+      "code": "01038.HK",
+      "group": "香港公用",
+      "ccy": "HKD",
+      "px": "71.200",
+      "mcap_hkdb": "179.40",
+      "perp_pct_eq": "6.26",
+      "pb_ord": "1.21",
+      "pe_rec": "21.71",
+      "ev_ebitda": "N/A",
+      "capex_ocf_pct": "0.0",
+      "fcf_yield_pct": "4.74",
+      "dy_pretax_pct": "3.67",
+      "dy_net_pct": "2.93",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25 ex-UKPN",
+      "ebitda_note": "控股平台(联营/合营为主,FFO 8.5B)"
+    },
+    {
+      "name": "电能实业",
+      "code": "00006.HK",
+      "group": "香港公用",
+      "ccy": "HKD",
+      "px": "64.500",
+      "mcap_hkdb": "137.46",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "1.33",
+      "pe_rec": "22.04",
+      "ev_ebitda": "N/A",
+      "capex_ocf_pct": "0.0",
+      "fcf_yield_pct": "3.87",
+      "dy_pretax_pct": "4.37",
+      "dy_net_pct": "3.50",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25 ex-UKPN",
+      "ebitda_note": "控股平台(联营/合营为主,收息4.43B)"
+    },
+    {
+      "name": "领展房产基金",
+      "code": "00823.HK",
+      "group": "香港收租/地产",
+      "ccy": "HKD",
+      "px": "39.380",
+      "mcap_hkdb": "101.95",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "0.69",
+      "pe_rec": "15.50",
+      "ev_ebitda": "16.15",
+      "capex_ocf_pct": "14.2",
+      "fcf_yield_pct": "7.12",
+      "dy_pretax_pct": "6.44",
+      "dy_net_pct": "6.44",
+      "tax_note": "REIT免预扣",
+      "sc_eligible": false,
+      "period": "26-09/FY25-26",
+      "ebitda_note": "FY25/26 NPI-G&A (10,230-829)"
+    },
+    {
+      "name": "太古地产",
+      "code": "01972.HK",
+      "group": "香港收租/地产",
+      "ccy": "HKD",
+      "px": "24.500",
+      "mcap_hkdb": "141.06",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "0.52",
+      "pe_rec": "22.53",
+      "ev_ebitda": "21.21",
+      "capex_ocf_pct": "29.2",
+      "fcf_yield_pct": "3.75",
+      "dy_pretax_pct": "4.69",
+      "dy_net_pct": "3.76",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25",
+      "ebitda_note": "FY25 OP ex-IP FV(8,053)+D&A(587)"
+    },
+    {
+      "name": "九龙仓置业",
+      "code": "01997.HK",
+      "group": "香港收租/地产",
+      "ccy": "HKD",
+      "px": "32.820",
+      "mcap_hkdb": "99.65",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "0.55",
+      "pe_rec": "15.44",
+      "ev_ebitda": "13.90",
+      "capex_ocf_pct": "8.8",
+      "fcf_yield_pct": "6.22",
+      "dy_pretax_pct": "4.88",
+      "dy_net_pct": "3.90",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26H1/FY25",
+      "ebitda_note": "FY25 OP before D&A"
+    },
+    {
+      "name": "新鸿基地产",
+      "code": "00016.HK",
+      "group": "香港收租/地产",
+      "ccy": "HKD",
+      "px": "105.600",
+      "mcap_hkdb": "306.01",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "0.48",
+      "pe_rec": "13.39",
+      "ev_ebitda": "14.20",
+      "capex_ocf_pct": "10.2",
+      "fcf_yield_pct": "12.95",
+      "dy_pretax_pct": "3.70",
+      "dy_net_pct": "2.96",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "FY25/26(26-06)",
+      "ebitda_note": "FY25/26 OP 25,144 + 估D&A~1,500"
+    },
+    {
+      "name": "JR东日本",
+      "code": "9020.T",
+      "group": "全球/内地轨交公路",
+      "ccy": "JPY",
+      "px": "4058.00",
+      "mcap_hkdb": "222.11",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "1.50",
+      "pe_rec": "18.49",
+      "ev_ebitda": "11.27",
+      "capex_ocf_pct": "124.1",
+      "fcf_yield_pct": "-4.02",
+      "dy_pretax_pct": "1.82",
+      "dy_net_pct": "1.54",
+      "tax_note": "扣15.3%",
+      "sc_eligible": false,
+      "period": "FY26.3",
+      "ebitda_note": "FY26.3 OP 414,258 + D&A 428,730"
+    },
+    {
+      "name": "JR东海",
+      "code": "9022.T",
+      "group": "全球/内地轨交公路",
+      "ccy": "JPY",
+      "px": "4483.00",
+      "mcap_hkdb": "207.71",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "0.85",
+      "pe_rec": "7.75",
+      "ev_ebitda": "8.71",
+      "capex_ocf_pct": "81.4",
+      "fcf_yield_pct": "3.25",
+      "dy_pretax_pct": "0.71",
+      "dy_net_pct": "0.60",
+      "tax_note": "扣15.3%",
+      "sc_eligible": false,
+      "period": "FY26.3",
+      "ebitda_note": "FY26.3 OP 830,167 + D&A 190,694"
+    },
+    {
+      "name": "京沪高铁",
+      "code": "601816.SH",
+      "group": "全球/内地轨交公路",
+      "ccy": "CNY",
+      "px": "5.47",
+      "mcap_hkdb": "312.54",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "1.25",
+      "pe_rec": "19.70",
+      "ev_ebitda": "12.92",
+      "capex_ocf_pct": "3.3",
+      "fcf_yield_pct": "7.66",
+      "dy_pretax_pct": "2.45",
+      "dy_net_pct": "2.45",
+      "tax_note": "A股免红利税(持有>1Y)",
+      "sc_eligible": false,
+      "period": "26Q3/FY25",
+      "ebitda_note": "FY25 OP+息+D&A=249.41亿RMB"
+    },
+    {
+      "name": "宁沪高速H",
+      "code": "00177.HK",
+      "group": "全球/内地轨交公路",
+      "ccy": "HKD",
+      "px": "11.120",
+      "mcap_hkdb": "56.02",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "1.08",
+      "pe_rec": "10.41",
+      "ev_ebitda": "9.91",
+      "capex_ocf_pct": "112.4",
+      "fcf_yield_pct": "-1.60",
+      "dy_pretax_pct": "5.15",
+      "dy_net_pct": "4.12",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26Q3/FY25",
+      "ebitda_note": "FY25 含联营 EBITDA 95.75亿RMB"
+    },
+    {
+      "name": "皖通高速H",
+      "code": "00995.HK",
+      "group": "全球/内地轨交公路",
+      "ccy": "HKD",
+      "px": "14.390",
+      "mcap_hkdb": "24.59",
+      "perp_pct_eq": "0.00",
+      "pb_ord": "1.58",
+      "pe_rec": "9.80",
+      "ev_ebitda": "8.02",
+      "capex_ocf_pct": "62.1",
+      "fcf_yield_pct": "6.30",
+      "dy_pretax_pct": "5.36",
+      "dy_net_pct": "4.29",
+      "tax_note": "扣20%",
+      "sc_eligible": true,
+      "period": "26Q3/FY25",
+      "ebitda_note": "FY25 含联营 EBITDA 42.63亿RMB"
+    },
+    {
+      "name": "招商公路(对照)",
+      "code": "001965.SZ",
+      "group": "全球/内地轨交公路",
+      "ccy": "CNY",
+      "px": "10.73",
+      "mcap_hkdb": "85.15",
+      "perp_pct_eq": "9.46",
+      "pb_ord": "1.04",
+      "pe_rec": "16.29",
+      "ev_ebitda": "12.65",
+      "capex_ocf_pct": "17.9",
+      "fcf_yield_pct": "7.55",
+      "dy_pretax_pct": "3.48",
+      "dy_net_pct": "3.48",
+      "tax_note": "A股免红利税(持有>1Y)",
+      "sc_eligible": false,
+      "period": "26Q3/FY25",
+      "ebitda_note": "FY25 含联营 EBITDA 112.49亿RMB"
+    }
+  ],
+  "module5_diy_baskets": [
+    {
+      "name": "DIY-HK (50%港公用+50%港收租)",
+      "components": [
+        {
+          "name": "中电控股",
+          "weight": "16.7"
+        },
+        {
+          "name": "长江基建",
+          "weight": "16.7"
+        },
+        {
+          "name": "电能实业",
+          "weight": "16.7"
+        },
+        {
+          "name": "领展房产基金",
+          "weight": "25.0"
+        },
+        {
+          "name": "太古地产",
+          "weight": "25.0"
+        }
+      ],
+      "pb_ord": "1.02",
+      "pe_rec_harm": "19.28",
+      "fcf_yield_pct": "4.91",
+      "capex_ocf_pct": "21.5",
+      "dy_pretax_pct": "4.82",
+      "dy_net_pct": "4.18",
+      "spread_vs_mtr_net_bps": 81
+    },
+    {
+      "name": "DIY-HK-SC (纯港股通: 港公用+太古+九仓)",
+      "components": [
+        {
+          "name": "中电控股",
+          "weight": "16.7"
+        },
+        {
+          "name": "长江基建",
+          "weight": "16.7"
+        },
+        {
+          "name": "电能实业",
+          "weight": "16.7"
+        },
+        {
+          "name": "太古地产",
+          "weight": "25.0"
+        },
+        {
+          "name": "九龙仓置业",
+          "weight": "25.0"
+        }
+      ],
+      "pb_ord": "0.98",
+      "pe_rec_harm": "19.26",
+      "fcf_yield_pct": "4.69",
+      "capex_ocf_pct": "20.1",
+      "dy_pretax_pct": "4.43",
+      "dy_net_pct": "3.54",
+      "spread_vs_mtr_net_bps": 17
+    },
+    {
+      "name": "DIY-Yield (纯港股通: 50%港公用+50%公路H)",
+      "components": [
+        {
+          "name": "中电控股",
+          "weight": "16.7"
+        },
+        {
+          "name": "长江基建",
+          "weight": "16.7"
+        },
+        {
+          "name": "电能实业",
+          "weight": "16.7"
+        },
+        {
+          "name": "宁沪高速H",
+          "weight": "25.0"
+        },
+        {
+          "name": "皖通高速H",
+          "weight": "25.0"
+        }
+      ],
+      "pb_ord": "1.38",
+      "pe_rec_harm": "13.48",
+      "fcf_yield_pct": "3.37",
+      "capex_ocf_pct": "54.2",
+      "dy_pretax_pct": "4.66",
+      "dy_net_pct": "3.73",
+      "spread_vs_mtr_net_bps": 36
+    }
+  ],
+  "module6_matrix_4a_sotp": [
+    {
+      "cap_rate_pct": "4.5",
+      "hk_ip_b": "98.6",
+      "cells": [
+        {
+          "sc_mult": "9",
+          "win_ps": "16.31",
+          "lose_ps": "14.09"
+        },
+        {
+          "sc_mult": "11",
+          "win_ps": "17.28",
+          "lose_ps": "15.06"
+        },
+        {
+          "sc_mult": "13",
+          "win_ps": "18.25",
+          "lose_ps": "16.03"
+        },
+        {
+          "sc_mult": "15",
+          "win_ps": "19.22",
+          "lose_ps": "17.00"
+        }
+      ]
+    },
+    {
+      "cap_rate_pct": "4.8",
+      "hk_ip_b": "92.5",
+      "cells": [
+        {
+          "sc_mult": "9",
+          "win_ps": "15.32",
+          "lose_ps": "13.10"
+        },
+        {
+          "sc_mult": "11",
+          "win_ps": "16.29",
+          "lose_ps": "14.07"
+        },
+        {
+          "sc_mult": "13",
+          "win_ps": "17.26",
+          "lose_ps": "15.04"
+        },
+        {
+          "sc_mult": "15",
+          "win_ps": "18.23",
+          "lose_ps": "16.01"
+        }
+      ]
+    },
+    {
+      "cap_rate_pct": "5.3",
+      "hk_ip_b": "83.8",
+      "cells": [
+        {
+          "sc_mult": "9",
+          "win_ps": "13.92",
+          "lose_ps": "11.70"
+        },
+        {
+          "sc_mult": "11",
+          "win_ps": "14.89",
+          "lose_ps": "12.67"
+        },
+        {
+          "sc_mult": "13",
+          "win_ps": "15.86",
+          "lose_ps": "13.64"
+        },
+        {
+          "sc_mult": "15",
+          "win_ps": "16.83",
+          "lose_ps": "14.61"
+        }
+      ]
+    },
+    {
+      "cap_rate_pct": "5.8",
+      "hk_ip_b": "76.5",
+      "cells": [
+        {
+          "sc_mult": "9",
+          "win_ps": "12.76",
+          "lose_ps": "10.54"
+        },
+        {
+          "sc_mult": "11",
+          "win_ps": "13.73",
+          "lose_ps": "11.51"
+        },
+        {
+          "sc_mult": "13",
+          "win_ps": "14.70",
+          "lose_ps": "12.48"
+        },
+        {
+          "sc_mult": "15",
+          "win_ps": "15.67",
+          "lose_ps": "13.45"
+        }
+      ]
+    }
+  ],
+  "module6_matrix_4b_irr": [
+    {
+      "path": "降息至HK$0.95全现",
+      "dps_hkd": "0.95",
+      "dil_pct": "0.0",
+      "bv3_hkd": "35.34",
+      "cells": [
+        {
+          "exit_pb": "0.70",
+          "exit_px": "24.74",
+          "irr_net20_pct": "-4.71"
+        },
+        {
+          "exit_pb": "0.85",
+          "exit_px": "30.04",
+          "irr_net20_pct": "1.32"
+        },
+        {
+          "exit_pb": "0.95",
+          "exit_px": "33.57",
+          "irr_net20_pct": "4.97"
+        },
+        {
+          "exit_pb": "1.10",
+          "exit_px": "38.87",
+          "irr_net20_pct": "10.00"
+        }
+      ]
+    },
+    {
+      "path": "FSI选股年摊3.5%(现)",
+      "dps_hkd": "1.31",
+      "dil_pct": "3.5",
+      "bv3_hkd": "33.59",
+      "cells": [
+        {
+          "exit_pb": "0.70",
+          "exit_px": "23.51",
+          "irr_net20_pct": "-5.20"
+        },
+        {
+          "exit_pb": "0.85",
+          "exit_px": "28.55",
+          "irr_net20_pct": "0.66"
+        },
+        {
+          "exit_pb": "0.95",
+          "exit_px": "31.91",
+          "irr_net20_pct": "4.20"
+        },
+        {
+          "exit_pb": "1.10",
+          "exit_px": "36.95",
+          "irr_net20_pct": "9.10"
+        }
+      ]
+    },
+    {
+      "path": "维持HK$1.31全现",
+      "dps_hkd": "1.31",
+      "dil_pct": "0.0",
+      "bv3_hkd": "34.32",
+      "cells": [
+        {
+          "exit_pb": "0.70",
+          "exit_px": "24.02",
+          "irr_net20_pct": "-4.58"
+        },
+        {
+          "exit_pb": "0.85",
+          "exit_px": "29.17",
+          "irr_net20_pct": "1.33"
+        },
+        {
+          "exit_pb": "0.95",
+          "exit_px": "32.60",
+          "irr_net20_pct": "4.90"
+        },
+        {
+          "exit_pb": "1.10",
+          "exit_px": "37.75",
+          "irr_net20_pct": "9.84"
+        }
+      ]
+    },
+    {
+      "path": "提息至HK$1.45全现",
+      "dps_hkd": "1.45",
+      "dil_pct": "0.0",
+      "bv3_hkd": "33.81",
+      "cells": [
+        {
+          "exit_pb": "0.70",
+          "exit_px": "23.67",
+          "irr_net20_pct": "-4.62"
+        },
+        {
+          "exit_pb": "0.85",
+          "exit_px": "28.74",
+          "irr_net20_pct": "1.23"
+        },
+        {
+          "exit_pb": "0.95",
+          "exit_px": "32.12",
+          "irr_net20_pct": "4.77"
+        },
+        {
+          "exit_pb": "1.10",
+          "exit_px": "37.19",
+          "irr_net20_pct": "9.67"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "00066总市值=193592.00M",
+      "actual": "193592.0006",
+      "expected": "193592.00",
+      "diff": "0.0006",
+      "tol": "0.05",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "隐含USD/HKD≈7.8339",
+      "actual": "7.8339",
+      "expected": "7.8339",
+      "diff": "0.0000",
+      "tol": "0.0002",
+      "unit": "",
+      "pass": true
+    },
+    {
+      "name": "隐含100JPY/HKD≈4.8457",
+      "actual": "4.8457",
+      "expected": "4.8457",
+      "diff": "0.0000",
+      "tol": "0.0005",
+      "unit": "",
+      "pass": true
+    },
+    {
+      "name": "26H1总权益闭合",
+      "actual": "228458.0000",
+      "expected": "228458",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "普通股BVPS=32.8160",
+      "actual": "32.8160",
+      "expected": "32.8160",
+      "diff": "0.0000",
+      "tol": "0.0005",
+      "unit": "HK$",
+      "pass": true
+    },
+    {
+      "name": "真实普通股PB=0.9477",
+      "actual": "0.9477",
+      "expected": "0.9477",
+      "diff": "0.0000",
+      "tol": "0.0005",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "表观总权益PB=0.8474",
+      "actual": "0.8474",
+      "expected": "0.8474",
+      "diff": "0.0000",
+      "tol": "0.0005",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "L3含NCI贷=73093",
+      "actual": "73093.0000",
+      "expected": "73093",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "L4含NCI贷=89822",
+      "actual": "89822.0000",
+      "expected": "89822",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "L4-L3=MTN 16729",
+      "actual": "16729.0000",
+      "expected": "16729",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "Post-VAP经常性EBITDA=14319",
+      "actual": "14319.0000",
+      "expected": "14319",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "Underlying=经常性+物业",
+      "actual": "23471.0000",
+      "expected": "23471",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "EV_L3(扣MTN)=267244M",
+      "actual": "267244.0006",
+      "expected": "267244",
+      "diff": "0.0006",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "EV_L4(纯现)=283973M",
+      "actual": "283973.0006",
+      "expected": "283973",
+      "diff": "0.0006",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "EV_L3/Pre-VAP EBITDA=15.00x",
+      "actual": "15.0000",
+      "expected": "15.00",
+      "diff": "0.0000",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "EV_L3/Post-VAP EBITDA=18.66x",
+      "actual": "18.6600",
+      "expected": "18.66",
+      "diff": "0.0000",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "EV_L4/Post-VAP EBITDA=19.83x",
+      "actual": "19.8300",
+      "expected": "19.83",
+      "diff": "0.0000",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "税前股息率=4.21%",
+      "actual": "4.2100",
+      "expected": "4.21",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "unit": "%",
+      "pass": true
+    },
+    {
+      "name": "港股通20%税后息率=3.37%",
+      "actual": "3.3700",
+      "expected": "3.37",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "unit": "%",
+      "pass": true
+    },
+    {
+      "name": "00066月度样本=108个月",
+      "actual": "108.0000",
+      "expected": "108",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "months",
+      "pass": true
+    },
+    {
+      "name": "末月PB对齐0.9477",
+      "actual": "0.9477",
+      "expected": "0.9477074939448975395791926530",
+      "diff": "0.0000",
+      "tol": "0.0002",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "末月DY对齐4.21%",
+      "actual": "4.2122",
+      "expected": "4.21",
+      "diff": "0.0022",
+      "tol": "0.01",
+      "unit": "%",
+      "pass": true
+    },
+    {
+      "name": "车站商务NOPAT≈3020.2M",
+      "actual": "3020.1950",
+      "expected": "3020.2",
+      "diff": "0.0050",
+      "tol": "0.5",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "债务+少数+和解桥=76031M",
+      "actual": "76031.0000",
+      "expected": "76031",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "两轨基准铁路剪刀差=772.50亿",
+      "actual": "77249.5000",
+      "expected": "77249.5",
+      "diff": "0.0000",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP基准防双计校验_投房未重计租金EBIT",
+      "actual": "92481.0000",
+      "expected": "92481",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "中电26H1广义总权益闭合",
+      "actual": "120277.0000",
+      "expected": "120277",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "长建26H1广义总权益闭合",
+      "actual": "157869.0000",
+      "expected": "157869",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "长建售UKPN后净现金(含永续)=-24010M",
+      "actual": "-24010.0000",
+      "expected": "-24010",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "电能售UKPN后净现金=-42505M",
+      "actual": "-42505.0000",
+      "expected": "-42505",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "中华煤气26H1总权益闭合",
+      "actual": "72700.7000",
+      "expected": "72700.7",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "太古地产26H1总权益闭合",
+      "actual": "272975.0000",
+      "expected": "272975",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "九龙仓置业26H1总权益闭合",
+      "actual": "184216.0000",
+      "expected": "184216",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "新鸿基地产FY25/26总权益闭合",
+      "actual": "638724.0000",
+      "expected": "638724",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "领展26-09总债=54221M",
+      "actual": "54221.0000",
+      "expected": "54221",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "京沪高铁26Q3净资产闭合",
+      "actual": "236519.7100",
+      "expected": "236519.71",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "unit": "RMB M",
+      "pass": true
+    },
+    {
+      "name": "JR东海FY26.3净债务=4538123M JPY",
+      "actual": "4538123.0000",
+      "expected": "4538123",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "JPY M",
+      "pass": true
+    },
+    {
+      "name": "JR东海FY26.3 EBITDA=1020861M JPY",
+      "actual": "1020861.0000",
+      "expected": "1020861",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "JPY M",
+      "pass": true
+    },
+    {
+      "name": "JR东日本FY26.3 EBITDA=842988M JPY",
+      "actual": "842988.0000",
+      "expected": "842988",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "JPY M",
+      "pass": true
+    },
+    {
+      "name": "IRD败诉年增税=701.58M",
+      "actual": "701.5800",
+      "expected": "701.58",
+      "diff": "0.0000",
+      "tol": "0.01",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_保守防双计闭合",
+      "actual": "19558.5859",
+      "expected": "19558.5859090909090909090909",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_保守IRD胜败差=13816M",
+      "actual": "13815.8000",
+      "expected": "13815.800",
+      "diff": "0.0000",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_基准防双计闭合",
+      "actual": "104432.4800",
+      "expected": "104432.480",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_基准IRD胜败差=13816M",
+      "actual": "13815.8000",
+      "expected": "13815.800",
+      "diff": "0.0000",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_乐观防双计闭合",
+      "actual": "189529.4797",
+      "expected": "189529.4796511627906976744186",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "SOTP_乐观IRD胜败差=13816M",
+      "actual": "13815.8000",
+      "expected": "13815.800",
+      "diff": "0.0000",
+      "tol": "1",
+      "unit": "HK$M",
+      "pass": true
+    },
+    {
+      "name": "京沪高铁FY25 EBITDA=24941.27M RMB",
+      "actual": "24941.2660",
+      "expected": "24941.27",
+      "diff": "0.0040",
+      "tol": "0.05",
+      "unit": "RMB M",
+      "pass": true
+    },
+    {
+      "name": "宁沪H PB≈1.08",
+      "actual": "1.0846",
+      "expected": "1.08",
+      "diff": "0.0046",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "皖通H PB≈1.58",
+      "actual": "1.5784",
+      "expected": "1.58",
+      "diff": "0.0016",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "中电控股广义PB≈1.75",
+      "actual": "1.7508",
+      "expected": "1.75",
+      "diff": "0.0008",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "领展NAV折让PB≈0.69",
+      "actual": "0.6909",
+      "expected": "0.69",
+      "diff": "0.0009",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "太古地产PB≈0.52",
+      "actual": "0.5204",
+      "expected": "0.52",
+      "diff": "0.0004",
+      "tol": "0.02",
+      "unit": "x",
+      "pass": true
+    },
+    {
+      "name": "DIY权重之和=100%",
+      "actual": "1.0000",
+      "expected": "1",
+      "diff": "0.0000",
+      "tol": "0.0001",
+      "unit": "",
+      "pass": true
+    },
+    {
+      "name": "IRR矩阵4×4完整",
+      "actual": "16.0000",
+      "expected": "16",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "",
+      "pass": true
+    },
+    {
+      "name": "SOTP矩阵4×4完整",
+      "actual": "16.0000",
+      "expected": "16",
+      "diff": "0.0000",
+      "tol": "0",
+      "unit": "",
+      "pass": true
+    }
+  ]
+}
