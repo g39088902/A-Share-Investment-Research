@@ -1,0 +1,1959 @@
+{
+  "meta": {
+    "company": "港铁公司（MTR Corporation Limited, 00066.HK）",
+    "chapter": "第1章｜香港铁路客运基本盘、FAM 封顶与 KCRC 机制拆解",
+    "date": "2026-12-23",
+    "price_hkd": "31.100",
+    "shares_total": "6224823171",
+    "mcap_hkdm": 193592.0,
+    "hkd_cny": "0.85629",
+    "precision": "Decimal(prec=28), ROUND_HALF_UP",
+    "checks_passed": 101,
+    "checks_total": 101,
+    "checks_failed": 0
+  },
+  "module1_patronage_revenue_and_shares": {
+    "patronage_m": {
+      "FY19": {
+        "domestic": 1568.196,
+        "cross_boundary": 104.183,
+        "hsr": 16.923,
+        "airport_express": 15.764,
+        "light_rail": 155.885,
+        "bus": 51.484,
+        "intercity": 1.88,
+        "total": 1914.315
+      },
+      "FY20": {
+        "domestic": 1145.035,
+        "cross_boundary": 7.647,
+        "hsr": 1.033,
+        "airport_express": 3.07,
+        "light_rail": 111.865,
+        "bus": 42.077,
+        "intercity": 0.103,
+        "total": 1310.83
+      },
+      "FY21": {
+        "domestic": 1421.737,
+        "cross_boundary": 0.486,
+        "hsr": 0.0,
+        "airport_express": 2.15,
+        "light_rail": 141.581,
+        "bus": 50.38,
+        "intercity": 0.0,
+        "total": 1616.334
+      },
+      "FY22": {
+        "domestic": 1334.591,
+        "cross_boundary": 0.429,
+        "hsr": 0.0,
+        "airport_express": 3.102,
+        "light_rail": 131.715,
+        "bus": 48.23,
+        "intercity": 0.0,
+        "total": 1518.067
+      },
+      "FY23": {
+        "domestic": 1586.646,
+        "cross_boundary": 71.518,
+        "hsr": 20.1,
+        "airport_express": 10.843,
+        "light_rail": 150.002,
+        "bus": 57.693,
+        "intercity": 0.0,
+        "total": 1896.802
+      },
+      "FY24": {
+        "domestic": 1601.69,
+        "cross_boundary": 98.386,
+        "hsr": 26.729,
+        "airport_express": 13.133,
+        "light_rail": 154.579,
+        "bus": 58.946,
+        "intercity": 0.0,
+        "total": 1953.463
+      },
+      "FY25": {
+        "domestic": 1594.407,
+        "cross_boundary": 106.673,
+        "hsr": 31.095,
+        "airport_express": 13.304,
+        "light_rail": 154.361,
+        "bus": 58.66,
+        "intercity": 0.0,
+        "total": 1958.5
+      },
+      "25H1": {
+        "domestic": 786.0,
+        "cross_boundary": 51.2,
+        "hsr": 14.7,
+        "airport_express": 6.4,
+        "lr_bus": 105.4,
+        "total": 963.7
+      },
+      "26H1": {
+        "domestic": 789.6,
+        "cross_boundary": 55.4,
+        "hsr": 16.6,
+        "airport_express": 6.4,
+        "lr_bus": 107.4,
+        "total": 975.4
+      }
+    },
+    "patronage_ttm_m": {
+      "domestic": 1598.007,
+      "cross_boundary": 110.873,
+      "hsr": 32.995,
+      "airport_express": 13.304,
+      "lr_bus": 215.021,
+      "total": 1970.2
+    },
+    "rev_by_line_hkdm": {
+      "FY20": {
+        "domestic": 9229.0,
+        "cross_boundary": 516.0,
+        "hsr": 1277.0,
+        "airport_express": 140.0,
+        "lr_bus": 481.0,
+        "intercity": 20.0,
+        "others": 233.0,
+        "total_reported": 11896.0
+      },
+      "FY22": {
+        "domestic": 11245.0,
+        "cross_boundary": 4.0,
+        "hsr": 1401.0,
+        "airport_express": 128.0,
+        "lr_bus": 561.0,
+        "intercity": 0.0,
+        "others": 65.0,
+        "total_reported": 13404.0
+      },
+      "FY23": {
+        "domestic": 13995.0,
+        "cross_boundary": 2206.0,
+        "hsr": 2503.0,
+        "airport_express": 664.0,
+        "lr_bus": 658.0,
+        "intercity": 0.0,
+        "others": 105.0,
+        "total_reported": 20131.0
+      },
+      "FY24": {
+        "domestic": 14507.0,
+        "cross_boundary": 3562.0,
+        "hsr": 3338.0,
+        "airport_express": 803.0,
+        "lr_bus": 698.0,
+        "intercity": 0.0,
+        "others": 105.0,
+        "total_reported": 23013.0
+      },
+      "FY25": {
+        "domestic": 14681.0,
+        "cross_boundary": 3796.0,
+        "hsr": 3461.0,
+        "airport_express": 854.0,
+        "lr_bus": 712.0,
+        "intercity": 0.0,
+        "others": 91.0,
+        "total_reported": 23595.0
+      },
+      "25H1": {
+        "domestic": 7241.0,
+        "cross_boundary": 1810.0,
+        "hsr": 1656.0,
+        "airport_express": 402.0,
+        "lr_bus": 355.0,
+        "intercity": 0.0,
+        "others": 45.0,
+        "total_reported": 11509.0
+      },
+      "26H1": {
+        "domestic": 7252.0,
+        "cross_boundary": 1930.0,
+        "hsr": 1830.0,
+        "airport_express": 428.0,
+        "lr_bus": 357.0,
+        "intercity": 0.0,
+        "others": 53.0,
+        "total_reported": 11850.0
+      }
+    },
+    "rev_ttm_hkdm": {
+      "domestic": 14692.0,
+      "cross_boundary": 3916.0,
+      "hsr": 3635.0,
+      "airport_express": 880.0,
+      "lr_bus": 714.0,
+      "others": 99.0,
+      "total_reported": 23936.0
+    },
+    "fy19_est_rev_hkdm": {
+      "domestic": 12712.0,
+      "cross_boundary": 3166.0,
+      "hsr": 2097.0,
+      "airport_express": 1014.0,
+      "lr_bus": 677.0,
+      "intercity": 175.0,
+      "others": 99.0,
+      "sum": 19941.0,
+      "official_total": 19938
+    },
+    "fy21_est_rev_hkdm": {
+      "domestic": 11068.0,
+      "cross_boundary": 5.0,
+      "hsr": 1363.0,
+      "airport_express": 89.0,
+      "lr_bus": 583.0,
+      "others": 70.0,
+      "sum": 13178.0,
+      "official_total": 13177
+    },
+    "fare_vs_rev_gap_breakdown": {
+      "FY24": {
+        "domestic": {
+          "patronage_m": 1601.69,
+          "rev_hkdm": 14507.0,
+          "reported_avg_fare": 8.67,
+          "implied_fare_rev_hkdm": 13886.7,
+          "rev_per_pax_hkd": 9.06,
+          "excess_non_fare_rev_hkdm": 620.3,
+          "excess_pct_of_line_rev": 4.3
+        },
+        "cross_boundary": {
+          "patronage_m": 98.386,
+          "rev_hkdm": 3562.0,
+          "reported_avg_fare": 32.12,
+          "implied_fare_rev_hkdm": 3160.2,
+          "rev_per_pax_hkd": 36.2,
+          "excess_non_fare_rev_hkdm": 401.8,
+          "excess_pct_of_line_rev": 11.3
+        },
+        "hsr": {
+          "patronage_m": 26.729,
+          "rev_hkdm": 3338.0,
+          "reported_avg_fare": 79.68,
+          "implied_fare_rev_hkdm": 2129.8,
+          "rev_per_pax_hkd": 124.88,
+          "excess_non_fare_rev_hkdm": 1208.2,
+          "excess_pct_of_line_rev": 36.2
+        },
+        "airport_express": {
+          "patronage_m": 13.133,
+          "rev_hkdm": 803.0,
+          "reported_avg_fare": 61.12,
+          "implied_fare_rev_hkdm": 802.7,
+          "rev_per_pax_hkd": 61.14,
+          "excess_non_fare_rev_hkdm": 0.3,
+          "excess_pct_of_line_rev": 0.0
+        },
+        "lr_bus": {
+          "patronage_m": 213.525,
+          "rev_hkdm": 698.0,
+          "reported_avg_fare": 3.27,
+          "implied_fare_rev_hkdm": 698.2,
+          "rev_per_pax_hkd": 3.27,
+          "excess_non_fare_rev_hkdm": -0.2,
+          "excess_pct_of_line_rev": -0.0
+        },
+        "total_excess_hkdm": 2230.5
+      },
+      "FY25": {
+        "domestic": {
+          "patronage_m": 1594.407,
+          "rev_hkdm": 14681.0,
+          "reported_avg_fare": 8.82,
+          "implied_fare_rev_hkdm": 14062.7,
+          "rev_per_pax_hkd": 9.21,
+          "excess_non_fare_rev_hkdm": 618.3,
+          "excess_pct_of_line_rev": 4.2
+        },
+        "cross_boundary": {
+          "patronage_m": 106.673,
+          "rev_hkdm": 3796.0,
+          "reported_avg_fare": 32.97,
+          "implied_fare_rev_hkdm": 3517.0,
+          "rev_per_pax_hkd": 35.59,
+          "excess_non_fare_rev_hkdm": 279.0,
+          "excess_pct_of_line_rev": 7.3
+        },
+        "hsr": {
+          "patronage_m": 31.095,
+          "rev_hkdm": 3461.0,
+          "reported_avg_fare": 78.3,
+          "implied_fare_rev_hkdm": 2434.7,
+          "rev_per_pax_hkd": 111.3,
+          "excess_non_fare_rev_hkdm": 1026.3,
+          "excess_pct_of_line_rev": 29.7
+        },
+        "airport_express": {
+          "patronage_m": 13.304,
+          "rev_hkdm": 854.0,
+          "reported_avg_fare": 64.23,
+          "implied_fare_rev_hkdm": 854.5,
+          "rev_per_pax_hkd": 64.19,
+          "excess_non_fare_rev_hkdm": -0.5,
+          "excess_pct_of_line_rev": -0.1
+        },
+        "lr_bus": {
+          "patronage_m": 213.021,
+          "rev_hkdm": 712.0,
+          "reported_avg_fare": 3.34,
+          "implied_fare_rev_hkdm": 711.5,
+          "rev_per_pax_hkd": 3.34,
+          "excess_non_fare_rev_hkdm": 0.5,
+          "excess_pct_of_line_rev": 0.1
+        },
+        "total_excess_hkdm": 1923.6
+      },
+      "25H1": {
+        "domestic": {
+          "patronage_m": 786.0,
+          "rev_hkdm": 7241.0,
+          "reported_avg_fare": 8.82,
+          "implied_fare_rev_hkdm": 6932.5,
+          "rev_per_pax_hkd": 9.21,
+          "excess_non_fare_rev_hkdm": 308.5,
+          "excess_pct_of_line_rev": 4.3
+        },
+        "cross_boundary": {
+          "patronage_m": 51.2,
+          "rev_hkdm": 1810.0,
+          "reported_avg_fare": 32.83,
+          "implied_fare_rev_hkdm": 1680.9,
+          "rev_per_pax_hkd": 35.35,
+          "excess_non_fare_rev_hkdm": 129.1,
+          "excess_pct_of_line_rev": 7.1
+        },
+        "hsr": {
+          "patronage_m": 14.7,
+          "rev_hkdm": 1656.0,
+          "reported_avg_fare": 77.62,
+          "implied_fare_rev_hkdm": 1141.0,
+          "rev_per_pax_hkd": 112.65,
+          "excess_non_fare_rev_hkdm": 515.0,
+          "excess_pct_of_line_rev": 31.1
+        },
+        "airport_express": {
+          "patronage_m": 6.4,
+          "rev_hkdm": 402.0,
+          "reported_avg_fare": 62.77,
+          "implied_fare_rev_hkdm": 401.7,
+          "rev_per_pax_hkd": 62.81,
+          "excess_non_fare_rev_hkdm": 0.3,
+          "excess_pct_of_line_rev": 0.1
+        },
+        "lr_bus": {
+          "patronage_m": 105.4,
+          "rev_hkdm": 355.0,
+          "reported_avg_fare": 3.36,
+          "implied_fare_rev_hkdm": 354.1,
+          "rev_per_pax_hkd": 3.37,
+          "excess_non_fare_rev_hkdm": 0.9,
+          "excess_pct_of_line_rev": 0.2
+        },
+        "total_excess_hkdm": 953.7
+      },
+      "26H1": {
+        "domestic": {
+          "patronage_m": 789.6,
+          "rev_hkdm": 7252.0,
+          "reported_avg_fare": 8.79,
+          "implied_fare_rev_hkdm": 6940.6,
+          "rev_per_pax_hkd": 9.18,
+          "excess_non_fare_rev_hkdm": 311.4,
+          "excess_pct_of_line_rev": 4.3
+        },
+        "cross_boundary": {
+          "patronage_m": 55.4,
+          "rev_hkdm": 1930.0,
+          "reported_avg_fare": 33.3,
+          "implied_fare_rev_hkdm": 1844.8,
+          "rev_per_pax_hkd": 34.84,
+          "excess_non_fare_rev_hkdm": 85.2,
+          "excess_pct_of_line_rev": 4.4
+        },
+        "hsr": {
+          "patronage_m": 16.6,
+          "rev_hkdm": 1830.0,
+          "reported_avg_fare": 81.47,
+          "implied_fare_rev_hkdm": 1352.4,
+          "rev_per_pax_hkd": 110.24,
+          "excess_non_fare_rev_hkdm": 477.6,
+          "excess_pct_of_line_rev": 26.1
+        },
+        "airport_express": {
+          "patronage_m": 6.4,
+          "rev_hkdm": 428.0,
+          "reported_avg_fare": 66.38,
+          "implied_fare_rev_hkdm": 424.8,
+          "rev_per_pax_hkd": 66.88,
+          "excess_non_fare_rev_hkdm": 3.2,
+          "excess_pct_of_line_rev": 0.7
+        },
+        "lr_bus": {
+          "patronage_m": 107.4,
+          "rev_hkdm": 357.0,
+          "reported_avg_fare": 3.33,
+          "implied_fare_rev_hkdm": 357.6,
+          "rev_per_pax_hkd": 3.32,
+          "excess_non_fare_rev_hkdm": -0.6,
+          "excess_pct_of_line_rev": -0.2
+        },
+        "total_excess_hkdm": 876.7
+      }
+    },
+    "market_share_pct": {
+      "FY19": {
+        "overall": 47.4,
+        "cross_harbour": 67.5,
+        "cross_boundary": 51.3,
+        "airport": 20.5
+      },
+      "FY20": {
+        "overall": 45.3,
+        "cross_harbour": 66.1,
+        "cross_boundary": 47.2,
+        "airport": 16.3
+      },
+      "FY21": {
+        "overall": 47.3,
+        "cross_harbour": 67.6,
+        "cross_boundary": 0.0,
+        "airport": 21.6
+      },
+      "FY22": {
+        "overall": 48.3,
+        "cross_harbour": 70.1,
+        "cross_boundary": 0.0,
+        "airport": 18.2
+      },
+      "FY23": {
+        "overall": 50.1,
+        "cross_harbour": 72.3,
+        "cross_boundary": 53.0,
+        "airport": 19.9
+      },
+      "FY24": {
+        "overall": 50.1,
+        "cross_harbour": 72.4,
+        "cross_boundary": 50.4,
+        "airport": 18.1
+      },
+      "FY25": {
+        "overall": 50.2,
+        "cross_harbour": 72.9,
+        "cross_boundary": 49.0,
+        "airport": 17.5
+      },
+      "5M25": {
+        "overall": 50.0,
+        "cross_harbour": 72.5,
+        "cross_boundary": 48.8,
+        "airport": 17.7
+      },
+      "5M26": {
+        "overall": 50.2,
+        "cross_harbour": 72.9,
+        "cross_boundary": 47.9,
+        "airport": 16.7
+      }
+    },
+    "monthly_2026_k": {
+      "2026-01": {
+        "domestic": 140775,
+        "airport_express": 1125,
+        "cross_boundary": 9751,
+        "lr_bus": 18668,
+        "hsr": 2698
+      },
+      "2026-02": {
+        "domestic": 123313,
+        "airport_express": 952,
+        "cross_boundary": 8736,
+        "lr_bus": 16101,
+        "hsr": 3079
+      },
+      "2026-03": {
+        "domestic": 140136,
+        "airport_express": 1137,
+        "cross_boundary": 9362,
+        "lr_bus": 18822,
+        "hsr": 2647
+      },
+      "2026-04": {
+        "domestic": 125306,
+        "airport_express": 1082,
+        "cross_boundary": 9411,
+        "lr_bus": 17255,
+        "hsr": 2961
+      },
+      "2026-05": {
+        "domestic": 131864,
+        "airport_express": 1118,
+        "cross_boundary": 9533,
+        "lr_bus": 18488,
+        "hsr": 2750
+      },
+      "2026-06": {
+        "domestic": 128248,
+        "airport_express": 1030,
+        "cross_boundary": 8591,
+        "lr_bus": 18047,
+        "hsr": 2477
+      },
+      "2026-07": {
+        "domestic": 131170,
+        "airport_express": 1073,
+        "cross_boundary": 8873,
+        "lr_bus": 17667,
+        "hsr": 2748
+      },
+      "2026-08": {
+        "domestic": 135062,
+        "airport_express": 1084,
+        "cross_boundary": 10412,
+        "lr_bus": 17627,
+        "hsr": 3365
+      },
+      "2026-09": {
+        "domestic": 139085,
+        "airport_express": 1062,
+        "cross_boundary": 9527,
+        "lr_bus": 19180,
+        "hsr": 2553
+      },
+      "2026-10": {
+        "domestic": 140519,
+        "airport_express": 1142,
+        "cross_boundary": 9963,
+        "lr_bus": 19257,
+        "hsr": 2938
+      }
+    },
+    "h2_2026_jul_oct_pulse": {
+      "domestic": {
+        "h1_26_monthly_avg_m": 131.607,
+        "h2_25_monthly_avg_m": 134.735,
+        "jul_oct_26_monthly_avg_m": 136.459,
+        "vs_h1_26_pct": 3.69,
+        "vs_h2_25_pct": 1.28
+      },
+      "cross_boundary": {
+        "h1_26_monthly_avg_m": 9.231,
+        "h2_25_monthly_avg_m": 9.246,
+        "jul_oct_26_monthly_avg_m": 9.694,
+        "vs_h1_26_pct": 5.02,
+        "vs_h2_25_pct": 4.85
+      },
+      "hsr": {
+        "h1_26_monthly_avg_m": 2.769,
+        "h2_25_monthly_avg_m": 2.733,
+        "jul_oct_26_monthly_avg_m": 2.901,
+        "vs_h1_26_pct": 4.78,
+        "vs_h2_25_pct": 6.17
+      },
+      "airport_express": {
+        "h1_26_monthly_avg_m": 1.074,
+        "h2_25_monthly_avg_m": 1.151,
+        "jul_oct_26_monthly_avg_m": 1.09,
+        "vs_h1_26_pct": 1.51,
+        "vs_h2_25_pct": -5.25
+      },
+      "lr_bus": {
+        "h1_26_monthly_avg_m": 17.897,
+        "h2_25_monthly_avg_m": 17.937,
+        "jul_oct_26_monthly_avg_m": 18.433,
+        "vs_h1_26_pct": 2.99,
+        "vs_h2_25_pct": 2.76
+      }
+    }
+  },
+  "module2_fam_and_deferral": {
+    "fam_2024_25_raw_pct": 3.2,
+    "fam_2025_26_pct": 1.45,
+    "fam_2026_27_formula_pct": 2.85,
+    "fam_2026_27_effective_pct": 0.0,
+    "deferral_ledger_pct": {
+      "from_2023": 1.85,
+      "from_2024_cap": 0.11,
+      "prior_subtotal_to_2027": 1.96,
+      "from_2026_to_2027": 1.43,
+      "from_2026_to_2028": 1.42,
+      "scheduled_2027_28_recoup": 3.39,
+      "total_deferred_pipeline": 4.81
+    },
+    "controlled_fare_pool_ttm_hkdm": {
+      "domestic_est": 14046.5,
+      "lr_bus_est": 716.0,
+      "cross_boundary_est": 3692.1,
+      "total_controlled_est": 18454.6
+    },
+    "pf_0_8pct_annual_drag_hkdm": 147.6,
+    "pf_0_8_vs_0_6pct_drag_hkdm": 36.9,
+    "fare_hike_scenarios_2027_28": {
+      "+0.00%": {
+        "gross_rev_add_hkdm": 0.0,
+        "net_ebit_add_low_vap_11_5pct_hkdm": 0.0,
+        "net_ebit_add_est_kcrc50_17_5pct_hkdm": 0.0,
+        "net_ebit_add_all_kcrc35_hkdm": 0.0
+      },
+      "+2.00%": {
+        "gross_rev_add_hkdm": 369.1,
+        "net_ebit_add_low_vap_11_5pct_hkdm": 326.5,
+        "net_ebit_add_est_kcrc50_17_5pct_hkdm": 304.5,
+        "net_ebit_add_all_kcrc35_hkdm": 239.9
+      },
+      "+3.39%": {
+        "gross_rev_add_hkdm": 625.6,
+        "net_ebit_add_low_vap_11_5pct_hkdm": 553.4,
+        "net_ebit_add_est_kcrc50_17_5pct_hkdm": 516.1,
+        "net_ebit_add_all_kcrc35_hkdm": 406.6
+      },
+      "+4.81%": {
+        "gross_rev_add_hkdm": 887.7,
+        "net_ebit_add_low_vap_11_5pct_hkdm": 785.3,
+        "net_ebit_add_est_kcrc50_17_5pct_hkdm": 732.3,
+        "net_ebit_add_all_kcrc35_hkdm": 577.0
+      }
+    }
+  },
+  "module3_kcrc_xrl_scl": {
+    "vap_tiers": "0-2.5B: 0%; 2.5-5.0B: 10%; 5.0-7.5B: 15%; >7.5B: 35%",
+    "implied_kcrc_base_rev": {
+      "FY19": {
+        "vap_hkdm": 2583.0,
+        "implied_kcrc_base_rev_hkdm": 13094.3,
+        "eff_vap_rate_pct": 19.73,
+        "rev_above_7500m_hkdm": 5594.3
+      },
+      "FY23": {
+        "vap_hkdm": 2355.0,
+        "implied_kcrc_base_rev_hkdm": 12442.9,
+        "eff_vap_rate_pct": 18.93,
+        "rev_above_7500m_hkdm": 4942.9
+      },
+      "FY24": {
+        "vap_hkdm": 3025.0,
+        "implied_kcrc_base_rev_hkdm": 14357.1,
+        "eff_vap_rate_pct": 21.07,
+        "rev_above_7500m_hkdm": 6857.1
+      },
+      "FY25": {
+        "vap_hkdm": 3330.0,
+        "implied_kcrc_base_rev_hkdm": 15228.6,
+        "eff_vap_rate_pct": 21.87,
+        "rev_above_7500m_hkdm": 7728.6
+      },
+      "TTM_26H1": {
+        "vap_hkdm": 3502.0,
+        "implied_kcrc_base_rev_hkdm": 15720.0,
+        "eff_vap_rate_pct": 22.28,
+        "rev_above_7500m_hkdm": 8220.0
+      }
+    },
+    "vap_segment_split_hkdm": {
+      "FY24": {
+        "transport": 2398,
+        "station_comm": 620,
+        "prop_rental": 7,
+        "total": 3025
+      },
+      "FY25": {
+        "transport": 2666,
+        "station_comm": 657,
+        "prop_rental": 7,
+        "total": 3330
+      },
+      "25H1": {
+        "transport": 1215,
+        "station_comm": 316,
+        "prop_rental": 3,
+        "total": 1534
+      },
+      "26H1": {
+        "transport": 1367,
+        "station_comm": 336,
+        "prop_rental": 3,
+        "total": 1706
+      },
+      "TTM_transport": 2818,
+      "TTM_total": 3502
+    },
+    "kcrc_mirror_fy25_hkdm": {
+      "mtr_gross_fap_vap": 4080,
+      "kcrc_net_concession_income": 2244,
+      "implied_reverse_payment_xrl_scl": 1836,
+      "xrl_scl_avg_annual_fap": 1514.2,
+      "diff_timing_or_compensation": 321.8
+    },
+    "kcrc_mirror_fy24_hkdm": {
+      "mtr_gross_fap_vap": 3775,
+      "kcrc_net_concession_income": 1630,
+      "implied_reverse_payment_xrl_scl": 2145
+    },
+    "xrl_ssca_terms": {
+      "term": "2018-09-23 to 2028-09-22 (10 years)",
+      "total_fap_kcrc_to_mtr_hkdm": 7965,
+      "patronage_band_mtr_100pct": "±15%",
+      "outside_band_split": "MTR 30% : KCRC 70%",
+      "cannibalisation_cap_hkdm": 1500
+    },
+    "scl_ssca_terms": {
+      "term": "2022-05-15 to 2032-05-14 (10 years; exclusive renewal talks from 2029-01-01)",
+      "total_fap_kcrc_to_mtr_hkdm": 7177,
+      "expected_net_payable_mtr_to_kcrc_hkdm": 1036
+    },
+    "ird_tax_shield_loss_ttm_hkdm": 701.58,
+    "ird_tax_shield_loss_transport_only_hkdm": 588.72
+  },
+  "module4_costs_and_depreciation_elevator": {
+    "hk_to_income_statement_hkdm": {
+      "FY19": {
+        "rev": 19938.0,
+        "staff": 6489.0,
+        "maint": 2662.0,
+        "energy": 1841.0,
+        "ga": 1209.0,
+        "stores": 613.0,
+        "support": 630.0,
+        "rates": 256.0,
+        "other": 329.0,
+        "ebitda": 5909.0,
+        "ebit": -591.0,
+        "opex": 14029.0,
+        "da_plus_vap": 6500.0
+      },
+      "FY20": {
+        "rev": 11896.0,
+        "staff": 6317.0,
+        "maint": 2085.0,
+        "energy": 1671.0,
+        "ga": 888.0,
+        "stores": 572.0,
+        "support": 295.0,
+        "rates": 284.0,
+        "other": 206.0,
+        "ebitda": -422.0,
+        "ebit": -5408.0,
+        "opex": 12318.0,
+        "da_plus_vap": 4986.0
+      },
+      "FY21": {
+        "rev": 13177.0,
+        "staff": 6155.0,
+        "maint": 2339.0,
+        "energy": 1801.0,
+        "ga": 838.0,
+        "stores": 588.0,
+        "support": 244.0,
+        "rates": 156.0,
+        "other": 222.0,
+        "ebitda": 834.0,
+        "ebit": -4262.0,
+        "opex": 12343.0,
+        "da_plus_vap": 5096.0
+      },
+      "FY22": {
+        "rev": 13404.0,
+        "staff": 6341.0,
+        "maint": 2221.0,
+        "energy": 1991.0,
+        "ga": 878.0,
+        "stores": 636.0,
+        "support": 186.0,
+        "rates": 155.0,
+        "other": 305.0,
+        "ebitda": 691.0,
+        "ebit": -4733.0,
+        "opex": 12713.0,
+        "da_plus_vap": 5424.0
+      },
+      "FY23": {
+        "rev": 20131.0,
+        "staff": 6917.0,
+        "maint": 2387.0,
+        "energy": 2427.0,
+        "ga": 940.0,
+        "stores": 605.0,
+        "support": 375.0,
+        "rates": 155.0,
+        "other": 371.0,
+        "ebitda": 5954.0,
+        "ebit": -1111.0,
+        "opex": 14177.0,
+        "da_plus_vap": 7065.0
+      },
+      "FY24": {
+        "rev": 23013.0,
+        "staff": 7636.0,
+        "maint": 2436.0,
+        "energy": 2289.0,
+        "ga": 1039.0,
+        "stores": 729.0,
+        "support": 488.0,
+        "rates": 192.0,
+        "other": 510.0,
+        "ebitda": 7694.0,
+        "ebit": -63.0,
+        "da": 5359.0,
+        "vap": 2398.0,
+        "opex": 15319.0,
+        "da_plus_vap": 7757.0
+      },
+      "FY25": {
+        "rev": 23595.0,
+        "staff": 8077.0,
+        "maint": 2573.0,
+        "energy": 2296.0,
+        "ga": 955.0,
+        "stores": 689.0,
+        "support": 534.0,
+        "rates": 247.0,
+        "other": 320.0,
+        "ebitda": 7904.0,
+        "ebit": -254.0,
+        "da": 5492.0,
+        "vap": 2666.0,
+        "opex": 15691.0,
+        "da_plus_vap": 8158.0
+      },
+      "25H1": {
+        "rev": 11509.0,
+        "staff": 4053.0,
+        "maint": 1273.0,
+        "energy": 1094.0,
+        "ga": 398.0,
+        "stores": 300.0,
+        "support": 255.0,
+        "rates": 116.0,
+        "other": 54.0,
+        "ebitda": 3966.0,
+        "ebit": 98.0,
+        "da": 2653.0,
+        "vap": 1215.0,
+        "opex": 7543.0,
+        "da_plus_vap": 3868.0
+      },
+      "26H1": {
+        "rev": 11850.0,
+        "staff": 4086.0,
+        "maint": 1293.0,
+        "energy": 1118.0,
+        "ga": 412.0,
+        "stores": 295.0,
+        "support": 295.0,
+        "rates": 130.0,
+        "other": 165.0,
+        "ebitda": 4056.0,
+        "ebit": -141.0,
+        "da": 2830.0,
+        "vap": 1367.0,
+        "opex": 7794.0,
+        "da_plus_vap": 4197.0
+      }
+    },
+    "hk_to_ttm_hkdm": {
+      "rev": 23936.0,
+      "opex": 15942.0,
+      "ebitda": 7994.0,
+      "da": 5669.0,
+      "vap": 2818.0,
+      "ebit": -493.0,
+      "staff": 8110.0,
+      "maint": 2593.0,
+      "energy": 2320.0,
+      "ga": 969.0,
+      "stores": 684.0,
+      "support": 574.0,
+      "rates": 261.0,
+      "other": 431.0
+    },
+    "headcount_and_staff_cost": {
+      "FY19": {
+        "headcount": 12211,
+        "staff_cost_hkdm": 6489.0,
+        "cost_per_employee_hkdk": 531.4
+      },
+      "FY20": {
+        "headcount": 11983,
+        "staff_cost_hkdm": 6317.0,
+        "cost_per_employee_hkdk": 527.2
+      },
+      "FY21": {
+        "headcount": 11688,
+        "staff_cost_hkdm": 6155.0,
+        "cost_per_employee_hkdk": 526.6
+      },
+      "FY22": {
+        "headcount": 11492,
+        "staff_cost_hkdm": 6341.0,
+        "cost_per_employee_hkdk": 551.8
+      },
+      "FY23": {
+        "headcount": 11728,
+        "staff_cost_hkdm": 6917.0,
+        "cost_per_employee_hkdk": 589.8
+      },
+      "FY24": {
+        "headcount": 12392,
+        "staff_cost_hkdm": 7636.0,
+        "cost_per_employee_hkdk": 616.2
+      },
+      "FY25": {
+        "headcount": 12777,
+        "staff_cost_hkdm": 8077.0,
+        "cost_per_employee_hkdk": 632.2
+      }
+    },
+    "maint_capex_vs_da": {
+      "fy24_maint_capex_hkdm": 11486,
+      "fy25_maint_capex_hkdm": 10115,
+      "25h1_maint_capex_hkdm": 4560,
+      "26h1_maint_capex_hkdm": 5360,
+      "ttm_maint_capex_hkdm": 10915,
+      "fy25_ratio_capex_to_da": 1.84,
+      "ttm_ratio_capex_to_da": 1.93,
+      "26h1_da_yoy_annualised_step_hkdm": 354,
+      "auc_23ye_hkdm": 14901,
+      "auc_24ye_hkdm": 18842,
+      "auc_25ye_hkdm": 22608,
+      "auc_comm_fy25_hkdm": 3476,
+      "auc_add_fy25_hkdm": 7252,
+      "net_capex_ex_da_ttm_hkdm": 5246,
+      "annual_da_step_15y_hkdm": 349.7,
+      "annual_da_step_20y_hkdm": 262.3
+    }
+  },
+  "module5_fy25_cash_interest_cross_check": {
+    "fy24_interest_paid": -2497,
+    "fy24_interest_received": 1177,
+    "fy24_net_interest": -1320,
+    "fy24_lease_capital_paid": -189,
+    "fy25_interest_paid": -2556,
+    "fy25_interest_received": 1613,
+    "fy25_net_interest": -943,
+    "fy25_lease_capital_paid": -255
+  },
+  "module6_breakeven_matrix_4x4": {
+    "base_ttm_ebit_hkdm": -493,
+    "blended_vap_on_hike_assumption_pct": 17.5,
+    "breakeven_hike_zero_cost_drag_pct": 3.24,
+    "breakeven_hike_at_450m_drag_pct": 6.19,
+    "matrix": [
+      {
+        "cost_da_net_drag_hkdm": 250,
+        "cells": {
+          "+0.00%": {
+            "net_fare_gain_hkdm": 0.0,
+            "projected_ebit_hkdm": -743.0,
+            "breakeven": false
+          },
+          "+2.00%": {
+            "net_fare_gain_hkdm": 304.5,
+            "projected_ebit_hkdm": -438.5,
+            "breakeven": false
+          },
+          "+3.39%": {
+            "net_fare_gain_hkdm": 516.1,
+            "projected_ebit_hkdm": -226.9,
+            "breakeven": false
+          },
+          "+4.81%": {
+            "net_fare_gain_hkdm": 732.3,
+            "projected_ebit_hkdm": -10.7,
+            "breakeven": false
+          }
+        }
+      },
+      {
+        "cost_da_net_drag_hkdm": 450,
+        "cells": {
+          "+0.00%": {
+            "net_fare_gain_hkdm": 0.0,
+            "projected_ebit_hkdm": -943.0,
+            "breakeven": false
+          },
+          "+2.00%": {
+            "net_fare_gain_hkdm": 304.5,
+            "projected_ebit_hkdm": -638.5,
+            "breakeven": false
+          },
+          "+3.39%": {
+            "net_fare_gain_hkdm": 516.1,
+            "projected_ebit_hkdm": -426.9,
+            "breakeven": false
+          },
+          "+4.81%": {
+            "net_fare_gain_hkdm": 732.3,
+            "projected_ebit_hkdm": -210.7,
+            "breakeven": false
+          }
+        }
+      },
+      {
+        "cost_da_net_drag_hkdm": 650,
+        "cells": {
+          "+0.00%": {
+            "net_fare_gain_hkdm": 0.0,
+            "projected_ebit_hkdm": -1143.0,
+            "breakeven": false
+          },
+          "+2.00%": {
+            "net_fare_gain_hkdm": 304.5,
+            "projected_ebit_hkdm": -838.5,
+            "breakeven": false
+          },
+          "+3.39%": {
+            "net_fare_gain_hkdm": 516.1,
+            "projected_ebit_hkdm": -626.9,
+            "breakeven": false
+          },
+          "+4.81%": {
+            "net_fare_gain_hkdm": 732.3,
+            "projected_ebit_hkdm": -410.7,
+            "breakeven": false
+          }
+        }
+      },
+      {
+        "cost_da_net_drag_hkdm": 900,
+        "cells": {
+          "+0.00%": {
+            "net_fare_gain_hkdm": 0.0,
+            "projected_ebit_hkdm": -1393.0,
+            "breakeven": false
+          },
+          "+2.00%": {
+            "net_fare_gain_hkdm": 304.5,
+            "projected_ebit_hkdm": -1088.5,
+            "breakeven": false
+          },
+          "+3.39%": {
+            "net_fare_gain_hkdm": 516.1,
+            "projected_ebit_hkdm": -876.9,
+            "breakeven": false
+          },
+          "+4.81%": {
+            "net_fare_gain_hkdm": 732.3,
+            "projected_ebit_hkdm": -660.7,
+            "breakeven": false
+          }
+        }
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "冻结总市值(HK$M)",
+      "actual": "193592.000618100",
+      "expected": "193592.00",
+      "diff": "0.000618100",
+      "tol": "0.05",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY19总客次(M)",
+      "actual": "1914.315",
+      "expected": "1914.3",
+      "diff": "0.015",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY20总客次(M)",
+      "actual": "1310.830",
+      "expected": "1310.8",
+      "diff": "0.030",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY21总客次(M)",
+      "actual": "1616.334",
+      "expected": "1616.3",
+      "diff": "0.034",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY22总客次(M)",
+      "actual": "1518.067",
+      "expected": "1518.1",
+      "diff": "0.033",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY23总客次(M)",
+      "actual": "1896.802",
+      "expected": "1896.8",
+      "diff": "0.002",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY24总客次(M)",
+      "actual": "1953.463",
+      "expected": "1953.5",
+      "diff": "0.037",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY25总客次(M)",
+      "actual": "1958.500",
+      "expected": "1958.5",
+      "diff": "0.000",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "25H1总客次(M)",
+      "actual": "963.7",
+      "expected": "963.7",
+      "diff": "0.0",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "26H1总客次(M)",
+      "actual": "975.4",
+      "expected": "975.4",
+      "diff": "0.0",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "TTM总客次(M)=1970.2",
+      "actual": "1970.200",
+      "expected": "1970.2",
+      "diff": "0.000",
+      "tol": "0.1",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "FY20五线加总营收==总客运营收",
+      "actual": "11896",
+      "expected": "11896",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY22五线加总营收==总客运营收",
+      "actual": "13404",
+      "expected": "13404",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY23五线加总营收==总客运营收",
+      "actual": "20131",
+      "expected": "20131",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24五线加总营收==总客运营收",
+      "actual": "23013",
+      "expected": "23013",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25五线加总营收==总客运营收",
+      "actual": "23595",
+      "expected": "23595",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "25H1五线加总营收==总客运营收",
+      "actual": "11509",
+      "expected": "11509",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1五线加总营收==总客运营收",
+      "actual": "11850",
+      "expected": "11850",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM五线加总==23936M",
+      "actual": "23936",
+      "expected": "23936",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM总客运营收==23936M",
+      "actual": "23936",
+      "expected": "23936",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY19反推五线合计≈官方19938M(容差35M)",
+      "actual": "19941.02211290359695694840004",
+      "expected": "19938",
+      "diff": "3.02211290359695694840004",
+      "tol": "35",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY21反推五线合计≈官方13177M(容差15M)",
+      "actual": "13177.89416051023812851080941",
+      "expected": "13177",
+      "diff": "0.89416051023812851080941",
+      "tol": "15",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "XRL+SCL年均固定年费倒付(M)",
+      "actual": "1514.2",
+      "expected": "1514.2",
+      "diff": "0.0",
+      "tol": "0.1",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1五线合计超额营收(M)量级校验",
+      "actual": "876.7",
+      "expected": "876.2",
+      "diff": "0.5",
+      "tol": "2.0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1高铁超额营收≈477.6M",
+      "actual": "477.6",
+      "expected": "477.6",
+      "diff": "0.0",
+      "tol": "2.0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1本地超额营收≈311.4M",
+      "actual": "311.4",
+      "expected": "311.4",
+      "diff": "0.0",
+      "tol": "2.0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1机铁均价接近账面(容差1港元)",
+      "actual": "66.88",
+      "expected": "66.38",
+      "diff": "0.50",
+      "tol": "1.0",
+      "unit": "HK$",
+      "passed": true
+    },
+    {
+      "name": "26H1轻铁巴士均价几乎相等(容差0.1港元)",
+      "actual": "3.32",
+      "expected": "3.33",
+      "diff": "0.01",
+      "tol": "0.1",
+      "unit": "HK$",
+      "passed": true
+    },
+    {
+      "name": "FY24五线超额非单一票价收入≈2230.5M(贴近KCRC双向倒付2145M)",
+      "actual": "2230.5",
+      "expected": "2230.5",
+      "diff": "0.0",
+      "tol": "2.0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25五线超额非单一票价收入≈1923.6M(贴近KCRC双向倒付1836M)",
+      "actual": "1923.6",
+      "expected": "1923.6",
+      "diff": "0.0",
+      "tol": "2.0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1超额非单一票价收入较25H1收缩-8.1%",
+      "actual": "-8.073817762399077277970011530",
+      "expected": "-8.07",
+      "diff": "0.003817762399077277970011530",
+      "tol": "0.1",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "跨境份额较FY23下滑-5.1pct",
+      "actual": "-5.1",
+      "expected": "-5.1",
+      "diff": "0.0",
+      "tol": "0",
+      "unit": "pct",
+      "passed": true
+    },
+    {
+      "name": "机场份额较FY19下滑-3.8pct",
+      "actual": "-3.8",
+      "expected": "-3.8",
+      "diff": "0.0",
+      "tol": "0",
+      "unit": "pct",
+      "passed": true
+    },
+    {
+      "name": "机场份额5M26同比下滑-1.0pct",
+      "actual": "-1.0",
+      "expected": "-1.0",
+      "diff": "0.0",
+      "tol": "0",
+      "unit": "pct",
+      "passed": true
+    },
+    {
+      "name": "26H1机铁收入同比≈+6.5%",
+      "actual": "6.467661691542288557213930300",
+      "expected": "6.5",
+      "diff": "0.032338308457711442786069700",
+      "tol": "0.1",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "26H1机铁均价同比≈+5.7%",
+      "actual": "5.751155010355265254102278200",
+      "expected": "5.75",
+      "diff": "0.001155010355265254102278200",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "官网月度26H1(domestic)==26IR中报",
+      "actual": "789.642",
+      "expected": "789.6",
+      "diff": "0.042",
+      "tol": "0.06",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "官网月度26H1(airport_express)==26IR中报",
+      "actual": "6.444",
+      "expected": "6.4",
+      "diff": "0.044",
+      "tol": "0.06",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "官网月度26H1(cross_boundary)==26IR中报",
+      "actual": "55.384",
+      "expected": "55.4",
+      "diff": "0.016",
+      "tol": "0.06",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "官网月度26H1(lr_bus)==26IR中报",
+      "actual": "107.381",
+      "expected": "107.4",
+      "diff": "0.019",
+      "tol": "0.06",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "官网月度26H1(hsr)==26IR中报",
+      "actual": "16.612",
+      "expected": "16.6",
+      "diff": "0.012",
+      "tol": "0.06",
+      "unit": "M",
+      "passed": true
+    },
+    {
+      "name": "2025/26 FAM算式=+1.45%",
+      "actual": "1.45",
+      "expected": "1.45",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "2026/27 FAM算式=+2.85%",
+      "actual": "2.85",
+      "expected": "2.85",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "既有递延合计=+1.96%",
+      "actual": "1.96",
+      "expected": "1.96",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "2026/27递延拆分=2.85%",
+      "actual": "2.85",
+      "expected": "2.85",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "总递延=+4.81%",
+      "actual": "4.81",
+      "expected": "4.81",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "2027/28拟追回合计=+3.39%",
+      "actual": "3.39",
+      "expected": "3.39",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "2024/25 FAM算式=+3.20%",
+      "actual": "3.20",
+      "expected": "3.20",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "VAP档位1+2满额=625M",
+      "actual": "625.00",
+      "expected": "625",
+      "diff": "0.00",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM VAP=3502M",
+      "actual": "3502",
+      "expected": "3502",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY19 VAP公式反向闭合",
+      "actual": "2582.999999999999999999999998",
+      "expected": "2583",
+      "diff": "2E-24",
+      "tol": "0.01",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY23 VAP公式反向闭合",
+      "actual": "2354.999999999999999999999999",
+      "expected": "2355",
+      "diff": "1E-24",
+      "tol": "0.01",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24 VAP公式反向闭合",
+      "actual": "3025.000000000000000000000001",
+      "expected": "3025",
+      "diff": "1E-24",
+      "tol": "0.01",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25 VAP公式反向闭合",
+      "actual": "3330.000000000000000000000000",
+      "expected": "3330",
+      "diff": "0E-24",
+      "tol": "0.01",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24分部VAP加总闭合",
+      "actual": "3025",
+      "expected": "3025",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25分部VAP加总闭合",
+      "actual": "3330",
+      "expected": "3330",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "25H1分部VAP加总闭合",
+      "actual": "1534",
+      "expected": "1534",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1分部VAP加总闭合",
+      "actual": "1706",
+      "expected": "1706",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM客运分部VAP=2818M",
+      "actual": "2818",
+      "expected": "2818",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25 VAP客运占比≈80.06%",
+      "actual": "80.06006006006006006006006006",
+      "expected": "80.06",
+      "diff": "0.00006006006006006006006006",
+      "tol": "0.01",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "25H1现金付VAP==FY24计提VAP",
+      "actual": "3025",
+      "expected": "3025",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25现金付FAP+VAP==750+3025",
+      "actual": "3775",
+      "expected": "3775",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1现金付VAP==FY25计提VAP",
+      "actual": "3330",
+      "expected": "3330",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM现金付FAP+VAP==4080M",
+      "actual": "4080",
+      "expected": "4080",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25港铁毛付FAP+VAP=4080M",
+      "actual": "4080",
+      "expected": "4080",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25 KCRC净年费反算双向倒付=1836M",
+      "actual": "1836",
+      "expected": "1836",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24 KCRC净年费反算双向倒付=2145M",
+      "actual": "2145",
+      "expected": "2145",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25双向倒付高于XRL+SCL均值(差额321.8M)",
+      "actual": "321.8",
+      "expected": "321.8",
+      "diff": "0.0",
+      "tol": "0.1",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM FAP+VAP丧失税盾≈701.58M",
+      "actual": "701.580",
+      "expected": "701.58",
+      "diff": "0.000",
+      "tol": "0.1",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY19 客运EBITDA==rev-8项Opex",
+      "actual": "5909",
+      "expected": "5909",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY20 客运EBITDA==rev-8项Opex",
+      "actual": "-422",
+      "expected": "-422",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY21 客运EBITDA==rev-8项Opex",
+      "actual": "834",
+      "expected": "834",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY22 客运EBITDA==rev-8项Opex",
+      "actual": "691",
+      "expected": "691",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY23 客运EBITDA==rev-8项Opex",
+      "actual": "5954",
+      "expected": "5954",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24 客运EBITDA==rev-8项Opex",
+      "actual": "7694",
+      "expected": "7694",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24 客运EBIT==EBITDA-DA-VAP",
+      "actual": "-63",
+      "expected": "-63",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25 客运EBITDA==rev-8项Opex",
+      "actual": "7904",
+      "expected": "7904",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25 客运EBIT==EBITDA-DA-VAP",
+      "actual": "-254",
+      "expected": "-254",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "25H1 客运EBITDA==rev-8项Opex",
+      "actual": "3966",
+      "expected": "3966",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "25H1 客运EBIT==EBITDA-DA-VAP",
+      "actual": "98",
+      "expected": "98",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1 客运EBITDA==rev-8项Opex",
+      "actual": "4056",
+      "expected": "4056",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "26H1 客运EBIT==EBITDA-DA-VAP",
+      "actual": "-141",
+      "expected": "-141",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM客运EBIT=-493M",
+      "actual": "-493",
+      "expected": "-493",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM客运D&A=5669M",
+      "actual": "5669",
+      "expected": "5669",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM客运VAP=2818M",
+      "actual": "2818",
+      "expected": "2818",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM客运员工成本占比≈50.85%",
+      "actual": "50.87191067620122945678083051",
+      "expected": "50.85",
+      "diff": "0.02191067620122945678083051",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY22->FY25客运人数增+11.18%",
+      "actual": "11.18169161155586494953010790",
+      "expected": "11.18",
+      "diff": "0.00169161155586494953010790",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY19->FY25人均员工成本增+19.0%",
+      "actual": "18.95827151174479618870366500",
+      "expected": "18.97",
+      "diff": "0.01172848825520381129633500",
+      "tol": "0.1",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "TTM既有铁路维护Capex=10915M",
+      "actual": "10915",
+      "expected": "10915",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "TTM维护Capex/客运D&A≈1.93×",
+      "actual": "1.925383665549479626036337978",
+      "expected": "1.93",
+      "diff": "0.004616334450520373963662022",
+      "tol": "0.01",
+      "unit": "x",
+      "passed": true
+    },
+    {
+      "name": "26H1维护Capex/客运D&A≈1.89×",
+      "actual": "1.893992932862190812720848057",
+      "expected": "1.89",
+      "diff": "0.003992932862190812720848057",
+      "tol": "0.01",
+      "unit": "x",
+      "passed": true
+    },
+    {
+      "name": "26H1客运D&A同比增+6.67%",
+      "actual": "6.671692423671315491895966800",
+      "expected": "6.67",
+      "diff": "0.001692423671315491895966800",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY25 AUC增长率≈+19.99%",
+      "actual": "19.98726249867317694512259850",
+      "expected": "19.99",
+      "diff": "0.00273750132682305487740150",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY23YE->25YE AUC增+51.72%",
+      "actual": "51.72136098248439702033420580",
+      "expected": "51.72",
+      "diff": "0.00136098248439702033420580",
+      "tol": "0.02",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "FY25 AUC新增/转固=2.09×",
+      "actual": "2.086306098964326812428078251",
+      "expected": "2.09",
+      "diff": "0.003693901035673187571921749",
+      "tol": "0.01",
+      "unit": "x",
+      "passed": true
+    },
+    {
+      "name": "26H1客运D&A同比折年增+354M",
+      "actual": "354",
+      "expected": "354",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "15年折旧斜率验证≈350M/年",
+      "actual": "349.7333333333333333333333333",
+      "expected": "349.7",
+      "diff": "0.0333333333333333333333333",
+      "tol": "0.5",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY25现金净利息=-943M(精确闭合)",
+      "actual": "-943",
+      "expected": "-943",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "FY24现金净利息=-1320M(精确闭合)",
+      "actual": "-1320",
+      "expected": "-1320",
+      "diff": "0",
+      "tol": "0",
+      "unit": "HK$M",
+      "passed": true
+    },
+    {
+      "name": "零成本增量下扭亏临界涨幅≈3.24%",
+      "actual": "3.238090517182580630427438187",
+      "expected": "3.24",
+      "diff": "0.001909482817419369572561813",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    },
+    {
+      "name": "成本+4.5亿下扭亏临界涨幅≈6.19%",
+      "actual": "6.193751232663638001000150529",
+      "expected": "6.19",
+      "diff": "0.003751232663638001000150529",
+      "tol": "0.05",
+      "unit": "%",
+      "passed": true
+    }
+  ]
+}
