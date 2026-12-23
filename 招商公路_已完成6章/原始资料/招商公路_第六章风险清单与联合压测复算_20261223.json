@@ -1,0 +1,1638 @@
+{
+  "meta": {
+    "company": "招商公路",
+    "code": "001965.SZ",
+    "chapter": "第6章 统一风险清单、2026Q4E-2029E 联合三表压测与双向反证检查",
+    "trade_date": "2026-12-22",
+    "close_price": 10.66,
+    "total_shares": 6795094992,
+    "market_cap_yi": 724.3571,
+    "fx_hkd_cny": 0.85631,
+    "fx_usd_cny": 6.706,
+    "prior_assertions_verified": "461/461",
+    "prior_assertions_failed": 0,
+    "ch6_assertions_passed": 296,
+    "ch6_assertions_failed": 0
+  },
+  "anchor_q3_2026": {
+    "cash_yi": 101.0842,
+    "cash_unrestricted_yi": 100.3216,
+    "cash_restricted_yi": 0.7626,
+    "lt_eq_inv_yi": 587.2507,
+    "fvoci_yi": 8.498,
+    "intang_yi": 846.4801,
+    "ap_yi": 57.1068,
+    "ap_delta_vs_25ye_yi": 29.6225,
+    "total_assets_yi": 1652.4197,
+    "total_liab_yi": 704.8151,
+    "perp_yi": 73.1637,
+    "eq_attrib_yi": 773.1192,
+    "eq_common_yi": 699.9555,
+    "bvps_common_yuan": 10.3009,
+    "pb_common_x": 1.0349,
+    "eq_minority_yi": 174.4854,
+    "all_debt_strict_yi": 547.1,
+    "broad_debt_strict_yi": 620.26,
+    "net_all_strict_yi": 446.01,
+    "net_broad_strict_yi": 519.18,
+    "ev_broad_strict_yi": 1418.02,
+    "ev_ebitda_fy25_strict_x": 12.61
+  },
+  "table_a_q4_and_fy26e": {
+    "I_optimistic": {
+      "name": "I｜乐观着陆",
+      "desc": "温和减值-1.0亿+联营旺季9.8亿",
+      "q4_26": {
+        "ebitda_ex_inv": 17.8,
+        "ebitda_incl": 27.6,
+        "assoc_inc": 9.8,
+        "imp": -1.0,
+        "tax": 1.39,
+        "minority": 1.77,
+        "attrib": 9.82,
+        "ord_np": 9.42,
+        "ocf": 19.2,
+        "assoc_div_cash": 6.7,
+        "capex_and_ap_cash": 12.0,
+        "true_fcfe": 7.11
+      },
+      "fy26e": {
+        "rev_incl_ifric": 156.97,
+        "assoc_inc": 47.01,
+        "attrib": 49.96,
+        "ord_np": 48.59,
+        "ocf": 66.7,
+        "assoc_div_cash": 31.63,
+        "capex_and_ap_cash": 30.02,
+        "true_fcfe": 45.73,
+        "ebitda_incl_est": 106.78,
+        "end_cash": 108.19,
+        "end_broad_debt": 620.26,
+        "end_net_broad_debt": 512.07,
+        "end_min_eq": 174.06,
+        "end_common_eq": 709.38,
+        "end_bvps": 10.4395,
+        "pb_at_1066": 1.0211,
+        "pe_at_1066": 14.91,
+        "roe_pct": 6.95,
+        "implied_fy26_dps_at_55pct": 0.3933
+      }
+    },
+    "II_base": {
+      "name": "II｜基准着陆",
+      "desc": "年末减值-2.2亿+联营9.0亿",
+      "q4_26": {
+        "ebitda_ex_inv": 16.9,
+        "ebitda_incl": 25.9,
+        "assoc_inc": 9.0,
+        "imp": -2.2,
+        "tax": 0.83,
+        "minority": 1.37,
+        "attrib": 7.76,
+        "ord_np": 7.35,
+        "ocf": 18.1,
+        "assoc_div_cash": 6.2,
+        "capex_and_ap_cash": 14.5,
+        "true_fcfe": 2.26
+      },
+      "fy26e": {
+        "rev_incl_ifric": 156.47,
+        "assoc_inc": 46.21,
+        "attrib": 47.89,
+        "ord_np": 46.53,
+        "ocf": 65.6,
+        "assoc_div_cash": 31.13,
+        "capex_and_ap_cash": 32.52,
+        "true_fcfe": 40.88,
+        "ebitda_incl_est": 105.08,
+        "end_cash": 103.34,
+        "end_broad_debt": 620.26,
+        "end_net_broad_debt": 516.92,
+        "end_min_eq": 173.46,
+        "end_common_eq": 707.31,
+        "end_bvps": 10.4091,
+        "pb_at_1066": 1.0241,
+        "pe_at_1066": 15.57,
+        "roe_pct": 6.66,
+        "implied_fy26_dps_at_55pct": 0.3766
+      }
+    },
+    "III_stress": {
+      "name": "III｜承压着陆",
+      "desc": "重演25Q4级减值-3.5亿+联营8.2亿",
+      "q4_26": {
+        "ebitda_ex_inv": 16.0,
+        "ebitda_incl": 24.2,
+        "assoc_inc": 8.2,
+        "imp": -3.5,
+        "tax": 0.25,
+        "minority": 0.96,
+        "attrib": 5.64,
+        "ord_np": 5.24,
+        "ocf": 17.0,
+        "assoc_div_cash": 5.5,
+        "capex_and_ap_cash": 16.0,
+        "true_fcfe": -1.69
+      },
+      "fy26e": {
+        "rev_incl_ifric": 156.27,
+        "assoc_inc": 45.41,
+        "attrib": 45.77,
+        "ord_np": 44.41,
+        "ocf": 64.5,
+        "assoc_div_cash": 30.43,
+        "capex_and_ap_cash": 34.02,
+        "true_fcfe": 36.93,
+        "ebitda_incl_est": 103.38,
+        "end_cash": 99.39,
+        "end_broad_debt": 620.26,
+        "end_net_broad_debt": 520.87,
+        "end_min_eq": 172.94,
+        "end_common_eq": 705.19,
+        "end_bvps": 10.378,
+        "pb_at_1066": 1.0272,
+        "pe_at_1066": 16.31,
+        "roe_pct": 6.37,
+        "implied_fy26_dps_at_55pct": 0.3595
+      }
+    },
+    "IV_extreme": {
+      "name": "IV｜极端洗澡",
+      "desc": "减值-5.5亿(路产+两金+僵尸补提)",
+      "q4_26": {
+        "ebitda_ex_inv": 15.0,
+        "ebitda_incl": 22.5,
+        "assoc_inc": 7.5,
+        "imp": -5.5,
+        "tax": 0.0,
+        "minority": 0.5,
+        "attrib": 2.54,
+        "ord_np": 2.14,
+        "ocf": 15.8,
+        "assoc_div_cash": 4.8,
+        "capex_and_ap_cash": 17.5,
+        "true_fcfe": -5.74
+      },
+      "fy26e": {
+        "rev_incl_ifric": 155.97,
+        "assoc_inc": 44.71,
+        "attrib": 42.67,
+        "ord_np": 41.31,
+        "ocf": 63.3,
+        "assoc_div_cash": 29.73,
+        "capex_and_ap_cash": 35.52,
+        "true_fcfe": 32.88,
+        "ebitda_incl_est": 101.68,
+        "end_cash": 95.34,
+        "end_broad_debt": 620.26,
+        "end_net_broad_debt": 524.92,
+        "end_min_eq": 172.39,
+        "end_common_eq": 702.09,
+        "end_bvps": 10.3324,
+        "pb_at_1066": 1.0317,
+        "pe_at_1066": 17.53,
+        "roe_pct": 5.94,
+        "implied_fy26_dps_at_55pct": 0.3344
+      }
+    }
+  },
+  "table_b_2027_2029e": {
+    "I-A": {
+      "name": "I-A｜顺风修法（惯性）",
+      "desc": "条例修订打开延寿预期，北仑港过渡续期，守55%派息无REIT扩募",
+      "start_q4": "I_optimistic",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 69.0,
+          "assoc_inc": 46.8,
+          "assoc_payout_pct": 72.0,
+          "ebitda_incl": 116.35,
+          "int_exp": 12.86,
+          "int_inc": 1.19,
+          "imp": -1.2,
+          "tax": 5.95,
+          "minority": 5.59,
+          "perp_int": 1.61,
+          "attrib": 50.15,
+          "ord_np": 48.55,
+          "roe_pct": 6.74,
+          "ocf": 63.74,
+          "assoc_div_cash": 34.25,
+          "capex_and_ap_cash": 35.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 38.43,
+          "all_in_fcfe": 38.43,
+          "common_div": 26.73,
+          "dps_yuan": 0.3933,
+          "div_cover_x": 1.44,
+          "end_cash": 105.0,
+          "end_broad_debt": 605.37,
+          "end_net_broad_debt": 500.37,
+          "net_broad_to_ebitda_x": 4.3,
+          "end_min_eq": 174.56,
+          "end_common_eq": 731.19,
+          "bvps_yuan": 10.7606
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 70.8,
+          "assoc_inc": 48.67,
+          "assoc_payout_pct": 74.0,
+          "ebitda_incl": 120.05,
+          "int_exp": 12.24,
+          "int_inc": 1.21,
+          "imp": -1.2,
+          "tax": 6.43,
+          "minority": 6.07,
+          "perp_int": 1.61,
+          "attrib": 53.02,
+          "ord_np": 51.41,
+          "roe_pct": 6.91,
+          "ocf": 65.08,
+          "assoc_div_cash": 36.6,
+          "capex_and_ap_cash": 39.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 38.53,
+          "all_in_fcfe": 38.53,
+          "common_div": 26.7,
+          "dps_yuan": 0.3929,
+          "div_cover_x": 1.44,
+          "end_cash": 105.0,
+          "end_broad_debt": 593.54,
+          "end_net_broad_debt": 488.54,
+          "net_broad_to_ebitda_x": 4.07,
+          "end_min_eq": 175.06,
+          "end_common_eq": 755.91,
+          "bvps_yuan": 11.1243
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 73.0,
+          "assoc_inc": 50.62,
+          "assoc_payout_pct": 75.0,
+          "ebitda_incl": 124.22,
+          "int_exp": 11.71,
+          "int_inc": 1.26,
+          "imp": -1.2,
+          "tax": 6.95,
+          "minority": 6.59,
+          "perp_int": 1.61,
+          "attrib": 56.03,
+          "ord_np": 54.42,
+          "roe_pct": 7.08,
+          "ocf": 66.81,
+          "assoc_div_cash": 38.57,
+          "capex_and_ap_cash": 35.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 46.56,
+          "all_in_fcfe": 46.56,
+          "common_div": 28.28,
+          "dps_yuan": 0.4161,
+          "div_cover_x": 1.65,
+          "end_cash": 105.0,
+          "end_broad_debt": 575.26,
+          "end_net_broad_debt": 470.26,
+          "net_broad_to_ebitda_x": 3.79,
+          "end_min_eq": 175.56,
+          "end_common_eq": 782.05,
+          "bvps_yuan": 11.5091
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": 123.51,
+        "all_in_fcfe": 123.51,
+        "common_div": 81.7,
+        "div_29e_yield_on_1066_pct": 3.9
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 9.21,
+            "irr_pct": -0.82
+          },
+          "0.90x": {
+            "exit_px": 10.36,
+            "irr_pct": 2.84
+          },
+          "1.0349x": {
+            "exit_px": 11.91,
+            "irr_pct": 7.39
+          },
+          "1.15x": {
+            "exit_px": 13.24,
+            "irr_pct": 10.98
+          },
+          "1.30x": {
+            "exit_px": 14.96,
+            "irr_pct": 15.33
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 7.86,
+            "irr_pct": -5.48
+          },
+          "11.0x": {
+            "exit_px": 10.6,
+            "irr_pct": 3.59
+          },
+          "12.61x": {
+            "exit_px": 13.55,
+            "irr_pct": 11.8
+          },
+          "13.5x": {
+            "exit_px": 15.17,
+            "irr_pct": 15.85
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 9.61,
+            "irr_pct": 0.5
+          },
+          "14.0x": {
+            "exit_px": 11.21,
+            "irr_pct": 5.4
+          },
+          "16.18x": {
+            "exit_px": 12.96,
+            "irr_pct": 10.25
+          },
+          "18.0x": {
+            "exit_px": 14.42,
+            "irr_pct": 14.0
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 9.46,
+            "req_pb": 0.82,
+            "req_ev_ebitda": 10.37,
+            "req_pe": 11.81
+          },
+          "8pct": {
+            "exit_px": 12.13,
+            "req_pb": 1.05,
+            "req_ev_ebitda": 11.83,
+            "req_pe": 15.14
+          },
+          "10pct": {
+            "exit_px": 12.86,
+            "req_pb": 1.12,
+            "req_ev_ebitda": 12.24,
+            "req_pe": 16.06
+          }
+        }
+      }
+    },
+    "I-B": {
+      "name": "I-B｜顺风+扩募改革",
+      "desc": "27/29E各扩募REIT回现25亿+压降财司负利差+派息提至60%",
+      "start_q4": "I_optimistic",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 67.2,
+          "assoc_inc": 46.8,
+          "assoc_payout_pct": 72.0,
+          "ebitda_incl": 114.55,
+          "int_exp": 12.58,
+          "int_inc": 1.84,
+          "imp": -1.2,
+          "tax": 5.98,
+          "minority": 5.62,
+          "perp_int": 1.61,
+          "attrib": 50.21,
+          "ord_np": 48.61,
+          "roe_pct": 6.74,
+          "ocf": 62.56,
+          "assoc_div_cash": 34.25,
+          "capex_and_ap_cash": 35.0,
+          "inv_pay": 3.0,
+          "reits_cash": 25.0,
+          "true_fcfe_core": 37.52,
+          "all_in_fcfe": 62.52,
+          "common_div": 29.16,
+          "dps_yuan": 0.4291,
+          "div_cover_x": 1.29,
+          "end_cash": 105.0,
+          "end_broad_debt": 583.71,
+          "end_net_broad_debt": 478.71,
+          "net_broad_to_ebitda_x": 4.18,
+          "end_min_eq": 174.56,
+          "end_common_eq": 732.33,
+          "bvps_yuan": 10.7773
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 69.0,
+          "assoc_inc": 48.67,
+          "assoc_payout_pct": 74.0,
+          "ebitda_incl": 118.25,
+          "int_exp": 11.49,
+          "int_inc": 1.84,
+          "imp": -1.2,
+          "tax": 6.58,
+          "minority": 6.22,
+          "perp_int": 1.61,
+          "attrib": 53.31,
+          "ord_np": 51.7,
+          "roe_pct": 6.95,
+          "ocf": 63.76,
+          "assoc_div_cash": 36.6,
+          "capex_and_ap_cash": 39.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 37.96,
+          "all_in_fcfe": 37.96,
+          "common_div": 29.16,
+          "dps_yuan": 0.4292,
+          "div_cover_x": 1.3,
+          "end_cash": 105.0,
+          "end_broad_debt": 574.91,
+          "end_net_broad_debt": 469.91,
+          "net_broad_to_ebitda_x": 3.97,
+          "end_min_eq": 175.06,
+          "end_common_eq": 754.87,
+          "bvps_yuan": 11.109
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 69.4,
+          "assoc_inc": 50.62,
+          "assoc_payout_pct": 75.0,
+          "ebitda_incl": 120.62,
+          "int_exp": 11.04,
+          "int_inc": 1.89,
+          "imp": -1.2,
+          "tax": 6.88,
+          "minority": 6.52,
+          "perp_int": 1.61,
+          "attrib": 55.88,
+          "ord_np": 54.27,
+          "roe_pct": 7.06,
+          "ocf": 63.91,
+          "assoc_div_cash": 38.57,
+          "capex_and_ap_cash": 35.0,
+          "inv_pay": 3.0,
+          "reits_cash": 25.0,
+          "true_fcfe_core": 44.33,
+          "all_in_fcfe": 69.33,
+          "common_div": 31.02,
+          "dps_yuan": 0.4565,
+          "div_cover_x": 1.43,
+          "end_cash": 105.0,
+          "end_broad_debt": 536.59,
+          "end_net_broad_debt": 431.59,
+          "net_broad_to_ebitda_x": 3.58,
+          "end_min_eq": 175.56,
+          "end_common_eq": 781.62,
+          "bvps_yuan": 11.5027
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": 119.82,
+        "all_in_fcfe": 169.82,
+        "common_div": 89.34,
+        "div_29e_yield_on_1066_pct": 4.28
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 9.2,
+            "irr_pct": -0.47
+          },
+          "0.90x": {
+            "exit_px": 10.35,
+            "irr_pct": 3.18
+          },
+          "1.0349x": {
+            "exit_px": 11.9,
+            "irr_pct": 7.71
+          },
+          "1.15x": {
+            "exit_px": 13.23,
+            "irr_pct": 11.29
+          },
+          "1.30x": {
+            "exit_px": 14.95,
+            "irr_pct": 15.63
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 7.93,
+            "irr_pct": -4.85
+          },
+          "11.0x": {
+            "exit_px": 10.59,
+            "irr_pct": 3.9
+          },
+          "12.61x": {
+            "exit_px": 13.45,
+            "irr_pct": 11.87
+          },
+          "13.5x": {
+            "exit_px": 15.03,
+            "irr_pct": 15.81
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 9.58,
+            "irr_pct": 0.77
+          },
+          "14.0x": {
+            "exit_px": 11.18,
+            "irr_pct": 5.65
+          },
+          "16.18x": {
+            "exit_px": 12.92,
+            "irr_pct": 10.49
+          },
+          "18.0x": {
+            "exit_px": 14.38,
+            "irr_pct": 14.22
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 9.35,
+            "req_pb": 0.81,
+            "req_ev_ebitda": 10.3,
+            "req_pe": 11.7
+          },
+          "8pct": {
+            "exit_px": 12.01,
+            "req_pb": 1.04,
+            "req_ev_ebitda": 11.8,
+            "req_pe": 15.03
+          },
+          "10pct": {
+            "exit_px": 12.74,
+            "req_pb": 1.11,
+            "req_ev_ebitda": 12.21,
+            "req_pe": 15.95
+          }
+        }
+      }
+    },
+    "II": {
+      "name": "II｜基准磨合",
+      "desc": "北仑港27底到期+京津塘分流-15%+守55%派息(缺口增债)",
+      "start_q4": "II_base",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 66.8,
+          "assoc_inc": 45.45,
+          "assoc_payout_pct": 68.0,
+          "ebitda_incl": 112.77,
+          "int_exp": 13.13,
+          "int_inc": 1.09,
+          "imp": -2.0,
+          "tax": 5.15,
+          "minority": 4.79,
+          "perp_int": 1.61,
+          "attrib": 47.18,
+          "ord_np": 45.58,
+          "roe_pct": 6.35,
+          "ocf": 61.73,
+          "assoc_div_cash": 31.43,
+          "capex_and_ap_cash": 45.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 23.32,
+          "all_in_fcfe": 23.32,
+          "common_div": 25.59,
+          "dps_yuan": 0.3766,
+          "div_cover_x": 0.91,
+          "end_cash": 101.08,
+          "end_broad_debt": 620.26,
+          "end_net_broad_debt": 519.19,
+          "net_broad_to_ebitda_x": 4.6,
+          "end_min_eq": 173.66,
+          "end_common_eq": 727.3,
+          "bvps_yuan": 10.7032
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 64.5,
+          "assoc_inc": 45.9,
+          "assoc_payout_pct": 68.0,
+          "ebitda_incl": 110.92,
+          "int_exp": 13.13,
+          "int_inc": 1.06,
+          "imp": -2.0,
+          "tax": 4.67,
+          "minority": 4.31,
+          "perp_int": 1.61,
+          "attrib": 46.67,
+          "ord_np": 45.06,
+          "roe_pct": 6.11,
+          "ocf": 59.89,
+          "assoc_div_cash": 31.73,
+          "capex_and_ap_cash": 49.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 17.69,
+          "all_in_fcfe": 17.69,
+          "common_div": 25.07,
+          "dps_yuan": 0.3689,
+          "div_cover_x": 0.71,
+          "end_cash": 95.0,
+          "end_broad_debt": 621.57,
+          "end_net_broad_debt": 526.57,
+          "net_broad_to_ebitda_x": 4.75,
+          "end_min_eq": 173.86,
+          "end_common_eq": 747.29,
+          "bvps_yuan": 10.9975
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 65.5,
+          "assoc_inc": 46.36,
+          "assoc_payout_pct": 68.0,
+          "ebitda_incl": 112.39,
+          "int_exp": 13.16,
+          "int_inc": 1.0,
+          "imp": -2.0,
+          "tax": 4.7,
+          "minority": 4.34,
+          "perp_int": 1.61,
+          "attrib": 47.19,
+          "ord_np": 45.59,
+          "roe_pct": 6.02,
+          "ocf": 60.8,
+          "assoc_div_cash": 32.05,
+          "capex_and_ap_cash": 43.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 24.89,
+          "all_in_fcfe": 24.89,
+          "common_div": 24.79,
+          "dps_yuan": 0.3648,
+          "div_cover_x": 1.0,
+          "end_cash": 95.1,
+          "end_broad_debt": 621.57,
+          "end_net_broad_debt": 526.47,
+          "net_broad_to_ebitda_x": 4.68,
+          "end_min_eq": 174.06,
+          "end_common_eq": 768.09,
+          "bvps_yuan": 11.3037
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": 65.9,
+        "all_in_fcfe": 65.9,
+        "common_div": 75.44,
+        "div_29e_yield_on_1066_pct": 3.42
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 9.04,
+            "irr_pct": -1.67
+          },
+          "0.90x": {
+            "exit_px": 10.17,
+            "irr_pct": 1.98
+          },
+          "1.0349x": {
+            "exit_px": 11.7,
+            "irr_pct": 6.52
+          },
+          "1.15x": {
+            "exit_px": 13.0,
+            "irr_pct": 10.1
+          },
+          "1.30x": {
+            "exit_px": 14.69,
+            "irr_pct": 14.44
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 5.4,
+            "irr_pct": -15.88
+          },
+          "11.0x": {
+            "exit_px": 7.88,
+            "irr_pct": -5.73
+          },
+          "12.61x": {
+            "exit_px": 10.55,
+            "irr_pct": 3.13
+          },
+          "13.5x": {
+            "exit_px": 12.02,
+            "irr_pct": 7.43
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 8.05,
+            "irr_pct": -5.12
+          },
+          "14.0x": {
+            "exit_px": 9.39,
+            "irr_pct": -0.51
+          },
+          "16.18x": {
+            "exit_px": 10.85,
+            "irr_pct": 4.06
+          },
+          "18.0x": {
+            "exit_px": 12.08,
+            "irr_pct": 7.58
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 9.55,
+            "req_pb": 0.84,
+            "req_ev_ebitda": 12.01,
+            "req_pe": 14.23
+          },
+          "8pct": {
+            "exit_px": 12.23,
+            "req_pb": 1.08,
+            "req_ev_ebitda": 13.62,
+            "req_pe": 18.22
+          },
+          "10pct": {
+            "exit_px": 12.96,
+            "req_pb": 1.15,
+            "req_ev_ebitda": 14.07,
+            "req_pe": 19.32
+          }
+        }
+      }
+    },
+    "III": {
+      "name": "III｜扩建挤压",
+      "desc": "京津塘+甬台温双洪峰共振+兑现率跌至63%+死守55%",
+      "start_q4": "III_stress",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 64.5,
+          "assoc_inc": 43.56,
+          "assoc_payout_pct": 63.0,
+          "ebitda_incl": 108.54,
+          "int_exp": 13.95,
+          "int_inc": 0.99,
+          "imp": -2.8,
+          "tax": 4.1,
+          "minority": 3.74,
+          "perp_int": 1.61,
+          "attrib": 43.15,
+          "ord_np": 41.54,
+          "roe_pct": 5.82,
+          "ocf": 59.9,
+          "assoc_div_cash": 27.92,
+          "capex_and_ap_cash": 55.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": 7.16,
+          "all_in_fcfe": 7.16,
+          "common_div": 24.43,
+          "dps_yuan": 0.3595,
+          "div_cover_x": 0.29,
+          "end_cash": 95.0,
+          "end_broad_debt": 633.14,
+          "end_net_broad_debt": 538.14,
+          "net_broad_to_ebitda_x": 4.96,
+          "end_min_eq": 172.44,
+          "end_common_eq": 722.31,
+          "bvps_yuan": 10.6298
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 60.8,
+          "assoc_inc": 43.12,
+          "assoc_payout_pct": 63.0,
+          "ebitda_incl": 104.4,
+          "int_exp": 14.56,
+          "int_inc": 0.95,
+          "imp": -2.8,
+          "tax": 3.01,
+          "minority": 2.65,
+          "perp_int": 1.85,
+          "attrib": 40.53,
+          "ord_np": 38.68,
+          "roe_pct": 5.3,
+          "ocf": 57.24,
+          "assoc_div_cash": 27.65,
+          "capex_and_ap_cash": 64.0,
+          "inv_pay": 4.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -6.52,
+          "all_in_fcfe": -6.52,
+          "common_div": 22.85,
+          "dps_yuan": 0.3362,
+          "div_cover_x": -0.29,
+          "end_cash": 95.0,
+          "end_broad_debt": 662.51,
+          "end_net_broad_debt": 567.51,
+          "net_broad_to_ebitda_x": 5.44,
+          "end_min_eq": 171.94,
+          "end_common_eq": 738.14,
+          "bvps_yuan": 10.8628
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 59.6,
+          "assoc_inc": 42.69,
+          "assoc_payout_pct": 63.0,
+          "ebitda_incl": 102.75,
+          "int_exp": 15.62,
+          "int_inc": 0.95,
+          "imp": -2.8,
+          "tax": 2.27,
+          "minority": 2.0,
+          "perp_int": 1.95,
+          "attrib": 38.51,
+          "ord_np": 36.56,
+          "roe_pct": 4.9,
+          "ocf": 56.78,
+          "assoc_div_cash": 27.35,
+          "capex_and_ap_cash": 61.0,
+          "inv_pay": 4.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -5.33,
+          "all_in_fcfe": -5.33,
+          "common_div": 21.27,
+          "dps_yuan": 0.3131,
+          "div_cover_x": -0.25,
+          "end_cash": 95.0,
+          "end_broad_debt": 689.11,
+          "end_net_broad_debt": 594.11,
+          "net_broad_to_ebitda_x": 5.78,
+          "end_min_eq": 171.44,
+          "end_common_eq": 753.43,
+          "bvps_yuan": 11.0878
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": -4.7,
+        "all_in_fcfe": -4.7,
+        "common_div": 68.55,
+        "div_29e_yield_on_1066_pct": 2.94
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 8.87,
+            "irr_pct": -2.59
+          },
+          "0.90x": {
+            "exit_px": 9.98,
+            "irr_pct": 1.05
+          },
+          "1.0349x": {
+            "exit_px": 11.47,
+            "irr_pct": 5.57
+          },
+          "1.15x": {
+            "exit_px": 12.75,
+            "irr_pct": 9.14
+          },
+          "1.30x": {
+            "exit_px": 14.41,
+            "irr_pct": 13.46
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 3.1,
+            "irr_pct": -28.89
+          },
+          "11.0x": {
+            "exit_px": 5.37,
+            "irr_pct": -16.47
+          },
+          "12.61x": {
+            "exit_px": 7.8,
+            "irr_pct": -6.39
+          },
+          "13.5x": {
+            "exit_px": 9.15,
+            "irr_pct": -1.66
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 6.46,
+            "irr_pct": -11.67
+          },
+          "14.0x": {
+            "exit_px": 7.53,
+            "irr_pct": -7.4
+          },
+          "16.18x": {
+            "exit_px": 8.71,
+            "irr_pct": -3.16
+          },
+          "18.0x": {
+            "exit_px": 9.69,
+            "irr_pct": 0.11
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 9.65,
+            "req_pb": 0.87,
+            "req_ev_ebitda": 13.83,
+            "req_pe": 17.94
+          },
+          "8pct": {
+            "exit_px": 12.33,
+            "req_pb": 1.11,
+            "req_ev_ebitda": 15.61,
+            "req_pe": 22.92
+          },
+          "10pct": {
+            "exit_px": 13.07,
+            "req_pb": 1.18,
+            "req_ev_ebitda": 16.09,
+            "req_pe": 24.29
+          }
+        }
+      }
+    },
+    "IV-A": {
+      "name": "IV-A｜极端双杀(守55%)",
+      "desc": "修法落空+到期微利养护+永续跳息+300bps+死守55%",
+      "start_q4": "IV_extreme",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 61.5,
+          "assoc_inc": 40.85,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 102.77,
+          "int_exp": 15.32,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 2.65,
+          "minority": 2.29,
+          "perp_int": 1.61,
+          "attrib": 37.47,
+          "ord_np": 35.87,
+          "roe_pct": 5.06,
+          "ocf": 57.81,
+          "assoc_div_cash": 24.11,
+          "capex_and_ap_cash": 57.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -1.81,
+          "all_in_fcfe": -1.81,
+          "common_div": 22.72,
+          "dps_yuan": 0.3344,
+          "div_cover_x": -0.08,
+          "end_cash": 95.0,
+          "end_broad_debt": 644.45,
+          "end_net_broad_debt": 549.45,
+          "net_broad_to_ebitda_x": 5.35,
+          "end_min_eq": 170.89,
+          "end_common_eq": 715.24,
+          "bvps_yuan": 10.5258
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 56.8,
+          "assoc_inc": 38.81,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 96.01,
+          "int_exp": 16.85,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 1.04,
+          "minority": 2.0,
+          "perp_int": 2.6,
+          "attrib": 30.87,
+          "ord_np": 28.27,
+          "roe_pct": 3.93,
+          "ocf": 54.71,
+          "assoc_div_cash": 22.91,
+          "capex_and_ap_cash": 62.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -13.33,
+          "all_in_fcfe": -13.33,
+          "common_div": 19.73,
+          "dps_yuan": 0.2903,
+          "div_cover_x": -0.68,
+          "end_cash": 95.0,
+          "end_broad_debt": 677.5,
+          "end_net_broad_debt": 582.5,
+          "net_broad_to_ebitda_x": 6.07,
+          "end_min_eq": 169.39,
+          "end_common_eq": 723.78,
+          "bvps_yuan": 10.6515
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 53.0,
+          "assoc_inc": 36.87,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 90.25,
+          "int_exp": 18.43,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 0.0,
+          "minority": 2.0,
+          "perp_int": 2.95,
+          "attrib": 24.27,
+          "ord_np": 21.32,
+          "roe_pct": 2.93,
+          "ocf": 51.95,
+          "assoc_div_cash": 21.76,
+          "capex_and_ap_cash": 52.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -8.87,
+          "all_in_fcfe": -8.87,
+          "common_div": 15.55,
+          "dps_yuan": 0.2288,
+          "div_cover_x": -0.57,
+          "end_cash": 95.0,
+          "end_broad_debt": 701.92,
+          "end_net_broad_debt": 606.92,
+          "net_broad_to_ebitda_x": 6.72,
+          "end_min_eq": 167.89,
+          "end_common_eq": 729.55,
+          "bvps_yuan": 10.7364
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": -24.0,
+        "all_in_fcfe": -24.0,
+        "common_div": 58.0,
+        "div_29e_yield_on_1066_pct": 2.15
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 8.59,
+            "irr_pct": -4.09
+          },
+          "0.90x": {
+            "exit_px": 9.66,
+            "irr_pct": -0.47
+          },
+          "1.0349x": {
+            "exit_px": 11.11,
+            "irr_pct": 4.04
+          },
+          "1.15x": {
+            "exit_px": 12.35,
+            "irr_pct": 7.59
+          },
+          "1.30x": {
+            "exit_px": 13.96,
+            "irr_pct": 11.88
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 1.22,
+            "irr_pct": -45.77
+          },
+          "11.0x": {
+            "exit_px": 3.21,
+            "irr_pct": -29.03
+          },
+          "12.61x": {
+            "exit_px": 5.35,
+            "irr_pct": -17.23
+          },
+          "13.5x": {
+            "exit_px": 6.53,
+            "irr_pct": -11.97
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 3.76,
+            "irr_pct": -25.57
+          },
+          "14.0x": {
+            "exit_px": 4.39,
+            "irr_pct": -22.04
+          },
+          "16.18x": {
+            "exit_px": 5.08,
+            "irr_pct": -18.54
+          },
+          "18.0x": {
+            "exit_px": 5.65,
+            "irr_pct": -15.83
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 9.81,
+            "req_pb": 0.91,
+            "req_ev_ebitda": 15.97,
+            "req_pe": 31.26
+          },
+          "8pct": {
+            "exit_px": 12.5,
+            "req_pb": 1.16,
+            "req_ev_ebitda": 17.99,
+            "req_pe": 39.83
+          },
+          "10pct": {
+            "exit_px": 13.24,
+            "req_pb": 1.23,
+            "req_ev_ebitda": 18.55,
+            "req_pe": 42.19
+          }
+        }
+      }
+    },
+    "IV-B": {
+      "name": "IV-B｜极端双杀(削至40%)",
+      "desc": "同IV-A但借重大开支豁免将派息下调至40%",
+      "start_q4": "IV_extreme",
+      "years": [
+        {
+          "year": "2027E",
+          "ebitda_ex_inv": 61.5,
+          "assoc_inc": 40.85,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 102.77,
+          "int_exp": 15.32,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 2.65,
+          "minority": 2.29,
+          "perp_int": 1.61,
+          "attrib": 37.47,
+          "ord_np": 35.87,
+          "roe_pct": 5.04,
+          "ocf": 57.81,
+          "assoc_div_cash": 24.11,
+          "capex_and_ap_cash": 57.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -1.81,
+          "all_in_fcfe": -1.81,
+          "common_div": 16.52,
+          "dps_yuan": 0.2432,
+          "div_cover_x": -0.11,
+          "end_cash": 95.0,
+          "end_broad_debt": 638.25,
+          "end_net_broad_debt": 543.25,
+          "net_broad_to_ebitda_x": 5.29,
+          "end_min_eq": 170.89,
+          "end_common_eq": 721.43,
+          "bvps_yuan": 10.617
+        },
+        {
+          "year": "2028E",
+          "ebitda_ex_inv": 56.8,
+          "assoc_inc": 38.81,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 96.01,
+          "int_exp": 16.67,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 1.08,
+          "minority": 2.0,
+          "perp_int": 2.6,
+          "attrib": 31.01,
+          "ord_np": 28.41,
+          "roe_pct": 3.9,
+          "ocf": 54.67,
+          "assoc_div_cash": 22.91,
+          "capex_and_ap_cash": 62.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -13.19,
+          "all_in_fcfe": -13.19,
+          "common_div": 14.35,
+          "dps_yuan": 0.2111,
+          "div_cover_x": -0.92,
+          "end_cash": 95.0,
+          "end_broad_debt": 665.79,
+          "end_net_broad_debt": 570.79,
+          "net_broad_to_ebitda_x": 5.95,
+          "end_min_eq": 169.39,
+          "end_common_eq": 735.5,
+          "bvps_yuan": 10.8239
+        },
+        {
+          "year": "2029E",
+          "ebitda_ex_inv": 53.0,
+          "assoc_inc": 36.87,
+          "assoc_payout_pct": 58.0,
+          "ebitda_incl": 90.25,
+          "int_exp": 18.08,
+          "int_inc": 0.95,
+          "imp": -4.0,
+          "tax": 0.0,
+          "minority": 2.0,
+          "perp_int": 2.95,
+          "attrib": 24.62,
+          "ord_np": 21.67,
+          "roe_pct": 2.93,
+          "ocf": 51.95,
+          "assoc_div_cash": 21.76,
+          "capex_and_ap_cash": 52.0,
+          "inv_pay": 3.0,
+          "reits_cash": 0.0,
+          "true_fcfe_core": -8.51,
+          "all_in_fcfe": -8.51,
+          "common_div": 11.36,
+          "dps_yuan": 0.1672,
+          "div_cover_x": -0.75,
+          "end_cash": 95.0,
+          "end_broad_debt": 685.66,
+          "end_net_broad_debt": 590.66,
+          "net_broad_to_ebitda_x": 6.54,
+          "end_min_eq": 167.89,
+          "end_common_eq": 745.81,
+          "bvps_yuan": 10.9757
+        }
+      ],
+      "cum_3y": {
+        "true_fcfe_core": -23.51,
+        "all_in_fcfe": -23.51,
+        "common_div": 42.23,
+        "div_29e_yield_on_1066_pct": 1.57
+      },
+      "irr_3y": {
+        "pb_track": {
+          "0.80x": {
+            "exit_px": 8.78,
+            "irr_pct": -4.2
+          },
+          "0.90x": {
+            "exit_px": 9.88,
+            "irr_pct": -0.52
+          },
+          "1.0349x": {
+            "exit_px": 11.36,
+            "irr_pct": 4.05
+          },
+          "1.15x": {
+            "exit_px": 12.62,
+            "irr_pct": 7.65
+          },
+          "1.30x": {
+            "exit_px": 14.27,
+            "irr_pct": 12.0
+          }
+        },
+        "ev_broad_track": {
+          "9.5x": {
+            "exit_px": 1.45,
+            "irr_pct": -44.59
+          },
+          "11.0x": {
+            "exit_px": 3.45,
+            "irr_pct": -28.55
+          },
+          "12.61x": {
+            "exit_px": 5.58,
+            "irr_pct": -17.0
+          },
+          "13.5x": {
+            "exit_px": 6.77,
+            "irr_pct": -11.82
+          }
+        },
+        "pe_common_track": {
+          "12.0x": {
+            "exit_px": 3.83,
+            "irr_pct": -26.21
+          },
+          "14.0x": {
+            "exit_px": 4.47,
+            "irr_pct": -22.6
+          },
+          "16.18x": {
+            "exit_px": 5.16,
+            "irr_pct": -19.03
+          },
+          "18.0x": {
+            "exit_px": 5.74,
+            "irr_pct": -16.28
+          }
+        },
+        "required_29e_mults": {
+          "0pct": {
+            "exit_px": 10.04,
+            "req_pb": 0.91,
+            "req_ev_ebitda": 15.96,
+            "req_pe": 31.47
+          },
+          "8pct": {
+            "exit_px": 12.75,
+            "req_pb": 1.16,
+            "req_ev_ebitda": 18.0,
+            "req_pe": 39.97
+          },
+          "10pct": {
+            "exit_px": 13.49,
+            "req_pb": 1.23,
+            "req_ev_ebitda": 18.57,
+            "req_pe": 42.31
+          }
+        }
+      }
+    }
+  },
+  "sensitivity_2028e": {
+    "eq_28e_base_anchor_yi": 747.29,
+    "matrix_a_earnings": [
+      [
+        {
+          "assoc_yi": 36.0,
+          "non_assoc_common_yi": -5.0,
+          "ord_np_yi": 31.0,
+          "implied_pe": 23.37,
+          "roe_pct": 4.15
+        },
+        {
+          "assoc_yi": 36.0,
+          "non_assoc_common_yi": -2.0,
+          "ord_np_yi": 34.0,
+          "implied_pe": 21.3,
+          "roe_pct": 4.55
+        },
+        {
+          "assoc_yi": 36.0,
+          "non_assoc_common_yi": 1.0,
+          "ord_np_yi": 37.0,
+          "implied_pe": 19.58,
+          "roe_pct": 4.95
+        },
+        {
+          "assoc_yi": 36.0,
+          "non_assoc_common_yi": 4.0,
+          "ord_np_yi": 40.0,
+          "implied_pe": 18.11,
+          "roe_pct": 5.35
+        }
+      ],
+      [
+        {
+          "assoc_yi": 42.0,
+          "non_assoc_common_yi": -5.0,
+          "ord_np_yi": 37.0,
+          "implied_pe": 19.58,
+          "roe_pct": 4.95
+        },
+        {
+          "assoc_yi": 42.0,
+          "non_assoc_common_yi": -2.0,
+          "ord_np_yi": 40.0,
+          "implied_pe": 18.11,
+          "roe_pct": 5.35
+        },
+        {
+          "assoc_yi": 42.0,
+          "non_assoc_common_yi": 1.0,
+          "ord_np_yi": 43.0,
+          "implied_pe": 16.85,
+          "roe_pct": 5.75
+        },
+        {
+          "assoc_yi": 42.0,
+          "non_assoc_common_yi": 4.0,
+          "ord_np_yi": 46.0,
+          "implied_pe": 15.75,
+          "roe_pct": 6.16
+        }
+      ],
+      [
+        {
+          "assoc_yi": 46.0,
+          "non_assoc_common_yi": -5.0,
+          "ord_np_yi": 41.0,
+          "implied_pe": 17.67,
+          "roe_pct": 5.49
+        },
+        {
+          "assoc_yi": 46.0,
+          "non_assoc_common_yi": -2.0,
+          "ord_np_yi": 44.0,
+          "implied_pe": 16.46,
+          "roe_pct": 5.89
+        },
+        {
+          "assoc_yi": 46.0,
+          "non_assoc_common_yi": 1.0,
+          "ord_np_yi": 47.0,
+          "implied_pe": 15.41,
+          "roe_pct": 6.29
+        },
+        {
+          "assoc_yi": 46.0,
+          "non_assoc_common_yi": 4.0,
+          "ord_np_yi": 50.0,
+          "implied_pe": 14.49,
+          "roe_pct": 6.69
+        }
+      ],
+      [
+        {
+          "assoc_yi": 52.0,
+          "non_assoc_common_yi": -5.0,
+          "ord_np_yi": 47.0,
+          "implied_pe": 15.41,
+          "roe_pct": 6.29
+        },
+        {
+          "assoc_yi": 52.0,
+          "non_assoc_common_yi": -2.0,
+          "ord_np_yi": 50.0,
+          "implied_pe": 14.49,
+          "roe_pct": 6.69
+        },
+        {
+          "assoc_yi": 52.0,
+          "non_assoc_common_yi": 1.0,
+          "ord_np_yi": 53.0,
+          "implied_pe": 13.67,
+          "roe_pct": 7.09
+        },
+        {
+          "assoc_yi": 52.0,
+          "non_assoc_common_yi": 4.0,
+          "ord_np_yi": 56.0,
+          "implied_pe": 12.93,
+          "roe_pct": 7.49
+        }
+      ]
+    ],
+    "rigid_28e_yi": 23.0,
+    "base_div_28e_yi": 25.35,
+    "matrix_b_cash_breakeven": [
+      [
+        {
+          "pool_yi": 80.0,
+          "capex_yi": 30.0,
+          "true_fcfe_yi": 27.0,
+          "net_debt_delta_yi": -1.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 80.0,
+          "capex_yi": 45.0,
+          "true_fcfe_yi": 12.0,
+          "net_debt_delta_yi": 13.35,
+          "zero_debt_ok": false
+        },
+        {
+          "pool_yi": 80.0,
+          "capex_yi": 60.0,
+          "true_fcfe_yi": -3.0,
+          "net_debt_delta_yi": 28.35,
+          "zero_debt_ok": false
+        },
+        {
+          "pool_yi": 80.0,
+          "capex_yi": 75.0,
+          "true_fcfe_yi": -18.0,
+          "net_debt_delta_yi": 43.35,
+          "zero_debt_ok": false
+        }
+      ],
+      [
+        {
+          "pool_yi": 90.0,
+          "capex_yi": 30.0,
+          "true_fcfe_yi": 37.0,
+          "net_debt_delta_yi": -11.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 90.0,
+          "capex_yi": 45.0,
+          "true_fcfe_yi": 22.0,
+          "net_debt_delta_yi": 3.35,
+          "zero_debt_ok": false
+        },
+        {
+          "pool_yi": 90.0,
+          "capex_yi": 60.0,
+          "true_fcfe_yi": 7.0,
+          "net_debt_delta_yi": 18.35,
+          "zero_debt_ok": false
+        },
+        {
+          "pool_yi": 90.0,
+          "capex_yi": 75.0,
+          "true_fcfe_yi": -8.0,
+          "net_debt_delta_yi": 33.35,
+          "zero_debt_ok": false
+        }
+      ],
+      [
+        {
+          "pool_yi": 100.0,
+          "capex_yi": 30.0,
+          "true_fcfe_yi": 47.0,
+          "net_debt_delta_yi": -21.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 100.0,
+          "capex_yi": 45.0,
+          "true_fcfe_yi": 32.0,
+          "net_debt_delta_yi": -6.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 100.0,
+          "capex_yi": 60.0,
+          "true_fcfe_yi": 17.0,
+          "net_debt_delta_yi": 8.35,
+          "zero_debt_ok": false
+        },
+        {
+          "pool_yi": 100.0,
+          "capex_yi": 75.0,
+          "true_fcfe_yi": 2.0,
+          "net_debt_delta_yi": 23.35,
+          "zero_debt_ok": false
+        }
+      ],
+      [
+        {
+          "pool_yi": 110.0,
+          "capex_yi": 30.0,
+          "true_fcfe_yi": 57.0,
+          "net_debt_delta_yi": -31.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 110.0,
+          "capex_yi": 45.0,
+          "true_fcfe_yi": 42.0,
+          "net_debt_delta_yi": -16.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 110.0,
+          "capex_yi": 60.0,
+          "true_fcfe_yi": 27.0,
+          "net_debt_delta_yi": -1.65,
+          "zero_debt_ok": true
+        },
+        {
+          "pool_yi": 110.0,
+          "capex_yi": 75.0,
+          "true_fcfe_yi": 12.0,
+          "net_debt_delta_yi": 13.35,
+          "zero_debt_ok": false
+        }
+      ]
+    ],
+    "breakeven_capex_at_90_pool_yi": 41.65,
+    "breakeven_capex_at_100_pool_yi": 51.65
+  },
+  "risk_anchors": {
+    "jjt_rem_tianjin_147_yi": 123.99,
+    "jjt_rem_full_173_yi": 150.41,
+    "ytw_south_total_yi": 217.9,
+    "pipeline_low_yi": 345.86,
+    "pipeline_high_yi": 372.28,
+    "ap_26q3_yi": 57.11,
+    "ap_26q3_delta_yi": 29.62,
+    "bucket_27_30_eq_toll_pct": 28.46,
+    "wacl_eq_toll_years": 10.29,
+    "all16_mv_yi": 416.58,
+    "all16_pct_mcap": 57.51,
+    "assoc_div_conv_fy25_pct": 67.51,
+    "listed15_payout_pct": 56.43,
+    "perp_principal_yi": 73.0,
+    "perp_runrate_int_yi": 1.6065,
+    "perp_jump_all_inc_yi": 2.19,
+    "scp_261222_yi": 35.0,
+    "bond_wall_2027_yi": 78.0,
+    "pledge_ratio_26h1_pct": 69.95,
+    "finco_dep_26q3_pct": 75.12,
+    "finco_neg_spread_bps": -145,
+    "imp_25q4_share_pct": 99.6,
+    "ar_3yplus_share_pct": 23.99,
+    "taikang_drop_23_to_26q3": 255746374,
+    "buyback_avg_px": 12.2813,
+    "buyback_mtm_loss_pct": -13.2,
+    "diy_h_fy25_net_dy_pct": 4.69,
+    "diy_h_ttm_net_dy_pct": 5.11,
+    "diy_16_fy25_dy_pct": 4.06,
+    "charter_30pct_threshold_yi": 222.83,
+    "leak_annual_low_yi": 0.84,
+    "leak_annual_high_yi": 1.45
+  }
+}

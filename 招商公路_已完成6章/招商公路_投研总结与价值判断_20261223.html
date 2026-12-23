@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="updated" content="2026-12-23">
+  <meta name="description" content="零背景图解招商公路（001965.SZ）：用 6 格小漫画拆解高速限时租约、四股力量顶高股价至 10.66 元、同业 DIY-H 比价与三年赔率。">
+  <title>招商公路（001965.SZ）｜10.66 元贵在哪？四股力量与 6 格漫画全拆解</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ec;
+      --paper-desk: #dce3e0;
+      --card: #fffefb;
+      --ink: #132533;
+      --text: #273845;
+      --sub: #586975;
+      --road: #146c53;
+      --road-dark: #0e4e3c;
+      --road-soft: #e2f2ec;
+      --amber: #d98218;
+      --amber-soft: #fdf0d8;
+      --red: #c43c2b;
+      --red-soft: #fbe7e4;
+      --steel: #2d5d7b;
+      --steel-soft: #e6f0f6;
+      --rule: #d3cec0;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--paper-desk);
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: clamp(0.875rem, 0.78rem + 0.5vw, 0.96rem);
+      line-height: 1.56;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      overflow-x: clip;
+    }
+
+    .comic-sheet {
+      container: sheet / inline-size;
+      inline-size: 100%;
+      max-inline-size: 430px;
+      margin-inline: auto;
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(19, 37, 51, 0.055) 1px, transparent 1px);
+      background-size: 14px 14px;
+      border-inline: 1px solid rgba(19, 37, 51, 0.14);
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, p, ul, ol, li, figure, figcaption, dl, dt, dd {
+      margin: 0;
+      padding: 0;
+    }
+
+    h1, h2, h3, th {
+      text-wrap: balance;
+    }
+
+    p {
+      text-wrap: pretty;
+    }
+
+    code {
+      font-family: inherit;
+      font-weight: 750;
+      font-size: 0.96em;
+    }
+
+    .nb {
+      white-space: nowrap;
+    }
+
+    svg {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+    }
+
+    /* ── Header / Cover ── */
+    .cover {
+      background-color: var(--ink);
+      color: var(--paper);
+      padding-block: 1rem 1.25rem;
+      padding-inline: 1.05rem;
+      border-block-end: 4px solid var(--road);
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #a9e2cf;
+      padding-block-end: 0.62rem;
+      border-block-end: 1px dashed rgba(247, 244, 236, 0.25);
+    }
+
+    .masthead-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background-color: var(--road);
+      color: #fffefb;
+      padding-block: 0.16rem;
+      padding-inline: 0.5rem;
+      border-radius: 4px;
+      border: 1.5px solid #a9e2cf;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    .cover h1 {
+      margin-block: 0.78rem 0.35rem;
+      font-size: clamp(1.42rem, 1.05rem + 2.4vw, 1.72rem);
+      line-height: 1.22;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #fffefb;
+    }
+
+    .cover h1 .hl {
+      color: #ffca6e;
+    }
+
+    .cover-sub {
+      font-size: 0.82rem;
+      line-height: 1.46;
+      color: #cddae2;
+      margin-block-end: 0.75rem;
+    }
+
+    .cover-art {
+      background-color: #f4efe3;
+      border: 2.5px solid #0a1620;
+      border-radius: 7px;
+      box-shadow: 0 4px 0 #0a1620;
+      overflow: clip;
+    }
+
+    .verdict-strip {
+      margin-block-start: 0.88rem;
+      background-color: #1c3244;
+      border: 2px solid #8fd3bc;
+      border-radius: 7px;
+      overflow: clip;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-block-end: 1px dashed rgba(143, 211, 188, 0.35);
+    }
+
+    .kpi-cell {
+      padding-block: 0.52rem 0.45rem;
+      padding-inline: 0.25rem;
+      text-align: center;
+    }
+
+    .kpi-cell + .kpi-cell {
+      border-inline-start: 1px solid rgba(247, 244, 236, 0.14);
+    }
+
+    .kpi-label {
+      display: block;
+      font-size: 0.63rem;
+      color: #b7c9d4;
+      line-height: 1.25;
+    }
+
+    .kpi-val {
+      display: block;
+      margin-block-start: 0.16rem;
+      font-size: 0.86rem;
+      font-weight: 850;
+      color: #ffca6e;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .kpi-val.warn {
+      color: #ff9a8a;
+    }
+
+    .verdict-line {
+      padding-block: 0.58rem 0.64rem;
+      padding-inline: 0.72rem;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      color: #f4f1e8;
+    }
+
+    .verdict-line strong {
+      color: #ffca6e;
+    }
+
+    /* ── Main Stream ── */
+    .stream {
+      padding-block: 0.95rem 0.7rem;
+      padding-inline: 0.85rem;
+    }
+
+    .part-banner {
+      display: flex;
+      align-items: center;
+      gap: 0.52rem;
+      margin-block: 0.2rem 0.78rem;
+      padding-block: 0.48rem;
+      padding-inline: 0.72rem;
+      background-color: var(--road);
+      color: #fffefb;
+      border: 2.2px solid var(--ink);
+      border-radius: 6px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .part-banner.part-red {
+      background-color: var(--red);
+      margin-block-start: 1.15rem;
+    }
+
+    .part-banner.part-steel {
+      background-color: var(--steel);
+      margin-block-start: 1.15rem;
+    }
+
+    .part-banner.part-ink {
+      background-color: var(--ink);
+      margin-block-start: 1.15rem;
+    }
+
+    .part-tag {
+      flex: 0 0 auto;
+      font-size: 0.64rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      padding-block: 0.14rem;
+      padding-inline: 0.38rem;
+      background-color: #fffefb;
+      color: var(--ink);
+      border-radius: 3px;
+    }
+
+    .part-banner h2 {
+      font-size: 0.9rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #fffefb;
+    }
+
+    /* ── Comic Panel Card ── */
+    .panel {
+      background-color: var(--card);
+      border: 2.2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-block-end: 0.98rem;
+      overflow: clip;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      padding-block: 0.62rem 0.52rem;
+      padding-inline: 0.72rem;
+      border-block-end: 1.5px solid var(--rule);
+      background-color: #eef6f2;
+    }
+
+    .panel.accent-amber .panel-head {
+      background-color: #fef6e6;
+    }
+
+    .panel.accent-red .panel-head {
+      background-color: #fdf1ef;
+    }
+
+    .panel.accent-steel .panel-head {
+      background-color: #eff5f9;
+    }
+
+    .panel-num {
+      flex: 0 0 auto;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-inline-size: 2.85rem;
+      padding-block: 0.2rem;
+      padding-inline: 0.3rem;
+      background-color: var(--road);
+      color: #fffefb;
+      border-radius: 4px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .panel.accent-amber .panel-num {
+      background-color: var(--amber);
+      color: var(--ink);
+    }
+
+    .panel.accent-red .panel-num {
+      background-color: var(--red);
+      color: #fffefb;
+    }
+
+    .panel.accent-steel .panel-num {
+      background-color: var(--steel);
+      color: #fffefb;
+    }
+
+    .panel-num small {
+      font-size: 0.56rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      opacity: 0.94;
+      margin-block-start: 0.06rem;
+    }
+
+    .panel-head h3 {
+      font-size: 0.94rem;
+      font-weight: 900;
+      line-height: 1.32;
+      color: var(--ink);
+      padding-block-start: 0.06rem;
+    }
+
+    .scene {
+      margin: 0.62rem 0.66rem 0;
+      border: 2px solid var(--ink);
+      border-radius: 5px;
+      overflow: clip;
+      background-color: #f8f4ea;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 0.6rem 0.66rem 0;
+      border-block: 1.5px solid var(--rule);
+    }
+
+    .metric {
+      padding-block: 0.48rem 0.52rem;
+      padding-inline: 0.36rem;
+      min-inline-size: 0;
+    }
+
+    .metric + .metric {
+      border-inline-start: 1.5px dashed var(--rule);
+      padding-inline-start: 0.62rem;
+    }
+
+    .metric-val {
+      display: block;
+      font-size: 1rem;
+      font-weight: 900;
+      line-height: 1.22;
+      color: var(--road);
+      letter-spacing: -0.02em;
+    }
+
+    .metric-val.red { color: var(--red); }
+    .metric-val.amber { color: #a85e0a; }
+    .metric-val.steel { color: var(--steel); }
+
+    .metric-desc {
+      display: block;
+      margin-block-start: 0.18rem;
+      font-size: 0.67rem;
+      line-height: 1.35;
+      color: var(--sub);
+    }
+
+    .panel-copy {
+      padding: 0.58rem 0.74rem 0.62rem;
+      font-size: 0.79rem;
+      line-height: 1.58;
+      color: var(--text);
+    }
+
+    .panel-copy strong {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .glossary {
+      margin: 0 0.66rem 0.64rem;
+      padding: 0.48rem 0.62rem;
+      background-color: #f2f7f4;
+      border: 1.4px solid var(--road);
+      border-radius: 5px;
+      display: grid;
+      gap: 0.28rem;
+      font-size: 0.71rem;
+      line-height: 1.44;
+    }
+
+    .glossary b {
+      color: var(--road-dark);
+    }
+
+    .panel-foot {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.42rem;
+      padding: 0.48rem 0.72rem 0.52rem;
+      background-color: var(--road-soft);
+      border-block-start: 1.5px solid var(--ink);
+      font-size: 0.72rem;
+      line-height: 1.46;
+      color: #103d30;
+    }
+
+    .panel.accent-amber .panel-foot {
+      background-color: var(--amber-soft);
+      color: #4a2d08;
+    }
+
+    .panel.accent-red .panel-foot {
+      background-color: var(--red-soft);
+      color: #541b13;
+    }
+
+    .panel.accent-steel .panel-foot {
+      background-color: var(--steel-soft);
+      color: #163649;
+    }
+
+    .foot-pill {
+      flex: 0 0 auto;
+      display: inline-block;
+      margin-block-start: 0.08rem;
+      padding: 0.08rem 0.34rem;
+      background-color: var(--ink);
+      color: #fffefb;
+      border-radius: 3px;
+      font-size: 0.61rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── Peer Comparison & Scenario Bars (Panel 06) ── */
+    .table-wrap {
+      margin: 0.62rem 0.66rem 0;
+      overflow-x: auto;
+      border: 1.5px solid var(--rule);
+      border-radius: 5px;
+      background-color: #faf7ef;
+    }
+
+    .peer-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: 0.69rem;
+      line-height: 1.3;
+    }
+
+    .peer-table th,
+    .peer-table td {
+      padding: 0.38rem 0.34rem;
+      text-align: right;
+      border-block-end: 1px dashed rgba(19, 37, 51, 0.14);
+      white-space: nowrap;
+    }
+
+    .peer-table th:first-child,
+    .peer-table td:first-child {
+      text-align: left;
+      padding-inline-start: 0.48rem;
+    }
+
+    .peer-table th:last-child,
+    .peer-table td:last-child {
+      padding-inline-end: 0.48rem;
+    }
+
+    .peer-table thead th {
+      color: var(--sub);
+      font-weight: 750;
+      border-block-end: 1.5px solid var(--rule);
+      background-color: #f1ece0;
+    }
+
+    .peer-table tbody tr:last-child th,
+    .peer-table tbody tr:last-child td {
+      border-block-end: 0;
+    }
+
+    .peer-table .is-hero {
+      background-color: var(--red-soft);
+      color: var(--red);
+      font-weight: 850;
+    }
+
+    .peer-table .is-best {
+      background-color: var(--road-soft);
+      color: var(--road-dark);
+      font-weight: 850;
+    }
+
+    .pb-cell {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.28rem;
+    }
+
+    .bar-track {
+      inline-size: 2.3rem;
+      block-size: 0.42rem;
+      background-color: #e2dbcc;
+      border-radius: 2px;
+      overflow: clip;
+      flex: 0 0 auto;
+    }
+
+    .bar-fill {
+      display: block;
+      block-size: 100%;
+      inline-size: var(--pct, 50%);
+      background-color: var(--bar-c, var(--road));
+    }
+
+    .irr-box {
+      margin: 0.56rem 0.66rem 0;
+      padding: 0.52rem 0.62rem;
+      background-color: #f6f8fa;
+      border: 1.5px solid var(--rule);
+      border-radius: 5px;
+    }
+
+    .irr-title {
+      font-size: 0.67rem;
+      font-weight: 850;
+      color: var(--ink);
+      margin-block-end: 0.36rem;
+    }
+
+    .irr-row {
+      display: grid;
+      grid-template-columns: 6.8rem minmax(0, 1fr) 3.4rem;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.67rem;
+      padding-block: 0.16rem;
+    }
+
+    .irr-label {
+      color: var(--text);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .irr-track {
+      position: relative;
+      block-size: 0.56rem;
+      background-color: #e6eaee;
+      border-radius: 2px;
+    }
+
+    .irr-zero {
+      position: absolute;
+      inset-block: -2px;
+      inset-inline-start: 56%;
+      inline-size: 1.5px;
+      background-color: var(--ink);
+    }
+
+    .irr-bar {
+      position: absolute;
+      inset-block: 0;
+      inset-inline-start: var(--s, 56%);
+      inline-size: var(--w, 10%);
+      background-color: var(--c, var(--road));
+      border-radius: 2px;
+    }
+
+    .irr-val {
+      text-align: right;
+      font-weight: 850;
+      white-space: nowrap;
+    }
+
+    .irr-val.pos { color: var(--road); }
+    .irr-val.mid { color: #a85e0a; }
+    .irr-val.neg { color: var(--red); }
+
+    /* ── Extra Cards ── */
+    .extra-card {
+      background-color: var(--card);
+      border: 2.2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-block-end: 0.98rem;
+      overflow: clip;
+    }
+
+    .extra-head {
+      padding: 0.58rem 0.78rem 0.52rem;
+      background-color: var(--road);
+      color: #fffefb;
+      border-block-end: 2px solid var(--ink);
+    }
+
+    .extra-head.is-dark {
+      background-color: var(--ink);
+    }
+
+    .extra-kicker {
+      display: block;
+      font-size: 0.6rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #c8f0e2;
+    }
+
+    .extra-head.is-dark .extra-kicker {
+      color: #ffca6e;
+    }
+
+    .extra-head h3 {
+      margin-block-start: 0.12rem;
+      font-size: 0.92rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #fffefb;
+    }
+
+    .safe-note {
+      padding: 0.56rem 0.76rem;
+      background-color: var(--road-soft);
+      border-block-end: 1.5px dashed var(--road);
+      font-size: 0.74rem;
+      line-height: 1.5;
+      color: #103b2f;
+    }
+
+    .myth-list {
+      list-style: none;
+      padding: 0.25rem 0.76rem 0.48rem;
+    }
+
+    .myth-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.48rem;
+      padding-block: 0.34rem;
+      font-size: 0.73rem;
+      line-height: 1.46;
+    }
+
+    .myth-item + .myth-item {
+      border-block-start: 1px dashed var(--rule);
+    }
+
+    .myth-badge {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-inline-size: 1.15rem;
+      padding-block: 0.05rem;
+      margin-block-start: 0.12rem;
+      background-color: var(--red-soft);
+      border: 1.3px solid var(--red);
+      border-radius: 3px;
+      color: var(--red);
+      font-size: 0.62rem;
+      font-weight: 900;
+    }
+
+    .myth-badge.egg {
+      background-color: var(--steel-soft);
+      border-color: var(--steel);
+      color: var(--steel);
+    }
+
+    .subhead-bar {
+      padding: 0.34rem 0.76rem;
+      background-color: #eef3f7;
+      border-block: 1.4px solid var(--rule);
+      font-size: 0.68rem;
+      font-weight: 850;
+      color: var(--steel);
+      letter-spacing: 0.03em;
+    }
+
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.42rem;
+      padding: 0.62rem 0.68rem;
+      background-color: #f3eee2;
+      border-block-end: 1.5px solid var(--rule);
+    }
+
+    .role-box {
+      padding: 0.44rem 0.44rem;
+      background-color: var(--card);
+      border: 1.5px solid var(--ink);
+      border-radius: 5px;
+      font-size: 0.66rem;
+      line-height: 1.42;
+    }
+
+    .role-title {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 900;
+      color: var(--red);
+      margin-block-end: 0.18rem;
+    }
+
+    .role-box.wait .role-title { color: #a85e0a; }
+    .role-box.hold .role-title { color: var(--road); }
+
+    .cal-list {
+      list-style: none;
+      padding: 0.36rem 0.74rem 0.64rem;
+    }
+
+    .cal-item {
+      padding-block: 0.42rem;
+    }
+
+    .cal-item + .cal-item {
+      border-block-start: 1.4px dashed var(--rule);
+    }
+
+    .cal-top {
+      display: flex;
+      align-items: center;
+      gap: 0.42rem;
+      margin-block-end: 0.2rem;
+    }
+
+    .cal-date {
+      flex: 0 0 auto;
+      font-size: 0.64rem;
+      font-weight: 900;
+      padding: 0.12rem 0.38rem;
+      background-color: var(--ink);
+      color: #ffca6e;
+      border-radius: 3px;
+    }
+
+    .cal-date.hot {
+      background-color: var(--red);
+      color: #fffefb;
+    }
+
+    .cal-name {
+      font-size: 0.75rem;
+      font-weight: 850;
+      color: var(--ink);
+    }
+
+    .cal-sig {
+      display: grid;
+      gap: 0.12rem;
+      font-size: 0.68rem;
+      line-height: 1.42;
+    }
+
+    .sig-g { color: #104d3c; }
+    .sig-r { color: #8c2618; }
+
+    /* ── Footer ── */
+    .footer {
+      background-color: var(--ink);
+      color: #cdd8e0;
+      padding: 0.92rem 0.96rem 1.15rem;
+      border-block-start: 4px solid var(--road);
+      font-size: 0.67rem;
+      line-height: 1.54;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 800;
+      color: #9fe0ca;
+      padding-block-end: 0.45rem;
+      margin-block-end: 0.48rem;
+      border-block-end: 1px dashed rgba(247, 244, 236, 0.24);
+    }
+
+    .footer p + p {
+      margin-block-start: 0.36rem;
+    }
+
+    .disclaimer {
+      margin-block-start: 0.6rem;
+      padding: 0.44rem 0.58rem;
+      border: 1.5px solid #d98218;
+      border-radius: 4px;
+      background-color: rgba(217, 130, 24, 0.14);
+      color: #ffe2ad;
+      font-weight: 700;
+      font-size: 0.68rem;
+    }
+
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      html { background: #fff; }
+      body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .comic-sheet { max-inline-size: 430px; border: 0; }
+      .cover, .panel, .extra-card, .footer { break-inside: avoid; }
+      .part-banner { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="comic-sheet">
+    <!-- ══════════ 封面 ══════════ -->
+    <header class="cover">
+      <div class="masthead">
+        <span class="masthead-badge">001965.SZ · 零背景漫画</span>
+        <span>锚定 2026-12-22</span>
+      </div>
+      <h1>招商公路：<span class="hl">10.66 元</span>贵在哪？</h1>
+      <p class="cover-sub">不是市场疯了，是四股力量把股价顶在了高位——6 格漫画拆透底牌。</p>
+
+      <div class="cover-art">
+        <svg viewBox="0 0 390 194" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面漫画：绿色高速龙门架写着G001965招商公路，下方卡车满载16家上市高速416.6亿股票、拖着620亿广义准债挂车，车头标注22条老路剩10.29年；路旁小散看10.66元手机，账房先生举7.80元尺提示先掀篷看账">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f7f1e2"/>
+              <stop offset="100%" stop-color="#e5efe9"/>
+            </linearGradient>
+          </defs>
+          <!-- 背景天空与远山 -->
+          <rect width="390" height="142" fill="url(#skyGrad)"/>
+          <path d="M0 132 L54 96 L118 124 L184 94 L256 126 L332 92 L390 118 L390 142 L0 142 Z" fill="#d3e3dc" stroke="#132533" stroke-width="1.3" opacity="0.72"/>
+          <circle cx="356" cy="24" r="14" fill="#f3be61" stroke="#132533" stroke-width="1.6"/>
+
+          <!-- 高速路龙门架 -->
+          <rect x="64" y="18" width="9" height="122" fill="#8ea3b0" stroke="#132533" stroke-width="1.8"/>
+          <rect x="317" y="18" width="9" height="122" fill="#8ea3b0" stroke="#132533" stroke-width="1.8"/>
+          <rect x="76" y="14" width="238" height="36" rx="5" fill="#146c53" stroke="#132533" stroke-width="2.2"/>
+          <rect x="81" y="19" width="228" height="26" rx="3" fill="none" stroke="#fffefb" stroke-width="1.5"/>
+          <text x="195" y="36" text-anchor="middle" font-size="13.5" font-weight="900" fill="#fffefb" letter-spacing="0.8">G001965 招商公路</text>
+
+          <!-- 路面 -->
+          <rect y="140" width="390" height="54" fill="#465866"/>
+          <line x1="0" y1="140" x2="390" y2="140" stroke="#132533" stroke-width="2.2"/>
+          <line x1="8" y1="164" x2="382" y2="164" stroke="#f7f4ec" stroke-width="2.2" stroke-dasharray="16 12"/>
+          <rect y="182" width="390" height="12" fill="#146c53"/>
+
+          <!-- 双层巨卡：后拖挂车（准债 620 亿） -->
+          <rect x="249" y="92" width="84" height="44" rx="4" fill="#c43c2b" stroke="#132533" stroke-width="2"/>
+          <text x="291" y="111" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffe6df">广义准债</text>
+          <text x="291" y="126" text-anchor="middle" font-size="11.8" font-weight="900" fill="#fffefb">620 亿</text>
+          <circle cx="268" cy="140" r="9.5" fill="#132533"/>
+          <circle cx="268" cy="140" r="4" fill="#cfd8de"/>
+          <circle cx="314" cy="140" r="9.5" fill="#132533"/>
+          <circle cx="314" cy="140" r="4" fill="#cfd8de"/>
+
+          <!-- 挂钩 -->
+          <rect x="237" y="124" width="14" height="6" fill="#132533"/>
+
+          <!-- 主车厢（16 家上市高速股票池） -->
+          <rect x="135" y="68" width="104" height="68" rx="5" fill="#2d5d7b" stroke="#132533" stroke-width="2.2"/>
+          <rect x="142" y="75" width="90" height="24" rx="3" fill="#ffca6e" stroke="#132533" stroke-width="1.5"/>
+          <text x="187" y="90.5" text-anchor="middle" font-size="9.2" font-weight="900" fill="#132533">16家上市高速ETF</text>
+          <text x="187" y="115" text-anchor="middle" font-size="12.2" font-weight="900" fill="#fffefb">416.6 亿</text>
+          <text x="187" y="129" text-anchor="middle" font-size="8.4" font-weight="700" fill="#cfe2ee">独扛 98.6% 净利</text>
+
+          <!-- 车头（22 条老路） -->
+          <path d="M84 136 L84 102 L100 82 L135 82 L135 136 Z" fill="#146c53" stroke="#132533" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M93 104 L103 88 L127 88 L127 104 Z" fill="#cfe9f5" stroke="#132533" stroke-width="1.6"/>
+          <rect x="89" y="110" width="42" height="17" rx="2.5" fill="#fffefb" stroke="#132533" stroke-width="1.3"/>
+          <text x="110" y="121.8" text-anchor="middle" font-size="7.7" font-weight="900" fill="#c43c2b">剩10.3年</text>
+          <circle cx="108" cy="140" r="10.5" fill="#132533"/>
+          <circle cx="108" cy="140" r="4.2" fill="#cfd8de"/>
+          <circle cx="165" cy="140" r="10.5" fill="#132533"/>
+          <circle cx="165" cy="140" r="4.2" fill="#cfd8de"/>
+          <circle cx="219" cy="140" r="10.5" fill="#132533"/>
+          <circle cx="219" cy="140" r="4.2" fill="#cfd8de"/>
+
+          <!-- 左侧小散 -->
+          <g transform="translate(34 150)">
+            <line x1="-5" y1="-16" x2="-7" y2="0" stroke="#132533" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="5" y1="-16" x2="7" y2="0" stroke="#132533" stroke-width="3.2" stroke-linecap="round"/>
+            <rect x="-10" y="-37" width="20" height="22" rx="5" fill="#d98218" stroke="#132533" stroke-width="1.9"/>
+            <circle cx="0" cy="-48" r="10.5" fill="#ffe1c2" stroke="#132533" stroke-width="1.9"/>
+            <path d="M-10 -50 Q0 -63 10 -49 Q4 -54 -4 -52 Z" fill="#132533"/>
+            <circle cx="-3.6" cy="-47.5" r="2.8" fill="#fffefb" stroke="#132533" stroke-width="1.3"/>
+            <circle cx="3.8" cy="-47.5" r="2.8" fill="#fffefb" stroke="#132533" stroke-width="1.3"/>
+            <line x1="-0.8" y1="-47.5" x2="1" y2="-47.5" stroke="#132533" stroke-width="1.2"/>
+            <circle cx="-3.2" cy="-47.5" r="1" fill="#132533"/>
+            <circle cx="4.1" cy="-47.5" r="1" fill="#132533"/>
+            <circle cx="0.2" cy="-41.5" r="1.8" fill="none" stroke="#132533" stroke-width="1.4"/>
+            <!-- 手机 -->
+            <rect x="11" y="-42" width="12" height="19" rx="2" fill="#132533"/>
+            <rect x="12.6" y="-39.8" width="8.8" height="13.5" fill="#ffca6e"/>
+          </g>
+          <!-- 小散气泡 -->
+          <rect x="6" y="55" width="76" height="28" rx="6" fill="#fffefb" stroke="#132533" stroke-width="1.7"/>
+          <path d="M33 83 L31 91 L42 83" fill="#fffefb" stroke="#132533" stroke-width="1.7" stroke-linejoin="round"/>
+          <text x="44" y="67" text-anchor="middle" font-size="8" font-weight="850" fill="#132533">10.66 元破净?</text>
+          <text x="44" y="78" text-anchor="middle" font-size="7.6" font-weight="800" fill="#c43c2b">0.94× 捡漏?</text>
+
+          <!-- 右侧账房先生（路政绿马甲+权益尺） -->
+          <g transform="translate(362 150)">
+            <line x1="-5" y1="-16" x2="-7" y2="0" stroke="#132533" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="5" y1="-16" x2="7" y2="0" stroke="#132533" stroke-width="3.2" stroke-linecap="round"/>
+            <rect x="-10" y="-37" width="20" height="22" rx="5" fill="#146c53" stroke="#132533" stroke-width="1.9"/>
+            <line x1="0" y1="-36" x2="0" y2="-16" stroke="#ffca6e" stroke-width="2"/>
+            <circle cx="0" cy="-48" r="10.2" fill="#ffe1c2" stroke="#132533" stroke-width="1.9"/>
+            <path d="M-11 -52 L11 -52 L9 -59 L-9 -59 Z" fill="#132533"/>
+            <rect x="-12" y="-53" width="24" height="3" rx="1" fill="#146c53"/>
+            <circle cx="-3.3" cy="-46.5" r="1.3" fill="#132533"/>
+            <circle cx="3.3" cy="-46.5" r="1.3" fill="#132533"/>
+            <path d="M-3.5 -41 Q0 -38.5 3.5 -41" fill="none" stroke="#132533" stroke-width="1.4"/>
+            <!-- 举尺子 -->
+            <rect x="-18" y="-44" width="6" height="26" rx="1.5" fill="#ffca6e" stroke="#132533" stroke-width="1.4"/>
+            <line x1="-18" y1="-39" x2="-15" y2="-39" stroke="#132533" stroke-width="1"/>
+            <line x1="-18" y1="-33" x2="-14.5" y2="-33" stroke="#132533" stroke-width="1"/>
+            <line x1="-18" y1="-27" x2="-15" y2="-27" stroke="#132533" stroke-width="1"/>
+          </g>
+          <!-- 右下账房气泡 -->
+          <rect x="282" y="55" width="98" height="28" rx="6" fill="#e2f2ec" stroke="#146c53" stroke-width="1.8"/>
+          <path d="M356 83 L361 91 L347 83" fill="#e2f2ec" stroke="#146c53" stroke-width="1.8" stroke-linejoin="round"/>
+          <text x="331" y="67" text-anchor="middle" font-size="8.2" font-weight="900" fill="#0e4e3c">权益尺: 7.80 元</text>
+          <text x="331" y="78" text-anchor="middle" font-size="7.5" font-weight="800" fill="#132533">先掀篷看真账!</text>
+        </svg>
+      </div>
+
+      <div class="verdict-strip">
+        <div class="kpi-grid">
+          <div class="kpi-cell">
+            <span class="kpi-label">现价 vs 中性锚</span>
+            <span class="kpi-val warn">+36.7%</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">真实普通股PB</span>
+            <span class="kpi-val">1.03×</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">权责FCFE</span>
+            <span class="kpi-val warn">2.55%</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">静态股息率</span>
+            <span class="kpi-val">3.50%</span>
+          </div>
+        </div>
+        <p class="verdict-line"><strong>总判：</strong>AAA 央企绝不即期违约，但现价 <strong>10.66 元</strong> 较 <code>Ke=8.0%–8.5%</code> 条件中性参考锚（<strong>7.80 元</strong>）贵 <strong>+36.67%</strong>，定价偏满、赔率吃亏，<strong>空仓暂不建议急着建仓</strong>。</p>
+      </div>
+    </header>
+
+    <main class="stream">
+      <!-- ══════════ 前置课 ══════════ -->
+      <div class="part-banner">
+        <span class="part-tag">前置课</span>
+        <h2>30 秒看懂高速行业与招商公路</h2>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <span class="panel-num">01<small>底盘</small></span>
+          <h3>高速是“限时租约”，招商公路是三合一拼盘</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：左侧为高速收费站和25至30年倒计时沙漏，到期需交钥匙或砸钱四改八续命；右侧把招商公路拆成三层，顶层是587亿高速ETF独扛98.6%净利，中层是22条自营老路剩10.29年，底层是3个非公路副业两年半亏4.08亿">
+              <rect width="370" height="162" fill="#f7f4ec"/>
+              <!-- 分隔虚线 -->
+              <line x1="158" y1="12" x2="158" y2="150" stroke="#132533" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.45"/>
+
+              <!-- 左：限时租约沙漏 -->
+              <text x="79" y="21" text-anchor="middle" font-size="9.5" font-weight="900" fill="#146c53">行业铁律：限时租约</text>
+              <!-- 收费亭 -->
+              <rect x="20" y="78" width="54" height="44" rx="4" fill="#146c53" stroke="#132533" stroke-width="2"/>
+              <rect x="14" y="72" width="66" height="10" rx="2" fill="#ffca6e" stroke="#132533" stroke-width="1.7"/>
+              <rect x="29" y="88" width="36" height="16" rx="2" fill="#cfe9f5" stroke="#132533" stroke-width="1.4"/>
+              <text x="47" y="116" text-anchor="middle" font-size="7.6" font-weight="800" fill="#fffefb">收费站</text>
+              <!-- 沙漏 -->
+              <g transform="translate(115 92)">
+                <rect x="-18" y="-32" width="36" height="5" rx="2" fill="#132533"/>
+                <rect x="-18" y="27" width="36" height="5" rx="2" fill="#132533"/>
+                <path d="M-14 -27 L14 -27 L3 0 L14 27 L-14 27 L-3 0 Z" fill="#fffefb" stroke="#132533" stroke-width="1.8"/>
+                <path d="M-9 -22 L9 -22 L2 -4 L-2 -4 Z" fill="#d98218"/>
+                <path d="M-10 25 L10 25 L2 12 L-2 12 Z" fill="#d98218"/>
+              </g>
+              <text x="115" y="51" text-anchor="middle" font-size="8.4" font-weight="900" fill="#c43c2b">25–30年</text>
+              <rect x="14" y="130" width="132" height="22" rx="4" fill="#fbe7e4" stroke="#c43c2b" stroke-width="1.4"/>
+              <text x="80" y="144.5" text-anchor="middle" font-size="8" font-weight="800" fill="#8c2618">到期交钥匙，或砸钱扩建</text>
+
+              <!-- 右：三层拆箱 -->
+              <text x="264" y="21" text-anchor="middle" font-size="9.5" font-weight="900" fill="#132533">拆开招商公路三件套</text>
+              <!-- 顶层：参股 ETF -->
+              <rect x="174" y="32" width="180" height="36" rx="5" fill="#e2f2ec" stroke="#146c53" stroke-width="2"/>
+              <rect x="181" y="39" width="30" height="22" rx="3" fill="#146c53"/>
+              <text x="196" y="54" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fffefb">①</text>
+              <text x="219" y="48" font-size="8.8" font-weight="900" fill="#0e4e3c">587 亿高速 ETF 池</text>
+              <text x="219" y="61" font-size="7.8" font-weight="750" fill="#273845">含16家上市 · 独扛 98.6% 净利</text>
+
+              <!-- 中层：自营老路 -->
+              <rect x="174" y="74" width="180" height="36" rx="5" fill="#fdf0d8" stroke="#d98218" stroke-width="2"/>
+              <rect x="181" y="81" width="30" height="22" rx="3" fill="#d98218"/>
+              <text x="196" y="96" text-anchor="middle" font-size="9.5" font-weight="900" fill="#132533">②</text>
+              <text x="219" y="90" font-size="8.8" font-weight="900" fill="#7c4706">22 条自营高速</text>
+              <text x="219" y="103" font-size="7.8" font-weight="750" fill="#273845">剩 10.29 年 · 撞改扩建吞金墙</text>
+
+              <!-- 底层：副业 -->
+              <rect x="174" y="116" width="180" height="36" rx="5" fill="#fbe7e4" stroke="#c43c2b" stroke-width="2"/>
+              <rect x="181" y="123" width="30" height="22" rx="3" fill="#c43c2b"/>
+              <text x="196" y="138" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fffefb">③</text>
+              <text x="219" y="132" font-size="8.8" font-weight="900" fill="#8c2618">3 个非公路副业</text>
+              <text x="219" y="145" font-size="7.8" font-weight="750" fill="#273845">近 2.5 年本体亏 -4.08 亿</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val">98.64%</span>
+              <span class="metric-desc">参股权益法收益占归母普通股净利</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val amber">10.29 年</span>
+              <span class="metric-desc">自营 22 条路通行费加权剩余年限</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">高速收费权不是买断土地永久收租，而是 <strong>25–30 年</strong> 租约。招商公路本质是“<strong>带杠杆的高速 ETF + 快到期老路 + 亏钱副业</strong>”，并非躺赚收费站。</p>
+        <div class="glossary">
+          <span><b>永续债：</b>披权益外衣、每年优先拿息的准债。</span>
+          <span><b>建造收入：</b>自己修路记成零毛利营收，纯会计灌水。</span>
+          <span><b>EV/EBITDA：</b>含全部债务的“总买价”比现金盈利，越低越便宜。</span>
+        </div>
+      </section>
+
+      <!-- ══════════ 破案：四股力量 ══════════ -->
+      <div class="part-banner part-red">
+        <span class="part-tag">破案</span>
+        <h2>市场没疯：四股力量把股价顶在 10.66 元</h2>
+      </div>
+
+      <!-- 02: 力量① -->
+      <section class="panel accent-amber">
+        <div class="panel-head">
+          <span class="panel-num">02<small>力量①</small></span>
+          <h3>尺子换了：1.52% 国债把“股”当成“类债”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：两把尺子对比，险资举着1.52%国债短尺说拿3.5%息就够，轻松托起10.66元气球；小散举着8.0%至8.5%股票回报钢尺，测出条件中性参考锚仅7.80元，差价+36.67%">
+              <rect width="370" height="156" fill="#fcfaf4"/>
+              <!-- 上：险资类债尺 -->
+              <rect x="12" y="16" width="214" height="50" rx="6" fill="#e2f2ec" stroke="#146c53" stroke-width="2"/>
+              <text x="22" y="34" font-size="8.4" font-weight="900" fill="#0e4e3c">险资 / 固收+ 标尺（类债替代）</text>
+              <text x="22" y="49" font-size="8" font-weight="750" fill="#273845">10Y 国债 1.52% → 要 3.5% 息就够</text>
+              <text x="22" y="60.5" font-size="7.1" font-weight="800" fill="#146c53">利差 +198 bps（低 ROE 稳 1.03×PB）</text>
+              <line x1="226" y1="41" x2="254" y2="41" stroke="#146c53" stroke-width="2.2"/>
+              <!-- 气球 10.66 -->
+              <circle cx="284" cy="41" r="29" fill="#c43c2b" stroke="#132533" stroke-width="2.2"/>
+              <text x="284" y="38.5" text-anchor="middle" font-size="11.2" font-weight="900" fill="#fffefb">10.66</text>
+              <text x="284" y="51" text-anchor="middle" font-size="7.4" font-weight="800" fill="#ffe6df">现价(元)</text>
+
+              <!-- 下：权益回报尺 -->
+              <rect x="12" y="88" width="214" height="50" rx="6" fill="#e6f0f6" stroke="#2d5d7b" stroke-width="2"/>
+              <text x="22" y="106" font-size="8.4" font-weight="900" fill="#1b435c">个人价值投资者标尺（股票）</text>
+              <text x="22" y="121" font-size="8" font-weight="750" fill="#273845">统一要求回报 Ke = 8.0%–8.5%</text>
+              <text x="22" y="132.5" font-size="7.1" font-weight="800" fill="#2d5d7b">严守“不提前给梦想故事发奖金”</text>
+              <line x1="226" y1="113" x2="254" y2="113" stroke="#2d5d7b" stroke-width="2.2"/>
+              <!-- 方块 7.80 -->
+              <rect x="254" y="90" width="60" height="46" rx="7" fill="#146c53" stroke="#132533" stroke-width="2.2"/>
+              <text x="284" y="111.5" text-anchor="middle" font-size="11.2" font-weight="900" fill="#fffefb">7.80</text>
+              <text x="284" y="125" text-anchor="middle" font-size="7.3" font-weight="800" fill="#d3f2e7">中性锚(元)</text>
+
+              <!-- 差价标注 -->
+              <path d="M316 41 H338 V113 H316" fill="none" stroke="#c43c2b" stroke-width="1.6" stroke-dasharray="3 2"/>
+              <rect x="321" y="66" width="38" height="20" rx="4" fill="#ffca6e" stroke="#132533" stroke-width="1.5"/>
+              <text x="340" y="79" text-anchor="middle" font-size="7.4" font-weight="900" fill="#132533">+36.7%</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val">+198 bps</span>
+              <span class="metric-desc">3.50% 息率较 ~1.52% 国债利差</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">+36.67%</span>
+              <span class="metric-desc">10.66 元较 7.80 元条件中性锚溢价</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">3.50% 股息率其实<strong>低于九年中位（3.87%）</strong>。全靠国债跌到 <strong>1.52%</strong>，让 6.47% 的低 ROE 也能稳在 1.03× PB。但 <strong>7.80 元</strong>（位于 SOTP 中性 7.27–8.09 元中枢）才是权益标尺。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">警惕</span>
+          <span>长端利率只要反弹 +50 bps 或派息下滑，1.03× PB 极易被击穿。</span>
+        </div>
+      </section>
+
+      <!-- 03: 力量② -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">03<small>力量②</small></span>
+          <h3>三重“报表美颜滤镜”：假破净 · 假增收 · 假宽裕</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 174" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：左侧行情软件美颜滤镜显示0.94倍破净、营收大增25.8%、现金FCFE 48.1亿；中间X光穿透后，右侧原相机显示剔永续债后真PB 1.03倍、挤建造后营收跌1.24%且毛利降1601bps、扣29.6亿工程挂账后权责FCFE仅18.5亿低于25.4亿分红">
+              <rect width="370" height="174" fill="#f7f4ec"/>
+              <!-- 左手机：美颜滤镜 -->
+              <rect x="12" y="14" width="144" height="146" rx="10" fill="#132533"/>
+              <rect x="19" y="25" width="130" height="124" rx="5" fill="#fff9ee"/>
+              <rect x="19" y="25" width="130" height="22" fill="#d98218"/>
+              <text x="84" y="39.5" text-anchor="middle" font-size="8.6" font-weight="900" fill="#132533">✨ 行情软件“美颜滤镜”</text>
+              <rect x="27" y="54" width="114" height="26" rx="4" fill="#fdf0d8" stroke="#d98218" stroke-width="1.4"/>
+              <text x="84" y="65" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c4706">表观 PB = 0.94×</text>
+              <text x="84" y="75.5" text-anchor="middle" font-size="7.2" font-weight="700" fill="#586975">以为打折破净?</text>
+              <rect x="27" y="86" width="114" height="26" rx="4" fill="#fdf0d8" stroke="#d98218" stroke-width="1.4"/>
+              <text x="84" y="97" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c4706">营收 +25.8%</text>
+              <text x="84" y="107.5" text-anchor="middle" font-size="7.2" font-weight="700" fill="#586975">以为高增长?</text>
+              <rect x="27" y="118" width="114" height="26" rx="4" fill="#fdf0d8" stroke="#d98218" stroke-width="1.4"/>
+              <text x="84" y="129" text-anchor="middle" font-size="8.2" font-weight="800" fill="#7c4706">现金 FCF 48.1 亿</text>
+              <text x="84" y="139.5" text-anchor="middle" font-size="7.2" font-weight="700" fill="#586975">够发 25.4 亿分红?</text>
+
+              <!-- 中间穿透箭头 -->
+              <rect x="163" y="68" width="44" height="36" rx="5" fill="#c43c2b" stroke="#132533" stroke-width="1.8"/>
+              <text x="185" y="83" text-anchor="middle" font-size="8" font-weight="900" fill="#fffefb">X 光</text>
+              <text x="185" y="96" text-anchor="middle" font-size="8" font-weight="900" fill="#ffca6e">穿透▶</text>
+
+              <!-- 右手机：财务原相机 -->
+              <rect x="214" y="14" width="144" height="146" rx="10" fill="#132533"/>
+              <rect x="221" y="25" width="130" height="124" rx="5" fill="#fdf3f1"/>
+              <rect x="221" y="25" width="130" height="22" fill="#c43c2b"/>
+              <text x="286" y="39.5" text-anchor="middle" font-size="8.6" font-weight="900" fill="#fffefb">🔍 财报“原相机”</text>
+              <rect x="229" y="54" width="114" height="26" rx="4" fill="#fffefb" stroke="#c43c2b" stroke-width="1.4"/>
+              <text x="286" y="65" text-anchor="middle" font-size="8.1" font-weight="900" fill="#c43c2b">真 PB 1.03×（假破净）</text>
+              <text x="286" y="75.5" text-anchor="middle" font-size="7" font-weight="700" fill="#273845">剔 73.2 亿永续·九年65%分位</text>
+              <rect x="229" y="86" width="114" height="26" rx="4" fill="#fffefb" stroke="#c43c2b" stroke-width="1.4"/>
+              <text x="286" y="97" text-anchor="middle" font-size="8.1" font-weight="900" fill="#c43c2b">真营收 -1.24%（假增收）</text>
+              <text x="286" y="107.5" text-anchor="middle" font-size="7" font-weight="700" fill="#273845">毛利率五年半降 1,601 bps</text>
+              <rect x="229" y="118" width="114" height="26" rx="4" fill="#fffefb" stroke="#c43c2b" stroke-width="1.4"/>
+              <text x="286" y="129" text-anchor="middle" font-size="8.1" font-weight="900" fill="#c43c2b">权责 FCFE 仅 18.5 亿</text>
+              <text x="286" y="139.5" text-anchor="middle" font-size="7" font-weight="700" fill="#273845">扣 29.6 亿欠账·已破分红线</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">1.0349× PB</span>
+              <span class="metric-desc">剔 73.16 亿永续债，居九年 64.81% 分位</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">18.46 vs 25.35 亿</span>
+              <span class="metric-desc">权责 True FCFE 已跌破基准分红</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">26H1 建造灌水占营收增量 <strong>104.61%</strong>；9M26 应付暴增 <strong>+29.62 亿</strong> 至 57.11 亿，实为京津塘先施工后结账——<strong>Capex 洪峰已借道挂账提前降临</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">真相</span>
+          <span>现金流表不是造假，是把还没付出去的工程款暂留在了账上。</span>
+        </div>
+      </section>
+
+      <!-- 04: 力量③ -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">04<small>力量③</small></span>
+          <h3>提前为“永续+修法”全额买单，无视吞金墙</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 166" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：对比现价预支的期权溢价+5.03元已超过乐观全期权之和+4.04元，剥离425.7亿上市证券包后残差壳体标价19.93倍PE；下方施工路牌提示346至372亿改扩建吞金墙，京津塘IRR仅3.28%，三条老路27至30年到期占归母通行费28.5%">
+              <rect width="370" height="166" fill="#fcfaf4"/>
+              <!-- 上半：期权天平对比 -->
+              <text x="185" y="19" text-anchor="middle" font-size="9.2" font-weight="900" fill="#132533">法定到期中性底座 5.63 元，现价多收了多少“梦想费”？</text>
+              <!-- 条1：乐观全期权 +4.04 -->
+              <text x="12" y="42" font-size="8.1" font-weight="800" fill="#146c53">乐观全期权之和*</text>
+              <rect x="108" y="31" width="149" height="15" rx="3" fill="#146c53" stroke="#132533" stroke-width="1.4"/>
+              <text x="263" y="42.5" font-size="8.6" font-weight="900" fill="#0e4e3c">+4.04 元/股</text>
+              <!-- 条2：现价预支 +5.03 -->
+              <text x="12" y="65" font-size="8.1" font-weight="800" fill="#c43c2b">现价已提前预支</text>
+              <rect x="108" y="54" width="186" height="15" rx="3" fill="#c43c2b" stroke="#132533" stroke-width="1.4"/>
+              <text x="300" y="65.5" font-size="8.6" font-weight="900" fill="#c43c2b">+5.03 元/股</text>
+              <text x="185" y="81" text-anchor="middle" font-size="7.1" font-weight="700" fill="#586975">*全路延 10 年 + 双轮 REITs 扩募 + AI 满投（中性底座+期权仅 7.27 元）</text>
+
+              <!-- 下半两张路障牌 -->
+              <rect x="12" y="92" width="168" height="62" rx="6" fill="#fbe7e4" stroke="#c43c2b" stroke-width="1.8"/>
+              <text x="96" y="109" text-anchor="middle" font-size="8.6" font-weight="900" fill="#8c2618">🚧 346–372 亿改扩建坑</text>
+              <text x="96" y="124" text-anchor="middle" font-size="7.8" font-weight="750" fill="#273845">京津塘全投资 IRR 仅 3.28%</text>
+              <text x="96" y="137" text-anchor="middle" font-size="7.6" font-weight="750" fill="#273845">北仑/京津塘/甬台温 27–30 年</text>
+              <text x="96" y="148" text-anchor="middle" font-size="7.4" font-weight="800" fill="#c43c2b">到期贡献通行费 28.46%</text>
+
+              <rect x="190" y="92" width="168" height="62" rx="6" fill="#e6f0f6" stroke="#2d5d7b" stroke-width="1.8"/>
+              <text x="274" y="109" text-anchor="middle" font-size="8.6" font-weight="900" fill="#1b435c">📦 剥掉 425.7 亿股票包</text>
+              <text x="274" y="125" text-anchor="middle" font-size="11" font-weight="900" fill="#c43c2b">残差 19.93× PE</text>
+              <text x="274" y="139" text-anchor="middle" font-size="7.5" font-weight="750" fill="#273845">隐含息率仅 2.67%</text>
+              <text x="274" y="149" text-anchor="middle" font-size="7.1" font-weight="700" fill="#586975">按宁沪 11.5× 顶配给老路买单</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">+341.75 亿</span>
+              <span class="metric-desc">现价相对 5.63 元中性底座预支的期权</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val steel">11.5× / 10.59 元</span>
+              <span class="metric-desc">须按宁沪顶配倍数才勉强匹配现价</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy"><strong>颠覆追问：</strong>2026-09《公路法》修正草案写明到期收费系<strong>“微利养护统管”</strong>，并非高毛利永续印钞；叠新能源车压损路面与税费重构、846 亿无形资产（25Q4 独占 <strong>99.6%</strong> 减值），远期变量偏重。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">防双计</span>
+          <span>剥离上市股票包后，市场给“剩 10 年老路+亏钱副业”标了近 20 倍 PE，远贵于单买龙头。</span>
+        </div>
+      </section>
+
+      <!-- 05: 力量④ -->
+      <section class="panel accent-steel">
+        <div class="panel-head">
+          <span class="panel-num">05<small>力量④</small></span>
+          <h3>极窄浮筹 + 央企免税锁仓，小股东异议“失效”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漫画：股东会大屏审议100亿财务公司协议负利差-145bps，网络散户举红牌50.87%反对，但六大国资锁78.23%加9.44亿股铁票垫直接按绿95.76%通过；底部提示前十外真浮筹仅15.73%，管理层0持股，13个月三换董秘，AI基金1.68%绕会">
+              <rect width="370" height="156" fill="#f2f6f9"/>
+              <!-- 投票大屏 -->
+              <rect x="18" y="12" width="334" height="30" rx="5" fill="#132533"/>
+              <text x="185" y="31" text-anchor="middle" font-size="9.5" font-weight="900" fill="#ffca6e">2026-11-13 股东会：100 亿财司协议（-145 bps 负利差）</text>
+
+              <!-- 左：网络中小反对 -->
+              <rect x="18" y="52" width="144" height="62" rx="6" fill="#fbe7e4" stroke="#c43c2b" stroke-width="2"/>
+              <text x="90" y="69" text-anchor="middle" font-size="8.4" font-weight="900" fill="#8c2618">网络中小股东（真清醒）</text>
+              <text x="90" y="90" text-anchor="middle" font-size="14.5" font-weight="900" fill="#c43c2b">50.87% 反对</text>
+              <text x="90" y="106" text-anchor="middle" font-size="7.3" font-weight="750" fill="#586975">同场投招行仅 0.07% 反对</text>
+
+              <!-- VS -->
+              <circle cx="185" cy="83" r="14" fill="#132533"/>
+              <text x="185" y="86.5" text-anchor="middle" font-size="8.8" font-weight="900" fill="#fffefb">VS</text>
+
+              <!-- 右：铁票垫 -->
+              <rect x="208" y="52" width="144" height="62" rx="6" fill="#e2f2ec" stroke="#146c53" stroke-width="2"/>
+              <text x="280" y="69" text-anchor="middle" font-size="8.4" font-weight="900" fill="#0e4e3c">9.44 亿股非关联铁票垫</text>
+              <text x="280" y="90" text-anchor="middle" font-size="14.5" font-weight="900" fill="#146c53">95.76% 通过</text>
+              <text x="280" y="106" text-anchor="middle" font-size="7.3" font-weight="750" fill="#586975">蜀道+中信+现场7户碾压</text>
+
+              <!-- 底部筹码与治理条 -->
+              <rect x="18" y="124" width="334" height="23" rx="4" fill="#fffefb" stroke="#2d5d7b" stroke-width="1.5"/>
+              <text x="185" y="139" text-anchor="middle" font-size="7.7" font-weight="800" fill="#132533">六大国资锁 78.23% · 真浮筹 15.73% · 全员0持股 · 13月三换董秘 · AI基金绕会</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val steel">15.73%（114 亿）</span>
+              <span class="metric-desc">前十外真浮筹，诚通/国寿少量买盘即可托价</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">75.12% / 33 亿</span>
+              <span class="metric-desc">现金存财司年损0.7–1.1亿；27Q4永续跳息窗</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">境内险资/法人免红利税且看重“一键打包央企”，边际定价权不在追求高赔率的散户手里。此外 <strong>620.26 亿</strong> 广义准债 + <strong>AI 基金卡 1.68% 绕会</strong> + 28E 零举债 Capex 上限仅 <strong>41.7–51.7 亿</strong>。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">暗雷</span>
+          <span>2027Q4 首波 33 亿永续债含 +300 bps 跳息条款，不赎回年增息 0.99 亿。</span>
+        </div>
+      </section>
+
+      <!-- ══════════ 比价与赔率 ══════════ -->
+      <div class="part-banner part-steel">
+        <span class="part-tag">比价</span>
+        <h2>拆开买组件更香：横比与三年六剧本</h2>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <span class="panel-num">06<small>赔率</small></span>
+          <h3>同业货架一称：<span class="nb">DIY-H</span><br>税后多拿 +119~+161 bps</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 132" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高速公路超市货架漫画：中间红盒招商公路1.03倍PB、12.61倍EV、息3.50%；两侧绿盒DIY-H五股等权0.89倍PB、税后息4.69至5.11%，以及DIY-A四纯A、10.65倍EV、息3.91至4.35%">
+              <rect width="370" height="132" fill="#f7f4ec"/>
+              <rect x="10" y="28" width="350" height="80" rx="5" fill="#e9e3d5" stroke="#132533" stroke-width="1.8"/>
+              <rect x="6" y="106" width="358" height="10" rx="2" fill="#8ea3b0" stroke="#132533" stroke-width="1.8"/>
+              <text x="185" y="19" text-anchor="middle" font-size="9.4" font-weight="900" fill="#132533">A/H 高速货架（2026-12-22 · 汇率 0.85631）</text>
+
+              <!-- 招商公路（红标） -->
+              <g transform="translate(20 38)">
+                <rect width="102" height="64" rx="5" fill="#fbe7e4" stroke="#c43c2b" stroke-width="2.2"/>
+                <rect x="2" y="-11" width="54" height="15" rx="3" fill="#c43c2b"/>
+                <text x="29" y="-0.5" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fffefb">母体偏满</text>
+                <text x="51" y="18" text-anchor="middle" font-size="9.4" font-weight="900" fill="#132533">招商公路</text>
+                <text x="51" y="34" text-anchor="middle" font-size="11.5" font-weight="900" fill="#c43c2b">12.61× EV</text>
+                <rect x="12" y="42" width="78" height="15" rx="3" fill="#c43c2b"/>
+                <text x="51" y="52.5" text-anchor="middle" font-size="8" font-weight="800" fill="#fffefb">息率 3.50%</text>
+              </g>
+
+              <!-- DIY-H（首选绿标） -->
+              <g transform="translate(134 38)">
+                <rect width="102" height="64" rx="5" fill="#e2f2ec" stroke="#146c53" stroke-width="2.2"/>
+                <rect x="2" y="-11" width="60" height="15" rx="3" fill="#146c53"/>
+                <text x="32" y="-0.5" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fffefb">税后首选★</text>
+                <text x="51" y="18" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0e4e3c">DIY-H 等权</text>
+                <text x="51" y="34" text-anchor="middle" font-size="11.5" font-weight="900" fill="#146c53">0.89× PB</text>
+                <rect x="8" y="42" width="86" height="15" rx="3" fill="#146c53"/>
+                <text x="51" y="52.5" text-anchor="middle" font-size="7.7" font-weight="800" fill="#fffefb">息 4.69–5.11%</text>
+              </g>
+
+              <!-- DIY-A -->
+              <g transform="translate(248 38)">
+                <rect width="102" height="64" rx="5" fill="#e6f0f6" stroke="#2d5d7b" stroke-width="2"/>
+                <text x="51" y="18" text-anchor="middle" font-size="9.4" font-weight="900" fill="#1b435c">DIY-A 四龙头</text>
+                <text x="51" y="34" text-anchor="middle" font-size="11.5" font-weight="900" fill="#2d5d7b">10.65× EV</text>
+                <rect x="8" y="42" width="86" height="15" rx="3" fill="#2d5d7b"/>
+                <text x="51" y="52.5" text-anchor="middle" font-size="7.7" font-weight="800" fill="#fffefb">息 3.91–4.35%</text>
+              </g>
+
+              <text x="185" y="127" text-anchor="middle" font-size="7.7" font-weight="800" fill="#586975">小散：“直接拆买底层五只高速 H 股，性价比明显碾压母体！”</text>
+            </svg>
+          </div>
+          <div class="table-wrap" role="region" aria-label="同业与替代组合横比" tabindex="0">
+            <table class="peer-table">
+              <thead>
+                <tr>
+                  <th scope="col">标的/组合</th>
+                  <th scope="col">真实PB</th>
+                  <th scope="col">EV/EBITDA</th>
+                  <th scope="col">到手息*</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="is-hero">
+                  <th scope="row">招商公路</th>
+                  <td><span class="pb-cell"><span class="bar-track"><i class="bar-fill" style="--pct:50%;--bar-c:#c43c2b"></i></span>1.03×</span></td>
+                  <td>12.61×</td>
+                  <td>3.50%</td>
+                </tr>
+                <tr class="is-best">
+                  <th scope="row">DIY-H 五股</th>
+                  <td><span class="pb-cell"><span class="bar-track"><i class="bar-fill" style="--pct:44%;--bar-c:#146c53"></i></span>0.89×</span></td>
+                  <td>11.35×</td>
+                  <td>4.69–5.11%</td>
+                </tr>
+                <tr>
+                  <th scope="row">DIY-A 四纯A</th>
+                  <td><span class="pb-cell"><span class="bar-track"><i class="bar-fill" style="--pct:100%;--bar-c:#2d5d7b"></i></span>2.04×</span></td>
+                  <td>10.65×</td>
+                  <td>3.91–4.35%</td>
+                </tr>
+                <tr>
+                  <th scope="row">越秀交通 H</th>
+                  <td><span class="pb-cell"><span class="bar-track"><i class="bar-fill" style="--pct:19%;--bar-c:#146c53"></i></span>0.38×</span></td>
+                  <td>8.01×</td>
+                  <td>6.42%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="irr-box">
+            <div class="irr-title">10.66 元买三年年化 IRR（EV 12.61× 轨 · 条件测算）</div>
+            <div class="irr-row">
+              <span class="irr-label">I-B 顺风+扩募</span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:56%;--w:26.1%;--c:#146c53"></span></span>
+              <span class="irr-val pos">+11.87%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">II 基准磨合</span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:56%;--w:6.9%;--c:#d98218"></span></span>
+              <span class="irr-val mid">+3.13%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">III 扩建挤压</span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:41.9%;--w:14.1%;--c:#df6b47"></span></span>
+              <span class="irr-val neg">-6.39%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">IV-A 极端跳息</span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:18.1%;--w:37.9%;--c:#c43c2b"></span></span>
+              <span class="irr-val neg">-17.23%</span>
+            </div>
+            <div style="text-align:center;font-size:0.58rem;color:#586975;padding-inline-start:1.8rem;margin-block-start:0.15rem">← 亏损　　0%　　盈利 →</div>
+          </div>
+        </figure>
+        <p class="panel-copy">*H 股已扣港股通 20% 税（DIY-H=宁沪/皖通/深高速/成渝/越秀）。若极端情景削息至 40%，仅省债有限却砸穿息率锚至 <strong>1.57%</strong>。</p>
+      </section>
+
+      <!-- ══════════ 番外 ══════════ -->
+      <div class="part-banner part-ink">
+        <span class="part-tag">番外</span>
+        <h2>定心丸、反直觉彩蛋与手机日历</h2>
+      </div>
+
+      <section class="extra-card">
+        <div class="extra-head">
+          <span class="extra-kicker">REASSURANCE · 排雷</span>
+          <h3>先吃定心丸：5 个伪风险 + 2 个反直觉真相</h3>
+        </div>
+        <div class="safe-note">
+          <strong>信用极硬，不会暴雷：</strong>AAA 央企、<strong>416.6 亿</strong> 上市池、<strong>122.1 亿</strong> 母公司未分配利润（够发近 5 年息），26-12-15 刚批 <strong>100 亿</strong> 公司债额度。
+        </div>
+        <ul class="myth-list">
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>蜀道质押爆仓？</b>仅占总股本 2.61%，四川国资背书。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>应付激增造假？</b>非拖欠供应商，系工程款挂账。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>华祺违约炸弹？</b>2.30 亿历史基金已全额归零。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>短债 35 亿断链？</b>银行授信充裕，滚续无压力。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>恶性掏空？</b>毕马威双无保留，招行/租赁市场化定价。</span></li>
+        </ul>
+        <div class="subhead-bar">反直觉彩蛋（别被表象误杀）</div>
+        <ul class="myth-list">
+          <li class="myth-item"><span class="myth-badge egg">!</span><span><b>招商中铁其实肥：</b>单体赚 7.52 亿 / OCF 26.52 亿，年吞 3.50 亿系并表评估非现金摊销。</span></li>
+          <li class="myth-item"><span class="myth-badge egg">!</span><span><b>抠门的是上市池：</b>15 家上市公路兑现率仅 56.43%；31 家非上市反达 91.75%（唯盯 6.21 亿僵尸股利）。</span></li>
+        </ul>
+      </section>
+
+      <section class="extra-card">
+        <div class="extra-head is-dark">
+          <span class="extra-kicker">CALENDAR · 行动标尺</span>
+          <h3>对号入座与 5 个手机日历节点</h3>
+        </div>
+        <div class="role-grid">
+          <div class="role-box">
+            <span class="role-title">空仓收息</span>
+            暂不建仓，首选 <span class="nb">DIY-H</span> 或纯 A <span class="nb">DIY-A</span>。
+          </div>
+          <div class="role-box wait">
+            <span class="role-title">博弈修法</span>
+            自选观望，等政策/扩募真锤或折价回调。
+          </div>
+          <div class="role-box hold">
+            <span class="role-title">已经持有</span>
+            不必恐慌割肉，降低预期盯付现与扩募。
+          </div>
+        </div>
+        <ul class="cal-list">
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-01</span><span class="cal-name">15 亿超短融置换 + 业绩预告</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 减值 ≤ 1.2 亿、顺畅低息置换</span>
+              <span class="sig-r">🔴 再爆 ≥ 3.5–5.5 亿减值大洗澡</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date hot">2027-04 ★终极窗</span><span class="cal-name">26 年报 + 分红 + 股东会</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 守 55% 息、收回 6.21 亿股利、付现 ≤ 45 亿</span>
+              <span class="sig-r">🔴 削息 ≤ 40%、年付现破 60 亿</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-10~11</span><span class="cal-name">KY01+KY02（33 亿）永续窗</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 平价赎回并低息置换</span>
+              <span class="sig-r">🔴 触发 +300 bps 跳息（年增 0.99 亿）</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-12-31</span><span class="cal-name">北仑港（3.90 亿）到期大考</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 打开商业友好续期/补偿</span>
+              <span class="sig-r">🔴 无偿移交转纯微利养护</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2028–2029</span><span class="cal-name">180203 REITs 扩募 & 京津塘</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 落地 ≥ 20–25 亿扩募砍债</span>
+              <span class="sig-r">🔴 两年零扩募，净债逼近 600 亿</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ══════════ 页脚 ══════════ -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <span>招商公路（001965.SZ）· 图解投研漫画</span>
+        <span>2026-12-23</span>
+      </div>
+      <p><strong>截面与来源：</strong>锚定 2026-12-22 收盘 10.66 元（67.95 亿股、<span class="nb">HKD/CNY 0.85631</span>）；资产负债表 2026-09-30。汇总第 1–6 章报告，核验 134 份一手 PDF 原件及 757/757 项校验。</p>
+      <p class="disclaimer">合规提示：区分已核事实与条件测算，不设目标价、不分配主观概率，仅供研究参考，不构成任何投资建议。</p>
+    </footer>
+  </article>
+</body>
+</html>

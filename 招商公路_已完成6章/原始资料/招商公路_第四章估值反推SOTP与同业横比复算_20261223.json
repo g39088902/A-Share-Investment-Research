@@ -1,0 +1,1659 @@
+{
+  "meta": {
+    "company": "招商公路",
+    "code": "001965.SZ",
+    "chapter": "第4章 估值体系、10.66 元现价反推、防双计 SOTP 与 A/H 公路龙头横比",
+    "trade_date": "2026-12-22",
+    "fx_hkd_cny": 0.85631,
+    "fx_usd_cny": 6.706,
+    "assertions_passed": 88,
+    "assertions_failed": 0
+  },
+  "module_a_funnel_and_multiples": {
+    "mcap_yi": 724.3571,
+    "eq_common_yi": 699.9555,
+    "bvps_nom": 11.3776,
+    "bvps_common": 10.3009,
+    "pb_nom": 0.9369,
+    "pb_common": 1.0349,
+    "pe_ttm_nom": 15.71,
+    "pe_ttm_core": 15.83,
+    "pe_ttm_common": 16.18,
+    "pe_fy25_common": 16.23,
+    "roe_ttm_common_pct": 6.4,
+    "roe_fy25_common_pct": 6.47,
+    "roe_fy25_ex_ppa_pct": 6.73,
+    "net_all_debt_strict_yi": 446.01,
+    "net_broad_debt_strict_yi": 519.17,
+    "ev_broad_strict_yi": 1418.02,
+    "ev_setup_diff_lujin_yi": 4.47,
+    "ev_ex_assoc_strict_yi": 830.77,
+    "ev_ex_assoc_fvoci_mtm_strict_yi": 822.69,
+    "ev_ex_assoc_fvoci_book_strict_yi": 822.27,
+    "ev_ebitda_incl_strict": 12.61,
+    "ev_ebitda_ex_assoc_strict": 12.22,
+    "ev_ebitda_ex_both_strict": 12.11,
+    "yields_pct": {
+      "simple_fcf_ttm": 5.71,
+      "true_fcf_pre_inv_ttm": 6.96,
+      "true_fcfe_cash_ttm": 6.64,
+      "true_fcfe_accrual_ttm": 2.55,
+      "dividend_fy25_static": 3.5
+    },
+    "fy25_funnel_yi": {
+      "ebitda": 112.4905,
+      "da": -41.4225,
+      "interest_exp": -15.4606,
+      "op_profit": 55.6074,
+      "non_op_net": 0.7945,
+      "ebt": 56.4019,
+      "income_tax": -5.3342,
+      "minority": -4.966,
+      "attrib": 46.1017,
+      "perp_int": -1.4748,
+      "common_np": 44.6269,
+      "assoc_jv_inc": 44.0205,
+      "non_assoc_common": 0.6064,
+      "cmcr_ppa_parent_addback": 1.7865,
+      "non_assoc_ex_ppa": 2.3929,
+      "sub3_own_op": -1.34
+    },
+    "fvoci_mtm_261222_yi": {
+      "yuexiu_01052": 6.9954,
+      "baidu_09888_910k": 0.4785,
+      "unlisted_26h1": 0.6001,
+      "total": 8.074
+    }
+  },
+  "module_b_history_9y": {
+    "pb_all_stats": {
+      "n": 108,
+      "min": 0.7753,
+      "p10": 0.8468,
+      "p25": 0.8851,
+      "p50": 0.9882,
+      "mean": 1.0156,
+      "p75": 1.1154,
+      "p90": 1.2469,
+      "max": 1.5383
+    },
+    "cur_pb_percentile_pct": 64.81,
+    "pb_min_row": {
+      "date": "2021-01-29",
+      "year": 2021,
+      "close": 6.65,
+      "bvps_key": "2021YE",
+      "bvps_ord": 8.5773,
+      "pb_ord": 0.7753,
+      "dps_roll": 0.28,
+      "dy_pct": 4.21
+    },
+    "pb_max_row": {
+      "date": "2018-01-31",
+      "year": 2018,
+      "close": 11.32,
+      "bvps_key": "2018YE",
+      "bvps_ord": 7.3585,
+      "pb_ord": 1.5383,
+      "dps_roll": 0.219,
+      "dy_pct": 1.93
+    },
+    "pb_regimes": {
+      "2018-2020_上市消化与疫情期": {
+        "n": 36,
+        "min": 0.8281,
+        "p10": 0.8555,
+        "p25": 0.8953,
+        "p50": 1.0347,
+        "mean": 1.0421,
+        "p75": 1.1241,
+        "p90": 1.1715,
+        "max": 1.5383
+      },
+      "2021-2023_低谷修复与转债博弈期": {
+        "n": 36,
+        "min": 0.7753,
+        "p10": 0.8227,
+        "p25": 0.8479,
+        "p50": 0.8781,
+        "mean": 0.8946,
+        "p75": 0.9276,
+        "p90": 1.008,
+        "max": 1.0315
+      },
+      "2024-2026_并表高息重估与盈利下滑期": {
+        "n": 36,
+        "min": 0.906,
+        "p10": 0.9463,
+        "p25": 0.9813,
+        "p50": 1.093,
+        "mean": 1.11,
+        "p75": 1.2345,
+        "p90": 1.2891,
+        "max": 1.4438
+      }
+    },
+    "dy_all_stats": {
+      "n": 108,
+      "min": 1.93,
+      "p10": 2.388,
+      "p25": 2.8575,
+      "p50": 3.87,
+      "mean": 3.597,
+      "p75": 4.245,
+      "p90": 4.489,
+      "max": 4.79
+    },
+    "cur_dy_percentile_pct": 39.81,
+    "dy_min_row": {
+      "date": "2018-01-31",
+      "year": 2018,
+      "close": 11.32,
+      "bvps_key": "2018YE",
+      "bvps_ord": 7.3585,
+      "pb_ord": 1.5383,
+      "dps_roll": 0.219,
+      "dy_pct": 1.93
+    },
+    "dy_max_row": {
+      "date": "2024-04-30",
+      "year": 2024,
+      "close": 11.08,
+      "bvps_key": "2024YE",
+      "bvps_ord": 9.6619,
+      "pb_ord": 1.1468,
+      "dps_roll": 0.531,
+      "dy_pct": 4.79
+    },
+    "dy_regimes": {
+      "2018-2020_上市消化与疫情期": {
+        "n": 36,
+        "min": 1.93,
+        "p10": 2.42,
+        "p25": 2.635,
+        "p50": 3.045,
+        "mean": 3.1086,
+        "p75": 3.725,
+        "p90": 4.075,
+        "max": 4.21
+      },
+      "2021-2023_低谷修复与转债博弈期": {
+        "n": 36,
+        "min": 2.21,
+        "p10": 2.28,
+        "p25": 2.4375,
+        "p50": 4.225,
+        "mean": 3.6811,
+        "p75": 4.4425,
+        "p90": 4.55,
+        "max": 4.72
+      },
+      "2024-2026_并表高息重估与盈利下滑期": {
+        "n": 36,
+        "min": 3.25,
+        "p10": 3.49,
+        "p25": 3.7175,
+        "p50": 4.01,
+        "mean": 4.0014,
+        "p75": 4.285,
+        "p90": 4.475,
+        "max": 4.79
+      }
+    },
+    "ye_spreads_vs_10y_cgb": [
+      {
+        "year": 2018,
+        "date": "2018-12-28",
+        "close": 8.03,
+        "pb_ord": 1.0912,
+        "dy_pct": 2.73,
+        "cgb_10y_ref_pct": 3.23,
+        "spread_bps": -50
+      },
+      {
+        "year": 2019,
+        "date": "2019-12-31",
+        "close": 8.77,
+        "pb_ord": 1.0946,
+        "dy_pct": 2.9,
+        "cgb_10y_ref_pct": 3.14,
+        "spread_bps": -24
+      },
+      {
+        "year": 2020,
+        "date": "2020-12-31",
+        "close": 6.89,
+        "pb_ord": 0.858,
+        "dy_pct": 4.06,
+        "cgb_10y_ref_pct": 3.15,
+        "spread_bps": 91
+      },
+      {
+        "year": 2021,
+        "date": "2021-12-31",
+        "close": 7.67,
+        "pb_ord": 0.8942,
+        "dy_pct": 2.31,
+        "cgb_10y_ref_pct": 2.78,
+        "spread_bps": -47
+      },
+      {
+        "year": 2022,
+        "date": "2022-12-30",
+        "close": 7.77,
+        "pb_ord": 0.8695,
+        "dy_pct": 4.45,
+        "cgb_10y_ref_pct": 2.84,
+        "spread_bps": 161
+      },
+      {
+        "year": 2023,
+        "date": "2023-12-29",
+        "close": 9.77,
+        "pb_ord": 1.0231,
+        "dy_pct": 4.24,
+        "cgb_10y_ref_pct": 2.56,
+        "spread_bps": 168
+      },
+      {
+        "year": 2024,
+        "date": "2024-12-31",
+        "close": 13.95,
+        "pb_ord": 1.4438,
+        "dy_pct": 3.81,
+        "cgb_10y_ref_pct": 1.77,
+        "spread_bps": 204
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-31",
+        "close": 10.08,
+        "pb_ord": 0.9933,
+        "dy_pct": 4.14,
+        "cgb_10y_ref_pct": 1.83,
+        "spread_bps": 231
+      },
+      {
+        "year": 2026,
+        "date": "2026-12-22",
+        "close": 10.66,
+        "pb_ord": 1.0349,
+        "dy_pct": 3.5,
+        "cgb_10y_ref_pct": 1.52,
+        "spread_bps": 198
+      }
+    ],
+    "bvps_ord_anchors": {
+      "2017YE": 7.0023,
+      "2018YE": 7.3585,
+      "2019YE": 8.0122,
+      "2020YE": 8.0307,
+      "2021YE": 8.5773,
+      "2022YE": 8.9366,
+      "2023YE": 9.5492,
+      "2024YE": 9.6619,
+      "2025YE": 10.1477,
+      "2026Q1": 10.3161,
+      "2026H1": 10.1107,
+      "2026Q3": 10.3009
+    }
+  },
+  "module_c_reverse_valuation": {
+    "pb_roe_grid_pct": {
+      "Ke_7.0%": {
+        "g_0.0%": 7.24,
+        "g_1.0%": 7.21,
+        "g_2.0%": 7.17
+      },
+      "Ke_8.0%": {
+        "g_0.0%": 8.28,
+        "g_1.0%": 8.24,
+        "g_2.0%": 8.21
+      },
+      "Ke_9.0%": {
+        "g_0.0%": 9.31,
+        "g_1.0%": 9.28,
+        "g_2.0%": 9.24
+      },
+      "Ke_10.0%": {
+        "g_0.0%": 10.35,
+        "g_1.0%": 10.31,
+        "g_2.0%": 10.28
+      }
+    },
+    "pb_adj_mild_x": 1.0509,
+    "pb_adj_heavy_x": 1.0616,
+    "eq_adj_mild_yi": 689.26,
+    "eq_adj_heavy_yi": 682.35,
+    "reverse_dcf_10y_cagr_pct": {
+      "TTM现金TrueFCFE(滞后美颜)": {
+        "Ke_7.5%": {
+          "g_0%": 1.65,
+          "g_1%": 0.59,
+          "g_2%": -0.66
+        },
+        "Ke_8.5%": {
+          "g_0%": 3.45,
+          "g_1%": 2.53,
+          "g_2%": 1.46
+        },
+        "Ke_9.5%": {
+          "g_0%": 5.14,
+          "g_1%": 4.33,
+          "g_2%": 3.4
+        }
+      },
+      "常态Capex30亿中枢": {
+        "Ke_7.5%": {
+          "g_0%": 2.57,
+          "g_1%": 1.49,
+          "g_2%": 0.22
+        },
+        "Ke_8.5%": {
+          "g_0%": 4.39,
+          "g_1%": 3.45,
+          "g_2%": 2.37
+        },
+        "Ke_9.5%": {
+          "g_0%": 6.11,
+          "g_1%": 5.28,
+          "g_2%": 4.34
+        }
+      },
+      "FY25权责TrueFCFE": {
+        "Ke_7.5%": {
+          "g_0%": 8.46,
+          "g_1%": 7.26,
+          "g_2%": 5.85
+        },
+        "Ke_8.5%": {
+          "g_0%": 10.43,
+          "g_1%": 9.39,
+          "g_2%": 8.18
+        },
+        "Ke_9.5%": {
+          "g_0%": 12.3,
+          "g_1%": 11.37,
+          "g_2%": 10.32
+        }
+      },
+      "TTM权责TrueFCFE(改扩建洪峰起点)": {
+        "Ke_7.5%": {
+          "g_0%": 14.43,
+          "g_1%": 13.12,
+          "g_2%": 11.57
+        },
+        "Ke_8.5%": {
+          "g_0%": 16.56,
+          "g_1%": 15.41,
+          "g_2%": 14.09
+        },
+        "Ke_9.5%": {
+          "g_0%": 18.57,
+          "g_1%": 17.55,
+          "g_2%": 16.39
+        }
+      }
+    },
+    "implied_steady_fcfe_85_1_yi": 53.79,
+    "implied_steady_fcfe_95_1_yi": 60.96,
+    "residual_shell": {
+      "eq15_mv_yi": 409.58,
+      "yuexiu_mv_yi": 7.0,
+      "reit_25pct_mv_yi": 8.64,
+      "baidu_mv_yi": 0.48,
+      "listed_total_yi": 425.69,
+      "residual_eq_0disc_yi": 298.66,
+      "residual_eq_10disc_yi": 341.23,
+      "listed_np_25_yi": 29.64,
+      "residual_np_25_yi": 14.99,
+      "residual_pe_0disc_x": 19.93,
+      "residual_pe_10disc_x": 22.77,
+      "listed_cash_div_25_yi": 17.38,
+      "residual_div_25_yi": 7.97,
+      "residual_dy_0disc_pct": 2.67,
+      "unlisted30_np_25_yi": 14.37,
+      "implied_ctrl_ev_100_yi": 848.57,
+      "implied_ctrl_ev_ebitda_x": 12.49
+    }
+  },
+  "module_d_sotp_and_roads_dcf": {
+    "svc_mult_applied": 1.06926,
+    "intang_puzzle_25ar": {
+      "intang_26q3_yi": 846.48,
+      "intang_toll_25ye_yi": 826.85,
+      "intang_amort_25ye_yi": 36.09,
+      "implied_amort_life_yrs": 22.91,
+      "ppa_stepup_25ye_yi": 133.51,
+      "dtl_ppa_25ye_yi": 30.55,
+      "dtl_total_25ye_yi": 48.94
+    },
+    "roads_dcf_top5_base": [
+      {
+        "name": "京台高速",
+        "group": "京台/廊坊(52.25%)",
+        "rem_yrs": 20.02,
+        "ev_100_yi": 68.39,
+        "ev_attr_yi": 35.73
+      },
+      {
+        "name": "岑兴高速",
+        "group": "招商中铁(10路)",
+        "rem_yrs": 11.13,
+        "ev_100_yi": 38.91,
+        "ev_attr_yi": 13.1
+      },
+      {
+        "name": "沪渝高速",
+        "group": "渝黔沪渝鄂东",
+        "rem_yrs": 17.22,
+        "ev_100_yi": 34.65,
+        "ev_attr_yi": 20.79
+      },
+      {
+        "name": "榆神高速",
+        "group": "招商中铁(10路)",
+        "rem_yrs": 14.16,
+        "ev_100_yi": 32.47,
+        "ev_attr_yi": 16.56
+      },
+      {
+        "name": "富砚高速",
+        "group": "招商中铁(10路)",
+        "rem_yrs": 11.56,
+        "ev_100_yi": 25.15,
+        "ev_attr_yi": 11.55
+      }
+    ],
+    "roads_dcf_groups_base": {
+      "100%直属": {
+        "ev_100_yi": 78.7,
+        "ev_attr_yi": 78.7,
+        "ev_nci_yi": 0.0
+      },
+      "甬台温(51%)": {
+        "ev_100_yi": 22.95,
+        "ev_attr_yi": 11.7,
+        "ev_nci_yi": 11.24
+      },
+      "京台/廊坊(52.25%)": {
+        "ev_100_yi": 68.39,
+        "ev_attr_yi": 35.73,
+        "ev_nci_yi": 32.65
+      },
+      "招商中铁(10路)": {
+        "ev_100_yi": 181.74,
+        "ev_attr_yi": 79.88,
+        "ev_nci_yi": 101.87
+      },
+      "渝黔沪渝鄂东": {
+        "ev_100_yi": 68.89,
+        "ev_attr_yi": 40.56,
+        "ev_nci_yi": 28.32
+      }
+    },
+    "roads_dcf_summary": {
+      "保守": {
+        "ev_100_yi": 320.46,
+        "ev_attr_yi": 188.01,
+        "ebitda_y0_yi": 62.6,
+        "ev_ebitda": 5.12
+      },
+      "中性": {
+        "ev_100_yi": 420.66,
+        "ev_attr_yi": 246.57,
+        "ebitda_y0_yi": 67.92,
+        "ev_ebitda": 6.19
+      },
+      "乐观": {
+        "ev_100_yi": 513.54,
+        "ev_attr_yi": 300.82,
+        "ebitda_y0_yi": 70.64,
+        "ev_ebitda": 7.27
+      }
+    },
+    "nci_calibration": {
+      "book_nci_q3_yi": 174.49,
+      "langfang_nci_effective_pct": 42.55,
+      "cmcr_nci_effective_pct": 40.37,
+      "cmcr_ppa_nci_stepup_yi": 26.11,
+      "nci_ex_ppa_est_yi": 148.37,
+      "top3_sub_liab_nci_est_yi": 137.4
+    },
+    "jjt_rem_123_99_npv_yi": {
+      "保守_25y_1.8x": -41.62,
+      "中性_30y_2.0x": -22.36,
+      "乐观_30y_2.5x": 7.91
+    },
+    "sotp_cases": {
+      "保守": {
+        "m1_eq15_listed_yi": 348.14,
+        "m2_reit_180203_25pct_yi": 7.78,
+        "m3_fvoci_mtm_yi": 7.27,
+        "m4_unlisted30_yi": 129.37,
+        "m5_roads22_dcf_100_yi": 320.46,
+        "m5_roads22_dcf_attr_yi": 188.01,
+        "m5_roads22_implied_ev_ebitda": 5.12,
+        "m6_sub3_ex_assoc_yi": 0.0,
+        "gross_assets_yi": 813.02,
+        "less_net_all_debt_strict_yi": -446.01,
+        "less_perpetual_yi": -73.16,
+        "less_econ_nci_yi": -27.61,
+        "econ_nci_breakdown": {
+          "ytw_nci_yi": 16.64,
+          "langfang_nci_yi": 0.0,
+          "cmcr_nci_yi": 0.0,
+          "other_roads_and_sub3_nci_yi": 10.97,
+          "total_econ_nci_yi": 27.61
+        },
+        "adj_jjt_expansion_npv_yi": -41.62,
+        "adj_zombie_div_yi": -6.21,
+        "adj_finco_neg_spread_yi": -10.0,
+        "base_nav_yi": 208.4,
+        "base_nav_ps_yuan": 3.07,
+        "p_nav_x": 3.476,
+        "implied_gap_vs_mcap_yi": 515.95,
+        "implied_gap_ps_yuan": 7.59,
+        "warn_book_nci_nav_yi": 61.53,
+        "warn_book_nci_ps_yuan": 0.91,
+        "double_penalty_delta_yi": 146.87
+      },
+      "中性": {
+        "m1_eq15_listed_yi": 368.62,
+        "m2_reit_180203_25pct_yi": 8.21,
+        "m3_fvoci_mtm_yi": 8.07,
+        "m4_unlisted30_yi": 158.12,
+        "m5_roads22_dcf_100_yi": 420.66,
+        "m5_roads22_dcf_attr_yi": 246.57,
+        "m5_roads22_implied_ev_ebitda": 6.19,
+        "m6_sub3_ex_assoc_yi": 6.0,
+        "gross_assets_yi": 969.69,
+        "less_net_all_debt_strict_yi": -446.01,
+        "less_perpetual_yi": -73.16,
+        "less_econ_nci_yi": -37.44,
+        "econ_nci_breakdown": {
+          "ytw_nci_yi": 18.47,
+          "langfang_nci_yi": 0.0,
+          "cmcr_nci_yi": 0.0,
+          "other_roads_and_sub3_nci_yi": 18.97,
+          "total_econ_nci_yi": 37.44
+        },
+        "adj_jjt_expansion_npv_yi": -22.36,
+        "adj_zombie_div_yi": -3.11,
+        "adj_finco_neg_spread_yi": -5.0,
+        "base_nav_yi": 382.61,
+        "base_nav_ps_yuan": 5.63,
+        "p_nav_x": 1.893,
+        "implied_gap_vs_mcap_yi": 341.75,
+        "implied_gap_ps_yuan": 5.03,
+        "warn_book_nci_nav_yi": 245.57,
+        "warn_book_nci_ps_yuan": 3.61,
+        "double_penalty_delta_yi": 137.04
+      },
+      "乐观": {
+        "m1_eq15_listed_yi": 409.58,
+        "m2_reit_180203_25pct_yi": 8.64,
+        "m3_fvoci_mtm_yi": 8.07,
+        "m4_unlisted30_yi": 186.87,
+        "m5_roads22_dcf_100_yi": 513.54,
+        "m5_roads22_dcf_attr_yi": 300.82,
+        "m5_roads22_implied_ev_ebitda": 7.27,
+        "m6_sub3_ex_assoc_yi": 15.0,
+        "gross_assets_yi": 1141.71,
+        "less_net_all_debt_strict_yi": -446.01,
+        "less_perpetual_yi": -73.16,
+        "less_econ_nci_yi": -54.53,
+        "econ_nci_breakdown": {
+          "ytw_nci_yi": 19.88,
+          "langfang_nci_yi": 1.77,
+          "cmcr_nci_yi": 5.85,
+          "other_roads_and_sub3_nci_yi": 27.03,
+          "total_econ_nci_yi": 54.53
+        },
+        "adj_jjt_expansion_npv_yi": 7.91,
+        "adj_zombie_div_yi": 0.0,
+        "adj_finco_neg_spread_yi": 0.0,
+        "base_nav_yi": 575.92,
+        "base_nav_ps_yuan": 8.48,
+        "p_nav_x": 1.258,
+        "implied_gap_vs_mcap_yi": 148.44,
+        "implied_gap_ps_yuan": 2.18,
+        "warn_book_nci_nav_yi": 455.96,
+        "warn_book_nci_ps_yuan": 6.71,
+        "double_penalty_delta_yi": 119.96
+      }
+    },
+    "sotp_track2_ev_ebitda": {
+      "保守_7.5x_对标粤深越": {
+        "ctrl_mult_x": 7.5,
+        "ctrl_ev_yi": 509.68,
+        "listed_15_yi": 368.62,
+        "reit_25pct_yi": 7.78,
+        "fvoci_yi": 8.07,
+        "unlisted_30_yi": 143.75,
+        "gross_assets_yi": 1037.9,
+        "less_net_all_debt_yi": -446.01,
+        "less_perp_yi": -73.16,
+        "less_econ_nci_yi": -90.0,
+        "adj_finco_yi": -5.0,
+        "nav_yi": 423.72,
+        "nav_ps_yuan": 6.24,
+        "p_nav_x": 1.71
+      },
+      "中性_9.5x_对标皖通": {
+        "ctrl_mult_x": 9.5,
+        "ctrl_ev_yi": 645.59,
+        "listed_15_yi": 389.1,
+        "reit_25pct_yi": 8.21,
+        "fvoci_yi": 8.07,
+        "unlisted_30_yi": 158.12,
+        "gross_assets_yi": 1209.1,
+        "less_net_all_debt_yi": -446.01,
+        "less_perp_yi": -73.16,
+        "less_econ_nci_yi": -135.0,
+        "adj_finco_yi": -5.0,
+        "nav_yi": 549.92,
+        "nav_ps_yuan": 8.09,
+        "p_nav_x": 1.317
+      },
+      "乐观_11.5x_对标宁沪": {
+        "ctrl_mult_x": 11.5,
+        "ctrl_ev_yi": 781.5,
+        "listed_15_yi": 409.58,
+        "reit_25pct_yi": 8.64,
+        "fvoci_yi": 8.07,
+        "unlisted_30_yi": 179.69,
+        "gross_assets_yi": 1387.48,
+        "less_net_all_debt_yi": -446.01,
+        "less_perp_yi": -73.16,
+        "less_econ_nci_yi": -148.37,
+        "adj_finco_yi": 0.0,
+        "nav_yi": 719.94,
+        "nav_ps_yuan": 10.59,
+        "p_nav_x": 1.006
+      }
+    },
+    "sotp_base_0disc_listed_yi": 424.0,
+    "sotp_base_0disc_listed_ps": 6.24
+  },
+  "module_e_dream_options": {
+    "保守_修法落空": {
+      "opt_a_reg_reform_ctrl_yi": 0.0,
+      "opt_a_reg_reform_unlisted30_yi": 0.0,
+      "opt_b_reits_expand_yi": 0.0,
+      "opt_c_ai_and_tech_yi": -3.65,
+      "total_options_yi": -3.65,
+      "total_options_ps": -0.05,
+      "nav_plus_options_yi": 204.75,
+      "nav_plus_options_ps": 3.01
+    },
+    "中性_延5年+单轮扩募": {
+      "opt_a_reg_reform_ctrl_yi": 87.36,
+      "opt_a_reg_reform_unlisted30_yi": 18.97,
+      "opt_b_reits_expand_yi": 3.38,
+      "opt_c_ai_and_tech_yi": 1.68,
+      "total_options_yi": 111.4,
+      "total_options_ps": 1.64,
+      "nav_plus_options_yi": 494.01,
+      "nav_plus_options_ps": 7.27
+    },
+    "乐观_延10年+双轮扩募": {
+      "opt_a_reg_reform_ctrl_yi": 218.59,
+      "opt_a_reg_reform_unlisted30_yi": 34.79,
+      "opt_b_reits_expand_yi": 10.13,
+      "opt_c_ai_and_tech_yi": 10.8,
+      "total_options_yi": 274.31,
+      "total_options_ps": 4.04,
+      "nav_plus_options_yi": 850.23,
+      "nav_plus_options_ps": 12.51
+    }
+  },
+  "module_f_peers_and_diy": {
+    "peers_8": {
+      "招商公路": {
+        "code_a": "001965.SZ",
+        "code_h": null,
+        "h_type": null,
+        "ttm_period": "26Q3",
+        "px_a": 10.66,
+        "px_h_hkd": null,
+        "px_h_cny": null,
+        "ah_prem_pct": null,
+        "mcap_w_yi": 724.36,
+        "perp_yi": 73.16,
+        "perp_pct_of_parent": 9.46,
+        "ord_bvps": 10.3009,
+        "pb_a": 1.0349,
+        "pb_h": null,
+        "pb_w": 1.0349,
+        "pe_25_w": 16.23,
+        "pe_ttm_a": 16.18,
+        "pe_ttm_h": null,
+        "pe_ttm_w": 16.18,
+        "roe_ttm_pct": 6.4,
+        "ebitda_25_yi": 112.49,
+        "ebitda_ex_inv_yi": 67.96,
+        "net_debt_yi": 446.01,
+        "nd_perp_ebitda_x": 4.62,
+        "ev_w_yi": 1418.02,
+        "ev_ebitda_incl": 12.61,
+        "ev_ebitda_ex_lti": 12.22,
+        "ev_ebitda_ex_lti_fin": 12.1,
+        "dps_25": 0.373,
+        "dps_ttm": 0.373,
+        "dy_a_25_pct": 3.5,
+        "dy_a_ttm_pct": 3.5,
+        "dy_h_25_pre_pct": null,
+        "dy_h_ttm_pre_pct": null,
+        "dy_h_25_net20_pct": null,
+        "dy_h_ttm_net20_pct": null,
+        "ifric12_pct": 9.84,
+        "ocf_capex_25": 5.6,
+        "ocf_capex_9m26": 2.64,
+        "life_note": "权益通行费WACL 10.29年 (27–30到期28.46%)"
+      },
+      "宁沪高速": {
+        "code_a": "600377.SH",
+        "code_h": "00177.HK",
+        "h_type": "H",
+        "ttm_period": "26Q3",
+        "px_a": 13.93,
+        "px_h_hkd": 11.03,
+        "px_h_cny": 9.4451,
+        "ah_prem_pct": 47.48,
+        "mcap_w_yi": 646.95,
+        "perp_yi": 0.0,
+        "perp_pct_of_parent": 0.0,
+        "ord_bvps": 8.7792,
+        "pb_a": 1.5867,
+        "pb_h": 1.0758,
+        "pb_w": 1.4628,
+        "pe_25_w": 14.08,
+        "pe_ttm_a": 15.22,
+        "pe_ttm_h": 10.32,
+        "pe_ttm_w": 14.03,
+        "roe_ttm_pct": 10.42,
+        "ebitda_25_yi": 95.75,
+        "ebitda_ex_inv_yi": 83.2,
+        "net_debt_yi": 327.73,
+        "nd_perp_ebitda_x": 3.42,
+        "ev_w_yi": 1116.25,
+        "ev_ebitda_incl": 11.66,
+        "ev_ebitda_ex_lti": 11.68,
+        "ev_ebitda_ex_lti_fin": 10.1,
+        "dps_25": 0.49,
+        "dps_ttm": 0.74,
+        "dy_a_25_pct": 3.52,
+        "dy_a_ttm_pct": 5.31,
+        "dy_h_25_pre_pct": 5.19,
+        "dy_h_ttm_pre_pct": 7.83,
+        "dy_h_25_net20_pct": 4.15,
+        "dy_h_ttm_net20_pct": 6.26,
+        "ifric12_pct": 40.2,
+        "ocf_capex_25": 0.89,
+        "ocf_capex_9m26": 0.96,
+        "life_note": "核心沪宁剩~6年(2032年前后)，扩建续期中"
+      },
+      "皖通高速": {
+        "code_a": "600012.SH",
+        "code_h": "00995.HK",
+        "h_type": "H",
+        "ttm_period": "26Q3",
+        "px_a": 17.71,
+        "px_h_hkd": 14.37,
+        "px_h_cny": 12.3052,
+        "ah_prem_pct": 43.92,
+        "mcap_w_yi": 275.95,
+        "perp_yi": 0.0,
+        "perp_pct_of_parent": 0.0,
+        "ord_bvps": 7.8066,
+        "pb_a": 2.2686,
+        "pb_h": 1.5763,
+        "pb_w": 2.0688,
+        "pe_25_w": 14.7,
+        "pe_ttm_a": 14.09,
+        "pe_ttm_h": 9.79,
+        "pe_ttm_w": 12.85,
+        "roe_ttm_pct": 16.1,
+        "ebitda_25_yi": 42.63,
+        "ebitda_ex_inv_yi": 41.89,
+        "net_debt_yi": 118.41,
+        "nd_perp_ebitda_x": 2.78,
+        "ev_w_yi": 407.1,
+        "ev_ebitda_incl": 9.55,
+        "ev_ebitda_ex_lti": 8.88,
+        "ev_ebitda_ex_lti_fin": 8.88,
+        "dps_25": 0.66,
+        "dps_ttm": 0.66,
+        "dy_a_25_pct": 3.73,
+        "dy_a_ttm_pct": 3.73,
+        "dy_h_25_pre_pct": 5.36,
+        "dy_h_ttm_pre_pct": 5.36,
+        "dy_h_25_net20_pct": 4.29,
+        "dy_h_ttm_net20_pct": 4.29,
+        "ifric12_pct": 22.99,
+        "ocf_capex_25": 1.61,
+        "ocf_capex_9m26": 2.7,
+        "life_note": "合宁暂延2031、高界2029/连霍2032扩建"
+      },
+      "粤高速": {
+        "code_a": "000429.SZ",
+        "code_h": "200429.SZ",
+        "h_type": "B",
+        "ttm_period": "26Q3",
+        "px_a": 13.96,
+        "px_h_hkd": 9.45,
+        "px_h_cny": 8.0921,
+        "ah_prem_pct": 72.51,
+        "mcap_w_yi": 247.15,
+        "perp_yi": 0.0,
+        "perp_pct_of_parent": 0.0,
+        "ord_bvps": 5.3074,
+        "pb_a": 2.6303,
+        "pb_h": 1.5247,
+        "pb_w": 2.2272,
+        "pe_25_w": 13.72,
+        "pe_ttm_a": 18.68,
+        "pe_ttm_h": 10.83,
+        "pe_ttm_w": 15.82,
+        "roe_ttm_pct": 14.08,
+        "ebitda_25_yi": 43.23,
+        "ebitda_ex_inv_yi": 40.83,
+        "net_debt_yi": 52.41,
+        "nd_perp_ebitda_x": 1.21,
+        "ev_w_yi": 336.5,
+        "ev_ebitda_incl": 7.78,
+        "ev_ebitda_ex_lti": 7.14,
+        "ev_ebitda_ex_lti_fin": 7.14,
+        "dps_25": 0.604,
+        "dps_ttm": 0.604,
+        "dy_a_25_pct": 4.33,
+        "dy_a_ttm_pct": 4.33,
+        "dy_h_25_pre_pct": 7.46,
+        "dy_h_ttm_pre_pct": 7.46,
+        "dy_h_25_net20_pct": 5.97,
+        "dy_h_ttm_net20_pct": 5.97,
+        "ifric12_pct": 0.0,
+        "ocf_capex_25": 1.46,
+        "ocf_capex_9m26": 1.02,
+        "life_note": "广佛已免费；广惠拟延至2054、佛开/广珠东改扩建"
+      },
+      "山东高速": {
+        "code_a": "600350.SH",
+        "code_h": null,
+        "h_type": null,
+        "ttm_period": "26Q3",
+        "px_a": 10.4,
+        "px_h_hkd": null,
+        "px_h_cny": null,
+        "ah_prem_pct": null,
+        "mcap_w_yi": 502.8,
+        "perp_yi": 164.0,
+        "perp_pct_of_parent": 35.37,
+        "ord_bvps": 6.1984,
+        "pb_a": 1.6779,
+        "pb_h": null,
+        "pb_w": 1.6779,
+        "pe_25_w": 19.01,
+        "pe_ttm_a": 20.45,
+        "pe_ttm_h": null,
+        "pe_ttm_w": 20.45,
+        "roe_ttm_pct": 8.21,
+        "ebitda_25_yi": 111.42,
+        "ebitda_ex_inv_yi": 92.78,
+        "net_debt_yi": 700.33,
+        "nd_perp_ebitda_x": 7.76,
+        "ev_w_yi": 1516.53,
+        "ev_ebitda_incl": 13.61,
+        "ev_ebitda_ex_lti": 14.58,
+        "ev_ebitda_ex_lti_fin": 14.58,
+        "dps_25": 0.42,
+        "dps_ttm": 0.42,
+        "dy_a_25_pct": 4.04,
+        "dy_a_ttm_pct": 4.04,
+        "dy_h_25_pre_pct": null,
+        "dy_h_ttm_pre_pct": null,
+        "dy_h_25_net20_pct": null,
+        "dy_h_ttm_net20_pct": null,
+        "ifric12_pct": 12.96,
+        "ocf_capex_25": 1.47,
+        "ocf_capex_9m26": 1.55,
+        "life_note": "核心干线长：济青2044/京台2046–50/济菏2049"
+      },
+      "深高速": {
+        "code_a": "600548.SH",
+        "code_h": "00548.HK",
+        "h_type": "H",
+        "ttm_period": "26Q3",
+        "px_a": 8.58,
+        "px_h_hkd": 6.88,
+        "px_h_cny": 5.8914,
+        "ah_prem_pct": 45.64,
+        "mcap_w_yi": 197.65,
+        "perp_yi": 40.0,
+        "perp_pct_of_parent": 14.5,
+        "ord_bvps": 9.297,
+        "pb_a": 0.9229,
+        "pb_h": 0.6337,
+        "pb_w": 0.8377,
+        "pe_25_w": 18.79,
+        "pe_ttm_a": 19.0,
+        "pe_ttm_h": 13.05,
+        "pe_ttm_w": 17.25,
+        "roe_ttm_pct": 4.86,
+        "ebitda_25_yi": 50.17,
+        "ebitda_ex_inv_yi": 42.54,
+        "net_debt_yi": 233.59,
+        "nd_perp_ebitda_x": 5.45,
+        "ev_w_yi": 519.42,
+        "ev_ebitda_incl": 10.35,
+        "ev_ebitda_ex_lti": 7.68,
+        "ev_ebitda_ex_lti_fin": 7.68,
+        "dps_25": 0.244,
+        "dps_ttm": 0.244,
+        "dy_a_25_pct": 2.84,
+        "dy_a_ttm_pct": 2.84,
+        "dy_h_25_pre_pct": 4.14,
+        "dy_h_ttm_pre_pct": 4.14,
+        "dy_h_25_net20_pct": 3.31,
+        "dy_h_ttm_net20_pct": 3.31,
+        "ifric12_pct": 21.54,
+        "ocf_capex_25": 1.41,
+        "ocf_capex_9m26": 2.09,
+        "life_note": "法定7.57年 / 含机荷外环改扩建14.38年"
+      },
+      "四川成渝": {
+        "code_a": "601107.SH",
+        "code_h": "00107.HK",
+        "h_type": "H",
+        "ttm_period": "26Q3*",
+        "px_a": 6.81,
+        "px_h_hkd": 5.26,
+        "px_h_cny": 4.5042,
+        "ah_prem_pct": 51.19,
+        "mcap_w_yi": 187.61,
+        "perp_yi": 32.18,
+        "perp_pct_of_parent": 15.64,
+        "ord_bvps": 5.6761,
+        "pb_a": 1.1998,
+        "pb_h": 0.7935,
+        "pb_w": 1.0808,
+        "pe_25_w": 13.18,
+        "pe_ttm_a": 13.76,
+        "pe_ttm_h": 9.1,
+        "pe_ttm_w": 12.4,
+        "roe_ttm_pct": 8.72,
+        "ebitda_25_yi": 37.98,
+        "ebitda_ex_inv_yi": 37.45,
+        "net_debt_yi": 413.08,
+        "nd_perp_ebitda_x": 11.72,
+        "ev_w_yi": 652.11,
+        "ev_ebitda_incl": 17.17,
+        "ev_ebitda_ex_lti": 17.27,
+        "ev_ebitda_ex_lti_fin": 17.27,
+        "dps_25": 0.297,
+        "dps_ttm": 0.297,
+        "dy_a_25_pct": 4.36,
+        "dy_a_ttm_pct": 4.36,
+        "dy_h_25_pre_pct": 6.59,
+        "dy_h_ttm_pre_pct": 6.59,
+        "dy_h_25_net20_pct": 5.27,
+        "dy_h_ttm_net20_pct": 5.27,
+        "ifric12_pct": 21.17,
+        "ocf_capex_25": 1.36,
+        "ocf_capex_9m26": 0.69,
+        "life_note": "成渝2027/成雅成乐2029/成仁2042/二绕西2046"
+      },
+      "越秀交通基建": {
+        "code_a": null,
+        "code_h": "01052.HK",
+        "h_type": "H",
+        "ttm_period": "26H1",
+        "px_a": null,
+        "px_h_hkd": 3.255,
+        "px_h_cny": 2.7873,
+        "ah_prem_pct": null,
+        "mcap_w_yi": 46.64,
+        "perp_yi": 0.0,
+        "perp_pct_of_parent": 0.0,
+        "ord_bvps": 7.2857,
+        "pb_a": null,
+        "pb_h": 0.3826,
+        "pb_w": 0.3826,
+        "pe_25_w": 8.75,
+        "pe_ttm_a": null,
+        "pe_ttm_h": 8.36,
+        "pe_ttm_w": 8.36,
+        "roe_ttm_pct": 4.58,
+        "ebitda_25_yi": 34.55,
+        "ebitda_ex_inv_yi": 32.95,
+        "net_debt_yi": 189.47,
+        "nd_perp_ebitda_x": 5.48,
+        "ev_w_yi": 276.62,
+        "ev_ebitda_incl": 8.01,
+        "ev_ebitda_ex_lti": 7.79,
+        "ev_ebitda_ex_lti_fin": 7.79,
+        "dps_25": 0.2236,
+        "dps_ttm": 0.2236,
+        "dy_a_25_pct": null,
+        "dy_a_ttm_pct": null,
+        "dy_h_25_pre_pct": 8.02,
+        "dy_h_ttm_pre_pct": 8.02,
+        "dy_h_25_net20_pct": 6.42,
+        "dy_h_ttm_net20_pct": 6.42,
+        "ifric12_pct": 29.39,
+        "ocf_capex_25": 2.93,
+        "ocf_capex_9m26": 2.52,
+        "life_note": "控股加权剩余12.8年(26-02并表秦滨后)"
+      }
+    },
+    "zhejiang_ref": {
+      "name": "浙江沪杭甬（参考，含浙商证券）",
+      "code_h": "00576.HK",
+      "px_h_hkd": 6.385,
+      "px_h_cny": 5.4675,
+      "mcap_yi": 330.14,
+      "pb_26q3": 0.6225,
+      "pe_ttm": 6.25,
+      "roe_ttm_pct": 9.96,
+      "dps_25": 0.395,
+      "dy_pre_pct": 7.22,
+      "dy_net20_pct": 5.78,
+      "note": "并表浙商证券，含金融资产高杠杆表结构，不宜直接比拼 EV/EBITDA"
+    },
+    "diy_comparison": {
+      "招商公路(10.66元)": {
+        "pb": 1.03,
+        "pe_ttm": 16.18,
+        "ev_ebitda_incl": 12.61,
+        "dy_fy25_pre_pct": 3.5,
+        "dy_fy25_net_pct": 3.5,
+        "dy_ttm_net_pct": 3.5
+      },
+      "DIY-H_五只H股等权": {
+        "members": [
+          "宁沪高速",
+          "皖通高速",
+          "深高速",
+          "四川成渝",
+          "越秀交通基建"
+        ],
+        "pb": 0.89,
+        "pe_ttm": 10.12,
+        "ev_ebitda_incl": 11.35,
+        "dy_fy25_pre_pct": 5.86,
+        "dy_fy25_net_pct": 4.69,
+        "dy_ttm_net_pct": 5.11,
+        "vs_cmex_fy25_net_bps": 119,
+        "vs_cmex_ttm_net_bps": 161
+      },
+      "DIY-A_四只纯A龙头等权": {
+        "members": [
+          "宁沪高速",
+          "皖通高速",
+          "粤高速",
+          "山东高速"
+        ],
+        "pb": 2.04,
+        "pe_ttm": 17.11,
+        "ev_ebitda_incl": 10.65,
+        "dy_fy25_pre_pct": 3.91,
+        "dy_fy25_net_pct": 3.91,
+        "dy_ttm_net_pct": 4.35,
+        "vs_cmex_fy25_bps": 41,
+        "vs_cmex_ttm_bps": 85
+      },
+      "DIY-16_复制招商公路自身16家上市池": {
+        "pb": 1.25,
+        "pb_all16": 1.21,
+        "pe_fy25": 14.12,
+        "dy_fy25_gross_pct": 4.06,
+        "vs_cmex_fy25_bps": 56
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "总市值冻结=724.3571亿",
+      "actual": "724.3571",
+      "expected": "724.3571",
+      "diff": "0.000026",
+      "ok": true
+    },
+    {
+      "name": "普通股净资产冻结=699.9555亿",
+      "actual": "699.9555",
+      "expected": "699.9555",
+      "diff": "0.000022",
+      "ok": true
+    },
+    {
+      "name": "真实普通股BVPS=10.3009",
+      "actual": "10.3009",
+      "expected": "10.3009",
+      "diff": "0.000006",
+      "ok": true
+    },
+    {
+      "name": "名义PB=0.9369",
+      "actual": "0.9369",
+      "expected": "0.9369",
+      "diff": "0.000028",
+      "ok": true
+    },
+    {
+      "name": "真实普通股PB=1.0349",
+      "actual": "1.0349",
+      "expected": "1.0349",
+      "diff": "0.000038",
+      "ok": true
+    },
+    {
+      "name": "百度91万股反验25YE账面1.0808亿",
+      "actual": "1.0808",
+      "expected": "1.0808",
+      "diff": "0.000038",
+      "ok": true
+    },
+    {
+      "name": "FVOCI 12-22 盯市总额闭合",
+      "actual": "8.0740",
+      "expected": "8.0740",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "严格全口径净负债=446.01亿",
+      "actual": "446.0109",
+      "expected": "446.0100",
+      "diff": "0.000900",
+      "ok": true
+    },
+    {
+      "name": "严格广义净负债=519.18亿",
+      "actual": "519.1746",
+      "expected": "519.1800",
+      "diff": "0.005400",
+      "ok": true
+    },
+    {
+      "name": "对齐第3章JSON严格广义准债",
+      "actual": "620.2588",
+      "expected": "620.2600",
+      "diff": "0.001200",
+      "ok": true
+    },
+    {
+      "name": "EV严格口径vs立项差额=路劲4.47亿",
+      "actual": "4.4671",
+      "expected": "4.4700",
+      "diff": "0.002899",
+      "ok": true
+    },
+    {
+      "name": "FY25 EBITDA=112.4905亿",
+      "actual": "112.4905",
+      "expected": "112.4905",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "FY25 EBT-Tax-Min=归母",
+      "actual": "46.1017",
+      "expected": "46.1017",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "FY25 普通股归母=44.6269亿",
+      "actual": "44.6269",
+      "expected": "44.6269",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "FY25 剔联营普通股净利=+0.6064亿",
+      "actual": "0.6064",
+      "expected": "0.6064",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "FY25静态股息率=3.50%",
+      "actual": "3.5000",
+      "expected": "3.5000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "EV/EBITDA(严格含联营)=12.61x",
+      "actual": "12.6100",
+      "expected": "12.6100",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "EV/EBITDA(严格剔联营)=12.22x",
+      "actual": "12.2200",
+      "expected": "12.2200",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "权责TrueFCFE Yield=2.55%",
+      "actual": "2.5500",
+      "expected": "2.5500",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "2019YE 永续债=0(招路转债未误扣)",
+      "ok": true,
+      "detail": "perp=0"
+    },
+    {
+      "name": "2020YE 扣除永续后BVPS=8.0307",
+      "actual": "8.0307",
+      "expected": "8.0307",
+      "diff": "0.000008",
+      "ok": true
+    },
+    {
+      "name": "2025YE 扣除永续后BVPS=10.1477",
+      "actual": "10.1477",
+      "expected": "10.1477",
+      "diff": "0.000015",
+      "ok": true
+    },
+    {
+      "name": "月线样本数=108个月(2018-01至2026-12)",
+      "actual": "108.0000",
+      "expected": "108.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "末月强制冻结2026-12-22=10.66",
+      "actual": "10.6600",
+      "expected": "10.6600",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "残差壳体PE处于合理偏高区间(18x-26x)",
+      "ok": true,
+      "detail": "pe=19.93"
+    },
+    {
+      "name": "并表控股路产数量=22条",
+      "actual": "22.0000",
+      "expected": "22.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "路衍收入乘数=1.0693",
+      "actual": "1.0693",
+      "expected": "1.0693",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "收费权表观摊销年限(>20年)远超实际WACL(10.78年)",
+      "ok": true,
+      "detail": "yrs=22.91"
+    },
+    {
+      "name": "22路DCF中性EV_100含路衍处于410-430亿",
+      "ok": true,
+      "detail": "ev=420.66"
+    },
+    {
+      "name": "22路DCF中性EBITDA处于60-75亿合理区间",
+      "ok": true,
+      "detail": "ebitda=67.92"
+    },
+    {
+      "name": "SOTP轨道一中性总资产六模块零误差闭合",
+      "actual": "969.6800",
+      "expected": "969.6900",
+      "diff": "0.010000",
+      "ok": true
+    },
+    {
+      "name": "少数股东双重惩罚修正幅度>100亿元",
+      "ok": true,
+      "detail": "delta=137.04"
+    },
+    {
+      "name": "轨道二EV/EBITDA-SOTP严格单调递增",
+      "ok": true,
+      "detail": "monotonic verified"
+    },
+    {
+      "name": "归母DCF交叉核验: EV_attr/EV_100处于55%-65%",
+      "ok": true,
+      "detail": "ratio=0.5862"
+    },
+    {
+      "name": "宁沪A+H总股本",
+      "actual": "50.3775",
+      "expected": "50.3775",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "皖通A+H总股本",
+      "actual": "17.0859",
+      "expected": "17.0859",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "粤高速A+B总股本",
+      "actual": "20.9081",
+      "expected": "20.9081",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "深高速A+H总股本",
+      "actual": "25.3786",
+      "expected": "25.3786",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "四川成渝A+H总股本",
+      "actual": "30.5806",
+      "expected": "30.5806",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "DIY-H 港股通20%税后息率显著跑赢招商公路(>100bps)",
+      "ok": true,
+      "detail": "bps=119"
+    },
+    {
+      "name": "DIY-16 复制组合FY25息率(4.06%)跑赢招商公路(3.50%)",
+      "ok": true,
+      "detail": "bps=56"
+    },
+    {
+      "name": "DIY-16 息率精准校验=4.06%",
+      "actual": "4.0600",
+      "expected": "4.0600",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "SOTP保守总资产六模块闭合",
+      "actual": "813.0200",
+      "expected": "813.0200",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "SOTP乐观总资产六模块闭合",
+      "actual": "1141.7000",
+      "expected": "1141.7100",
+      "diff": "0.010000",
+      "ok": true
+    },
+    {
+      "name": "期权A(+5年)归母增厚大于0",
+      "ok": true,
+      "detail": "val=87.36"
+    },
+    {
+      "name": "期权A(+10年)>期权A(+5年)",
+      "ok": true,
+      "detail": "218.59 vs 87.36"
+    },
+    {
+      "name": "8家纯公路龙头完整入列",
+      "ok": true,
+      "detail": "len=8"
+    },
+    {
+      "name": "招商公路严格EV_broad/EBITDA(12.61x)高于宁沪/皖通/粤高速/深高速/越秀5家",
+      "ok": true,
+      "detail": "仅低于高债山东(13.61x)及并表在建畸高的四川成渝(17.17x)"
+    },
+    {
+      "name": "招商公路22路控股EBITDA(中性含路衍)处于65-70亿区间",
+      "actual": "67.9217",
+      "expected": "67.9200",
+      "diff": "0.001663",
+      "ok": true
+    },
+    {
+      "name": "FY25 永续息与立项JSON零误差",
+      "actual": "1.4748",
+      "expected": "1.4748",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "15家上市池市值与第2章JSON零误差",
+      "actual": "409.5800",
+      "expected": "409.5800",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "16家上市池市值合计=416.58亿",
+      "actual": "416.5754",
+      "expected": "416.5800",
+      "diff": "0.004600",
+      "ok": true
+    },
+    {
+      "name": "招商公路FY25总分红金额=25.3457亿",
+      "actual": "25.3457",
+      "expected": "25.3457",
+      "diff": "0.000004",
+      "ok": true
+    },
+    {
+      "name": "108个月PB最小值<0.90",
+      "actual": "1.0000",
+      "expected": "1.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "108个月PB最大值>1.50(精准1.5383)",
+      "actual": "1.0000",
+      "expected": "1.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "SOTP 保守 存量权益>0",
+      "ok": true,
+      "detail": "208.4"
+    },
+    {
+      "name": "SOTP 中性 存量权益>0",
+      "ok": true,
+      "detail": "382.61"
+    },
+    {
+      "name": "SOTP 乐观 存量权益>0",
+      "ok": true,
+      "detail": "575.92"
+    },
+    {
+      "name": "SOTP严格单调递增: 保守 < 中性 < 乐观",
+      "ok": true,
+      "detail": "208.4 < 382.61 < 575.92"
+    },
+    {
+      "name": "同业招商公路 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "1.0349/16.18/12.61"
+    },
+    {
+      "name": "同业宁沪高速 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "1.4628/14.03/11.66"
+    },
+    {
+      "name": "同业皖通高速 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "2.0688/12.85/9.55"
+    },
+    {
+      "name": "同业粤高速 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "2.2272/15.82/7.78"
+    },
+    {
+      "name": "同业山东高速 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "1.6779/20.45/13.61"
+    },
+    {
+      "name": "同业深高速 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "0.8377/17.25/10.35"
+    },
+    {
+      "name": "同业四川成渝 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "1.0808/12.4/17.17"
+    },
+    {
+      "name": "同业越秀交通基建 PE/PB/EV-EBITDA为正",
+      "ok": true,
+      "detail": "0.3826/8.36/8.01"
+    },
+    {
+      "name": "股债利差表覆盖2018-2026共9年",
+      "actual": "9.0000",
+      "expected": "9.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "2026-12-22股债利差约+198bps",
+      "actual": "198.0000",
+      "expected": "198.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "廊坊交发少数股东权益占比≈42.55%(非5%名义股比)",
+      "ok": true,
+      "detail": "r=0.4255"
+    },
+    {
+      "name": "招商中铁少数股东权益占比≈40.37%(非49%)",
+      "ok": true,
+      "detail": "r=0.4037"
+    },
+    {
+      "name": "四川成渝IFRIC12占比=21.17%",
+      "actual": "21.1700",
+      "expected": "21.1700",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "越秀交通IFRIC12占比=29.39%",
+      "actual": "29.3900",
+      "expected": "29.3900",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "越秀交通25FY OCF/Capex=2.93x",
+      "actual": "2.9300",
+      "expected": "2.9300",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "越秀26H1净资产=121.90亿",
+      "actual": "121.9022",
+      "expected": "121.9000",
+      "diff": "0.002200",
+      "ok": true
+    },
+    {
+      "name": "第1章权益通行费WACL=10.29年",
+      "actual": "10.2900",
+      "expected": "10.2900",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "第1章27-30年权益通行费占比=28.46%",
+      "actual": "28.4600",
+      "expected": "28.4600",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "严格剔联营+FVOCI(12-22盯市) EV=822.69亿",
+      "actual": "822.6900",
+      "expected": "822.6900",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "严格剔联营+FVOCI(26Q3账面) EV=822.27亿",
+      "actual": "822.2700",
+      "expected": "822.2700",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "四川成渝EV/EBITDA畸高(>15x)源于并表荆宜及扩建净债",
+      "ok": true,
+      "detail": "17.17"
+    },
+    {
+      "name": "22路DCF中性top5为正",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "京津塘1.8x/25年为显著负NPV",
+      "ok": true,
+      "detail": "npv=-41.62"
+    },
+    {
+      "name": "京津塘2.5x/30年明显优于1.8x/25年",
+      "ok": true,
+      "detail": "7.91 > -41.62"
+    },
+    {
+      "name": "宁沪高速 A/H(B)溢价为正",
+      "ok": true,
+      "detail": "47.48"
+    },
+    {
+      "name": "皖通高速 A/H(B)溢价为正",
+      "ok": true,
+      "detail": "43.92"
+    },
+    {
+      "name": "粤高速 A/H(B)溢价为正",
+      "ok": true,
+      "detail": "72.51"
+    },
+    {
+      "name": "深高速 A/H(B)溢价为正",
+      "ok": true,
+      "detail": "45.64"
+    },
+    {
+      "name": "四川成渝 A/H(B)溢价为正",
+      "ok": true,
+      "detail": "51.19"
+    }
+  ]
+}
