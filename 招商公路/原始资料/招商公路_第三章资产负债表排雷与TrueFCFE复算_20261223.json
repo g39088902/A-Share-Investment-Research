@@ -1,0 +1,740 @@
+{
+  "meta": {
+    "company": "招商公路",
+    "code": "001965.SZ",
+    "chapter": "第3章 资产负债表排雷、债务永续墙与四层 True FCFE 审计",
+    "trade_date": "2026-12-22",
+    "generated_at": "2026-12-23 11:01:14",
+    "assertions_passed": 85,
+    "assertions_failed": 0
+  },
+  "anchor": {
+    "price_close": 10.66,
+    "shares_total": 6795094992,
+    "mcap_yi": 724.3571,
+    "eq_attrib_q3_yi": 773.1192,
+    "perp_q3_yi": 73.1637,
+    "eq_common_q3_yi": 699.9555,
+    "bvps_nom_q3": 11.3776,
+    "bvps_common_q3": 10.3009,
+    "pb_nom_q3": 0.9369,
+    "pb_common_q3": 1.0349
+  },
+  "perpetual_bonds": {
+    "items": [
+      {
+        "name": "25招商公路MTN002",
+        "code": "102583834.IB",
+        "issue_date": "2025-09-11",
+        "first_reset_date": "2028-09-11",
+        "tenor": "3+N",
+        "reset_rule": "每周期重置：当期基准+初始利差+300bps",
+        "principal_yi": 20.0,
+        "coupon_pct": 2.27,
+        "annual_int_yi": 0.454,
+        "book_25ye_yi": 20.1393,
+        "book_26h1_yi": 20.0
+      },
+      {
+        "name": "25招路KY01",
+        "code": "524480.SZ",
+        "issue_date": "2025-10-23",
+        "first_reset_date": "2027-10-23",
+        "tenor": "2+N",
+        "reset_rule": "每周期重置：当期基准+初始利差+300bps",
+        "principal_yi": 15.5,
+        "coupon_pct": 2.0,
+        "annual_int_yi": 0.31,
+        "book_25ye_yi": 15.5595,
+        "book_26h1_yi": 15.5
+      },
+      {
+        "name": "25招路KY02",
+        "code": "524557.SZ",
+        "issue_date": "2025-11-27",
+        "first_reset_date": "2027-11-27",
+        "tenor": "2+N",
+        "reset_rule": "每周期重置：当期基准+初始利差+300bps",
+        "principal_yi": 17.5,
+        "coupon_pct": 1.9,
+        "annual_int_yi": 0.3325,
+        "book_25ye_yi": 17.5319,
+        "book_26h1_yi": 17.5
+      },
+      {
+        "name": "平安-招商公路京津塘高速基础设施债权投资计划",
+        "code": "非公开保险永续",
+        "issue_date": "2026-06-25",
+        "first_reset_date": "2029-06-25",
+        "tenor": "3+N",
+        "reset_rule": "仅重置一次：初始利率+300bps（2026-05-16公告）",
+        "principal_yi": 20.0,
+        "coupon_pct": 2.55,
+        "annual_int_yi": 0.51,
+        "book_25ye_yi": 0.0,
+        "book_26h1_yi": 20.0085
+      }
+    ],
+    "total_principal_yi": 73.0,
+    "weighted_avg_coupon_pct": 2.2,
+    "annual_perp_int_yi": 1.6065,
+    "pingan_implied_rate_act360_pct": 2.55,
+    "pingan_implied_rate_act365_pct": 2.5854,
+    "q3_perp_model_yi": 0.4049,
+    "q3_perp_eps_imp_yi": 0.4086,
+    "step_up_300bps_add_int_yi": {
+      "2027q4_ky01_ky02_33yi": 0.99,
+      "2028q3_mtn002_20yi": 0.6,
+      "2029q2_pingan_20yi": 0.6,
+      "all_73yi": 2.19
+    }
+  },
+  "debt_tiers_yi": {
+    "2024YE": {
+      "cash_yi": 92.4972,
+      "cash_restricted_yi": 0.6196,
+      "conv_debt_yi": 575.67,
+      "all_debt_setup_yi": 579.98,
+      "all_debt_strict_yi": 583.52,
+      "broad_debt_setup_yi": 633.29,
+      "broad_debt_strict_yi": 636.83,
+      "net_all_setup_yi": 487.48,
+      "net_all_strict_yi": 491.02,
+      "net_broad_strict_yi": 544.34
+    },
+    "2025YE": {
+      "cash_yi": 100.7403,
+      "cash_restricted_yi": 0.5574,
+      "conv_debt_yi": 545.16,
+      "all_debt_setup_yi": 578.23,
+      "all_debt_strict_yi": 582.69,
+      "broad_debt_setup_yi": 631.46,
+      "broad_debt_strict_yi": 635.92,
+      "net_all_setup_yi": 477.48,
+      "net_all_strict_yi": 481.95,
+      "net_broad_strict_yi": 535.18
+    },
+    "2026H1": {
+      "cash_yi": 112.3394,
+      "cash_restricted_yi": 0.5609,
+      "conv_debt_yi": 513.63,
+      "all_debt_setup_yi": 550.39,
+      "all_debt_strict_yi": 554.86,
+      "broad_debt_setup_yi": 623.4,
+      "broad_debt_strict_yi": 627.86,
+      "net_all_setup_yi": 438.05,
+      "net_all_strict_yi": 442.52,
+      "net_broad_strict_yi": 515.52
+    },
+    "2026Q3": {
+      "cash_yi": 101.0842,
+      "cash_restricted_yi": 0.7626,
+      "conv_debt_yi": 505.4,
+      "all_debt_setup_yi": 542.63,
+      "all_debt_strict_yi": 547.1,
+      "broad_debt_setup_yi": 615.79,
+      "broad_debt_strict_yi": 620.26,
+      "net_all_setup_yi": 441.55,
+      "net_all_strict_yi": 446.01,
+      "net_broad_strict_yi": 519.18
+    }
+  },
+  "leverage_26q3": {
+    "book_liab_ratio_pct": 42.65,
+    "broad_liab_incl_perp_pct": 47.08,
+    "all_strict_to_ebitda_incl": 4.86,
+    "broad_strict_to_ebitda_incl": 5.51,
+    "net_all_strict_to_ebitda_ex": 6.56,
+    "net_broad_strict_to_ebitda_ex": 7.64
+  },
+  "public_bonds_261222": {
+    "items": [
+      {
+        "name": "26招商公路SCP004",
+        "type": "SCP",
+        "amount_yi": 7.5,
+        "coupon_pct": 1.36,
+        "maturity": "2027-01-11",
+        "mat_year": 2027
+      },
+      {
+        "name": "26招商公路SCP005",
+        "type": "SCP",
+        "amount_yi": 7.5,
+        "coupon_pct": 1.36,
+        "maturity": "2027-01-11",
+        "mat_year": 2027
+      },
+      {
+        "name": "26招商公路SCP006",
+        "type": "SCP",
+        "amount_yi": 10.0,
+        "coupon_pct": 1.34,
+        "maturity": "2027-06-06",
+        "mat_year": 2027
+      },
+      {
+        "name": "26招商公路SCP007",
+        "type": "SCP",
+        "amount_yi": 10.0,
+        "coupon_pct": 1.34,
+        "maturity": "2027-06-06",
+        "mat_year": 2027
+      },
+      {
+        "name": "17招路02",
+        "type": "公司债",
+        "amount_yi": 10.0,
+        "coupon_pct": 4.98,
+        "maturity": "2027-08-07",
+        "mat_year": 2027
+      },
+      {
+        "name": "25招路K1",
+        "type": "科创公司债",
+        "amount_yi": 20.0,
+        "coupon_pct": 1.92,
+        "maturity": "2028-04-24",
+        "mat_year": 2028
+      },
+      {
+        "name": "25招商公路MTN001",
+        "type": "MTN",
+        "amount_yi": 20.0,
+        "coupon_pct": 1.72,
+        "maturity": "2028-07-29",
+        "mat_year": 2028
+      },
+      {
+        "name": "25招路K2",
+        "type": "科创公司债",
+        "amount_yi": 10.0,
+        "coupon_pct": 1.76,
+        "maturity": "2028-08-06",
+        "mat_year": 2028
+      },
+      {
+        "name": "26招商公路MTN001",
+        "type": "MTN",
+        "amount_yi": 5.0,
+        "coupon_pct": 1.52,
+        "maturity": "2028-08-14",
+        "mat_year": 2028
+      },
+      {
+        "name": "26招商公路MTN002",
+        "type": "MTN",
+        "amount_yi": 5.0,
+        "coupon_pct": 1.52,
+        "maturity": "2028-08-14",
+        "mat_year": 2028
+      },
+      {
+        "name": "24招路K1",
+        "type": "科创公司债",
+        "amount_yi": 20.0,
+        "coupon_pct": 2.34,
+        "maturity": "2029-06-17",
+        "mat_year": 2029
+      },
+      {
+        "name": "24招商公路MTN001",
+        "type": "MTN",
+        "amount_yi": 25.0,
+        "coupon_pct": 2.35,
+        "maturity": "2029-07-02",
+        "mat_year": 2029
+      },
+      {
+        "name": "24招商公路MTN002",
+        "type": "MTN",
+        "amount_yi": 10.0,
+        "coupon_pct": 2.23,
+        "maturity": "2029-07-23",
+        "mat_year": 2029
+      }
+    ],
+    "regular_bonds_face_yi": 125.0,
+    "scp_face_yi": 35.0,
+    "total_public_bonds_yi": 160.0,
+    "wavg_public_bond_coupon_pct": 2.07,
+    "wavg_reg_bond_coupon_pct": 2.27,
+    "annual_refi_savings_yi": {
+      "23k1_to_26mtn_10yi": 0.117,
+      "23k2_to_26scp_20yi_temp": 0.34,
+      "17k2_to_160bps_10yi_est": 0.338,
+      "total_est": 0.795
+    },
+    "maturity_and_reset_wall": {
+      "2027": {
+        "scp_yi": 35.0,
+        "reg_bonds_yi": 10.0,
+        "perp_reset_yi": 33.0,
+        "total_refi_or_reset_yi": 78.0
+      },
+      "2028": {
+        "scp_yi": 0.0,
+        "reg_bonds_yi": 60.0,
+        "perp_reset_yi": 20.0,
+        "total_refi_or_reset_yi": 80.0
+      },
+      "2029": {
+        "scp_yi": 0.0,
+        "reg_bonds_yi": 55.0,
+        "perp_reset_yi": 20.0,
+        "total_refi_or_reset_yi": 75.0
+      }
+    },
+    "cost_of_debt_fy25_pct": 2.67,
+    "cost_of_debt_26h1_ann_pct": 2.46,
+    "pledge_ratio_25ye_pct": 72.42,
+    "pledge_ratio_26h1_pct": 69.95,
+    "lujin_other_payable_fin_yi": 4.4673
+  },
+  "finco_and_parent": {
+    "finco_dep_24ye_yi": 43.07,
+    "finco_dep_25ye_yi": 74.33,
+    "finco_dep_26h1_yi": 74.21,
+    "finco_dep_26q3_yi": 75.93,
+    "finco_cash_share_25ye_pct": 73.78,
+    "finco_cash_share_26h1_pct": 66.06,
+    "finco_cash_share_26q3_pct": 75.12,
+    "finco_loan_25ye_yi": 38.35,
+    "finco_loan_26h1_yi": 33.77,
+    "finco_loan_26q3_yi": 33.12,
+    "finco_int_inc_fy25_yi": 0.7148,
+    "finco_int_exp_fy25_yi": 0.8113,
+    "finco_implied_yield_fy25_pct": 1.22,
+    "cmb_implied_yield_fy25_pct": 1.16,
+    "all_cash_yield_fy25_pct": 1.12,
+    "all_cash_yield_26h1_ann_pct": 0.96,
+    "neg_spread_vs_debt_bps": -145.2,
+    "neg_spread_vs_perp_bps": -98.29,
+    "opp_cost_vs_debt_on_25ye_yi": 1.08,
+    "opp_cost_vs_perp_on_25ye_yi": 0.73,
+    "parent_cash_25ye_yi": 45.85,
+    "parent_cash_26h1_yi": 63.5,
+    "parent_cash_share_25ye_pct": 45.51,
+    "parent_cash_share_26h1_pct": 56.52,
+    "parent_retained_earn_25ye_yi": 122.13,
+    "parent_retained_earn_26h1_yi": 120.74,
+    "parent_self_cover_fy25_x": 1.25,
+    "parent_liab_ratio_25ye_pct": 30.37,
+    "parent_liab_ratio_26h1_pct": 32.18
+  },
+  "ap_spike_and_accrual_capex": {
+    "ap_24ye_yi": 23.37,
+    "ap_25ye_yi": 27.48,
+    "ap_26h1_yi": 36.22,
+    "ap_26q3_yi": 57.11,
+    "ap_inc_h1_yi": 8.73,
+    "ap_eng_inc_h1_yi": 8.28,
+    "ap_inc_q3_yi": 20.89,
+    "ap_inc_9m_yi": 29.62,
+    "ap_inc_9m_pct": 107.78,
+    "ocf_op_pay_inc_fy25_yi": 1.96,
+    "ocf_op_pay_inc_26h1_yi": 0.81,
+    "seg_capex_fy25_yi": 22.14,
+    "seg_capex_26h1_yi": 33.88,
+    "seg_capex_invop_26h1_yi": 33.58,
+    "cash_capex_26h1_yi": 11.83,
+    "cash_capex_26q3_yi": 6.19,
+    "accrual_gap_fy25_yi": 10.5,
+    "accrual_gap_26h1_yi": 22.06,
+    "intang_bv_25ye_yi": 831.19,
+    "intang_bv_26h1_yi": 829.17,
+    "intang_bv_26q3_yi": 846.48,
+    "q3_intang_net_inc_yi": 17.31,
+    "est_q3_intang_amort_yi": 9.16,
+    "q3_intang_gross_imp_yi": 26.47,
+    "q3_unpaid_capex_imp_yi": 20.29,
+    "q3_cip_inc_yi": 0.8,
+    "q3_total_unpaid_imp_yi": 21.08
+  },
+  "asset_quality_and_impairment": {
+    "fy25_imp_intang_total_yi": 1.5051,
+    "fy25_imp_lingsan_toll_yi": 1.4126,
+    "fy25_imp_lingsan_lt_defer_yi": 0.0582,
+    "fy25_imp_lingsan_group_yi": 1.4708,
+    "fy25_imp_credit_yi": -1.2909,
+    "fy25_imp_asset_yi": -2.4395,
+    "fy25_imp_total_yi": -3.7304,
+    "q4_25_imp_yi": -3.7153,
+    "q4_25_imp_share_pct": 99.6,
+    "h1_26_imp_yi": 0.0919,
+    "m9_26_imp_yi": 0.5241,
+    "h1_26_ar_gross_yi": 21.84,
+    "h1_26_ar_3yplus_yi": 5.24,
+    "h1_26_ar_3yplus_share_pct": 23.99,
+    "h1_26_ar_provision_rate_pct": 22.3,
+    "h1_26_ar_single_gross_yi": 3.03,
+    "h1_26_ar_single_bad_yi": 2.08,
+    "h1_26_ca_gross_yi": 28.98,
+    "h1_26_ca_bad_yi": 3.48,
+    "h1_26_ca_single_gross_yi": 3.17,
+    "h1_26_ca_single_bad_yi": 3.16,
+    "ext_guar_25ye_yi": 0.35,
+    "ext_guar_2608_add_yi": 0.232,
+    "ext_guar_total_2612_yi": 0.582
+  },
+  "cash_flow_and_4layer_fcf": {
+    "FY21": {
+      "ocf_yi": 46.16,
+      "inv_div_cash_yi": 16.23,
+      "capex_cash_yi": 7.68,
+      "inv_pay_yi": 35.74,
+      "rigid_fin_yi": 16.28,
+      "implied_int_paid_yi": 8.49,
+      "int_exp_yi": 10.47,
+      "int_paid_minus_exp_yi": -1.98,
+      "simple_fcf_yi": 38.49,
+      "true_fcf_pre_inv_yi": 38.44,
+      "true_fcfe_cash_yi": 2.7,
+      "capex_accrual_proxy_yi": null,
+      "true_fcfe_accrual_yi": null
+    },
+    "FY22": {
+      "ocf_yi": 38.78,
+      "inv_div_cash_yi": 21.27,
+      "capex_cash_yi": 7.48,
+      "inv_pay_yi": 15.73,
+      "rigid_fin_yi": 19.31,
+      "implied_int_paid_yi": 11.04,
+      "int_exp_yi": 11.67,
+      "int_paid_minus_exp_yi": -0.63,
+      "simple_fcf_yi": 31.3,
+      "true_fcf_pre_inv_yi": 33.27,
+      "true_fcfe_cash_yi": 17.53,
+      "capex_accrual_proxy_yi": null,
+      "true_fcfe_accrual_yi": null
+    },
+    "FY23": {
+      "ocf_yi": 44.38,
+      "inv_div_cash_yi": 22.25,
+      "capex_cash_yi": 5.39,
+      "inv_pay_yi": 22.14,
+      "rigid_fin_yi": 18.52,
+      "implied_int_paid_yi": 11.89,
+      "int_exp_yi": 13.15,
+      "int_paid_minus_exp_yi": -1.26,
+      "simple_fcf_yi": 38.99,
+      "true_fcf_pre_inv_yi": 42.71,
+      "true_fcfe_cash_yi": 20.57,
+      "capex_accrual_proxy_yi": null,
+      "true_fcfe_accrual_yi": null
+    },
+    "FY24": {
+      "ocf_yi": 71.21,
+      "inv_div_cash_yi": 25.21,
+      "capex_cash_yi": 12.49,
+      "inv_pay_yi": 18.37,
+      "rigid_fin_yi": 27.58,
+      "implied_int_paid_yi": 17.83,
+      "int_exp_yi": 18.4,
+      "int_paid_minus_exp_yi": -0.57,
+      "simple_fcf_yi": 58.72,
+      "true_fcf_pre_inv_yi": 56.35,
+      "true_fcfe_cash_yi": 37.97,
+      "capex_accrual_proxy_yi": null,
+      "true_fcfe_accrual_yi": null
+    },
+    "FY25": {
+      "ocf_yi": 65.11,
+      "inv_div_cash_yi": 29.72,
+      "capex_cash_yi": 11.64,
+      "inv_pay_yi": 19.18,
+      "rigid_fin_yi": 24.62,
+      "implied_int_paid_yi": 15.07,
+      "int_exp_yi": 15.46,
+      "int_paid_minus_exp_yi": -0.39,
+      "simple_fcf_yi": 53.48,
+      "true_fcf_pre_inv_yi": 58.57,
+      "true_fcfe_cash_yi": 39.4,
+      "capex_accrual_proxy_yi": 22.14,
+      "true_fcfe_accrual_yi": 28.89
+    },
+    "TTM_26Q3": {
+      "ocf_yi": 65.95,
+      "inv_div_cash_yi": 31.45,
+      "capex_cash_yi": 24.58,
+      "inv_pay_yi": 2.3,
+      "rigid_fin_yi": 22.43,
+      "implied_int_paid_yi": 13.52,
+      "int_exp_yi": 13.96,
+      "int_paid_minus_exp_yi": -0.43,
+      "simple_fcf_yi": 41.37,
+      "true_fcf_pre_inv_yi": 50.39,
+      "true_fcfe_cash_yi": 48.08,
+      "capex_accrual_proxy_yi": 54.2,
+      "true_fcfe_accrual_yi": 18.46
+    }
+  },
+  "funding_plan_26q4_2029": {
+    "base_annual_assumptions_yi": {
+      "ocf_plus_assoc_div": 97.4,
+      "rigid_interest_perp_minority": 22.5,
+      "common_dividend_at_55pct_floor": 25.35,
+      "available_for_capex_before_debt": 49.55
+    },
+    "identified_major_uses_26q4_2029_yi": {
+      "ap_construction_backlog_26q3_delta": 29.62,
+      "jingjintang_remaining_tianjin_147": 123.99,
+      "ai_fund_phase1_commitment": 6.25,
+      "maintenance_and_other_roads_3y_est": 24.0,
+      "note_yongtaiwen_south_total_project": 217.9
+    },
+    "available_liquidity_buffers_yi": {
+      "cash_26q3_unrestricted": 100.32,
+      "unused_bank_credit_25ye": 133.11,
+      "approved_corp_bond_quota_261215": 100.0,
+      "cm_leasing_unused_est_261023": 39.87,
+      "finco_unused_loan_headroom_26q3": 66.88
+    }
+  },
+  "matrices": {
+    "matrix_1_pool_vs_broad_capex": [
+      [
+        {
+          "pool_yi": 85.0,
+          "broad_capex_yi": 30.0,
+          "true_fcfe_yi": 32.5,
+          "div_cover_x": 1.28,
+          "net_debt_chg_yi": -7.15
+        },
+        {
+          "pool_yi": 85.0,
+          "broad_capex_yi": 50.0,
+          "true_fcfe_yi": 12.5,
+          "div_cover_x": 0.49,
+          "net_debt_chg_yi": 12.85
+        },
+        {
+          "pool_yi": 85.0,
+          "broad_capex_yi": 70.0,
+          "true_fcfe_yi": -7.5,
+          "div_cover_x": -0.3,
+          "net_debt_chg_yi": 32.85
+        },
+        {
+          "pool_yi": 85.0,
+          "broad_capex_yi": 90.0,
+          "true_fcfe_yi": -27.5,
+          "div_cover_x": -1.08,
+          "net_debt_chg_yi": 52.85
+        }
+      ],
+      [
+        {
+          "pool_yi": 95.0,
+          "broad_capex_yi": 30.0,
+          "true_fcfe_yi": 42.5,
+          "div_cover_x": 1.68,
+          "net_debt_chg_yi": -17.15
+        },
+        {
+          "pool_yi": 95.0,
+          "broad_capex_yi": 50.0,
+          "true_fcfe_yi": 22.5,
+          "div_cover_x": 0.89,
+          "net_debt_chg_yi": 2.85
+        },
+        {
+          "pool_yi": 95.0,
+          "broad_capex_yi": 70.0,
+          "true_fcfe_yi": 2.5,
+          "div_cover_x": 0.1,
+          "net_debt_chg_yi": 22.85
+        },
+        {
+          "pool_yi": 95.0,
+          "broad_capex_yi": 90.0,
+          "true_fcfe_yi": -17.5,
+          "div_cover_x": -0.69,
+          "net_debt_chg_yi": 42.85
+        }
+      ],
+      [
+        {
+          "pool_yi": 100.0,
+          "broad_capex_yi": 30.0,
+          "true_fcfe_yi": 47.5,
+          "div_cover_x": 1.87,
+          "net_debt_chg_yi": -22.15
+        },
+        {
+          "pool_yi": 100.0,
+          "broad_capex_yi": 50.0,
+          "true_fcfe_yi": 27.5,
+          "div_cover_x": 1.08,
+          "net_debt_chg_yi": -2.15
+        },
+        {
+          "pool_yi": 100.0,
+          "broad_capex_yi": 70.0,
+          "true_fcfe_yi": 7.5,
+          "div_cover_x": 0.3,
+          "net_debt_chg_yi": 17.85
+        },
+        {
+          "pool_yi": 100.0,
+          "broad_capex_yi": 90.0,
+          "true_fcfe_yi": -12.5,
+          "div_cover_x": -0.49,
+          "net_debt_chg_yi": 37.85
+        }
+      ],
+      [
+        {
+          "pool_yi": 110.0,
+          "broad_capex_yi": 30.0,
+          "true_fcfe_yi": 57.5,
+          "div_cover_x": 2.27,
+          "net_debt_chg_yi": -32.15
+        },
+        {
+          "pool_yi": 110.0,
+          "broad_capex_yi": 50.0,
+          "true_fcfe_yi": 37.5,
+          "div_cover_x": 1.48,
+          "net_debt_chg_yi": -12.15
+        },
+        {
+          "pool_yi": 110.0,
+          "broad_capex_yi": 70.0,
+          "true_fcfe_yi": 17.5,
+          "div_cover_x": 0.69,
+          "net_debt_chg_yi": 7.85
+        },
+        {
+          "pool_yi": 110.0,
+          "broad_capex_yi": 90.0,
+          "true_fcfe_yi": -2.5,
+          "div_cover_x": -0.1,
+          "net_debt_chg_yi": 27.85
+        }
+      ]
+    ],
+    "matrix_2_reits_vs_rate_shift_2029_net_debt": [
+      [
+        {
+          "reits_3y_inflow_yi": 0.0,
+          "rate_shift_bps": -30,
+          "int_drag_3y_yi": -2.48,
+          "end_2029_net_broad_yi": 542.06,
+          "vs_600_cap_yi": -57.95
+        },
+        {
+          "reits_3y_inflow_yi": 0.0,
+          "rate_shift_bps": 0,
+          "int_drag_3y_yi": 0.0,
+          "end_2029_net_broad_yi": 544.53,
+          "vs_600_cap_yi": -55.47
+        },
+        {
+          "reits_3y_inflow_yi": 0.0,
+          "rate_shift_bps": 50,
+          "int_drag_3y_yi": 4.13,
+          "end_2029_net_broad_yi": 548.66,
+          "vs_600_cap_yi": -51.35
+        },
+        {
+          "reits_3y_inflow_yi": 0.0,
+          "rate_shift_bps": 100,
+          "int_drag_3y_yi": 8.25,
+          "end_2029_net_broad_yi": 552.78,
+          "vs_600_cap_yi": -47.22
+        }
+      ],
+      [
+        {
+          "reits_3y_inflow_yi": 15.0,
+          "rate_shift_bps": -30,
+          "int_drag_3y_yi": -2.48,
+          "end_2029_net_broad_yi": 527.06,
+          "vs_600_cap_yi": -72.95
+        },
+        {
+          "reits_3y_inflow_yi": 15.0,
+          "rate_shift_bps": 0,
+          "int_drag_3y_yi": 0.0,
+          "end_2029_net_broad_yi": 529.53,
+          "vs_600_cap_yi": -70.47
+        },
+        {
+          "reits_3y_inflow_yi": 15.0,
+          "rate_shift_bps": 50,
+          "int_drag_3y_yi": 4.13,
+          "end_2029_net_broad_yi": 533.66,
+          "vs_600_cap_yi": -66.35
+        },
+        {
+          "reits_3y_inflow_yi": 15.0,
+          "rate_shift_bps": 100,
+          "int_drag_3y_yi": 8.25,
+          "end_2029_net_broad_yi": 537.78,
+          "vs_600_cap_yi": -62.22
+        }
+      ],
+      [
+        {
+          "reits_3y_inflow_yi": 30.0,
+          "rate_shift_bps": -30,
+          "int_drag_3y_yi": -2.48,
+          "end_2029_net_broad_yi": 512.06,
+          "vs_600_cap_yi": -87.95
+        },
+        {
+          "reits_3y_inflow_yi": 30.0,
+          "rate_shift_bps": 0,
+          "int_drag_3y_yi": 0.0,
+          "end_2029_net_broad_yi": 514.53,
+          "vs_600_cap_yi": -85.47
+        },
+        {
+          "reits_3y_inflow_yi": 30.0,
+          "rate_shift_bps": 50,
+          "int_drag_3y_yi": 4.13,
+          "end_2029_net_broad_yi": 518.66,
+          "vs_600_cap_yi": -81.35
+        },
+        {
+          "reits_3y_inflow_yi": 30.0,
+          "rate_shift_bps": 100,
+          "int_drag_3y_yi": 8.25,
+          "end_2029_net_broad_yi": 522.78,
+          "vs_600_cap_yi": -77.22
+        }
+      ],
+      [
+        {
+          "reits_3y_inflow_yi": 45.0,
+          "rate_shift_bps": -30,
+          "int_drag_3y_yi": -2.48,
+          "end_2029_net_broad_yi": 497.06,
+          "vs_600_cap_yi": -102.95
+        },
+        {
+          "reits_3y_inflow_yi": 45.0,
+          "rate_shift_bps": 0,
+          "int_drag_3y_yi": 0.0,
+          "end_2029_net_broad_yi": 499.53,
+          "vs_600_cap_yi": -100.47
+        },
+        {
+          "reits_3y_inflow_yi": 45.0,
+          "rate_shift_bps": 50,
+          "int_drag_3y_yi": 4.13,
+          "end_2029_net_broad_yi": 503.66,
+          "vs_600_cap_yi": -96.35
+        },
+        {
+          "reits_3y_inflow_yi": 45.0,
+          "rate_shift_bps": 100,
+          "int_drag_3y_yi": 8.25,
+          "end_2029_net_broad_yi": 507.78,
+          "vs_600_cap_yi": -92.22
+        }
+      ]
+    ]
+  }
+}
