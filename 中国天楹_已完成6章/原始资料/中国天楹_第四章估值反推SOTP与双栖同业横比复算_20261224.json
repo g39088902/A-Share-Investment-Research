@@ -1,0 +1,1771 @@
+{
+  "meta": {
+    "company": "中国天楹（000035.SZ）",
+    "chapter": "第4章｜估值体系、4.05元现价反推、防双计SOTP与双栖同业穿透横比",
+    "date": "2026-12-24",
+    "price_anchor_date": "2026-12-23",
+    "close_price_cny": "4.05",
+    "fx_cfets_1223": {
+      "USD/CNY": "6.7081",
+      "HKD/CNY": "0.85629",
+      "EUR/CNY": "7.1768",
+      "SGD/CNY": "5.1557"
+    },
+    "assertions_total": 128,
+    "assertions_passed": 128,
+    "assertions_failed": 0
+  },
+  "ty_anchor_1223": {
+    "shares_legal": "2388032769",
+    "mcap_yi": 96.7153,
+    "eq_parent_26q3_yi": 108.7074,
+    "bvps_26q3": 4.5522,
+    "pb_26q3": 0.8897,
+    "mi_26q3_yi": 2.063,
+    "np_fy25_yi": 2.8395,
+    "core_fy25_yi": 3.1291,
+    "np_ttm_yi": 2.626,
+    "core_ttm_yi": 3.1614,
+    "pe_fy25_x": 34.06,
+    "pe_ttm_x": 36.83,
+    "pe_core_ttm_x": 30.59,
+    "ebitda_fy25_yi": 17.5779,
+    "ebitda_26h1_ann_yi": 20.1474,
+    "debt_t1_yi": 165.5666,
+    "cash_free_yi": 9.8048,
+    "net_debt_free_yi": 155.7618,
+    "debt_t2_yi": 170.0309,
+    "net_debt_t2_yi": 160.2261,
+    "cip_26q3_yi": 69.8768,
+    "cip_26q3_split_est_yi": {
+      "green_h2": 45.5171,
+      "gravity": 17.8542,
+      "singapore_26h1": 3.4677,
+      "other_env": 3.0378
+    },
+    "div_yield_fy25_pct": 0.89,
+    "fcf_fy25_yi": -9.172,
+    "fcf_yield_fy25_pct": -9.48
+  },
+  "history_valuation": {
+    "pb_all_2019_2026": {
+      "source": "腾讯不复权日线(2019-01-02~2026-12-23) ÷ 法定报告期step-forward BVPS（2019并表Urbaser起）",
+      "n_days": 1935,
+      "min": 0.8068,
+      "min_date": "2024-02-05",
+      "min_close": 3.29,
+      "p10": 0.9907,
+      "p25": 1.0511,
+      "median": 1.154,
+      "p75": 1.2819,
+      "p90": 1.4064,
+      "max": 1.9302,
+      "max_date": "2026-03-11",
+      "max_close": 8.3,
+      "current_pb": 0.8897,
+      "current_percentile_pct": 0.98
+    },
+    "pb_post_urbaser_2022_2026": {
+      "source": "腾讯不复权日线(2022-01-04~2026-12-23) ÷ 法定报告期step-forward BVPS（后Urbaser可比周期）",
+      "n_days": 1205,
+      "min": 0.8068,
+      "min_date": "2024-02-05",
+      "min_close": 3.29,
+      "p10": 1.0023,
+      "p25": 1.0558,
+      "median": 1.1526,
+      "p75": 1.2863,
+      "p90": 1.4101,
+      "max": 1.9302,
+      "max_date": "2026-03-11",
+      "max_close": 8.3,
+      "current_pb": 0.8897,
+      "current_percentile_pct": 1.24
+    },
+    "ev_ebitda_history": [
+      {
+        "period": "22YE",
+        "date": "2022-12-30",
+        "close": 5.07,
+        "mcap_yi": 127.96,
+        "mi_yi": 1.47,
+        "net_debt_free_yi": 79.35,
+        "ev_free_yi": 208.77,
+        "pb": 1.2434,
+        "ebitda_yi": 10.93,
+        "ev_ebitda_x": 19.1,
+        "nd_ebitda_x": 7.26
+      },
+      {
+        "period": "23YE",
+        "date": "2023-12-29",
+        "close": 4.94,
+        "mcap_yi": 124.67,
+        "mi_yi": 1.86,
+        "net_debt_free_yi": 98.77,
+        "ev_free_yi": 225.3,
+        "pb": 1.1705,
+        "ebitda_yi": 15.87,
+        "ev_ebitda_x": 14.2,
+        "nd_ebitda_x": 6.23
+      },
+      {
+        "period": "24YE",
+        "date": "2024-12-31",
+        "close": 4.87,
+        "mcap_yi": 121.79,
+        "mi_yi": 1.79,
+        "net_debt_free_yi": 113.41,
+        "ev_free_yi": 236.98,
+        "pb": 1.1325,
+        "ebitda_yi": 17.45,
+        "ev_ebitda_x": 13.58,
+        "nd_ebitda_x": 6.5
+      },
+      {
+        "period": "25YE",
+        "date": "2025-12-31",
+        "close": 5.52,
+        "mcap_yi": 131.82,
+        "mi_yi": 1.95,
+        "net_debt_free_yi": 129.59,
+        "ev_free_yi": 263.36,
+        "pb": 1.2101,
+        "ebitda_yi": 17.58,
+        "ev_ebitda_x": 14.98,
+        "nd_ebitda_x": 7.37
+      },
+      {
+        "period": "26Q3_anchor",
+        "date": "2026-12-23",
+        "close": 4.05,
+        "mcap_yi": 96.72,
+        "mi_yi": 2.06,
+        "net_debt_free_yi": 155.76,
+        "ev_free_yi": 254.54,
+        "pb": 0.8897,
+        "ebitda_yi": 17.58,
+        "ev_ebitda_x": 14.48,
+        "nd_ebitda_x": 8.86
+      }
+    ],
+    "pulse_2026_03_recap": {
+      "pingan_window": "2025-12-12 ~ 2026-04-16",
+      "pingan_trading_days": 81,
+      "pingan_avg_close_ref": 6.459,
+      "pingan_shares_sold": 89033600,
+      "pingan_est_proceeds_at_avg_close_yi": 5.75,
+      "notice_0303_close": 7.37,
+      "peak_close_0311": {
+        "price": 8.3,
+        "mcap_yi": 198.21,
+        "pb_vs_24ye": 1.9302,
+        "ev_ref_25ye_nd_yi": 329.75,
+        "ev_ebitda_fy25_x": 18.76
+      },
+      "peak_intraday_0313": {
+        "price": 8.6,
+        "mcap_yi": 205.37,
+        "pb_vs_24ye": 1.9999,
+        "ev_ref_25ye_nd_yi": 336.91,
+        "ev_ebitda_fy25_x": 19.17
+      },
+      "trough_intraday_1126": {
+        "price": 3.65,
+        "mcap_yi": 87.16,
+        "pb_vs_26q3": 0.8018,
+        "ev_yi": 244.99,
+        "ev_ebitda_fy25_x": 13.94
+      },
+      "anchor_1223": {
+        "price": 4.05,
+        "mcap_yi": 96.72,
+        "pb_vs_26q3": 0.8897,
+        "ev_yi": 254.54,
+        "ev_ebitda_fy25_x": 14.48
+      },
+      "drawdown_intraday_peak_to_1223_pct": -52.91,
+      "drawdown_intraday_peak_to_trough_pct": -57.56
+    }
+  },
+  "reverse_engineering_405": {
+    "pb_roe_implied_pct": {
+      "ke_8_g0": 7.12,
+      "ke_8_g2": 7.34,
+      "ke_9_g0": 8.01,
+      "ke_9_g2": 8.23,
+      "ke_10_g0": 8.9,
+      "ke_10_g2": 9.12
+    },
+    "adjusted_pb_after_impairments": [
+      {
+        "scenario": "账面静态（零减值）",
+        "impairment_yi": 0.0,
+        "post_eq_yi": 108.7074,
+        "post_bvps": 4.5522,
+        "post_pb": 0.8897
+      },
+      {
+        "scenario": "情景A｜酒泉+怀来全提（0税盾）",
+        "impairment_yi": 1.4177,
+        "post_eq_yi": 107.2897,
+        "post_bvps": 4.4928,
+        "post_pb": 0.9014
+      },
+      {
+        "scenario": "情景B｜重力基准出清（0税盾）",
+        "impairment_yi": 8.1216,
+        "post_eq_yi": 100.5858,
+        "post_bvps": 4.2121,
+        "post_pb": 0.9615
+      },
+      {
+        "scenario": "情景B+｜重力基准+客户一50%",
+        "impairment_yi": 9.6654,
+        "post_eq_yi": 99.042,
+        "post_bvps": 4.1474,
+        "post_pb": 0.9765
+      },
+      {
+        "scenario": "情景C｜重力极端全洗（0税盾）",
+        "impairment_yi": 13.3396,
+        "post_eq_yi": 95.3678,
+        "post_bvps": 3.9936,
+        "post_pb": 1.0141
+      },
+      {
+        "scenario": "情景C+｜重力极端+客户一100%",
+        "impairment_yi": 16.4272,
+        "post_eq_yi": 92.2802,
+        "post_bvps": 3.8643,
+        "post_pb": 1.0481
+      }
+    ],
+    "core_ev_layers": {
+      "ev_full_free_yi": 254.5401,
+      "ev_full_fy25_ebitda_x": 14.48,
+      "ev_full_26h1ann_ebitda_x": 12.63,
+      "ev_ex_h1_green_gravity_yi": 201.1363,
+      "ev_ex_h1_green_gravity_fy25_x": 11.44,
+      "ev_ex_h1_green_gravity_26h1ann_x": 9.98,
+      "ev_core_ex_all_cip_yi": 184.6633,
+      "ev_core_ex_all_cip_fy25_x": 10.51,
+      "ev_core_ex_all_cip_26h1ann_x": 9.17,
+      "ev_tier2_debt_yi": 259.0044,
+      "ev_tier2_fy25_ebitda_x": 14.73
+    },
+    "implied_option_pricing": {
+      "base_core_stock_ev_yi": 138.15,
+      "implied_new_biz_ev_at_405_yi": 116.39,
+      "book_new_biz_cip_est_yi": 66.84,
+      "implied_npv_above_cip_at_405_yi": 49.55,
+      "implied_new_biz_ev_at_860_yi": 198.76,
+      "implied_equity_option_vs_12x_core_yi": [
+        58.32,
+        66.72
+      ]
+    }
+  },
+  "sotp_anti_double_count": {
+    "ebitda_split_fy25_yi": {
+      "total_consolidated": 17.5779,
+      "sea_hanoi_fy25": 2.5548,
+      "domestic_env_and_other": 15.0231,
+      "bni_insurance": 0.0
+    },
+    "gravity_exposure_26h1_yi": {
+      "cip": 17.8542,
+      "ev_equity": 1.604,
+      "ev_license_est": 1.6107,
+      "total": 21.0689
+    },
+    "scenarios": {
+      "bear": {
+        "name": "悲观出清（内卷+减值+回购折价）",
+        "desc": "国内按低OCF转化+牡丹江折价给6.5×；东南亚考虑88.6%高负债给7.0×；葡保独立壳归0；绿氢4,500元/t内卷亏损仅剩风光残值~23亿(较CIP 45.5亿毁灭-22.5亿)；重力按第2章极端C档全洗残值7.73亿；客户一全扣3.09亿",
+        "mult_dom_x": 6.5,
+        "mult_sea_x": 7.0,
+        "ev_dom_yi": 97.65,
+        "ev_sea_yi": 17.88,
+        "v_bni_shell_yi": 0.0,
+        "v_green_replace_cip_yi": 23.0,
+        "green_npv_over_cip_yi": -22.52,
+        "v_sea_expansion_yi": 3.0,
+        "v_gravity_residual_yi": 7.7293,
+        "v_other_env_cip_yi": 3.04,
+        "gross_asset_value_yi": 152.3,
+        "net_debt_t1_yi": 155.76,
+        "mi_yi": 2.06,
+        "client1_deduct_yi": 3.09,
+        "equity_value_t1_yi": -8.61,
+        "per_share_t1_cny": -0.36,
+        "vs_405_t1_pct": -108.9,
+        "equity_value_t2_yi": -13.08,
+        "per_share_t2_cny": -0.55,
+        "vs_405_t2_pct": -113.5
+      },
+      "base": {
+        "name": "中性基准（首期兑现+重力基准出清）",
+        "desc": "国内对照固废同行修正Core EV/EBITDA中位因OCF转化37%折价给7.5×；东南亚90MW高毛利给8.0×；葡保壳给2.0亿；绿氢辽源一期兑现1,000–1,500元/t(整体替换值52亿)；重力按第2章基准B档扣减值剩12.95亿；客户一扣50%",
+        "mult_dom_x": 7.5,
+        "mult_sea_x": 8.0,
+        "ev_dom_yi": 112.67,
+        "ev_sea_yi": 20.44,
+        "v_bni_shell_yi": 2.0,
+        "v_green_replace_cip_yi": 52.0,
+        "green_npv_over_cip_yi": 6.48,
+        "v_sea_expansion_yi": 5.5,
+        "v_gravity_residual_yi": 12.9473,
+        "v_other_env_cip_yi": 3.04,
+        "gross_asset_value_yi": 208.6,
+        "net_debt_t1_yi": 155.76,
+        "mi_yi": 2.06,
+        "client1_deduct_yi": 1.54,
+        "equity_value_t1_yi": 49.23,
+        "per_share_t1_cny": 2.06,
+        "vs_405_t1_pct": -49.1,
+        "equity_value_t2_yi": 44.76,
+        "per_share_t2_cny": 1.87,
+        "vs_405_t2_pct": -53.7
+      },
+      "bull": {
+        "name": "乐观跃迁（欧线强溢价+引资成功）",
+        "desc": "国内贴近行业中位8.5×；东南亚扩容弹性给9.5×；葡保牌照给5.0亿；辽源+安达35万吨兑现1,500–2,000元/t强溢价并引入真股权(整体替换值88亿)；新加坡+河内二期顺利达产；重力按温和A档剩19.65亿；客户一全额收回",
+        "mult_dom_x": 8.5,
+        "mult_sea_x": 9.5,
+        "ev_dom_yi": 127.7,
+        "ev_sea_yi": 24.27,
+        "v_bni_shell_yi": 5.0,
+        "v_green_replace_cip_yi": 88.0,
+        "green_npv_over_cip_yi": 42.48,
+        "v_sea_expansion_yi": 11.0,
+        "v_gravity_residual_yi": 19.6512,
+        "v_other_env_cip_yi": 3.04,
+        "gross_asset_value_yi": 278.66,
+        "net_debt_t1_yi": 155.76,
+        "mi_yi": 2.06,
+        "client1_deduct_yi": 0.0,
+        "equity_value_t1_yi": 120.83,
+        "per_share_t1_cny": 5.06,
+        "vs_405_t1_pct": 24.9,
+        "equity_value_t2_yi": 116.37,
+        "per_share_t2_cny": 4.87,
+        "vs_405_t2_pct": 20.3
+      }
+    }
+  },
+  "peers_13_companies_14_rows": [
+    {
+      "key": "hanlan",
+      "label": "瀚蓝环境",
+      "code": "600323.SH",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 34.61,
+      "mcap_row_rmb_yi": 282.19,
+      "mcap_ev_rmb_yi": 282.19,
+      "shares_note": "8.1535亿股(无库存/无永续)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 22.1396,
+      "core_ttm_yi": 21.8102,
+      "eq_common_yi": 155.97,
+      "perp_yi": 0.0,
+      "mi_yi": 43.75,
+      "debt_yi": 332.97,
+      "cash_book_yi": 20.78,
+      "cash_free_est_yi": 20.16,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 312.19,
+      "net_debt_free_yi": 312.81,
+      "cip_yi": 3.46,
+      "cip_to_eq_pct": 2.22,
+      "ev_yi": 638.14,
+      "ev_core_ex_cip_yi": 634.69,
+      "ebitda_fy25_yi": 54.3903,
+      "ebitda_alt_ann_yi": 66.3439,
+      "pe_ttm_x": 12.75,
+      "pe_core_ttm_x": 12.94,
+      "pb_x": 1.81,
+      "roe_ttm_pct": 14.19,
+      "pb_over_roe": 12.75,
+      "ev_ebitda_fy25_x": 11.73,
+      "core_ev_ebitda_fy25_x": 11.67,
+      "ev_ebitda_alt_x": 9.62,
+      "core_ev_ebitda_alt_x": 9.57,
+      "nd_ebitda_x": 5.74,
+      "ocf_fy25_yi": 40.18,
+      "capex_fy25_yi": 15.45,
+      "fcf_fy25_yi": 24.73,
+      "fcf_yield_ev_mcap_pct": 8.76,
+      "ocf_ebitda_pct": 73.87,
+      "div_fy25_yi": 8.56,
+      "div_yield_gross_pct": 3.03,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 2.73,
+      "note": "2025-05-31并表粤丰92.78%(FY25仅7个月损益)，主比价改看26H1年化EBITDA=66.34亿(EV/EBITDA≈9.88×)；Q3其他流动负债5.21亿疑含SCP未计入；另含结构性存款8.41亿未扣"
+    },
+    {
+      "key": "weiming",
+      "label": "伟明环保",
+      "code": "603568.SH",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 13.43,
+      "mcap_row_rmb_yi": 275.11,
+      "mcap_ev_rmb_yi": 275.11,
+      "shares_note": "20.4846亿股(含库存0.19亿)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 14.8137,
+      "core_ttm_yi": 13.6141,
+      "eq_common_yi": 150.32,
+      "perp_yi": 0.0,
+      "mi_yi": 20.56,
+      "debt_yi": 84.77,
+      "cash_book_yi": 22.21,
+      "cash_free_est_yi": 20.53,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 62.56,
+      "net_debt_free_yi": 64.25,
+      "cip_yi": 17.42,
+      "cip_to_eq_pct": 11.59,
+      "ev_yi": 358.23,
+      "ev_core_ex_cip_yi": 340.81,
+      "ebitda_fy25_yi": 35.0703,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 18.57,
+      "pe_core_ttm_x": 20.21,
+      "pb_x": 1.83,
+      "roe_ttm_pct": 9.85,
+      "pb_over_roe": 18.57,
+      "ev_ebitda_fy25_x": 10.21,
+      "core_ev_ebitda_fy25_x": 9.72,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 1.78,
+      "ocf_fy25_yi": 32.22,
+      "capex_fy25_yi": 20.91,
+      "fcf_fy25_yi": 11.31,
+      "fcf_yield_ev_mcap_pct": 4.11,
+      "ocf_ebitda_pct": 91.87,
+      "div_fy25_yi": 10.26,
+      "div_yield_gross_pct": 3.73,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 3.36,
+      "note": "含伟22转债债15.26亿/权0.99亿(非永续)；长应7.73亿系企业间有偿借款已计债；在建含新能源材料"
+    },
+    {
+      "key": "sanfeng",
+      "label": "三峰环境",
+      "code": "601827.SH",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 8.07,
+      "mcap_row_rmb_yi": 134.93,
+      "mcap_ev_rmb_yi": 134.93,
+      "shares_note": "16.7193亿股(无库存/无永续)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 11.981,
+      "core_ttm_yi": 12.0269,
+      "eq_common_yi": 126.76,
+      "perp_yi": 0.0,
+      "mi_yi": 7.02,
+      "debt_yi": 71.7,
+      "cash_book_yi": 40.05,
+      "cash_free_est_yi": 39.15,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 31.65,
+      "net_debt_free_yi": 32.55,
+      "cip_yi": 0.79,
+      "cip_to_eq_pct": 0.63,
+      "ev_yi": 173.59,
+      "ev_core_ex_cip_yi": 172.8,
+      "ebitda_fy25_yi": 25.4701,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 11.26,
+      "pe_core_ttm_x": 11.22,
+      "pb_x": 1.06,
+      "roe_ttm_pct": 9.45,
+      "pb_over_roe": 11.26,
+      "ev_ebitda_fy25_x": 6.82,
+      "core_ev_ebitda_fy25_x": 6.78,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 1.24,
+      "ocf_fy25_yi": 23.55,
+      "capex_fy25_yi": 4.68,
+      "fcf_fy25_yi": 18.88,
+      "fcf_yield_ev_mcap_pct": 13.99,
+      "ocf_ebitda_pct": 92.48,
+      "div_fy25_yi": 4.45,
+      "div_yield_gross_pct": 3.3,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 2.97,
+      "note": "已剔专项国债0.61亿及参考26H1一年内预计负债1.53亿(法定未剔债73.23亿)；现金丰沛达40.05亿"
+    },
+    {
+      "key": "yongxing",
+      "label": "永兴股份",
+      "code": "601033.SH",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 16.5,
+      "mcap_row_rmb_yi": 148.5,
+      "mcap_ev_rmb_yi": 148.5,
+      "shares_note": "9.0000亿股(无库存/无永续)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 9.4621,
+      "core_ttm_yi": 9.0465,
+      "eq_common_yi": 110.83,
+      "perp_yi": 0.0,
+      "mi_yi": 2.46,
+      "debt_yi": 107.55,
+      "cash_book_yi": 15.08,
+      "cash_free_est_yi": 14.76,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 92.47,
+      "net_debt_free_yi": 92.79,
+      "cip_yi": 4.3,
+      "cip_to_eq_pct": 3.88,
+      "ev_yi": 243.43,
+      "ev_core_ex_cip_yi": 239.14,
+      "ebitda_fy25_yi": 22.5325,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 15.69,
+      "pe_core_ttm_x": 16.42,
+      "pb_x": 1.34,
+      "roe_ttm_pct": 8.54,
+      "pb_over_roe": 15.69,
+      "ev_ebitda_fy25_x": 10.8,
+      "core_ev_ebitda_fy25_x": 10.61,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 4.1,
+      "ocf_fy25_yi": 18.26,
+      "capex_fy25_yi": 8.59,
+      "fcf_fy25_yi": 9.68,
+      "fcf_yield_ev_mcap_pct": 6.52,
+      "ocf_ebitda_pct": 81.06,
+      "div_fy25_yi": 5.67,
+      "div_yield_gross_pct": 3.82,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 3.44,
+      "note": "2025-05分步并表洁晋(含1.40亿专项债计入有息债)；承诺2026-28派息率≥60%"
+    },
+    {
+      "key": "lvse_a",
+      "label": "绿色动力(A)",
+      "code": "601330.SH",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 8.34,
+      "mcap_row_rmb_yi": 119.3,
+      "mcap_ev_rmb_yi": 107.87,
+      "shares_note": "A 10.2605亿+H 4.0436亿=14.3041亿",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 7.2336,
+      "core_ttm_yi": 7.1869,
+      "eq_common_yi": 87.34,
+      "perp_yi": 0.0,
+      "mi_yi": 4.22,
+      "debt_yi": 112.06,
+      "cash_book_yi": 14.06,
+      "cash_free_est_yi": 14.06,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 98.0,
+      "net_debt_free_yi": 98.0,
+      "cip_yi": 0.2,
+      "cip_to_eq_pct": 0.23,
+      "ev_yi": 210.09,
+      "ev_core_ex_cip_yi": 209.89,
+      "ebitda_fy25_yi": 16.8743,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 16.49,
+      "pe_core_ttm_x": 16.6,
+      "pb_x": 1.37,
+      "roe_ttm_pct": 8.28,
+      "pb_over_roe": 16.49,
+      "ev_ebitda_fy25_x": 12.45,
+      "core_ev_ebitda_fy25_x": 12.44,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 5.81,
+      "ocf_fy25_yi": 18.46,
+      "capex_fy25_yi": 2.61,
+      "fcf_fy25_yi": 15.85,
+      "fcf_yield_ev_mcap_pct": 14.69,
+      "ocf_ebitda_pct": 109.39,
+      "div_fy25_yi": 4.54,
+      "div_yield_gross_pct": 3.84,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 3.45,
+      "note": "EV按A+H混合市值107.87亿计算；含绿动转债权益2.18亿(非永续)；FY25 DPS 0.32元(中期0.10+末期0.22)"
+    },
+    {
+      "key": "lvse_h",
+      "label": "绿色动力环保(H)",
+      "code": "01330.HK",
+      "group": "waste",
+      "curr": "HKD",
+      "price_local": 6.44,
+      "mcap_row_rmb_yi": 78.88,
+      "mcap_ev_rmb_yi": 107.87,
+      "shares_note": "同上(A+H混合EV)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 7.2336,
+      "core_ttm_yi": 7.1869,
+      "eq_common_yi": 87.34,
+      "perp_yi": 0.0,
+      "mi_yi": 4.22,
+      "debt_yi": 112.06,
+      "cash_book_yi": 14.06,
+      "cash_free_est_yi": 14.06,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 98.0,
+      "net_debt_free_yi": 98.0,
+      "cip_yi": 0.2,
+      "cip_to_eq_pct": 0.23,
+      "ev_yi": 210.09,
+      "ev_core_ex_cip_yi": 209.89,
+      "ebitda_fy25_yi": 16.8743,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 10.9,
+      "pe_core_ttm_x": 10.98,
+      "pb_x": 0.9,
+      "roe_ttm_pct": 8.28,
+      "pb_over_roe": 10.9,
+      "ev_ebitda_fy25_x": 12.45,
+      "core_ev_ebitda_fy25_x": 12.44,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 5.81,
+      "ocf_fy25_yi": 18.46,
+      "capex_fy25_yi": 2.61,
+      "fcf_fy25_yi": 15.85,
+      "fcf_yield_ev_mcap_pct": 14.69,
+      "ocf_ebitda_pct": 109.39,
+      "div_fy25_yi": 4.54,
+      "div_yield_gross_pct": 5.8,
+      "div_tax_connect_rate": 0.2,
+      "div_yield_connect_aftertax_pct": 4.64,
+      "note": "H股较A股折价33.9%；港股通个人代扣20%H股预提税；单股税前股息率=0.32/(6.44×0.85629)"
+    },
+    {
+      "key": "wangneng",
+      "label": "旺能环境",
+      "code": "002034.SZ",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 14.34,
+      "mcap_row_rmb_yi": 74.09,
+      "mcap_ev_rmb_yi": 74.09,
+      "shares_note": "5.1670亿股(转债已摘牌/含库存0.10亿)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 8.174,
+      "core_ttm_yi": 8.5569,
+      "eq_common_yi": 91.19,
+      "perp_yi": 0.0,
+      "mi_yi": 1.56,
+      "debt_yi": 30.76,
+      "cash_book_yi": 9.05,
+      "cash_free_est_yi": 8.37,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 21.71,
+      "net_debt_free_yi": 22.39,
+      "cip_yi": 4.03,
+      "cip_to_eq_pct": 4.42,
+      "ev_yi": 97.37,
+      "ev_core_ex_cip_yi": 93.34,
+      "ebitda_fy25_yi": 18.2065,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 9.06,
+      "pe_core_ttm_x": 8.66,
+      "pb_x": 0.81,
+      "roe_ttm_pct": 8.96,
+      "pb_over_roe": 9.06,
+      "ev_ebitda_fy25_x": 5.35,
+      "core_ev_ebitda_fy25_x": 5.13,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 1.19,
+      "ocf_fy25_yi": 17.65,
+      "capex_fy25_yi": 5.99,
+      "fcf_fy25_yi": 11.66,
+      "fcf_yield_ev_mcap_pct": 15.74,
+      "ocf_ebitda_pct": 96.93,
+      "div_fy25_yi": 0.85,
+      "div_yield_gross_pct": 1.15,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 1.03,
+      "note": "旺能转债已摘牌负债骤降；FY25末期不分红(仅中期0.85亿)，非高股息标的"
+    },
+    {
+      "key": "junxin",
+      "label": "军信股份",
+      "code": "301109.SZ",
+      "group": "waste",
+      "curr": "CNY",
+      "price_local": 15.51,
+      "mcap_row_rmb_yi": 122.39,
+      "mcap_ev_rmb_yi": 122.39,
+      "shares_note": "7.8910亿股(含库存0.19亿)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 7.64,
+      "core_ttm_yi": 7.2327,
+      "eq_common_yi": 76.45,
+      "perp_yi": 0.0,
+      "mi_yi": 18.48,
+      "debt_yi": 34.53,
+      "cash_book_yi": 15.77,
+      "cash_free_est_yi": 15.64,
+      "cash_extra_liquid_yi": 12.16,
+      "net_debt_book_yi": 6.61,
+      "net_debt_free_yi": 6.73,
+      "cip_yi": 3.76,
+      "cip_to_eq_pct": 4.92,
+      "ev_yi": 147.48,
+      "ev_core_ex_cip_yi": 143.72,
+      "ebitda_fy25_yi": 19.2968,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 16.02,
+      "pe_core_ttm_x": 16.92,
+      "pb_x": 1.6,
+      "roe_ttm_pct": 9.99,
+      "pb_over_roe": 16.02,
+      "ev_ebitda_fy25_x": 7.64,
+      "core_ev_ebitda_fy25_x": 7.45,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 0.34,
+      "ocf_fy25_yi": 16.99,
+      "capex_fy25_yi": 6.0,
+      "fcf_fy25_yi": 10.99,
+      "fcf_yield_ev_mcap_pct": 8.98,
+      "ocf_ebitda_pct": 88.06,
+      "div_fy25_yi": 5.03,
+      "div_yield_gross_pct": 4.11,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 3.7,
+      "note": "现金+理财27.93亿接近零净债；2025并表仁和环境；吉尔吉斯比什凯克已转运"
+    },
+    {
+      "key": "ebenv_h",
+      "label": "光大环境",
+      "code": "00257.HK",
+      "group": "waste",
+      "curr": "HKD",
+      "price_local": 5.24,
+      "mcap_row_rmb_yi": 275.63,
+      "mcap_ev_rmb_yi": 275.63,
+      "shares_note": "61.4298亿股(无库存/香港注册)",
+      "ttm_label": "TTM(26H1)",
+      "np_ttm_yi": 35.533,
+      "core_ttm_yi": null,
+      "eq_common_yi": 488.43,
+      "perp_yi": 67.0,
+      "mi_yi": 114.03,
+      "debt_yi": 775.06,
+      "cash_book_yi": 84.93,
+      "cash_free_est_yi": 83.1,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 690.14,
+      "net_debt_free_yi": 691.96,
+      "cip_yi": 3.33,
+      "cip_to_eq_pct": 0.68,
+      "ev_yi": 1146.8,
+      "ev_core_ex_cip_yi": 1143.47,
+      "ebitda_fy25_yi": 87.9629,
+      "ebitda_alt_ann_yi": 108.0064,
+      "pe_ttm_x": 7.76,
+      "pe_core_ttm_x": null,
+      "pb_x": 0.56,
+      "roe_ttm_pct": 7.27,
+      "pb_over_roe": 7.76,
+      "ev_ebitda_fy25_x": 13.04,
+      "core_ev_ebitda_fy25_x": 13.0,
+      "ev_ebitda_alt_x": 10.62,
+      "core_ev_ebitda_alt_x": 10.59,
+      "nd_ebitda_x": 7.85,
+      "ocf_fy25_yi": 103.85,
+      "capex_fy25_yi": 15.95,
+      "fcf_fy25_yi": 87.91,
+      "fcf_yield_ev_mcap_pct": 31.89,
+      "ocf_ebitda_pct": 118.06,
+      "div_fy25_yi": 14.2,
+      "div_yield_gross_pct": 5.15,
+      "div_tax_connect_rate": 0.2,
+      "div_yield_connect_aftertax_pct": 4.12,
+      "note": "港币报表按0.85629换算；剔除永续工具67.00亿RMB并加回EV；用TTM(26H1)；香港注册无公司预提税(0%)但港股通个人通常按20%代扣(红筹若认定居民企业则28%)；26H1中期已提至16港仙",
+      "div_yield_3tiers_pct": {
+        "tax_0pct_hk_local": 5.15,
+        "tax_20pct_connect_std": 4.12,
+        "tax_28pct_redchip_strict": 3.71
+      }
+    },
+    {
+      "key": "diantou",
+      "label": "电投绿能",
+      "code": "000875.SZ",
+      "group": "green",
+      "curr": "CNY",
+      "price_local": 3.62,
+      "mcap_row_rmb_yi": 131.31,
+      "mcap_ev_rmb_yi": 131.31,
+      "shares_note": "36.2727亿股(原吉电股份)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 1.154,
+      "core_ttm_yi": 1.2029,
+      "eq_common_yi": 175.76,
+      "perp_yi": 0.0,
+      "mi_yi": 98.05,
+      "debt_yi": 565.6,
+      "cash_book_yi": 27.05,
+      "cash_free_est_yi": 26.4,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 538.55,
+      "net_debt_free_yi": 539.21,
+      "cip_yi": 53.72,
+      "cip_to_eq_pct": 30.57,
+      "ev_yi": 767.91,
+      "ev_core_ex_cip_yi": 714.19,
+      "ebitda_fy25_yi": 69.6643,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 113.79,
+      "pe_core_ttm_x": 109.16,
+      "pb_x": 0.75,
+      "roe_ttm_pct": 0.66,
+      "pb_over_roe": 113.79,
+      "ev_ebitda_fy25_x": 11.02,
+      "core_ev_ebitda_fy25_x": 10.25,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 7.73,
+      "ocf_fy25_yi": 70.36,
+      "capex_fy25_yi": 57.87,
+      "fcf_fy25_yi": 12.49,
+      "fcf_yield_ev_mcap_pct": 9.51,
+      "ocf_ebitda_pct": 101.0,
+      "div_fy25_yi": 2.07,
+      "div_yield_gross_pct": 1.57,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 1.42,
+      "note": "大安绿氢合成氨49.58亿已转固；含超短融23.35亿及融租，剔专项应付款1亿；高杠杆央企绿氢锚"
+    },
+    {
+      "key": "jinfeng_a",
+      "label": "金风科技(A)",
+      "code": "002202.SZ",
+      "group": "green",
+      "curr": "CNY",
+      "price_local": 12.95,
+      "mcap_row_rmb_yi": 546.82,
+      "mcap_ev_rmb_yi": 489.83,
+      "shares_note": "A 34.4895亿+H 7.7357亿=42.2252亿",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 30.6505,
+      "core_ttm_yi": 31.7783,
+      "eq_common_yi": 403.54,
+      "perp_yi": 60.43,
+      "mi_yi": 36.93,
+      "debt_yi": 443.69,
+      "cash_book_yi": 105.52,
+      "cash_free_est_yi": 96.42,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 338.17,
+      "net_debt_free_yi": 347.27,
+      "cip_yi": 134.67,
+      "cip_to_eq_pct": 33.37,
+      "ev_yi": 925.36,
+      "ev_core_ex_cip_yi": 790.69,
+      "ebitda_fy25_yi": 92.3568,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 17.84,
+      "pe_core_ttm_x": 17.21,
+      "pb_x": 1.36,
+      "roe_ttm_pct": 7.6,
+      "pb_over_roe": 17.84,
+      "ev_ebitda_fy25_x": 10.02,
+      "core_ev_ebitda_fy25_x": 8.56,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 3.66,
+      "ocf_fy25_yi": 35.43,
+      "capex_fy25_yi": 74.79,
+      "fcf_fy25_yi": -39.35,
+      "fcf_yield_ev_mcap_pct": -8.03,
+      "ocf_ebitda_pct": 38.37,
+      "div_fy25_yi": 8.45,
+      "div_yield_gross_pct": 1.54,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 1.39,
+      "note": "EV按A+H混合市值489.84亿+永续债60.43亿计算；普通股权益已剔60.43亿永续债；剔7.71亿质保金；在建兴安盟绿醇20.20亿"
+    },
+    {
+      "key": "jiaze",
+      "label": "嘉泽新能",
+      "code": "601619.SH",
+      "group": "green",
+      "curr": "CNY",
+      "price_local": 3.18,
+      "mcap_row_rmb_yi": 95.76,
+      "mcap_ev_rmb_yi": 95.76,
+      "shares_note": "30.1134亿股(含库存0.63亿/转债摘牌)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 3.6891,
+      "core_ttm_yi": 4.0147,
+      "eq_common_yi": 81.26,
+      "perp_yi": 0.0,
+      "mi_yi": 1.64,
+      "debt_yi": 143.36,
+      "cash_book_yi": 15.49,
+      "cash_free_est_yi": 14.46,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 127.87,
+      "net_debt_free_yi": 128.9,
+      "cip_yi": 28.04,
+      "cip_to_eq_pct": 34.5,
+      "ev_yi": 225.27,
+      "ev_core_ex_cip_yi": 197.23,
+      "ebitda_fy25_yi": 21.9224,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 25.96,
+      "pe_core_ttm_x": 23.85,
+      "pb_x": 1.18,
+      "roe_ttm_pct": 4.54,
+      "pb_over_roe": 25.96,
+      "ev_ebitda_fy25_x": 10.28,
+      "core_ev_ebitda_fy25_x": 9.0,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 5.83,
+      "ocf_fy25_yi": 27.5,
+      "capex_fy25_yi": 16.27,
+      "fcf_fy25_yi": 11.23,
+      "fcf_yield_ev_mcap_pct": 11.73,
+      "ocf_ebitda_pct": 125.44,
+      "div_fy25_yi": 2.33,
+      "div_yield_gross_pct": 2.43,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 2.19,
+      "note": "长期应付款80.94亿100%为风电融租；2026Q3受增值税即征即退废止影响业绩骤降；含鸡西30万吨绿醇在建"
+    },
+    {
+      "key": "fujie",
+      "label": "复洁科技",
+      "code": "688335.SH",
+      "group": "green",
+      "curr": "CNY",
+      "price_local": 12.12,
+      "mcap_row_rmb_yi": 17.94,
+      "mcap_ev_rmb_yi": 17.94,
+      "shares_note": "1.4803亿股(含库存0.017亿)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": -0.0995,
+      "core_ttm_yi": -0.3167,
+      "eq_common_yi": 11.0,
+      "perp_yi": 0.0,
+      "mi_yi": 0.0,
+      "debt_yi": 0.64,
+      "cash_book_yi": 0.93,
+      "cash_free_est_yi": 0.83,
+      "cash_extra_liquid_yi": 5.25,
+      "net_debt_book_yi": -5.54,
+      "net_debt_free_yi": -5.44,
+      "cip_yi": 0.0,
+      "cip_to_eq_pct": 0.0,
+      "ev_yi": 12.4,
+      "ev_core_ex_cip_yi": 12.4,
+      "ebitda_fy25_yi": 0.4376,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": null,
+      "pe_core_ttm_x": null,
+      "pb_x": 1.63,
+      "roe_ttm_pct": -0.91,
+      "pb_over_roe": null,
+      "ev_ebitda_fy25_x": 28.34,
+      "core_ev_ebitda_fy25_x": 28.34,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": -12.66,
+      "ocf_fy25_yi": 1.4,
+      "capex_fy25_yi": 0.58,
+      "fcf_fy25_yi": 0.82,
+      "fcf_yield_ev_mcap_pct": 4.6,
+      "ocf_ebitda_pct": 320.49,
+      "div_fy25_yi": 0.29,
+      "div_yield_gross_pct": 1.63,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 1.47,
+      "note": "净现金(货币0.93亿+理财5.25亿=6.18亿)；TTM亏损小盘沼气制绿醇主题锚"
+    },
+    {
+      "key": "baofeng",
+      "label": "宝丰能源",
+      "code": "600989.SH",
+      "group": "green",
+      "curr": "CNY",
+      "price_local": 21.58,
+      "mcap_row_rmb_yi": 1582.54,
+      "mcap_ev_rmb_yi": 1582.54,
+      "shares_note": "73.3336亿股(含库存0.61亿)",
+      "ttm_label": "TTM(26Q3)",
+      "np_ttm_yi": 167.1717,
+      "core_ttm_yi": 166.7611,
+      "eq_common_yi": 567.41,
+      "perp_yi": 0.0,
+      "mi_yi": 0.0,
+      "debt_yi": 255.41,
+      "cash_book_yi": 36.68,
+      "cash_free_est_yi": 35.57,
+      "cash_extra_liquid_yi": 0.0,
+      "net_debt_book_yi": 218.73,
+      "net_debt_free_yi": 219.84,
+      "cip_yi": 92.25,
+      "cip_to_eq_pct": 16.26,
+      "ev_yi": 1801.27,
+      "ev_core_ex_cip_yi": 1709.02,
+      "ebitda_fy25_yi": 172.1837,
+      "ebitda_alt_ann_yi": null,
+      "pe_ttm_x": 9.47,
+      "pe_core_ttm_x": 9.49,
+      "pb_x": 2.79,
+      "roe_ttm_pct": 29.46,
+      "pb_over_roe": 9.47,
+      "ev_ebitda_fy25_x": 10.46,
+      "core_ev_ebitda_fy25_x": 9.93,
+      "ev_ebitda_alt_x": null,
+      "core_ev_ebitda_alt_x": null,
+      "nd_ebitda_x": 1.27,
+      "ocf_fy25_yi": 168.51,
+      "capex_fy25_yi": 66.43,
+      "fcf_fy25_yi": 102.08,
+      "fcf_yield_ev_mcap_pct": 6.45,
+      "ocf_ebitda_pct": 97.87,
+      "div_fy25_yi": 50.91,
+      "div_yield_gross_pct": 3.22,
+      "div_tax_connect_rate": 0.1,
+      "div_yield_connect_aftertax_pct": 2.9,
+      "note": "煤制+40万吨绿氢耦合标杆；已剔采矿/取水权应付款11.26亿；FY25均派0.70元(中小股东含补偿实得0.7721元→股息率3.58%)"
+    }
+  ],
+  "waste_8_stats": {
+    "count": 8,
+    "pe_ttm_median": 14.22,
+    "pe_core_median_excl_eb": 16.42,
+    "pb_median": 1.36,
+    "roe_ttm_median": 9.21,
+    "ev_ebitda_fy25_statutory_median": 10.51,
+    "core_ev_ebitda_fy25_statutory_median": 10.17,
+    "ev_ebitda_adj_hanlan26h1_median": 9.92,
+    "core_ev_ebitda_adj_hanlan26h1_median": 9.65,
+    "nd_ebitda_median": 2.94,
+    "fcf_yield_median": 11.49,
+    "ocf_ebitda_median": 92.18,
+    "div_yield_gross_median": 3.78
+  },
+  "dumbbell_comparison": {
+    "tianying_standalone": {
+      "name": "全仓中国天楹 (4.05 元)",
+      "pe_ttm_harmonic_x": 36.83,
+      "pb_harmonic_x": 0.89,
+      "roe_weighted_pct": 2.42,
+      "ev_ebitda_weighted_x": 14.48,
+      "nd_ebitda_weighted_x": 8.86,
+      "fcf_yield_weighted_pct": -9.48,
+      "div_yield_gross_pct": 0.89,
+      "div_yield_connect_aftertax_pct": 0.8
+    },
+    "combo_a": {
+      "name": "哑铃A｜70%高息固废+30%宝丰能源",
+      "weights": {
+        "光大环境": 0.3,
+        "永兴股份": 0.2,
+        "军信股份": 0.2,
+        "宝丰能源": 0.3
+      },
+      "pe_ttm_harmonic_x": 10.46,
+      "pb_harmonic_x": 1.09,
+      "roe_weighted_pct": 14.73,
+      "ev_ebitda_weighted_x": 10.01,
+      "nd_ebitda_weighted_x": 3.62,
+      "fcf_yield_weighted_pct": 14.6,
+      "div_yield_gross_pct": 4.1,
+      "div_yield_connect_aftertax_pct": 3.53
+    },
+    "combo_b": {
+      "name": "哑铃B｜70%纯A固废+30%金风科技",
+      "weights": {
+        "三峰环境": 0.25,
+        "永兴股份": 0.25,
+        "军信股份": 0.2,
+        "金风科技(A)": 0.3
+      },
+      "pe_ttm_harmonic_x": 14.83,
+      "pb_harmonic_x": 1.3,
+      "roe_weighted_pct": 8.78,
+      "ev_ebitda_weighted_x": 8.94,
+      "nd_ebitda_weighted_x": 2.5,
+      "fcf_yield_weighted_pct": 4.51,
+      "div_yield_gross_pct": 3.06,
+      "div_yield_connect_aftertax_pct": 2.76
+    },
+    "combo_c": {
+      "name": "哑铃C｜70%固废现金牛+30%电投绿能",
+      "weights": {
+        "光大环境": 0.3,
+        "三峰环境": 0.2,
+        "军信股份": 0.2,
+        "电投绿能": 0.3
+      },
+      "pe_ttm_harmonic_x": 13.98,
+      "pb_harmonic_x": 0.8,
+      "roe_weighted_pct": 6.27,
+      "ev_ebitda_weighted_x": 9.38,
+      "nd_ebitda_weighted_x": 4.99,
+      "fcf_yield_weighted_pct": 17.01,
+      "div_yield_gross_pct": 3.5,
+      "div_yield_connect_aftertax_pct": 3.0
+    }
+  },
+  "checks": [
+    {
+      "name": "跨章_重力敞口对齐Ch2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "跨章_总市值(亿)",
+      "ok": true,
+      "diff": "0.000027"
+    },
+    {
+      "name": "跨章_BVPS_26Q3",
+      "ok": true,
+      "diff": "0.000026"
+    },
+    {
+      "name": "跨章_PB_26Q3",
+      "ok": true,
+      "diff": "0.000015"
+    },
+    {
+      "name": "跨章_FY25_PE",
+      "ok": true,
+      "diff": "0.000689"
+    },
+    {
+      "name": "跨章_TTM_PE",
+      "ok": true,
+      "diff": "0.000096"
+    },
+    {
+      "name": "跨章_TTM_扣非PE",
+      "ok": true,
+      "diff": "0.002563"
+    },
+    {
+      "name": "跨章_净负债_free(亿)",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "跨章_EV_free(亿)",
+      "ok": true,
+      "diff": "0.000073"
+    },
+    {
+      "name": "跨章_CoreEV剔全部CIP(亿)",
+      "ok": true,
+      "diff": "0.000027"
+    },
+    {
+      "name": "跨章_EV_free/FY25_EBITDA",
+      "ok": true,
+      "diff": "0.000690"
+    },
+    {
+      "name": "跨章_CoreEV/FY25_EBITDA",
+      "ok": true,
+      "diff": "0.004574"
+    },
+    {
+      "name": "跨章_CIP26H1绿氢+重力",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "跨章_重力全链条敞口",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "跨章_二档准债净额差",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "历史PB_当前值校验",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "历史PB_2019全周期处于1%以内分位",
+      "ok": true,
+      "detail": "0.98"
+    },
+    {
+      "name": "历史PB_后Urbaser处于2%以内分位",
+      "ok": true,
+      "detail": "1.24"
+    },
+    {
+      "name": "历史PB_2024低点校验",
+      "ok": true,
+      "diff": "0.000029"
+    },
+    {
+      "name": "历史PB_2026高点校验",
+      "ok": true,
+      "diff": "0.000049"
+    },
+    {
+      "name": "EV轨迹_26Q3校验",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "反直觉_26Q3_PB远低于24YE但EV/EBITDA高于24YE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "平安减持四段股数闭环",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "脉冲_高点至1223回撤",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_8_0",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_8_2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_9_0",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_9_2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_10_0",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "PB_ROE对齐立项_10_2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "还原PB_极端C+破1倍",
+      "ok": true,
+      "diff": "0.000100"
+    },
+    {
+      "name": "还原PB_极端C+大于1.0x",
+      "ok": true,
+      "detail": "1.0481"
+    },
+    {
+      "name": "同业EV勾稽_hanlan",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_hanlan",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_hanlan",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_hanlan",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_hanlan",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_weiming",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_weiming",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_weiming",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_weiming",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_weiming",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_sanfeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_sanfeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_sanfeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_sanfeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_sanfeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_yongxing",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_yongxing",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_yongxing",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_yongxing",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_yongxing",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_wangneng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_wangneng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_wangneng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_wangneng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_wangneng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_junxin",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_junxin",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_junxin",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_junxin",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_junxin",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_diantou",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_diantou",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_diantou",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_diantou",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_diantou",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_jiaze",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_jiaze",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_jiaze",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_jiaze",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_jiaze",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_fujie",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_fujie",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_fujie",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_fujie",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_baofeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_baofeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_baofeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_baofeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_baofeng",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_lvse_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_lvse_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_lvse_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_lvse_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_lvse_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_lvse_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_lvse_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_lvse_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_lvse_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_lvse_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "金风A+H总股本校验",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_jinfeng_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_jinfeng_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_jinfeng_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_jinfeng_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_jinfeng_a",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "光大环境FY25_EBITDA精确对齐公告",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业EV勾稽_ebenv_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业CoreEV勾稽_ebenv_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业FCF勾稽_ebenv_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PE勾稽_ebenv_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业PB勾稽_ebenv_h",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "同业样本总数校验(13家/14行)",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "瀚蓝26H1年化EV/EBITDA修正失真",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "金风永续债已剔除权益并加回EV",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "光大永续债已剔除权益并加回EV",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "天楹CoreEV/EBITDA高于固废修正中位数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "天楹OCF/EBITDA远低于固废中位数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "SOTP防双计_国内+东南亚EBITDA=合并FY25",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "CIP_26Q3四块闭合",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "重力残值_悲观C勾稽Ch2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "重力残值_基准B勾稽Ch2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "重力残值_乐观A勾稽Ch2",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_一档_bear",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_二档_bear",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_一档_base",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_二档_base",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_一档_bull",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "SOTP加总闭环_二档_bull",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "组合权重和_哑铃A｜70%高息固废+30%宝丰能源",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "组合权重和_哑铃B｜70%纯A固废+30%金风科技",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "组合权重和_哑铃C｜70%固废现金牛+30%电投绿能",
+      "ok": true,
+      "diff": "0.000000"
+    },
+    {
+      "name": "哑铃A_FCF显著正于天楹",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "哑铃A_股息率>3.5%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "哑铃A_净债EBITDA<天楹",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "哑铃B_净债EBITDA<天楹",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "哑铃C_股息率>3.0%",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

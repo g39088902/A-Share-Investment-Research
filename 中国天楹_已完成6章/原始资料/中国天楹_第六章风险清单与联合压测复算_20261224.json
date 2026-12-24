@@ -1,0 +1,3674 @@
+{
+  "meta": {
+    "report": "中国天楹（000035.SZ）第六章：统一风险清单、2026Q4E–2029E 联合三表压测与双向反证",
+    "date": "2026-12-24",
+    "frozen_price_date": "2026-12-23",
+    "frozen_price_rmb": "4.05",
+    "legal_shares": 2388032769,
+    "market_cap_yi": 96.7153,
+    "fx_cfets_20261223": {
+      "USD/CNY": 6.7081,
+      "HKD/CNY": 0.85629,
+      "EUR/CNY": 7.1768,
+      "SGD/CNY": 5.1557,
+      "100JPY/CNY": 4.1493
+    },
+    "historical_assertions_breakdown": {
+      "setup": {
+        "passed": 116,
+        "failed": 0
+      },
+      "ch1": {
+        "passed": 109,
+        "failed": 0
+      },
+      "ch2": {
+        "passed": 154,
+        "failed": 0
+      },
+      "ch3": {
+        "passed": 86,
+        "failed": 0
+      },
+      "ch4": {
+        "passed": 128,
+        "failed": 0
+      },
+      "ch5": {
+        "passed": 80,
+        "failed": 0
+      }
+    },
+    "historical_assertions_passed": 673,
+    "historical_assertions_failed": 0,
+    "ch6_assertions_passed": 208,
+    "ch6_assertions_failed": 0,
+    "grand_total_assertions_passed": 881
+  },
+  "starting_point_26q3": {
+    "eq_parent_yi": 108.7074,
+    "mi_yi": 2.063,
+    "bvps_rmb": 4.5522,
+    "pb_x": 0.8897,
+    "total_assets_yi": 348.2561,
+    "total_liab_yi": 237.4857,
+    "other_liab_base_yi": 71.9191,
+    "liab_ratio_pct": 68.19,
+    "cash_book_yi": 15.8473,
+    "cash_free_yi": 9.8048,
+    "cash_restr_yi": 6.0425,
+    "st_debt_yi": 41.1854,
+    "cash_to_st_free_x": 0.24,
+    "tier1_debt_yi": 165.5666,
+    "tier1_nd_free_yi": 155.7618,
+    "tier2_quasi_debt_yi": 170.0309,
+    "cip_yi": 69.8768,
+    "ev_free_yi": 254.5402,
+    "ev_ebitda_fy25_x": 14.48,
+    "bni_ringfence_assets_26h1_yi": 25.4943,
+    "bni_ringfence_liab_26h1_yi": 26.0931,
+    "cliff_annual_yi": 5.1997,
+    "ev_loan_repay_yi": 1.677
+  },
+  "table_a_2026q4e_fy26e": {
+    "I_bull_land": {
+      "label": "I｜顺风着陆",
+      "desc": "传统稳健、辽源试车顺利、小额常规减值 -0.20 亿",
+      "q4_rev": 13.8,
+      "q4_ebitda": 5.1,
+      "q4_imp": -0.2,
+      "q4_np_parent": 0.75,
+      "q4_ocf": 2.53,
+      "q4_capex": 8.5,
+      "q4_fcfe": -7.94,
+      "fy26_rev": 53.48,
+      "fy26_np_parent": 3.59,
+      "fy26_ocf": 7.58,
+      "fy26_capex": 25.56,
+      "fy26_simple_fcf": -17.98,
+      "fy26_int_paid": 6.41,
+      "fy26_implied_pe": 26.96,
+      "fy26_implied_roe_pct": 3.29,
+      "fy26_dps_30pct": 0.0451,
+      "fy26_div_total_yi": 1.0762,
+      "end_cash_free": 8.0,
+      "end_tier1_debt": 171.7018,
+      "end_nd_free": 163.7018,
+      "end_st_debt": 42.9255,
+      "end_cash_st_ratio": 0.19,
+      "end_eq_parent": 109.4574,
+      "end_mi": 2.123,
+      "end_bvps": 4.5836,
+      "end_pb_at_405": 0.8836,
+      "end_liab_ratio_pct": 68.59,
+      "end_total_assets": 355.2013,
+      "end_total_liab": 243.6209
+    },
+    "II_base_land": {
+      "label": "II｜基准着陆",
+      "desc": "常规季末费用与减值 -0.60 亿，延续 2.9–3.0 亿平台",
+      "q4_rev": 13.3,
+      "q4_ebitda": 4.75,
+      "q4_imp": -0.6,
+      "q4_np_parent": 0.05,
+      "q4_ocf": 2.02,
+      "q4_capex": 9.5,
+      "q4_fcfe": -9.47,
+      "fy26_rev": 52.98,
+      "fy26_np_parent": 2.89,
+      "fy26_ocf": 7.07,
+      "fy26_capex": 26.56,
+      "fy26_simple_fcf": -19.49,
+      "fy26_int_paid": 6.43,
+      "fy26_implied_pe": 33.5,
+      "fy26_implied_roe_pct": 2.66,
+      "fy26_dps_30pct": 0.0363,
+      "fy26_div_total_yi": 0.8662,
+      "end_cash_free": 8.0,
+      "end_tier1_debt": 173.2318,
+      "end_nd_free": 165.2318,
+      "end_st_debt": 44.1741,
+      "end_cash_st_ratio": 0.18,
+      "end_eq_parent": 108.7574,
+      "end_mi": 2.113,
+      "end_bvps": 4.5543,
+      "end_pb_at_405": 0.8893,
+      "end_liab_ratio_pct": 68.86,
+      "end_total_assets": 356.0213,
+      "end_total_liab": 245.1509
+    },
+    "III_press_land": {
+      "label": "III｜承压着陆",
+      "desc": "计提 A 档重力减值 -1.42 亿（酒泉+怀来）+ 季末费用，重演 Q4 亏损",
+      "q4_rev": 12.9,
+      "q4_ebitda": 4.35,
+      "q4_imp": -1.92,
+      "q4_np_parent": -1.67,
+      "q4_ocf": 1.52,
+      "q4_capex": 10.0,
+      "q4_fcfe": -10.49,
+      "fy26_rev": 52.58,
+      "fy26_np_parent": 1.17,
+      "fy26_ocf": 6.57,
+      "fy26_capex": 27.06,
+      "fy26_simple_fcf": -20.49,
+      "fy26_int_paid": 6.45,
+      "fy26_implied_pe": 82.7,
+      "fy26_implied_roe_pct": 1.08,
+      "fy26_dps_30pct": 0.0147,
+      "fy26_div_total_yi": 0.3509,
+      "end_cash_free": 8.0,
+      "end_tier1_debt": 174.2518,
+      "end_nd_free": 166.2518,
+      "end_st_debt": 46.1767,
+      "end_cash_st_ratio": 0.17,
+      "end_eq_parent": 107.0397,
+      "end_mi": 2.103,
+      "end_bvps": 4.4823,
+      "end_pb_at_405": 0.9035,
+      "end_liab_ratio_pct": 69.28,
+      "end_total_assets": 355.3136,
+      "end_total_liab": 246.1709
+    },
+    "IV_bath_land": {
+      "label": "IV｜极端洗澡",
+      "desc": "提前计提 B 档重力减值 -8.12 亿 + 客户一 50% 坏账 -1.54 亿（0% 税盾）",
+      "q4_rev": 12.4,
+      "q4_ebitda": 3.95,
+      "q4_imp": -10.07,
+      "q4_np_parent": -10.25,
+      "q4_ocf": 1.0,
+      "q4_capex": 8.0,
+      "q4_fcfe": -9.05,
+      "fy26_rev": 52.08,
+      "fy26_np_parent": -7.41,
+      "fy26_ocf": 6.05,
+      "fy26_capex": 25.06,
+      "fy26_simple_fcf": -19.01,
+      "fy26_int_paid": 6.49,
+      "fy26_implied_pe": null,
+      "fy26_implied_roe_pct": -7.15,
+      "fy26_dps_30pct": 0.0,
+      "fy26_div_total_yi": 0.0,
+      "end_cash_free": 8.0,
+      "end_tier1_debt": 172.8118,
+      "end_nd_free": 164.8118,
+      "end_st_debt": 47.5232,
+      "end_cash_st_ratio": 0.17,
+      "end_eq_parent": 98.462,
+      "end_mi": 2.093,
+      "end_bvps": 4.1231,
+      "end_pb_at_405": 0.9823,
+      "end_liab_ratio_pct": 70.88,
+      "end_total_assets": 345.2859,
+      "end_total_liab": 244.7309
+    }
+  },
+  "table_b_2027e_2029e_scenarios": {
+    "I_A_bull_equity": {
+      "id": "I_A_bull_equity",
+      "label": "I-A｜顺风放量（引入25亿战投）",
+      "desc": "欧线FuelEU长协兑现高溢价（10→16→28万吨），2027引战投25亿进项目子公司增权益不稀释母股+落10亿低息债；如东完工还EV $25M并提A档减值",
+      "start_q4": "I_bull_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 10,
+          "green_net_per_t": 1400,
+          "ebitda_trad": 19.0,
+          "ebitda_green": 5.5,
+          "ebitda_total": 24.5,
+          "da": 12.6,
+          "ebit": 11.9,
+          "gross_int": 7.38,
+          "cap_int": 0.74,
+          "exp_int": 6.64,
+          "int_inc": 0.12,
+          "imp": -1.42,
+          "tax": 1.18,
+          "np_total": 2.77,
+          "mi_np": 0.92,
+          "np_parent": 1.85,
+          "roe_pct": 1.69,
+          "eps": 0.0776,
+          "wc_drag": 3.2,
+          "ocf": 20.12,
+          "capex": 30.0,
+          "ev_loan_repay": 1.68,
+          "mi_div": 0.18,
+          "fcfe": -19.01,
+          "common_div": 1.08,
+          "dps_paid": 0.0451,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 25.0,
+          "shares_yi": 23.8803,
+          "cash_free": 12.92,
+          "tier1_debt": 171.7,
+          "nd_free": 158.79,
+          "st_debt": 39.49,
+          "cash_st_ratio": 0.33,
+          "icr_x": 1.79,
+          "nd_ebitda_x": 6.48,
+          "eq_parent": 110.23,
+          "mi_eq": 27.86,
+          "bvps": 4.6161,
+          "liab_ratio_pct": 63.66,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.3,
+          "cap_ratio_pct": 10.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 16,
+          "green_net_per_t": 1600,
+          "ebitda_trad": 21.0,
+          "ebitda_green": 9.5,
+          "ebitda_total": 30.5,
+          "da": 13.8,
+          "ebit": 16.7,
+          "gross_int": 7.43,
+          "cap_int": 0.59,
+          "exp_int": 6.84,
+          "int_inc": 0.19,
+          "imp": 0.0,
+          "tax": 2.21,
+          "np_total": 7.84,
+          "mi_np": 1.88,
+          "np_parent": 5.96,
+          "roe_pct": 5.28,
+          "eps": 0.2496,
+          "wc_drag": 3.5,
+          "ocf": 24.79,
+          "capex": 32.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.47,
+          "fcfe": -14.92,
+          "common_div": 0.56,
+          "dps_paid": 0.0233,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 182.26,
+          "nd_free": 174.26,
+          "st_debt": 38.28,
+          "cash_st_ratio": 0.21,
+          "icr_x": 2.44,
+          "nd_ebitda_x": 5.71,
+          "eq_parent": 115.64,
+          "mi_eq": 29.27,
+          "bvps": 4.8424,
+          "liab_ratio_pct": 63.54,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.2,
+          "cap_ratio_pct": 8.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 28,
+          "green_net_per_t": 1800,
+          "ebitda_trad": 22.8,
+          "ebitda_green": 16.7,
+          "ebitda_total": 39.5,
+          "da": 15.0,
+          "ebit": 24.5,
+          "gross_int": 7.73,
+          "cap_int": 0.46,
+          "exp_int": 7.27,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 3.82,
+          "np_total": 13.53,
+          "mi_np": 3.52,
+          "np_parent": 10.01,
+          "roe_pct": 8.36,
+          "eps": 0.4194,
+          "wc_drag": 4.0,
+          "ocf": 31.68,
+          "capex": 25.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 1.06,
+          "fcfe": -1.99,
+          "common_div": 1.79,
+          "dps_paid": 0.0749,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 186.04,
+          "nd_free": 178.04,
+          "st_debt": 37.21,
+          "cash_st_ratio": 0.22,
+          "icr_x": 3.37,
+          "nd_ebitda_x": 4.51,
+          "eq_parent": 123.86,
+          "mi_eq": 31.74,
+          "bvps": 5.1869,
+          "liab_ratio_pct": 62.22,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.2,
+          "cap_ratio_pct": 6.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 76.59,
+        "cum_capex": 87.0,
+        "cum_fcfe": -35.92,
+        "cum_common_div": 3.42,
+        "cum_ev_loan_repay": 1.68,
+        "cum_parent_eq_net": 0.0,
+        "cum_mi_inject": 25.0,
+        "min_cash_st_ratio": 0.21,
+        "max_tier1_debt": 186.04,
+        "end_29_debt": 186.04,
+        "end_29_nd_free": 178.04,
+        "end_29_bvps": 5.1869,
+        "end_29_ctrl_pct": 25.63,
+        "end_29_div_yield_on_405_pct": 1.85
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.1433,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 3.11,
+            "irr_pct": -7.1
+          },
+          "0.75x": {
+            "exit_px": 3.89,
+            "irr_pct": -0.14
+          },
+          "0.8897x": {
+            "exit_px": 4.61,
+            "irr_pct": 5.57
+          },
+          "1.10x": {
+            "exit_px": 5.71,
+            "irr_pct": 13.13
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": 125.97,
+            "exit_px": 5.28,
+            "irr_pct": 10.27,
+            "status": "ok"
+          },
+          "9.65x": {
+            "exit_eq_yi": 171.4,
+            "exit_px": 7.18,
+            "irr_pct": 21.96,
+            "status": "ok"
+          },
+          "11.50x": {
+            "exit_eq_yi": 244.47,
+            "exit_px": 10.24,
+            "irr_pct": 37.07,
+            "status": "ok"
+          },
+          "14.48x": {
+            "exit_eq_yi": 362.18,
+            "exit_px": 15.17,
+            "irr_pct": 56.04,
+            "status": "ok"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": 5.03,
+            "irr_pct": 8.59,
+            "status": "ok"
+          },
+          "16x": {
+            "exit_px": 6.71,
+            "irr_pct": 19.3,
+            "status": "ok"
+          },
+          "22x": {
+            "exit_px": 9.23,
+            "irr_pct": 32.46,
+            "status": "ok"
+          },
+          "30.59x": {
+            "exit_px": 12.83,
+            "irr_pct": 47.65,
+            "status": "ok"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 3.91,
+            "req_pb": 0.753,
+            "req_ev_ebitda": 7.67,
+            "req_pe": 9.31
+          },
+          "5%": {
+            "req_exit_px": 4.54,
+            "req_pb": 0.875,
+            "req_ev_ebitda": 8.06,
+            "req_pe": 10.82
+          },
+          "8%": {
+            "req_exit_px": 4.95,
+            "req_pb": 0.954,
+            "req_ev_ebitda": 8.3,
+            "req_pe": 11.8
+          }
+        }
+      }
+    },
+    "I_B_bull_debt": {
+      "id": "I_B_bull_debt",
+      "label": "I-B｜顺风放量（纯举债对照）",
+      "desc": "业务与盈利同I-A，但不引入25亿真权益战投，全部资本开支靠高息债租滚动推进（利率4.7%–5.0%）",
+      "start_q4": "I_bull_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 10,
+          "green_net_per_t": 1400,
+          "ebitda_trad": 19.0,
+          "ebitda_green": 5.5,
+          "ebitda_total": 24.5,
+          "da": 12.6,
+          "ebit": 11.9,
+          "gross_int": 8.56,
+          "cap_int": 0.86,
+          "exp_int": 7.71,
+          "int_inc": 0.12,
+          "imp": -1.42,
+          "tax": 0.95,
+          "np_total": 1.95,
+          "mi_np": 0.34,
+          "np_parent": 1.61,
+          "roe_pct": 1.47,
+          "eps": 0.0675,
+          "wc_drag": 3.2,
+          "ocf": 20.35,
+          "capex": 30.0,
+          "ev_loan_repay": 1.68,
+          "mi_div": 0.08,
+          "fcfe": -19.85,
+          "common_div": 1.08,
+          "dps_paid": 0.0451,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 192.63,
+          "nd_free": 184.63,
+          "st_debt": 48.16,
+          "cash_st_ratio": 0.17,
+          "icr_x": 1.54,
+          "nd_ebitda_x": 7.54,
+          "eq_parent": 109.99,
+          "mi_eq": 2.38,
+          "bvps": 4.606,
+          "liab_ratio_pct": 70.05,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.7,
+          "cap_ratio_pct": 10.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 16,
+          "green_net_per_t": 1600,
+          "ebitda_trad": 21.0,
+          "ebitda_green": 9.5,
+          "ebitda_total": 30.5,
+          "da": 13.8,
+          "ebit": 16.7,
+          "gross_int": 9.65,
+          "cap_int": 0.77,
+          "exp_int": 8.88,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 1.75,
+          "np_total": 6.19,
+          "mi_np": 0.62,
+          "np_parent": 5.57,
+          "roe_pct": 4.95,
+          "eps": 0.2334,
+          "wc_drag": 3.5,
+          "ocf": 25.25,
+          "capex": 32.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.15,
+          "fcfe": -16.43,
+          "common_div": 0.48,
+          "dps_paid": 0.0202,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 209.55,
+          "nd_free": 201.55,
+          "st_debt": 54.48,
+          "cash_st_ratio": 0.15,
+          "icr_x": 1.88,
+          "nd_ebitda_x": 6.61,
+          "eq_parent": 115.08,
+          "mi_eq": 2.84,
+          "bvps": 4.8191,
+          "liab_ratio_pct": 70.35,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.8,
+          "cap_ratio_pct": 8.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 28,
+          "green_net_per_t": 1800,
+          "ebitda_trad": 22.8,
+          "ebitda_green": 16.7,
+          "ebitda_total": 39.5,
+          "da": 15.0,
+          "ebit": 24.5,
+          "gross_int": 10.39,
+          "cap_int": 0.62,
+          "exp_int": 9.77,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 3.27,
+          "np_total": 11.59,
+          "mi_np": 1.16,
+          "np_parent": 10.43,
+          "roe_pct": 8.73,
+          "eps": 0.4366,
+          "wc_drag": 4.0,
+          "ocf": 32.23,
+          "capex": 25.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.29,
+          "fcfe": -3.33,
+          "common_div": 1.67,
+          "dps_paid": 0.07,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 214.55,
+          "nd_free": 206.55,
+          "st_debt": 55.78,
+          "cash_st_ratio": 0.14,
+          "icr_x": 2.51,
+          "nd_ebitda_x": 5.23,
+          "eq_parent": 123.84,
+          "mi_eq": 3.71,
+          "bvps": 5.1858,
+          "liab_ratio_pct": 69.07,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.9,
+          "cap_ratio_pct": 6.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 77.84,
+        "cum_capex": 87.0,
+        "cum_fcfe": -39.61,
+        "cum_common_div": 3.23,
+        "cum_ev_loan_repay": 1.68,
+        "cum_parent_eq_net": 0.0,
+        "cum_mi_inject": 0.0,
+        "min_cash_st_ratio": 0.14,
+        "max_tier1_debt": 214.55,
+        "end_29_debt": 214.55,
+        "end_29_nd_free": 206.55,
+        "end_29_bvps": 5.1858,
+        "end_29_ctrl_pct": 25.63,
+        "end_29_div_yield_on_405_pct": 1.73
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.1353,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 3.11,
+            "irr_pct": -7.18
+          },
+          "0.75x": {
+            "exit_px": 3.89,
+            "irr_pct": -0.21
+          },
+          "0.8897x": {
+            "exit_px": 4.61,
+            "irr_pct": 5.5
+          },
+          "1.10x": {
+            "exit_px": 5.7,
+            "irr_pct": 13.07
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": 125.49,
+            "exit_px": 5.25,
+            "irr_pct": 10.08,
+            "status": "ok"
+          },
+          "9.65x": {
+            "exit_eq_yi": 170.92,
+            "exit_px": 7.16,
+            "irr_pct": 21.8,
+            "status": "ok"
+          },
+          "11.50x": {
+            "exit_eq_yi": 243.99,
+            "exit_px": 10.22,
+            "irr_pct": 36.94,
+            "status": "ok"
+          },
+          "14.48x": {
+            "exit_eq_yi": 361.7,
+            "exit_px": 15.15,
+            "irr_pct": 55.94,
+            "status": "ok"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": 5.24,
+            "irr_pct": 9.97,
+            "status": "ok"
+          },
+          "16x": {
+            "exit_px": 6.99,
+            "irr_pct": 20.84,
+            "status": "ok"
+          },
+          "22x": {
+            "exit_px": 9.61,
+            "irr_pct": 34.18,
+            "status": "ok"
+          },
+          "30.59x": {
+            "exit_px": 13.36,
+            "irr_pct": 49.59,
+            "status": "ok"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 3.91,
+            "req_pb": 0.755,
+            "req_ev_ebitda": 7.69,
+            "req_pe": 8.97
+          },
+          "5%": {
+            "req_exit_px": 4.55,
+            "req_pb": 0.877,
+            "req_ev_ebitda": 8.07,
+            "req_pe": 10.42
+          },
+          "8%": {
+            "req_exit_px": 4.96,
+            "req_pb": 0.956,
+            "req_ev_ebitda": 8.32,
+            "req_pe": 11.35
+          }
+        }
+      }
+    },
+    "II_base_grind": {
+      "id": "II_base_grind",
+      "label": "II｜基准磨合（控投+B档出清）",
+      "desc": "IMO延期致绿醇微利（6→10→13万吨），主动压缓安达Capex至13–20亿；2027一次性提B档重力减值-8.12亿及客户一50%坏账-1.54亿（非现金，当年亏后2028停息）",
+      "start_q4": "II_base_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 6,
+          "green_net_per_t": -200,
+          "ebitda_trad": 18.2,
+          "ebitda_green": 1.6,
+          "ebitda_total": 19.8,
+          "da": 12.2,
+          "ebit": 7.6,
+          "gross_int": 8.46,
+          "cap_int": 1.02,
+          "exp_int": 7.44,
+          "int_inc": 0.12,
+          "imp": -9.67,
+          "tax": 0.07,
+          "np_total": -9.46,
+          "mi_np": 0.15,
+          "np_parent": -9.61,
+          "roe_pct": -9.28,
+          "eps": -0.4024,
+          "wc_drag": 4.0,
+          "ocf": 15.73,
+          "capex": 20.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.05,
+          "fcfe": -12.65,
+          "common_div": 0.87,
+          "dps_paid": 0.0363,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 186.75,
+          "nd_free": 178.75,
+          "st_debt": 48.56,
+          "cash_st_ratio": 0.16,
+          "icr_x": 1.02,
+          "nd_ebitda_x": 9.03,
+          "eq_parent": 98.28,
+          "mi_eq": 2.22,
+          "bvps": 4.1156,
+          "liab_ratio_pct": 72.02,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.7,
+          "cap_ratio_pct": 12.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 10,
+          "green_net_per_t": 400,
+          "ebitda_trad": 18.7,
+          "ebitda_green": 3.4,
+          "ebitda_total": 22.1,
+          "da": 12.6,
+          "ebit": 9.5,
+          "gross_int": 9.02,
+          "cap_int": 0.9,
+          "exp_int": 8.12,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 0.37,
+          "np_total": 1.12,
+          "mi_np": 0.15,
+          "np_parent": 0.97,
+          "roe_pct": 0.99,
+          "eps": 0.0408,
+          "wc_drag": 4.2,
+          "ocf": 17.53,
+          "capex": 15.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.05,
+          "fcfe": -6.42,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 193.17,
+          "nd_free": 185.17,
+          "st_debt": 48.29,
+          "cash_st_ratio": 0.17,
+          "icr_x": 1.17,
+          "nd_ebitda_x": 8.38,
+          "eq_parent": 99.26,
+          "mi_eq": 2.32,
+          "bvps": 4.1564,
+          "liab_ratio_pct": 72.3,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.75,
+          "cap_ratio_pct": 10.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 13,
+          "green_net_per_t": 700,
+          "ebitda_trad": 19.2,
+          "ebitda_green": 4.9,
+          "ebitda_total": 24.1,
+          "da": 12.9,
+          "ebit": 11.2,
+          "gross_int": 9.26,
+          "cap_int": 0.74,
+          "exp_int": 8.52,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 0.7,
+          "np_total": 2.1,
+          "mi_np": 0.25,
+          "np_parent": 1.85,
+          "roe_pct": 1.85,
+          "eps": 0.0775,
+          "wc_drag": 4.3,
+          "ocf": 19.1,
+          "capex": 13.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.08,
+          "fcfe": -3.11,
+          "common_div": 0.29,
+          "dps_paid": 0.0122,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 196.58,
+          "nd_free": 188.58,
+          "st_debt": 47.18,
+          "cash_st_ratio": 0.17,
+          "icr_x": 1.32,
+          "nd_ebitda_x": 7.82,
+          "eq_parent": 100.82,
+          "mi_eq": 2.5,
+          "bvps": 4.2217,
+          "liab_ratio_pct": 72.21,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 4.75,
+          "cap_ratio_pct": 8.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 52.36,
+        "cum_capex": 48.0,
+        "cum_fcfe": -22.19,
+        "cum_common_div": 1.16,
+        "cum_ev_loan_repay": 0.0,
+        "cum_parent_eq_net": 0.0,
+        "cum_mi_inject": 0.0,
+        "min_cash_st_ratio": 0.16,
+        "max_tier1_debt": 196.58,
+        "end_29_debt": 196.58,
+        "end_29_nd_free": 188.58,
+        "end_29_bvps": 4.2217,
+        "end_29_ctrl_pct": 25.63,
+        "end_29_div_yield_on_405_pct": 0.3
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.0485,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 2.53,
+            "irr_pct": -14.04
+          },
+          "0.75x": {
+            "exit_px": 3.17,
+            "irr_pct": -7.46
+          },
+          "0.8897x": {
+            "exit_px": 3.76,
+            "irr_pct": -2.08
+          },
+          "1.10x": {
+            "exit_px": 4.64,
+            "irr_pct": 5.06
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": 13.77,
+            "exit_px": 0.58,
+            "irr_pct": -47.12,
+            "status": "ok"
+          },
+          "9.65x": {
+            "exit_eq_yi": 41.49,
+            "exit_px": 1.74,
+            "irr_pct": -24.11,
+            "status": "ok"
+          },
+          "11.50x": {
+            "exit_eq_yi": 86.07,
+            "exit_px": 3.6,
+            "irr_pct": -3.4,
+            "status": "ok"
+          },
+          "14.48x": {
+            "exit_eq_yi": 157.89,
+            "exit_px": 6.61,
+            "irr_pct": 18.12,
+            "status": "ok"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": 0.93,
+            "irr_pct": -38.2,
+            "status": "ok"
+          },
+          "16x": {
+            "exit_px": 1.24,
+            "irr_pct": -32.08,
+            "status": "ok"
+          },
+          "22x": {
+            "exit_px": 1.71,
+            "irr_pct": -24.57,
+            "status": "ok"
+          },
+          "30.59x": {
+            "exit_px": 2.37,
+            "irr_pct": -15.91,
+            "status": "ok"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 4.0,
+            "req_pb": 0.948,
+            "req_ev_ebitda": 11.89,
+            "req_pe": 51.63
+          },
+          "5%": {
+            "req_exit_px": 4.64,
+            "req_pb": 1.098,
+            "req_ev_ebitda": 12.52,
+            "req_pe": 59.82
+          },
+          "8%": {
+            "req_exit_px": 5.05,
+            "req_pb": 1.196,
+            "req_ev_ebitda": 12.93,
+            "req_pe": 65.13
+          }
+        }
+      }
+    },
+    "III_cliff_squeeze": {
+      "id": "III_cliff_squeeze",
+      "label": "III｜转固挤压（硬推安达）",
+      "desc": "集中转固引爆5.20亿悬崖（含如东偿还EV $25M），绿醇陷入微亏（-500元/t），仍靠金租售后回租强推安达（Capex 28–34亿），债务飙破225亿、利率跳至5.6%",
+      "start_q4": "III_press_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 5,
+          "green_net_per_t": -500,
+          "ebitda_trad": 17.5,
+          "ebitda_green": 0.8,
+          "ebitda_total": 18.3,
+          "da": 12.6,
+          "ebit": 5.7,
+          "gross_int": 9.65,
+          "cap_int": 0.96,
+          "exp_int": 8.68,
+          "int_inc": 0.12,
+          "imp": -8.25,
+          "tax": 0.0,
+          "np_total": -11.11,
+          "mi_np": 0.15,
+          "np_parent": -11.26,
+          "roe_pct": -11.1,
+          "eps": -0.4715,
+          "wc_drag": 4.8,
+          "ocf": 13.5,
+          "capex": 32.0,
+          "ev_loan_repay": 1.68,
+          "mi_div": 0.05,
+          "fcfe": -29.75,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 204.0,
+          "nd_free": 196.0,
+          "st_debt": 57.12,
+          "cash_st_ratio": 0.14,
+          "icr_x": 0.66,
+          "nd_ebitda_x": 10.71,
+          "eq_parent": 95.78,
+          "mi_eq": 2.21,
+          "bvps": 4.0109,
+          "liab_ratio_pct": 73.68,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 5.1,
+          "cap_ratio_pct": 10.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 8,
+          "green_net_per_t": -500,
+          "ebitda_trad": 17.2,
+          "ebitda_green": 1.4,
+          "ebitda_total": 18.6,
+          "da": 13.2,
+          "ebit": 5.4,
+          "gross_int": 11.66,
+          "cap_int": 0.93,
+          "exp_int": 10.73,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 0.0,
+          "np_total": -5.21,
+          "mi_np": 0.15,
+          "np_parent": -5.36,
+          "roe_pct": -5.75,
+          "eps": -0.2243,
+          "wc_drag": 5.0,
+          "ocf": 13.6,
+          "capex": 34.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.05,
+          "fcfe": -31.98,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 235.98,
+          "nd_free": 227.98,
+          "st_debt": 70.8,
+          "cash_st_ratio": 0.11,
+          "icr_x": 0.5,
+          "nd_ebitda_x": 12.26,
+          "eq_parent": 90.42,
+          "mi_eq": 2.31,
+          "bvps": 3.7866,
+          "liab_ratio_pct": 76.76,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 5.3,
+          "cap_ratio_pct": 8.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 10,
+          "green_net_per_t": -500,
+          "ebitda_trad": 17.0,
+          "ebitda_green": 1.8,
+          "ebitda_total": 18.8,
+          "da": 13.8,
+          "ebit": 5.0,
+          "gross_int": 14.01,
+          "cap_int": 0.84,
+          "exp_int": 13.17,
+          "int_inc": 0.12,
+          "imp": 0.0,
+          "tax": 0.0,
+          "np_total": -8.05,
+          "mi_np": 0.15,
+          "np_parent": -8.2,
+          "roe_pct": -9.5,
+          "eps": -0.3433,
+          "wc_drag": 5.2,
+          "ocf": 13.6,
+          "capex": 28.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.05,
+          "fcfe": -28.33,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 264.32,
+          "nd_free": 256.32,
+          "st_debt": 84.58,
+          "cash_st_ratio": 0.09,
+          "icr_x": 0.38,
+          "nd_ebitda_x": 13.63,
+          "eq_parent": 82.23,
+          "mi_eq": 2.42,
+          "bvps": 3.4433,
+          "liab_ratio_pct": 79.81,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 5.6,
+          "cap_ratio_pct": 6.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 40.7,
+        "cum_capex": 94.0,
+        "cum_fcfe": -90.07,
+        "cum_common_div": 0.0,
+        "cum_ev_loan_repay": 1.68,
+        "cum_parent_eq_net": 0.0,
+        "cum_mi_inject": 0.0,
+        "min_cash_st_ratio": 0.09,
+        "max_tier1_debt": 264.32,
+        "end_29_debt": 264.32,
+        "end_29_nd_free": 256.32,
+        "end_29_bvps": 3.4433,
+        "end_29_ctrl_pct": 25.63,
+        "end_29_div_yield_on_405_pct": 0.0
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.0,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 2.07,
+            "irr_pct": -20.1
+          },
+          "0.75x": {
+            "exit_px": 2.58,
+            "irr_pct": -13.93
+          },
+          "0.8897x": {
+            "exit_px": 3.06,
+            "irr_pct": -8.89
+          },
+          "1.10x": {
+            "exit_px": 3.79,
+            "irr_pct": -2.21
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": -98.94,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "9.65x": {
+            "exit_eq_yi": -77.32,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "11.50x": {
+            "exit_eq_yi": -42.54,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "14.48x": {
+            "exit_eq_yi": 13.48,
+            "exit_px": 0.56,
+            "irr_pct": -48.15,
+            "status": "ok"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "16x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "22x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "30.59x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 4.05,
+            "req_pb": 1.176,
+            "req_ev_ebitda": 18.91,
+            "req_pe": null
+          },
+          "5%": {
+            "req_exit_px": 4.69,
+            "req_pb": 1.362,
+            "req_ev_ebitda": 19.72,
+            "req_pe": null
+          },
+          "8%": {
+            "req_exit_px": 5.1,
+            "req_pb": 1.482,
+            "req_ev_ebitda": 20.24,
+            "req_pe": null
+          }
+        }
+      }
+    },
+    "IV_A_extreme_debt": {
+      "id": "IV_A_extreme_debt",
+      "label": "IV-A｜极端双杀（纯债硬扛）",
+      "desc": "国内降价+越南汇率冲击+绿醇开工即亏(-800元/t)，叠加26Q4 B档后2027再洗至C档重力(-13.34亿累计)与客户一全额(-3.09亿累计)，授信收紧利率跳至6.2%",
+      "start_q4": "IV_bath_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 4,
+          "green_net_per_t": -800,
+          "ebitda_trad": 15.5,
+          "ebitda_green": -0.2,
+          "ebitda_total": 15.3,
+          "da": 12.6,
+          "ebit": 2.7,
+          "gross_int": 10.67,
+          "cap_int": 0.64,
+          "exp_int": 10.03,
+          "int_inc": 0.12,
+          "imp": -6.76,
+          "tax": 0.0,
+          "np_total": -13.98,
+          "mi_np": 0.1,
+          "np_parent": -14.08,
+          "roe_pct": -15.4,
+          "eps": -0.5894,
+          "wc_drag": 5.5,
+          "ocf": 9.8,
+          "capex": 20.0,
+          "ev_loan_repay": 1.68,
+          "mi_div": 0.02,
+          "fcfe": -22.45,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 195.26,
+          "nd_free": 187.26,
+          "st_debt": 58.58,
+          "cash_st_ratio": 0.14,
+          "icr_x": 0.27,
+          "nd_ebitda_x": 12.24,
+          "eq_parent": 84.39,
+          "mi_eq": 2.17,
+          "bvps": 3.5337,
+          "liab_ratio_pct": 75.41,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 5.8,
+          "cap_ratio_pct": 6.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 5,
+          "green_net_per_t": -800,
+          "ebitda_trad": 14.8,
+          "ebitda_green": -0.3,
+          "ebitda_total": 14.5,
+          "da": 12.9,
+          "ebit": 1.6,
+          "gross_int": 12.16,
+          "cap_int": 0.49,
+          "exp_int": 11.67,
+          "int_inc": 0.12,
+          "imp": -1.0,
+          "tax": 0.0,
+          "np_total": -10.95,
+          "mi_np": 0.1,
+          "np_parent": -11.05,
+          "roe_pct": -14.01,
+          "eps": -0.4628,
+          "wc_drag": 5.2,
+          "ocf": 9.3,
+          "capex": 12.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.02,
+          "fcfe": -14.76,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 210.02,
+          "nd_free": 202.02,
+          "st_debt": 67.21,
+          "cash_st_ratio": 0.12,
+          "icr_x": 0.14,
+          "nd_ebitda_x": 13.93,
+          "eq_parent": 73.33,
+          "mi_eq": 2.25,
+          "bvps": 3.0709,
+          "liab_ratio_pct": 78.76,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 6.0,
+          "cap_ratio_pct": 4.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 6,
+          "green_net_per_t": -800,
+          "ebitda_trad": 14.2,
+          "ebitda_green": -0.4,
+          "ebitda_total": 13.8,
+          "da": 13.1,
+          "ebit": 0.7,
+          "gross_int": 13.47,
+          "cap_int": 0.27,
+          "exp_int": 13.2,
+          "int_inc": 0.12,
+          "imp": -0.5,
+          "tax": 0.0,
+          "np_total": -12.88,
+          "mi_np": 0.1,
+          "np_parent": -12.98,
+          "roe_pct": -19.41,
+          "eps": -0.5434,
+          "wc_drag": 4.8,
+          "ocf": 9.0,
+          "capex": 10.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.02,
+          "fcfe": -14.37,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 23.8803,
+          "cash_free": 8.0,
+          "tier1_debt": 224.39,
+          "nd_free": 216.39,
+          "st_debt": 74.05,
+          "cash_st_ratio": 0.11,
+          "icr_x": 0.05,
+          "nd_ebitda_x": 15.68,
+          "eq_parent": 60.36,
+          "mi_eq": 2.33,
+          "bvps": 2.5275,
+          "liab_ratio_pct": 82.46,
+          "ctrl_pct": 25.63,
+          "r_debt_pct": 6.2,
+          "cap_ratio_pct": 2.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 28.1,
+        "cum_capex": 42.0,
+        "cum_fcfe": -51.58,
+        "cum_common_div": 0.0,
+        "cum_ev_loan_repay": 1.68,
+        "cum_parent_eq_net": 0.0,
+        "cum_mi_inject": 0.0,
+        "min_cash_st_ratio": 0.11,
+        "max_tier1_debt": 224.39,
+        "end_29_debt": 224.39,
+        "end_29_nd_free": 216.39,
+        "end_29_bvps": 2.5275,
+        "end_29_ctrl_pct": 25.63,
+        "end_29_div_yield_on_405_pct": 0.0
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.0,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 1.52,
+            "irr_pct": -27.92
+          },
+          "0.75x": {
+            "exit_px": 1.9,
+            "irr_pct": -22.36
+          },
+          "0.8897x": {
+            "exit_px": 2.25,
+            "irr_pct": -17.81
+          },
+          "1.10x": {
+            "exit_px": 2.78,
+            "irr_pct": -11.78
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": -101.42,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "9.65x": {
+            "exit_eq_yi": -85.55,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "11.50x": {
+            "exit_eq_yi": -60.02,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "14.48x": {
+            "exit_eq_yi": -18.9,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "16x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "22x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "30.59x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 4.05,
+            "req_pb": 1.602,
+            "req_ev_ebitda": 22.86,
+            "req_pe": null
+          },
+          "5%": {
+            "req_exit_px": 4.69,
+            "req_pb": 1.855,
+            "req_ev_ebitda": 23.96,
+            "req_pe": null
+          },
+          "8%": {
+            "req_exit_px": 5.1,
+            "req_pb": 2.019,
+            "req_ev_ebitda": 24.68,
+            "req_pe": null
+          }
+        }
+      }
+    },
+    "IV_B_extreme_placement": {
+      "id": "IV_B_extreme_placement",
+      "label": "IV-B｜极端双杀（8折定增救急）",
+      "desc": "基本面同IV-A，但2027被迫按3.24元(8折)定增20亿救急（零费口径增发6.1728亿股，精准对齐Ch5 20.54%稀释；控股降至20.37%），缓释利率30–40bps",
+      "start_q4": "IV_bath_land",
+      "years": [
+        {
+          "year": 2027,
+          "green_wt": 4,
+          "green_net_per_t": -800,
+          "ebitda_trad": 15.5,
+          "ebitda_green": -0.2,
+          "ebitda_total": 15.3,
+          "da": 12.6,
+          "ebit": 2.7,
+          "gross_int": 9.54,
+          "cap_int": 0.57,
+          "exp_int": 8.97,
+          "int_inc": 0.12,
+          "imp": -6.76,
+          "tax": 0.0,
+          "np_total": -12.91,
+          "mi_np": 0.1,
+          "np_parent": -13.01,
+          "roe_pct": -12.76,
+          "eps": -0.4329,
+          "wc_drag": 5.5,
+          "ocf": 9.8,
+          "capex": 20.0,
+          "ev_loan_repay": 1.68,
+          "mi_div": 0.02,
+          "fcfe": -21.32,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 20.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 30.0532,
+          "cash_free": 8.0,
+          "tier1_debt": 174.13,
+          "nd_free": 166.13,
+          "st_debt": 48.76,
+          "cash_st_ratio": 0.16,
+          "icr_x": 0.3,
+          "nd_ebitda_x": 10.86,
+          "eq_parent": 105.45,
+          "mi_eq": 2.17,
+          "bvps": 3.5088,
+          "liab_ratio_pct": 69.42,
+          "ctrl_pct": 20.37,
+          "r_debt_pct": 5.5,
+          "cap_ratio_pct": 6.0
+        },
+        {
+          "year": 2028,
+          "green_wt": 5,
+          "green_net_per_t": -800,
+          "ebitda_trad": 14.8,
+          "ebitda_green": -0.3,
+          "ebitda_total": 14.5,
+          "da": 12.9,
+          "ebit": 1.6,
+          "gross_int": 10.11,
+          "cap_int": 0.4,
+          "exp_int": 9.7,
+          "int_inc": 0.12,
+          "imp": -1.0,
+          "tax": 0.0,
+          "np_total": -8.98,
+          "mi_np": 0.1,
+          "np_parent": -9.08,
+          "roe_pct": -9.0,
+          "eps": -0.3022,
+          "wc_drag": 5.2,
+          "ocf": 9.3,
+          "capex": 12.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.02,
+          "fcfe": -12.71,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 30.0532,
+          "cash_free": 8.0,
+          "tier1_debt": 186.84,
+          "nd_free": 178.84,
+          "st_debt": 54.18,
+          "cash_st_ratio": 0.15,
+          "icr_x": 0.16,
+          "nd_ebitda_x": 12.33,
+          "eq_parent": 96.37,
+          "mi_eq": 2.25,
+          "bvps": 3.2066,
+          "liab_ratio_pct": 72.27,
+          "ctrl_pct": 20.37,
+          "r_debt_pct": 5.6,
+          "cap_ratio_pct": 4.0
+        },
+        {
+          "year": 2029,
+          "green_wt": 6,
+          "green_net_per_t": -800,
+          "ebitda_trad": 14.2,
+          "ebitda_green": -0.4,
+          "ebitda_total": 13.8,
+          "da": 13.1,
+          "ebit": 0.7,
+          "gross_int": 11.19,
+          "cap_int": 0.22,
+          "exp_int": 10.96,
+          "int_inc": 0.12,
+          "imp": -0.5,
+          "tax": 0.0,
+          "np_total": -10.64,
+          "mi_np": 0.1,
+          "np_parent": -10.74,
+          "roe_pct": -11.81,
+          "eps": -0.3575,
+          "wc_drag": 4.8,
+          "ocf": 9.0,
+          "capex": 10.0,
+          "ev_loan_repay": 0.0,
+          "mi_div": 0.02,
+          "fcfe": -12.09,
+          "common_div": 0.0,
+          "dps_paid": 0.0,
+          "parent_eq_net": 0.0,
+          "mi_eq_inject": 0.0,
+          "shares_yi": 30.0532,
+          "cash_free": 8.0,
+          "tier1_debt": 198.92,
+          "nd_free": 190.92,
+          "st_debt": 59.68,
+          "cash_st_ratio": 0.13,
+          "icr_x": 0.06,
+          "nd_ebitda_x": 13.84,
+          "eq_parent": 85.63,
+          "mi_eq": 2.33,
+          "bvps": 2.8491,
+          "liab_ratio_pct": 75.37,
+          "ctrl_pct": 20.37,
+          "r_debt_pct": 5.8,
+          "cap_ratio_pct": 2.0
+        }
+      ],
+      "summary_3y": {
+        "cum_ocf": 28.1,
+        "cum_capex": 42.0,
+        "cum_fcfe": -46.11,
+        "cum_common_div": 0.0,
+        "cum_ev_loan_repay": 1.68,
+        "cum_parent_eq_net": 20.0,
+        "cum_mi_inject": 0.0,
+        "min_cash_st_ratio": 0.13,
+        "max_tier1_debt": 198.92,
+        "end_29_debt": 198.92,
+        "end_29_nd_free": 190.92,
+        "end_29_bvps": 2.8491,
+        "end_29_ctrl_pct": 20.37,
+        "end_29_div_yield_on_405_pct": 0.0
+      },
+      "irr_3y": {
+        "cum_dps_3y": 0.0,
+        "pb_track": {
+          "0.60x": {
+            "exit_px": 1.71,
+            "irr_pct": -24.99
+          },
+          "0.75x": {
+            "exit_px": 2.14,
+            "irr_pct": -19.2
+          },
+          "0.8897x": {
+            "exit_px": 2.53,
+            "irr_pct": -14.46
+          },
+          "1.10x": {
+            "exit_px": 3.13,
+            "irr_pct": -8.19
+          }
+        },
+        "ev_ebitda_track": {
+          "8.50x": {
+            "exit_eq_yi": -75.95,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "9.65x": {
+            "exit_eq_yi": -60.08,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "11.50x": {
+            "exit_eq_yi": -34.55,
+            "exit_px": 0.0,
+            "irr_pct": null,
+            "status": "归零"
+          },
+          "14.48x": {
+            "exit_eq_yi": 6.57,
+            "exit_px": 0.22,
+            "irr_pct": -62.2,
+            "status": "ok"
+          }
+        },
+        "pe_track": {
+          "12x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "16x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "22x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          },
+          "30.59x": {
+            "exit_px": null,
+            "irr_pct": null,
+            "status": "亏损"
+          }
+        },
+        "required_for_target_irr": {
+          "0%": {
+            "req_exit_px": 4.05,
+            "req_pb": 1.422,
+            "req_ev_ebitda": 22.82,
+            "req_pe": null
+          },
+          "5%": {
+            "req_exit_px": 4.69,
+            "req_pb": 1.646,
+            "req_ev_ebitda": 24.21,
+            "req_pe": null
+          },
+          "8%": {
+            "req_exit_px": 5.1,
+            "req_pb": 1.791,
+            "req_ev_ebitda": 25.11,
+            "req_pe": null
+          }
+        }
+      }
+    }
+  },
+  "scenario_comparisons": {
+    "I_A_vs_I_B_strategic_eq": {
+      "debt_saved_29e_yi": 28.51,
+      "nd_saved_29e_yi": 28.51,
+      "bvps_ia_vs_ib": {
+        "I_A": 5.1869,
+        "I_B": 5.1858
+      },
+      "liab_ratio_ia_vs_ib": {
+        "I_A": 62.22,
+        "I_B": 69.07
+      }
+    },
+    "IV_B_vs_IV_A_placement": {
+      "debt_saved_29e_yi": 25.47,
+      "bvps_diff_yuan": 0.3216,
+      "bvps_diff_pct": 12.72,
+      "ctrl_pct_iva_vs_ivb": {
+        "IV_A": 25.63,
+        "IV_B": 20.37
+      },
+      "new_shares_yi": 6.1728
+    }
+  },
+  "matrix_6a_2028e_post_cliff": {
+    "base_da_yi": 12.6,
+    "base_exp_int_yi": 7.45,
+    "base_nd_yi": 170.0,
+    "base_mi_yi": 0.45,
+    "rows": [
+      {
+        "trad_ebitda_yi": 15.5,
+        "cells": [
+          {
+            "green_label": "5万t×-500元/t",
+            "merged_np_yi": -5.25,
+            "merged_ebitda_yi": 15.25,
+            "icr_x": 0.36,
+            "nd_ebitda_x": 11.15,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "10万t×+500元/t",
+            "merged_np_yi": -4.5,
+            "merged_ebitda_yi": 16.17,
+            "icr_x": 0.48,
+            "nd_ebitda_x": 10.51,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "15万t×+1,500元/t",
+            "merged_np_yi": -2.75,
+            "merged_ebitda_yi": 18.5,
+            "icr_x": 0.79,
+            "nd_ebitda_x": 9.19,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "25万t×+2,000元/t",
+            "merged_np_yi": 0.0,
+            "merged_ebitda_yi": 22.17,
+            "icr_x": 1.28,
+            "nd_ebitda_x": 7.67,
+            "is_loss": false,
+            "icr_below_1": false
+          }
+        ]
+      },
+      {
+        "trad_ebitda_yi": 17.5,
+        "cells": [
+          {
+            "green_label": "5万t×-500元/t",
+            "merged_np_yi": -3.25,
+            "merged_ebitda_yi": 17.25,
+            "icr_x": 0.62,
+            "nd_ebitda_x": 9.86,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "10万t×+500元/t",
+            "merged_np_yi": -2.5,
+            "merged_ebitda_yi": 18.17,
+            "icr_x": 0.75,
+            "nd_ebitda_x": 9.36,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "15万t×+1,500元/t",
+            "merged_np_yi": -0.75,
+            "merged_ebitda_yi": 20.5,
+            "icr_x": 1.06,
+            "nd_ebitda_x": 8.29,
+            "is_loss": true,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "25万t×+2,000元/t",
+            "merged_np_yi": 2.0,
+            "merged_ebitda_yi": 24.17,
+            "icr_x": 1.55,
+            "nd_ebitda_x": 7.03,
+            "is_loss": false,
+            "icr_below_1": false
+          }
+        ]
+      },
+      {
+        "trad_ebitda_yi": 19.5,
+        "cells": [
+          {
+            "green_label": "5万t×-500元/t",
+            "merged_np_yi": -1.25,
+            "merged_ebitda_yi": 19.25,
+            "icr_x": 0.89,
+            "nd_ebitda_x": 8.83,
+            "is_loss": true,
+            "icr_below_1": true
+          },
+          {
+            "green_label": "10万t×+500元/t",
+            "merged_np_yi": -0.5,
+            "merged_ebitda_yi": 20.17,
+            "icr_x": 1.02,
+            "nd_ebitda_x": 8.43,
+            "is_loss": true,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "15万t×+1,500元/t",
+            "merged_np_yi": 1.25,
+            "merged_ebitda_yi": 22.5,
+            "icr_x": 1.33,
+            "nd_ebitda_x": 7.56,
+            "is_loss": false,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "25万t×+2,000元/t",
+            "merged_np_yi": 4.0,
+            "merged_ebitda_yi": 26.17,
+            "icr_x": 1.82,
+            "nd_ebitda_x": 6.5,
+            "is_loss": false,
+            "icr_below_1": false
+          }
+        ]
+      },
+      {
+        "trad_ebitda_yi": 21.5,
+        "cells": [
+          {
+            "green_label": "5万t×-500元/t",
+            "merged_np_yi": 0.39,
+            "merged_ebitda_yi": 21.25,
+            "icr_x": 1.16,
+            "nd_ebitda_x": 8.0,
+            "is_loss": false,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "10万t×+500元/t",
+            "merged_np_yi": 1.14,
+            "merged_ebitda_yi": 22.17,
+            "icr_x": 1.28,
+            "nd_ebitda_x": 7.67,
+            "is_loss": false,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "15万t×+1,500元/t",
+            "merged_np_yi": 2.89,
+            "merged_ebitda_yi": 24.5,
+            "icr_x": 1.6,
+            "nd_ebitda_x": 6.94,
+            "is_loss": false,
+            "icr_below_1": false
+          },
+          {
+            "green_label": "25万t×+2,000元/t",
+            "merged_np_yi": 5.64,
+            "merged_ebitda_yi": 28.17,
+            "icr_x": 2.09,
+            "nd_ebitda_x": 6.03,
+            "is_loss": false,
+            "icr_below_1": false
+          }
+        ]
+      }
+    ]
+  },
+  "matrix_6b_capex_vs_equity": [
+    {
+      "annual_capex_yi": 12.0,
+      "cells": [
+        {
+          "eq_inflow_3y_yi": 0.0,
+          "end_29_debt_yi": 182.33,
+          "end_29_nd_yi": 174.33,
+          "end_29_liab_ratio_pct": 70.78,
+          "end_29_cash_st_x": 0.18,
+          "over_200_yi": false,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 15.0,
+          "end_29_debt_yi": 173.23,
+          "end_29_nd_yi": 158.69,
+          "end_29_liab_ratio_pct": 67.04,
+          "end_29_cash_st_x": 0.35,
+          "over_200_yi": false,
+          "cash_st_danger": false
+        },
+        {
+          "eq_inflow_3y_yi": 30.0,
+          "end_29_debt_yi": 158.09,
+          "end_29_nd_yi": 143.09,
+          "end_29_liab_ratio_pct": 62.83,
+          "end_29_cash_st_x": 0.4,
+          "over_200_yi": false,
+          "cash_st_danger": false
+        },
+        {
+          "eq_inflow_3y_yi": 45.0,
+          "end_29_debt_yi": 142.28,
+          "end_29_nd_yi": 127.28,
+          "end_29_liab_ratio_pct": 58.52,
+          "end_29_cash_st_x": 0.44,
+          "over_200_yi": false,
+          "cash_st_danger": false
+        }
+      ]
+    },
+    {
+      "annual_capex_yi": 20.0,
+      "cells": [
+        {
+          "eq_inflow_3y_yi": 0.0,
+          "end_29_debt_yi": 208.8,
+          "end_29_nd_yi": 200.8,
+          "end_29_liab_ratio_pct": 73.21,
+          "end_29_cash_st_x": 0.14,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 15.0,
+          "end_29_debt_yi": 192.36,
+          "end_29_nd_yi": 184.36,
+          "end_29_liab_ratio_pct": 68.95,
+          "end_29_cash_st_x": 0.15,
+          "over_200_yi": false,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 30.0,
+          "end_29_debt_yi": 176.61,
+          "end_29_nd_yi": 168.0,
+          "end_29_liab_ratio_pct": 64.76,
+          "end_29_cash_st_x": 0.2,
+          "over_200_yi": false,
+          "cash_st_danger": false
+        },
+        {
+          "eq_inflow_3y_yi": 45.0,
+          "end_29_debt_yi": 167.52,
+          "end_29_nd_yi": 152.52,
+          "end_29_liab_ratio_pct": 61.37,
+          "end_29_cash_st_x": 0.37,
+          "over_200_yi": false,
+          "cash_st_danger": false
+        }
+      ]
+    },
+    {
+      "annual_capex_yi": 30.0,
+      "cells": [
+        {
+          "eq_inflow_3y_yi": 0.0,
+          "end_29_debt_yi": 241.56,
+          "end_29_nd_yi": 233.56,
+          "end_29_liab_ratio_pct": 75.79,
+          "end_29_cash_st_x": 0.11,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 15.0,
+          "end_29_debt_yi": 225.4,
+          "end_29_nd_yi": 217.4,
+          "end_29_liab_ratio_pct": 71.89,
+          "end_29_cash_st_x": 0.12,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 30.0,
+          "end_29_debt_yi": 208.8,
+          "end_29_nd_yi": 200.8,
+          "end_29_liab_ratio_pct": 67.9,
+          "end_29_cash_st_x": 0.14,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 45.0,
+          "end_29_debt_yi": 192.36,
+          "end_29_nd_yi": 184.36,
+          "end_29_liab_ratio_pct": 63.95,
+          "end_29_cash_st_x": 0.15,
+          "over_200_yi": false,
+          "cash_st_danger": true
+        }
+      ]
+    },
+    {
+      "annual_capex_yi": 40.0,
+      "cells": [
+        {
+          "eq_inflow_3y_yi": 0.0,
+          "end_29_debt_yi": 275.81,
+          "end_29_nd_yi": 267.81,
+          "end_29_liab_ratio_pct": 78.32,
+          "end_29_cash_st_x": 0.1,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 15.0,
+          "end_29_debt_yi": 259.51,
+          "end_29_nd_yi": 251.51,
+          "end_29_liab_ratio_pct": 74.67,
+          "end_29_cash_st_x": 0.1,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 30.0,
+          "end_29_debt_yi": 242.3,
+          "end_29_nd_yi": 234.3,
+          "end_29_liab_ratio_pct": 70.82,
+          "end_29_cash_st_x": 0.11,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        },
+        {
+          "eq_inflow_3y_yi": 45.0,
+          "end_29_debt_yi": 225.4,
+          "end_29_nd_yi": 217.4,
+          "end_29_liab_ratio_pct": 67.03,
+          "end_29_cash_st_x": 0.12,
+          "over_200_yi": true,
+          "cash_st_danger": true
+        }
+      ]
+    }
+  ],
+  "disruption_facts": {
+    "disruption_A_domestic_waste": {
+      "mudanjiang_sale_tax_incl_yi": "5.80",
+      "mudanjiang_impairment_fy25_wan": "6241",
+      "policy": "国补退坡 + 新增项目以收定支 + 产能饱和/垃圾不够烧 + 地方化债压制"
+    },
+    "disruption_B_green_meoh_policy": {
+      "imo_nzf_status": "MEPC 83(2025-04)草案获批 → 2025-10 延期1年 → 2026-12 MEPC 85 再度延期至 2027",
+      "fueleu_maritime_status": "2025-01-01 已在欧盟正式生效（目前仅欧盟区域单极硬约束）",
+      "e_meoh_full_cost_at_020_rmb_t": "4691",
+      "e_meoh_cif_eu_at_020_rmb_t": "5491",
+      "gray_meoh_cn_rmb_t": "2450"
+    },
+    "disruption_C_lfp_vs_gravity": {
+      "lfp_4h_epc_2026_range_yuan_wh": "0.80–1.10（大基地最低 0.56–0.65，仅设备 0.37–0.55）",
+      "lfp_4h_lcos_yuan_kwh": "0.5233–0.6202",
+      "gravity_rudong_capex_yuan_wh": "11.60",
+      "gravity_rudong_lcos_yuan_kwh": "3.5397",
+      "gravity_target_350_lcos_yuan_kwh": "1.2383",
+      "rudong_vs_lfp080_capex_mult": 14.5,
+      "rudong_vs_lfp080_lcos_mult": 5.71
+    },
+    "disruption_D_capital_loop": {
+      "pledge_pct_held": "66.82",
+      "kunde_pledge_pct": "98.21",
+      "zhongyuan_topup_px": "3.65",
+      "debt_1y_550m_warn_band": "3.25 / 3.03 / 2.81",
+      "agm_guarantee_small_opp_pct": "68.74",
+      "tier1_debt_26q3_yi": "165.57",
+      "cash_st_ratio_26q3": "0.24",
+      "restricted_assets_26h1_yi": "87.67",
+      "cum_guarantees_dec26_yi": "147.40"
+    }
+  },
+  "dumbbell_reference": {
+    "ty_405": {
+      "pe_ttm": 36.83,
+      "pb_26q3": 0.8897,
+      "div_yield_pct": 0.89,
+      "ev_ebitda_fy25": 14.48
+    },
+    "combo_a": {
+      "name": "哑铃A｜70%高息固废+30%宝丰能源",
+      "weights": {
+        "光大环境": 0.3,
+        "永兴股份": 0.2,
+        "军信股份": 0.2,
+        "宝丰能源": 0.3
+      },
+      "pe_ttm_harmonic_x": 10.46,
+      "pb_harmonic_x": 1.09,
+      "roe_weighted_pct": 14.73,
+      "ev_ebitda_weighted_x": 10.01,
+      "nd_ebitda_weighted_x": 3.62,
+      "fcf_yield_weighted_pct": 14.6,
+      "div_yield_gross_pct": 4.1,
+      "div_yield_connect_aftertax_pct": 3.53
+    },
+    "combo_b": {
+      "name": "哑铃B｜70%纯A固废+30%金风科技",
+      "weights": {
+        "三峰环境": 0.25,
+        "永兴股份": 0.25,
+        "军信股份": 0.2,
+        "金风科技(A)": 0.3
+      },
+      "pe_ttm_harmonic_x": 14.83,
+      "pb_harmonic_x": 1.3,
+      "roe_weighted_pct": 8.78,
+      "ev_ebitda_weighted_x": 8.94,
+      "nd_ebitda_weighted_x": 2.5,
+      "fcf_yield_weighted_pct": 4.51,
+      "div_yield_gross_pct": 3.06,
+      "div_yield_connect_aftertax_pct": 2.76
+    },
+    "combo_c": {
+      "name": "哑铃C｜70%固废现金牛+30%电投绿能",
+      "weights": {
+        "光大环境": 0.3,
+        "三峰环境": 0.2,
+        "军信股份": 0.2,
+        "电投绿能": 0.3
+      },
+      "pe_ttm_harmonic_x": 13.98,
+      "pb_harmonic_x": 0.8,
+      "roe_weighted_pct": 6.27,
+      "ev_ebitda_weighted_x": 9.38,
+      "nd_ebitda_weighted_x": 4.99,
+      "fcf_yield_weighted_pct": 17.01,
+      "div_yield_gross_pct": 3.5,
+      "div_yield_connect_aftertax_pct": 3.0
+    }
+  },
+  "checks": [
+    {
+      "name": "hist_count_setup",
+      "lhs": "116.000000",
+      "rhs": "116.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_setup",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_count_ch1",
+      "lhs": "109.000000",
+      "rhs": "109.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_ch1",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_count_ch2",
+      "lhs": "154.000000",
+      "rhs": "154.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_ch2",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_count_ch3",
+      "lhs": "86.000000",
+      "rhs": "86.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_ch3",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_count_ch4",
+      "lhs": "128.000000",
+      "rhs": "128.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_ch4",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_count_ch5",
+      "lhs": "80.000000",
+      "rhs": "80.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_fail_ch5",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_total_passed",
+      "lhs": "673.000000",
+      "rhs": "673.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "hist_total_failed",
+      "lhs": "0.000000",
+      "rhs": "0.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_px",
+      "lhs": "4.050000",
+      "rhs": "4.050000",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "pass": true
+    },
+    {
+      "name": "anchor_shares",
+      "lhs": "2388032769.000000",
+      "rhs": "2388032769.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "anchor_mcap_yi",
+      "lhs": "96.715300",
+      "rhs": "96.715327",
+      "diff": "0.000027",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "anchor_fx_usd",
+      "lhs": "6.708100",
+      "rhs": "6.708100",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "pass": true
+    },
+    {
+      "name": "anchor_fx_eur",
+      "lhs": "7.176800",
+      "rhs": "7.176800",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "pass": true
+    },
+    {
+      "name": "anchor_fx_sgd",
+      "lhs": "5.155700",
+      "rhs": "5.155700",
+      "diff": "0.000000",
+      "tol": "0.0001",
+      "pass": true
+    },
+    {
+      "name": "bs_eq_parent_0",
+      "lhs": "108.707400",
+      "rhs": "108.707400",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_mi_0",
+      "lhs": "2.063000",
+      "rhs": "2.063000",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_total_assets_0",
+      "lhs": "348.256100",
+      "rhs": "348.256100",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_total_liab_0",
+      "lhs": "237.485700",
+      "rhs": "237.485700",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_identity_0",
+      "lhs": "348.256100",
+      "rhs": "348.256100",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_cash_split_0",
+      "lhs": "15.847300",
+      "rhs": "15.847300",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_nd_free_0",
+      "lhs": "155.761800",
+      "rhs": "155.761800",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_st_debt_0",
+      "lhs": "41.185300",
+      "rhs": "41.185400",
+      "diff": "0.000100",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bs_cash_st_ratio_0",
+      "lhs": "0.238065",
+      "rhs": "0.238100",
+      "diff": "0.000035",
+      "tol": "0.005",
+      "pass": true
+    },
+    {
+      "name": "bs_liab_ratio_0",
+      "lhs": "68.192833",
+      "rhs": "68.190000",
+      "diff": "0.002833",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "bs_bvps_0",
+      "lhs": "4.552174",
+      "rhs": "4.552200",
+      "diff": "0.000026",
+      "tol": "0.0005",
+      "pass": true
+    },
+    {
+      "name": "bs_pb_0",
+      "lhs": "0.889685",
+      "rhs": "0.889700",
+      "diff": "0.000015",
+      "tol": "0.0005",
+      "pass": true
+    },
+    {
+      "name": "ev_free_0",
+      "lhs": "254.540127",
+      "rhs": "254.540200",
+      "diff": "0.000073",
+      "tol": "0.002",
+      "pass": true
+    },
+    {
+      "name": "ev_ebitda_fy25",
+      "lhs": "14.480695",
+      "rhs": "14.480000",
+      "diff": "0.000695",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "bni_assets_26h1",
+      "lhs": "25.494300",
+      "rhs": "25.494300",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "bni_liab_26h1",
+      "lhs": "26.093100",
+      "rhs": "26.093100",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "ch2_cliff_sum",
+      "lhs": "5.199600",
+      "rhs": "5.199700",
+      "diff": "0.000100",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "ch2_cliff_align_ch3",
+      "lhs": "5.199700",
+      "rhs": "5.199700",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "ch2_ev_loan_fx",
+      "lhs": "1.677025",
+      "rhs": "1.677000",
+      "diff": "0.000025",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "ch2_gravity_exposure",
+      "lhs": "21.068900",
+      "rhs": "21.068900",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "ch4_sotp_base",
+      "lhs": "49.230000",
+      "rhs": "49.230000",
+      "diff": "0.000000",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "ch5_pledge_pct",
+      "lhs": "66.820000",
+      "rhs": "66.820000",
+      "diff": "0.000000",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "m926_simple_fcf",
+      "lhs": "-12.009600",
+      "rhs": "-12.009600",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "other_liab_base_26q3",
+      "lhs": "71.919100",
+      "rhs": "71.919100",
+      "diff": "0.000000",
+      "tol": "0.001",
+      "pass": true
+    },
+    {
+      "name": "q4_nd_bal_I_bull_land",
+      "lhs": "7.940000",
+      "rhs": "7.940000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_eq_bal_I_bull_land",
+      "lhs": "0.750000",
+      "rhs": "0.750000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_mi_bal_I_bull_land",
+      "lhs": "0.060000",
+      "rhs": "0.060000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_nd_bal_II_base_land",
+      "lhs": "9.470000",
+      "rhs": "9.470000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_eq_bal_II_base_land",
+      "lhs": "0.050000",
+      "rhs": "0.050000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_mi_bal_II_base_land",
+      "lhs": "0.050000",
+      "rhs": "0.050000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_nd_bal_III_press_land",
+      "lhs": "10.490000",
+      "rhs": "10.490000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_eq_bal_III_press_land",
+      "lhs": "-1.667700",
+      "rhs": "-1.667700",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_mi_bal_III_press_land",
+      "lhs": "0.040000",
+      "rhs": "0.040000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_nd_bal_IV_bath_land",
+      "lhs": "9.050000",
+      "rhs": "9.050000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_eq_bal_IV_bath_land",
+      "lhs": "-10.245400",
+      "rhs": "-10.245400",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "q4_mi_bal_IV_bath_land",
+      "lhs": "0.030000",
+      "rhs": "0.030000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_A_bull_equity_2027",
+      "lhs": "-4.916657",
+      "rhs": "-4.916657",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_A_bull_equity_2027",
+      "lhs": "0.776375",
+      "rhs": "0.776375",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_A_bull_equity_2027",
+      "lhs": "25.737899",
+      "rhs": "25.737899",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_A_bull_equity_2027",
+      "lhs": "158.785143",
+      "rhs": "158.785143",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_A_bull_equity_2027",
+      "lhs": "380.038575",
+      "rhs": "380.038575",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_A_bull_equity_2028",
+      "lhs": "15.477988",
+      "rhs": "15.477988",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_A_bull_equity_2028",
+      "lhs": "5.404931",
+      "rhs": "5.404931",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_A_bull_equity_2028",
+      "lhs": "1.411743",
+      "rhs": "1.411743",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_A_bull_equity_2028",
+      "lhs": "174.263131",
+      "rhs": "174.263131",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_A_bull_equity_2028",
+      "lhs": "397.416579",
+      "rhs": "397.416579",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_A_bull_equity_2029",
+      "lhs": "3.775033",
+      "rhs": "3.775033",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_A_bull_equity_2029",
+      "lhs": "8.226058",
+      "rhs": "8.226058",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_A_bull_equity_2029",
+      "lhs": "2.462968",
+      "rhs": "2.462968",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_A_bull_equity_2029",
+      "lhs": "178.038164",
+      "rhs": "178.038164",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_A_bull_equity_2029",
+      "lhs": "411.880638",
+      "rhs": "411.880638",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pb_0.60",
+      "detail": "irr=-7.0956%, |npv|=5.241902718320258E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pb_0.75",
+      "detail": "irr=-0.1375%, |npv|=9.11967617290657E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pb_0.8897",
+      "detail": "irr=5.5655%, |npv|=2.65029655717838E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pb_1.10",
+      "detail": "irr=13.1342%, |npv|=4.26356037946971E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_ev_8.50",
+      "detail": "irr=10.2710%, |npv|=2.201131582097006E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_ev_9.65",
+      "detail": "irr=21.9639%, |npv|=3.95500768649776E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_ev_11.50",
+      "detail": "irr=37.0653%, |npv|=3.78572157878376E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_ev_14.48",
+      "detail": "irr=56.0408%, |npv|=9.78910676922146E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pe_12",
+      "detail": "irr=8.5920%, |npv|=2.81914372942074E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pe_16",
+      "detail": "irr=19.3038%, |npv|=5.21859871836168E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pe_22",
+      "detail": "irr=32.4558%, |npv|=1.066620699185505E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_A_bull_equity_pe_30.59",
+      "detail": "irr=47.6528%, |npv|=1.810352066113031E-12",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_B_bull_debt_2027",
+      "lhs": "20.928253",
+      "rhs": "20.928253",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_B_bull_debt_2027",
+      "lhs": "0.534836",
+      "rhs": "0.534836",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_B_bull_debt_2027",
+      "lhs": "0.252391",
+      "rhs": "0.252391",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_B_bull_debt_2027",
+      "lhs": "184.630053",
+      "rhs": "184.630053",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_B_bull_debt_2027",
+      "lhs": "375.239780",
+      "rhs": "375.239780",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_B_bull_debt_2028",
+      "lhs": "16.917165",
+      "rhs": "16.917165",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_B_bull_debt_2028",
+      "lhs": "5.090529",
+      "rhs": "5.090529",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_B_bull_debt_2028",
+      "lhs": "0.464486",
+      "rhs": "0.464486",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_B_bull_debt_2028",
+      "lhs": "201.547218",
+      "rhs": "201.547218",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_B_bull_debt_2028",
+      "lhs": "397.711960",
+      "rhs": "397.711960",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_I_B_bull_debt_2029",
+      "lhs": "4.999777",
+      "rhs": "4.999777",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_I_B_bull_debt_2029",
+      "lhs": "8.754735",
+      "rhs": "8.754735",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_I_B_bull_debt_2029",
+      "lhs": "0.868907",
+      "rhs": "0.868907",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_I_B_bull_debt_2029",
+      "lhs": "206.546995",
+      "rhs": "206.546995",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_I_B_bull_debt_2029",
+      "lhs": "412.335379",
+      "rhs": "412.335379",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pb_0.60",
+      "detail": "irr=-7.1769%, |npv|=4.68703770777812E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pb_0.75",
+      "detail": "irr=-0.2110%, |npv|=6.22095382455399E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pb_0.8897",
+      "detail": "irr=5.4973%, |npv|=3.17758635405786E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pb_1.10",
+      "detail": "irr=13.0718%, |npv|=1.131150591963231E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_ev_8.50",
+      "detail": "irr=10.0768%, |npv|=6.70710161222363E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_ev_9.65",
+      "detail": "irr=21.8033%, |npv|=1.420648470581081E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_ev_11.50",
+      "detail": "irr=36.9362%, |npv|=8.63878059458336E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_ev_14.48",
+      "detail": "irr=55.9393%, |npv|=2.15342069646888E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pe_12",
+      "detail": "irr=9.9687%, |npv|=7.67425435705271E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pe_16",
+      "detail": "irr=20.8370%, |npv|=2.96297612732942E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pe_22",
+      "detail": "irr=34.1775%, |npv|=1.162138087332383E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_I_B_bull_debt_pe_30.59",
+      "detail": "irr=49.5891%, |npv|=1.67217941762385E-13",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_II_base_grind_2027",
+      "lhs": "13.519653",
+      "rhs": "13.519653",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_II_base_grind_2027",
+      "lhs": "-10.474900",
+      "rhs": "-10.474900",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_II_base_grind_2027",
+      "lhs": "0.105000",
+      "rhs": "0.105000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_II_base_grind_2027",
+      "lhs": "178.751453",
+      "rhs": "178.751453",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_II_base_grind_2027",
+      "lhs": "359.171053",
+      "rhs": "359.171053",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_II_base_grind_2028",
+      "lhs": "6.423011",
+      "rhs": "6.423011",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_II_base_grind_2028",
+      "lhs": "0.974313",
+      "rhs": "0.974313",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_II_base_grind_2028",
+      "lhs": "0.105000",
+      "rhs": "0.105000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_II_base_grind_2028",
+      "lhs": "185.174464",
+      "rhs": "185.174464",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_II_base_grind_2028",
+      "lhs": "366.673377",
+      "rhs": "366.673377",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_II_base_grind_2029",
+      "lhs": "3.405635",
+      "rhs": "3.405635",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_II_base_grind_2029",
+      "lhs": "1.558256",
+      "rhs": "1.558256",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_II_base_grind_2029",
+      "lhs": "0.176643",
+      "rhs": "0.176643",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_II_base_grind_2029",
+      "lhs": "188.580099",
+      "rhs": "188.580099",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_II_base_grind_2029",
+      "lhs": "371.813910",
+      "rhs": "371.813910",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pb_0.60",
+      "detail": "irr=-14.0444%, |npv|=1.131554145960595E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pb_0.75",
+      "detail": "irr=-7.4598%, |npv|=1.020806349852994E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pb_0.8897",
+      "detail": "irr=-2.0752%, |npv|=2.5046651386985E-14",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pb_1.10",
+      "detail": "irr=5.0579%, |npv|=1.731534443711621E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_ev_8.50",
+      "detail": "irr=-47.1167%, |npv|=6.59955932517270E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_ev_9.65",
+      "detail": "irr=-24.1076%, |npv|=7.08659493119643E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_ev_11.50",
+      "detail": "irr=-3.4043%, |npv|=4.899649160241772E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_ev_14.48",
+      "detail": "irr=18.1193%, |npv|=1.402973023216277E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pe_12",
+      "detail": "irr=-38.1968%, |npv|=7.47862443000247E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pe_16",
+      "detail": "irr=-32.0803%, |npv|=2.22551192039343E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pe_22",
+      "detail": "irr=-24.5743%, |npv|=5.63632193930007E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_II_base_grind_pe_30.59",
+      "detail": "irr=-15.9051%, |npv|=1.129698061630210E-12",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_III_cliff_squeeze_2027",
+      "lhs": "29.747401",
+      "rhs": "29.747401",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_III_cliff_squeeze_2027",
+      "lhs": "-11.258560",
+      "rhs": "-11.258560",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_III_cliff_squeeze_2027",
+      "lhs": "0.105000",
+      "rhs": "0.105000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_III_cliff_squeeze_2027",
+      "lhs": "195.999201",
+      "rhs": "195.999201",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_III_cliff_squeeze_2027",
+      "lhs": "372.230440",
+      "rhs": "372.230440",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_III_cliff_squeeze_2028",
+      "lhs": "31.984548",
+      "rhs": "31.984548",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_III_cliff_squeeze_2028",
+      "lhs": "-5.356784",
+      "rhs": "-5.356784",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_III_cliff_squeeze_2028",
+      "lhs": "0.105000",
+      "rhs": "0.105000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_III_cliff_squeeze_2028",
+      "lhs": "227.983749",
+      "rhs": "227.983749",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_III_cliff_squeeze_2028",
+      "lhs": "398.963204",
+      "rhs": "398.963204",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_III_cliff_squeeze_2029",
+      "lhs": "28.333426",
+      "rhs": "28.333426",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_III_cliff_squeeze_2029",
+      "lhs": "-8.197920",
+      "rhs": "-8.197920",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_III_cliff_squeeze_2029",
+      "lhs": "0.105000",
+      "rhs": "0.105000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_III_cliff_squeeze_2029",
+      "lhs": "256.317175",
+      "rhs": "256.317175",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_III_cliff_squeeze_2029",
+      "lhs": "419.203709",
+      "rhs": "419.203709",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_III_cliff_squeeze_pb_0.60",
+      "detail": "irr=-20.0981%, |npv|=1.463366492719383E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_III_cliff_squeeze_pb_0.75",
+      "detail": "irr=-13.9283%, |npv|=5.928388138706283E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_III_cliff_squeeze_pb_0.8897",
+      "detail": "irr=-8.8854%, |npv|=2.740045844776908E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_III_cliff_squeeze_pb_1.10",
+      "detail": "irr=-2.2078%, |npv|=5.87139015387681E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_III_cliff_squeeze_ev_14.48",
+      "detail": "irr=-48.1469%, |npv|=4.70249097662945E-13",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_A_extreme_debt_2027",
+      "lhs": "22.451168",
+      "rhs": "22.451168",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_A_extreme_debt_2027",
+      "lhs": "-14.075518",
+      "rhs": "-14.075518",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_A_extreme_debt_2027",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_A_extreme_debt_2027",
+      "lhs": "187.262968",
+      "rhs": "187.262968",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_A_extreme_debt_2027",
+      "lhs": "352.064550",
+      "rhs": "352.064550",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_A_extreme_debt_2028",
+      "lhs": "14.758534",
+      "rhs": "14.758534",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_A_extreme_debt_2028",
+      "lhs": "-11.052193",
+      "rhs": "-11.052193",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_A_extreme_debt_2028",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_A_extreme_debt_2028",
+      "lhs": "202.021502",
+      "rhs": "202.021502",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_A_extreme_debt_2028",
+      "lhs": "355.850891",
+      "rhs": "355.850891",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_A_extreme_debt_2029",
+      "lhs": "14.366701",
+      "rhs": "14.366701",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_A_extreme_debt_2029",
+      "lhs": "-12.977367",
+      "rhs": "-12.977367",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_A_extreme_debt_2029",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_A_extreme_debt_2029",
+      "lhs": "216.388203",
+      "rhs": "216.388203",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_A_extreme_debt_2029",
+      "lhs": "357.320225",
+      "rhs": "357.320225",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_A_extreme_debt_pb_0.60",
+      "detail": "irr=-27.9232%, |npv|=5.51882858573915E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_A_extreme_debt_pb_0.75",
+      "detail": "irr=-22.3576%, |npv|=1.27295695568657E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_A_extreme_debt_pb_0.8897",
+      "detail": "irr=-17.8086%, |npv|=1.452512121652556E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_A_extreme_debt_pb_1.10",
+      "detail": "irr=-11.7849%, |npv|=2.48157913817895E-13",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_B_extreme_placement_2027",
+      "lhs": "1.317891",
+      "rhs": "1.317891",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_B_extreme_placement_2027",
+      "lhs": "6.989762",
+      "rhs": "6.989762",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_B_extreme_placement_2027",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_B_extreme_placement_2027",
+      "lhs": "166.129691",
+      "rhs": "166.129691",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_B_extreme_placement_2027",
+      "lhs": "351.996553",
+      "rhs": "351.996553",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_B_extreme_placement_2028",
+      "lhs": "12.707060",
+      "rhs": "12.707060",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_B_extreme_placement_2028",
+      "lhs": "-9.082778",
+      "rhs": "-9.082778",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_B_extreme_placement_2028",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_B_extreme_placement_2028",
+      "lhs": "178.836751",
+      "rhs": "178.836751",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_B_extreme_placement_2028",
+      "lhs": "355.700836",
+      "rhs": "355.700836",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_nd_IV_B_extreme_placement_2029",
+      "lhs": "12.087056",
+      "rhs": "12.087056",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_eq_IV_B_extreme_placement_2029",
+      "lhs": "-10.743315",
+      "rhs": "-10.743315",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_mi_IV_B_extreme_placement_2029",
+      "lhs": "0.080000",
+      "rhs": "0.080000",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_bs_IV_B_extreme_placement_2029",
+      "lhs": "190.923808",
+      "rhs": "190.923808",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "bal_assets_IV_B_extreme_placement_2029",
+      "lhs": "357.124577",
+      "rhs": "357.124577",
+      "diff": "0.000000",
+      "tol": "0.000001",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_B_extreme_placement_pb_0.60",
+      "detail": "irr=-24.9873%, |npv|=1.703024097913307E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_B_extreme_placement_pb_0.75",
+      "detail": "irr=-19.1950%, |npv|=1.655357459262914E-12",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_B_extreme_placement_pb_0.8897",
+      "detail": "irr=-14.4608%, |npv|=3.05459800824131E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_B_extreme_placement_pb_1.10",
+      "detail": "irr=-8.1917%, |npv|=4.83001178305670E-13",
+      "pass": true
+    },
+    {
+      "name": "irr_npv_zero_IV_B_extreme_placement_ev_14.48",
+      "detail": "irr=-62.1998%, |npv|=4.10922567080745E-13",
+      "pass": true
+    },
+    {
+      "name": "ch5_align_ivb_dilution_pct",
+      "lhs": "20.539817",
+      "rhs": "20.540000",
+      "diff": "0.000183",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "ch5_align_ivb_ctrl_pct",
+      "lhs": "20.370000",
+      "rhs": "20.370000",
+      "diff": "0.000000",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "comp_IA_less_debt_than_IB",
+      "detail": "I-A debt < I-B debt",
+      "pass": true
+    },
+    {
+      "name": "comp_IVB_less_debt_than_IVA",
+      "detail": "IV-B debt < IV-A debt",
+      "pass": true
+    },
+    {
+      "name": "comp_IVB_dilutes_ctrl_below_21",
+      "detail": "ctrl=20.37%",
+      "pass": true
+    },
+    {
+      "name": "matrix_6a_rows",
+      "lhs": "4.000000",
+      "rhs": "4.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "matrix_6a_cols",
+      "lhs": "4.000000",
+      "rhs": "4.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "matrix_6b_rows",
+      "lhs": "4.000000",
+      "rhs": "4.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "matrix_6b_cols",
+      "lhs": "4.000000",
+      "rhs": "4.000000",
+      "diff": "0.000000",
+      "tol": "0",
+      "pass": true
+    },
+    {
+      "name": "disruption_rudong_capex_mult",
+      "lhs": "14.500000",
+      "rhs": "14.500000",
+      "diff": "0.000000",
+      "tol": "0.01",
+      "pass": true
+    },
+    {
+      "name": "disruption_rudong_lcos_mult",
+      "lhs": "5.707352",
+      "rhs": "5.710000",
+      "diff": "0.002648",
+      "tol": "0.02",
+      "pass": true
+    },
+    {
+      "name": "zero_ch6_failures",
+      "detail": "failed=0",
+      "pass": true
+    }
+  ]
+}
