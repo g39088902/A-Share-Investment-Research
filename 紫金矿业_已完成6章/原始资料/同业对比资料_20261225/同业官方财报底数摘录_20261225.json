@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "as_of_date": "2026-12-24",
+    "fx_cfets_20261224": {
+      "USD/CNY": 6.7040,
+      "HKD/CNY": 0.85545,
+      "CAD/CNY": 4.6675,
+      "AUD/CNY": 4.3603,
+      "EUR/CNY": 7.1581,
+      "GBP/CNY": 8.5509
+    },
+    "note": "All A/H peers extracted from CNINFO FY25 AR summary/full AR, 26H1, 26Q3 PDFs; all 7 globals extracted from SEC EDGAR 10-K/10-Q/20-F/40-F/6-K. Unit: A/H in CNY bn (亿元), globals in USD mn (百万美元) unless stated."
+  },
+  "zijin_historical_annual_2015_2025": {
+    "note": "Par value = 0.10 CNY/share! 2015-2022 from CNINFO AR summaries; 2023-2025 from archived HKEX/CNINFO reports. Equity in 亿元, NP in 亿元, shares in 亿股, DPS in 元/股.",
+    "years": {
+      "2015": {"eq_attr_yi": 275.37, "np_attr_yi": 16.56, "shares_yi": 215.4324, "dps": 0.00, "ar_month": "2016-03"},
+      "2016": {"eq_attr_yi": 277.62, "np_attr_yi": 18.40, "shares_yi": 215.5980, "dps": 0.00, "ar_month": "2017-03"},
+      "2017": {"eq_attr_yi": 350.00, "np_attr_yi": 35.08, "shares_yi": 230.3122, "dps": 0.09, "ar_month": "2018-03"},
+      "2018": {"eq_attr_yi": 404.55, "np_attr_yi": 40.94, "shares_yi": 230.3122, "dps": 0.10, "ar_month": "2019-03"},
+      "2019": {"eq_attr_yi": 511.86, "np_attr_yi": 42.84, "shares_yi": 253.7726, "dps": 0.10, "ar_month": "2020-03"},
+      "2020": {"eq_attr_yi": 565.39, "np_attr_yi": 65.09, "shares_yi": 253.7726, "dps": 0.12, "ar_month": "2021-03"},
+      "2021": {"eq_attr_yi": 710.34, "np_attr_yi": 156.73, "shares_yi": 263.2817, "dps": 0.20, "ar_month": "2022-03"},
+      "2022": {"eq_attr_yi": 889.43, "np_attr_yi": 200.42, "shares_yi": 263.2817, "dps": 0.20, "ar_month": "2023-03"},
+      "2023": {"eq_attr_yi": 1075.06, "np_attr_yi": 211.19, "shares_yi": 263.2817, "dps": 0.20, "ar_month": "2024-03"},
+      "2024": {"eq_attr_yi": 1397.86, "np_attr_yi": 320.51, "shares_yi": 265.7753, "dps": 0.38, "ar_month": "2025-03"},
+      "2025": {"eq_attr_yi": 1855.42, "np_attr_yi": 517.77, "shares_yi": 265.7753, "dps": 0.60, "ar_month": "2026-03"}
+    },
+    "note_shares_2018_2021": "2018/2019/2020/2021 rounded official share counts reconciled against reported EPS (0.18/0.18/0.25/0.60); 2015-2017/2022-2025 exact."
+  },
+  "zijin_gold_intl_02259": {
+    "source": "20260322_ZGI_FY25_HKEX + 20260816_ZGI_26H1_HKEX",
+    "px_hkd": 114.100,
+    "shares": 2676339300,
+    "fy25": {
+      "rev_usd_m": 5383.480, "gp_usd_m": 2836.904, "da_usd_m": 587.767,
+      "pbt_usd_m": 2754.104, "fin_total_usd_m": 37.027, "fin_int_net_usd_m": 17.954,
+      "np_tot_usd_m": 1872.467, "np_attr_usd_m": 1601.556, "nci_pnl_usd_m": 270.911,
+      "ocf_usd_m": 2402.0, "gold_sales_t": 46.6, "gold_prod_t": 46.9,
+      "asp_usd_oz": 3524, "aisc_usd_oz": 1501
+    },
+    "h1_25": {
+      "rev_usd_m": 1996.869, "gp_usd_m": 927.793, "pbt_usd_m": 864.231,
+      "fin_total_usd_m": 18.735, "fin_int_net_usd_m": 15.973,
+      "np_tot_usd_m": 624.570, "np_attr_usd_m": 520.227, "nci_pnl_usd_m": 104.343,
+      "gold_sales_t": 19.8, "asp_usd_oz": 3085
+    },
+    "h1_26": {
+      "rev_usd_m": 3987.102, "gp_usd_m": 2329.992, "pbt_usd_m": 2367.953,
+      "fin_total_usd_m": 37.913, "fin_int_net_usd_m": 24.689,
+      "np_tot_usd_m": 1656.828, "np_attr_usd_m": 1450.530, "nci_pnl_usd_m": 206.298,
+      "ocf_usd_m": 1798.0, "gold_sales_t": 26.1, "gold_prod_t": 27.3,
+      "asp_usd_oz": 4643, "aisc_usd_oz": 1678,
+      "cash_usd_m": 3868.973, "restricted_cash_nc_usd_m": 106.483,
+      "debt_cur_usd_m": 343.335, "debt_nc_usd_m": 86.691,
+      "lease_cur_usd_m": 27.320, "lease_nc_usd_m": 53.286,
+      "eq_attr_usd_m": 9339.043, "nci_eq_usd_m": 563.923,
+      "interim_dps_hkd": 1.50,
+      "post_h1_allied_gold_usd_m": 295.0,
+      "da_est_note": "26H1 announcement omits D&A line; estimated by FY25 unit D&A ($587.767M / 46.6t = $12.613M/t) * 26.1t = $329.20M (explicitly flagged)."
+    }
+  },
+  "zijin_other_listed_holdings_20261224": {
+    "chifeng": {
+      "a_shares": 242085746, "a_note": "241,925,746 transferred + 160,000 Zijin AM Xiamen",
+      "h_shares": 329576131, "h_note": "310,902,731 H placement + 18,673,400 Gold Mountains HK",
+      "px_a_cny": 33.59, "px_h_hkd": 29.980,
+      "total_shares_co": 2211313909, "total_cost_yi": 182.58,
+      "pf_net_cash_yi": 136.76, "npa_9m26_yi": 22.85, "npa_fy25_yi": 30.0
+    },
+    "zangge": {
+      "shares_total_co": 1568920000, "stake_pct": 26.20,
+      "px_a_cny": 64.64, "net_cash_26q3_yi": 42.69,
+      "npa_9m26_yi": 61.09, "julong_inv_9m26_yi": 47.08,
+      "ex_julong_9m26_yi": 14.01, "ex_julong_26h1_yi": 5.04
+    },
+    "longking": {
+      "shares_total_co": 1412293803, "shares_held": 459759039, "stake_pct": 32.55,
+      "px_a_cny": 15.65, "net_debt_26q3_yi": 13.03,
+      "npa_9m26_yi": 9.43, "placement_cost_yi": 20.00
+    },
+    "zhaojin_assoc": {
+      "mv_co_hkd_yi": 575.9931, "stake_pct": 18.20, "px_h_hkd": 16.260,
+      "book_26h1_yi": 53.87, "pnl_26h1_yi": 2.96, "perp_26h1_yi": 53.93, "net_debt_ex_perp_yi": 131.01
+    },
+    "ivanhoe_fvoci": {
+      "shares_implied_26h1": 173548897, "px_ivn_cad": 6.10, "px_ivpaf_usd": 4.25,
+      "book_26h1_yi": 92.19, "stake_2603_pct": 12.22, "stake_26h1_implied_pct": 11.59,
+      "note": "No P&L contribution (FVOCI). Overlap warning: contains Kamoa 39.6%!"
+    },
+    "jiangnan_chem_assoc": {
+      "shares_held": 534166752, "stake_pct": 20.17, "px_a_cny": 5.36,
+      "book_26h1_yi": 32.42, "pnl_26h1_yi": 0.23, "pledged_for_eb_yi": 7.0
+    },
+    "wanguo_gold_assoc": {
+      "mv_co_hkd_yi": 564.7910, "stake_pct": 13.72, "px_h_hkd": 12.740,
+      "book_26h1_yi": 12.79, "pnl_26h1_yi": 1.04
+    },
+    "jiayou_intl_assoc": {
+      "shares_held": 236189743, "stake_pct": 17.26, "px_a_cny": 12.55,
+      "book_26h1_yi": 11.75, "pnl_26h1_yi": 0.85,
+      "note": "26Q3 top-10 exact sum = 173,064,080 + 63,125,663 = 236,189,743 shares."
+    },
+    "sichuan_gold_fvoci": {
+      "shares_held": 33548300, "stake_pct": 7.99, "px_a_cny": 35.19,
+      "book_26h1_yi": 12.25
+    },
+    "sains_assoc": {
+      "shares_held": 20120000, "stake_pct": 20.72, "px_a_cny": 47.15,
+      "book_26h1_yi": 3.20, "pnl_26h1_yi": 0.15
+    },
+    "hai_an_fvoci": {
+      "shares_held": 6000000, "stake_pct": 3.23, "px_a_cny": 42.15,
+      "book_26h1_yi": 2.68
+    },
+    "other_fvoci_listed_book_26h1_yi": 5.10,
+    "other_fvoci_note": "Includes 易控智驾(未挂牌/拟IPO 3.43), 中国罕王(0.97), 新疆新鑫(0.68, hk03833=HK$1.465), 其他(0.01)"
+  },
+  "ah_peers": [
+    {
+      "name": "洛阳钼业", "code_a": "603993.SH", "code_h": "03993.HK", "group": "Cu/Poly",
+      "px_a": 12.52, "px_h_hkd": 11.310, "shares_yi": 213.9431, "treasury_yi": 0.015,
+      "fy25": {"rev": 2066.84, "pbt": 351.61, "int_exp": 21.23, "da": 72.97, "np_tot": 240.27, "np_attr": 203.39, "ocf": 208.43, "dps": 0.286},
+      "m9_25": {"rev": 1454.85, "pbt": 240.68, "int_exp": 19.65, "np_tot": 164.88, "np_attr": 142.80, "ocf": 158.64, "capex": 50.18, "mi_div": 8.39},
+      "m9_26": {"rev": 2072.90, "pbt": 387.10, "int_exp": 21.56, "np_tot": 276.91, "np_attr": 240.20, "ocf": 134.72, "capex": 80.96, "mi_div": 2.24},
+      "h1_26_da": 38.37,
+      "bs_26q3": {"cash": 450.58, "tfa": 226.12, "ib_debt": 508.24, "eq_attr": 947.48, "perp": 0.0, "mi_eq": 200.20},
+      "ttm_dps_note": "FY25 0.286 + 26H1 0.095 = 0.381 (9M26 paid 20.32亿)", "ttm_dps": 0.381,
+      "cu_25_kt": 741.1, "au_25_t": 0.0, "trade_rev_share_pct": 62.3, "note": "IXM贸易1800.8亿占毛利小(IFRS 1.9%)；25年其他权益工具0.00/26Q3含可转债2.92亿"
+    },
+    {
+      "name": "西部矿业", "code_a": "601168.SH", "code_h": null, "group": "Cu/Poly",
+      "px_a": 26.05, "px_h_hkd": null, "shares_yi": 23.8300, "treasury_yi": 0.0,
+      "fy25": {"rev": 616.87, "pbt": 70.69, "int_exp": 5.55, "da": 22.60, "np_tot": 61.52, "np_attr": 36.43, "ocf": 102.11, "dps": 0.06},
+      "m9_25": {"rev": 484.42, "pbt": 59.64, "int_exp": 4.24, "np_tot": 51.83, "np_attr": 29.45, "ocf": 88.10, "capex": 22.16, "mi_div": 13.57},
+      "m9_26": {"rev": 597.88, "pbt": 111.34, "int_exp": 4.20, "np_tot": 99.94, "np_attr": 67.89, "ocf": 126.53, "capex": 106.81, "mi_div": 14.78},
+      "h1_26_da": 15.66,
+      "bs_26q3": {"cash": 87.52, "tfa": 1.63, "ib_debt": 241.11, "eq_attr": 250.50, "perp": 0.0, "mi_eq": 85.52},
+      "ttm_dps": 0.06, "cu_25_kt": 156.0, "au_25_t": 0.2, "trade_rev_share_pct": 0.0, "note": "含冶炼铜；26Q3少数损益占32.1%(玉龙铜业少数)"
+    },
+    {
+      "name": "江西铜业", "code_a": "600362.SH", "code_h": "00358.HK", "group": "Cu/Smelt",
+      "px_a": 28.90, "px_h_hkd": 19.650, "shares_yi": 34.6273, "treasury_yi": 0.0,
+      "fy25": {"rev": 5446.23, "pbt": 101.55, "int_exp": 25.30, "da": 33.98, "np_tot": 74.68, "np_attr": 71.30, "ocf": -69.14, "dps": 1.00},
+      "m9_25": {"rev": 3960.47, "pbt": 78.22, "int_exp": 17.43, "np_tot": 64.81, "np_attr": 60.23, "ocf": 62.88, "capex": 26.59, "mi_div": 1.01},
+      "m9_26": {"rev": 4424.20, "pbt": 166.41, "int_exp": 17.95, "np_tot": 131.86, "np_attr": 116.87, "ocf": 141.63, "capex": 27.77, "mi_div": 1.22},
+      "h1_26_da": 18.12,
+      "bs_26q3": {"cash": 795.66, "tfa": 125.46, "ib_debt": 1185.08, "eq_attr": 911.42, "perp": 0.0, "mi_eq": 140.65},
+      "ttm_dps": 1.00, "cu_25_kt": 269.9, "au_25_t": 0.0, "trade_rev_share_pct": 88.0, "note": "阴极铜238万吨/年冶炼+贸易占大头；FY25财务费用25.30亿代理利息"
+    },
+    {
+      "name": "铜陵有色", "code_a": "000630.SZ", "code_h": null, "group": "Cu/Smelt",
+      "px_a": 4.36, "px_h_hkd": null, "shares_yi": 134.0947, "treasury_yi": 0.0,
+      "fy25": {"rev": 1727.26, "pbt": 72.05, "int_exp": 6.94, "da": 32.11, "np_tot": 35.26, "np_attr": 24.15, "ocf": -2.27, "dps": 0.05},
+      "m9_25": {"rev": 1219.65, "pbt": 53.60, "int_exp": 5.37, "np_tot": 23.08, "np_attr": 17.72, "ocf": 2.79, "capex": 28.48, "mi_div": 10.13},
+      "m9_26": {"rev": 1845.37, "pbt": 93.31, "int_exp": 5.92, "np_tot": 63.37, "np_attr": 50.47, "ocf": -41.43, "capex": 54.97, "mi_div": 6.62},
+      "h1_26_da": 14.04,
+      "bs_26q3": {"cash": 63.01, "tfa": 5.45, "ib_debt": 409.29, "eq_attr": 400.74, "perp": 0.0, "mi_eq": 99.10},
+      "ttm_dps": 0.05, "cu_25_kt": 197.7, "au_25_t": 0.0, "trade_rev_share_pct": 85.0, "note": "米拉多矿山(少数股权占比大)+195万吨阴极铜冶炼；9M26 OCF负41.43亿"
+    },
+    {
+      "name": "山东黄金", "code_a": "600547.SH", "code_h": "01787.HK", "group": "Gold",
+      "px_a": 24.47, "px_h_hkd": 16.620, "shares_yi": 46.0993, "treasury_yi": 0.0,
+      "fy25": {"rev": 1042.87, "pbt": 90.89, "int_exp": 19.31, "da": 72.87, "np_tot": 66.27, "np_attr": 47.39, "perp_int": 5.07, "ocf": 214.93, "dps": 0.3547},
+      "m9_25": {"rev": 837.83, "pbt": 75.68, "int_exp": 14.76, "np_tot": 54.17, "np_attr": 39.56, "perp_int": 3.80, "ocf": 151.96, "capex": 85.85, "mi_div": 5.0},
+      "m9_26": {"rev": 905.01, "pbt": 97.82, "int_exp": 13.14, "np_tot": 62.30, "np_attr": 31.81, "perp_int": 3.72, "ocf": 93.26, "capex": 90.96, "mi_div": 5.0},
+      "h1_26_da": 32.70,
+      "bs_26q3": {"cash": 143.64, "tfa": 25.13, "ib_debt": 694.60, "eq_attr": 460.91, "perp": 140.38, "mi_eq": 210.84},
+      "ttm_dps": 0.3547, "cu_25_kt": 0.0, "au_25_t": 48.89, "trade_rev_share_pct": 0.0, "note": "严禁忽略永续债140.38亿及利息(FY25 5.07亿/9M26 3.72亿)！26Q3单季转亏拖累TTM！"
+    },
+    {
+      "name": "中金黄金", "code_a": "600489.SH", "code_h": null, "group": "Gold",
+      "px_a": 19.53, "px_h_hkd": null, "shares_yi": 48.4731, "treasury_yi": 0.0,
+      "fy25": {"rev": 790.75, "pbt": 73.60, "int_exp": 3.97, "da": 23.92, "np_tot": 61.34, "np_attr": 49.34, "ocf": 83.75, "dps": 0.458},
+      "m9_25": {"rev": 539.76, "pbt": 56.36, "int_exp": 2.89, "np_tot": 47.00, "np_attr": 36.79, "ocf": 14.63, "capex": 22.20, "mi_div": 5.33},
+      "m9_26": {"rev": 665.92, "pbt": 93.72, "int_exp": 2.76, "np_tot": 70.95, "np_attr": 56.89, "ocf": 13.48, "capex": 28.83, "mi_div": 5.36},
+      "h1_26_da": 11.48,
+      "bs_26q3": {"cash": 143.89, "tfa": 0.0, "ib_debt": 222.11, "eq_attr": 338.56, "perp": 0.0, "mi_eq": 72.30},
+      "ttm_dps": 0.458, "cu_25_kt": 66.2, "au_25_t": 18.40, "trade_rev_share_pct": 0.0, "note": "冶炼金38.39t+电解铜41.70万t拉低毛利率；9M26 OCF仅13.48亿"
+    }
+  ],
+  "global_peers_usd_m": [
+    {
+      "name": "Freeport-McMoRan", "ticker": "FCX.N", "group": "Global Cu/Au",
+      "px_usd": 51.18, "shares_m": 1434.936, "adr_ratio": 1,
+      "fy25": {"rev": 25186, "pbt": 6372, "int_exp": 369, "da": 2244, "np_tot": 4152, "np_attr": 2204, "nci_pnl": 1948, "ocf": 5610, "capex": 4494, "div": 865},
+      "m9_25": {"rev": 19919, "pbt": 5606, "int_exp": 259, "da": 1759, "np_tot": 3587, "np_attr": 1798, "nci_pnl": 1789, "ocf": 4917, "capex": 3489, "div": 649},
+      "m9_26": {"rev": 20596, "pbt": 6256, "int_exp": 295, "da": 1557, "np_tot": 4466, "np_attr": 3039, "nci_pnl": 1427, "ocf": 5524, "capex": 3236, "div": 650},
+      "bs_latest": {"date": "2026-09-30", "cash": 4335, "ib_debt": 9398, "eq_attr": 20981, "nci_eq": 12632},
+      "note": "紫金全球最接近铜金孪生标杆！Grasberg 51%归属印尼政府致NCI占合并净利近半"
+    },
+    {
+      "name": "Southern Copper", "ticker": "SCCO.N", "group": "Global Cu",
+      "px_usd": 142.69, "shares_m": 844.343, "adr_ratio": 1,
+      "fy25": {"rev": 13420.0, "pbt": 6784.3, "int_exp": 369.3, "da": 868.4, "np_tot": 4348.2, "np_attr": 4334.9, "nci_pnl": 13.3, "ocf": 4752.1, "capex": 1325.3, "div": 2485.1},
+      "m9_25": {"rev": 9550.2, "pbt": 4746.6, "int_exp": 276.0, "da": 637.7, "np_tot": 3036.7, "np_attr": 3027.0, "nci_pnl": 9.7, "ocf": 3257.8, "capex": 902.7, "div": 1754.0},
+      "m9_26": {"rev": 13237.0, "pbt": 7823.6, "int_exp": 279.1, "da": 682.1, "np_tot": 5063.5, "np_attr": 5048.6, "nci_pnl": 14.9, "ocf": 5907.3, "capex": 1380.5, "div": 2563.2},
+      "bs_latest": {"date": "2026-09-30", "cash": 8062.9, "ib_debt": 7995.9, "eq_attr": 13516.9, "nci_eq": 78.7},
+      "note": "cash含短期投资$3,239.2M(纯现金$4,823.7M)；几乎零少数股东漏损"
+    },
+    {
+      "name": "Newmont", "ticker": "NEM.N", "group": "Global Gold",
+      "px_usd": 108.69, "shares_m": 1039.193, "adr_ratio": 1,
+      "fy25": {"rev": 22669, "pbt": 11342, "int_exp": 229, "da": 2521, "np_tot": 7167, "np_attr": 7085, "nci_pnl": 82, "ocf": 10334, "capex": 3035, "div": 1106},
+      "m9_25": {"rev": 15851, "pbt": 8096, "int_exp": 196, "da": 1856, "np_tot": 5820, "np_attr": 5784, "nci_pnl": 36, "ocf": 6713, "capex": 2227, "div": 834},
+      "m9_26": {"rev": 19788, "pbt": 10792, "int_exp": 105, "da": 1868, "np_tot": 8093, "np_attr": 7939, "nci_pnl": 154, "ocf": 9477, "capex": 2216, "div": 831},
+      "bs_latest": {"date": "2026-09-30", "cash": 8827, "ib_debt": 5087, "eq_attr": 35675, "nci_eq": 175},
+      "note": "全球第一金企；净现金$3,740M"
+    },
+    {
+      "name": "Barrick Mining", "ticker": "B.N", "group": "Global Gold",
+      "px_usd": 35.70, "shares_m": 1629.0, "adr_ratio": 1,
+      "fy25": {"rev": 16956, "pbt": 8805, "int_exp": 138, "da": 1906, "np_tot": 7154, "np_attr": 4993, "nci_pnl": 2161, "ocf": 7689, "capex": 3821, "div": 1100},
+      "m9_25": {"rev": 10959, "pbt": 4798, "int_exp": 163, "da": 1307, "np_tot": 3941, "np_attr": 2587, "nci_pnl": 1354, "ocf": 4963, "capex": 2714, "div": 596},
+      "m9_26": {"rev": 15583, "pbt": 8491, "int_exp": 103, "da": 1622, "np_tot": 6411, "np_attr": 4136, "nci_pnl": 2275, "ocf": 6747, "capex": 3490, "div": 1265},
+      "bs_latest": {"date": "2026-09-30", "cash": 5589, "ib_debt": 4680, "eq_attr": 27574, "nci_eq": 9769},
+      "note": "FY25 div 估$1,100M(按9M25 $596M+Q4回购前季息$0.175/sh+topup)；26Q3回购年化+$2,600M；NGM少数权益重"
+    },
+    {
+      "name": "Agnico Eagle", "ticker": "AEM.N", "group": "Global Gold",
+      "px_usd": 171.45, "shares_m": 505.546, "adr_ratio": 1,
+      "fy25": {"rev": 11907.9, "pbt": 6703.9, "int_exp": 91.1, "da": 1645.3, "np_tot": 4461.5, "np_attr": 4461.5, "nci_pnl": 0.0, "ocf": 6817.1, "capex": 2418.2, "div": 728.1},
+      "m9_25": {"rev": 8343.9, "pbt": 4386.8, "int_exp": 74.0, "da": 1223.7, "np_tot": 2938.4, "np_attr": 2938.4, "nci_pnl": 0.0, "ocf": 4705.6, "capex": 1616.9, "div": 542.7},
+      "m9_26": {"rev": 11486.0, "pbt": 6854.7, "int_exp": 46.8, "da": 1301.0, "np_tot": 4648.8, "np_attr": 4648.8, "nci_pnl": 0.0, "ocf": 5245.0, "capex": 2325.8, "div": 614.9},
+      "bs_latest": {"date": "2026-09-30", "cash": 3613.1, "ib_debt": 328.1, "eq_attr": 29616.8, "nci_eq": 0.0},
+      "note": "Tier-1司法区标杆(加拿大/澳洲/芬兰)+零少数股东漏损；ib_debt含长期债$197.1M+租赁$131.0M"
+    },
+    {
+      "name": "BHP Group", "ticker": "BHP.N", "group": "Global Div",
+      "px_usd": 76.24, "shares_m": 5075.992, "adr_ratio": 2,
+      "period_type": "FY26_annual_ended_20260630",
+      "fy26": {"rev": 58760, "pbt": 22414, "int_exp": 1455, "da": 6201, "np_tot": 13026, "np_attr": 9833, "underlying_npa": 13204, "nci_pnl": 3193, "ocf": 21778, "capex": 9849, "div": 6751},
+      "bs_latest": {"date": "2026-06-30", "cash": 18532, "ib_debt": 27121, "eq_attr": 50923, "nci_eq": 5398},
+      "note": "关键避坑：1 ADR = 2股普通股，故单股普通股价=$38.12！含$3.37B特殊损失，Underlying归母$13,204M；div按133美分*5,076M=$6,751M"
+    },
+    {
+      "name": "Rio Tinto", "ticker": "RIO.N", "group": "Global Div",
+      "px_usd": 78.29, "shares_m": 1626.8, "adr_ratio": 1,
+      "period_type": "FY25_plus_26H1_minus_25H1",
+      "fy25": {"rev": 57638, "pbt": 14568, "int_exp": 1062, "da": 6577, "np_tot": 10249, "np_attr": 9966, "nci_pnl": 283, "ocf": 16832, "capex": 12285, "div": 6100},
+      "h1_25": {"rev": 26873, "pbt": 6737, "int_exp": 544, "da": 2958, "np_tot": 4536, "np_attr": 4528, "nci_pnl": 8, "ocf": 6924, "capex": 4734, "div": 3800},
+      "h1_26": {"rev": 31028, "pbt": 9313, "int_exp": 429, "da": 3613, "np_tot": 7194, "np_attr": 6664, "nci_pnl": 530, "ocf": 9173, "capex": 5947, "div": 4200},
+      "bs_latest": {"date": "2026-06-30", "cash": 7353, "ib_debt": 21414, "net_debt_reported": 14061, "eq_attr": 65461, "nci_eq": 6239},
+      "note": "PLC 1,255.0M + Ltd 371.8M = 1,626.8M，1 ADR = 1股普通股；cash按总借债21,414 - 报告净债14,061还原"
+    }
+  ]
+}
