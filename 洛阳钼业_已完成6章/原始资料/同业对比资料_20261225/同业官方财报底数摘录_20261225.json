@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "as_of_date": "2026-12-24",
+    "fx_cfets_20261224": {
+      "USD/CNY": 6.7040,
+      "HKD/CNY": 0.85545,
+      "CAD/CNY": 4.6675,
+      "AUD/CNY": 4.3603,
+      "EUR/CNY": 7.1581,
+      "GBP/CNY": 8.5509
+    },
+    "debt_reconciliation_note": "紫金第4章同业JSON曾录洛阳钼业26Q3有息负债508.24亿（净债57.66亿），漏计计入其他流动负债的12亿美元2027零息可转债（面值折80.45亿人民币）。本表采用洛阳钼业第3章严格审计口径：26Q3经典有息负债588.68亿（净债138.10亿；扣减Gécamines剩余和解金7.44亿后纯金融净债130.66亿），57.66+80.45=138.11亿（0.01亿尾差为四舍五入）。",
+    "note": "A/H peers in CNY bn (亿元) or HKEX reporting USD mn (百万美元); globals in USD mn (百万美元) unless stated (Teck raw CAD mn converted at USD/CAD=6.7040/4.6675=1.436315)."
+  },
+  "cmoc_historical_annual_2015_2025": {
+    "note": "Par value = 0.20 CNY/share. Extracted from CMOC CNINFO Annual Report Summaries (2015-2025) & 2025-02-06 / 2025-07-16 share cancellation notices. Equity & NP in CNY bn (亿元), shares in 100M (亿股), DPS in CNY/share.",
+    "years": {
+      "2015": {"eq_attr_yi": 173.53, "np_attr_yi": 7.61, "shares_yi": 168.8720, "dps": 0.025, "ar_month": "2016-03"},
+      "2016": {"eq_attr_yi": 187.38, "np_attr_yi": 9.98, "shares_yi": 168.8720, "dps": 0.035, "ar_month": "2017-03"},
+      "2017": {"eq_attr_yi": 381.57, "np_attr_yi": 27.28, "shares_yi": 215.9924, "dps": 0.076, "ar_month": "2018-03"},
+      "2018": {"eq_attr_yi": 409.49, "np_attr_yi": 46.36, "shares_yi": 215.9924, "dps": 0.110, "ar_month": "2019-03"},
+      "2019": {"eq_attr_yi": 408.03, "np_attr_yi": 18.57, "shares_yi": 215.9924, "dps": 0.043, "ar_month": "2020-03"},
+      "2020": {"eq_attr_yi": 388.92, "np_attr_yi": 23.29, "shares_yi": 215.9924, "dps": 0.033, "ar_month": "2021-03"},
+      "2021": {"eq_attr_yi": 398.45, "np_attr_yi": 51.06, "shares_yi": 215.9924, "dps": 0.07125, "ar_month": "2022-03"},
+      "2022": {"eq_attr_yi": 516.99, "np_attr_yi": 60.67, "shares_yi": 215.9924, "dps": 0.08508, "ar_month": "2023-03"},
+      "2023": {"eq_attr_yi": 595.40, "np_attr_yi": 82.50, "shares_yi": 215.9924, "dps": 0.15425, "ar_month": "2024-03"},
+      "2024": {"eq_attr_yi": 710.23, "np_attr_yi": 135.32, "shares_yi": 214.9924, "dps": 0.255, "ar_month": "2025-03"},
+      "2025": {"eq_attr_yi": 824.35, "np_attr_yi": 203.39, "shares_yi": 213.9431, "dps": 0.286, "ar_month": "2026-03"}
+    },
+    "note_shares": "2015-2016: 16,887,198,699 sh; Jul 2017 A-share placement -> 21,599,240,583 sh; 2025-02-06 cancel 99,999,964 sh -> 21,499,240,619 sh; 2025-07-16 cancel 104,930,443 sh -> 21,394,310,176 sh."
+  },
+  "ah_peers": [
+    {
+      "name": "洛阳钼业", "code_a": "603993.SH", "code_h": "03993.HK", "group": "Cu/Poly", "ccy": "CNY_yi",
+      "px_a": 12.52, "px_h_hkd": 11.310, "shares_yi": 213.94310176, "treasury_yi": 0.576863,
+      "fy25": {"rev": 2066.84, "pbt": 351.61, "int_exp": 26.31, "net_fin_cost": 5.13, "da": 72.97, "np_tot": 240.27, "np_attr": 203.39, "ocf": 208.43, "dps": 0.286},
+      "m9_25": {"rev": 1454.85, "pbt": 240.68, "int_exp": 19.65, "np_tot": 164.88, "np_attr": 142.80, "ocf": 158.64, "capex": 50.18, "mi_div": 8.39},
+      "m9_26": {"rev": 2072.90, "pbt": 387.10, "int_exp": 21.56, "np_tot": 276.91, "np_attr": 240.20, "ocf": 134.72, "capex": 80.96, "mi_div": 2.24},
+      "ebitda_ttm_est": 604.45,
+      "bs_26q3": {"cash": 450.58, "tfa": 226.12, "ib_debt": 588.68, "ib_debt_ex_cb27": 508.24, "cb27_face": 80.45, "net_debt": 138.10, "eq_attr": 947.48, "cb_eq": 2.92, "mi_eq": 200.20},
+      "ttm_dps": 0.381, "cu_25_kt": 741.1, "cu_rsv_attr_mt": 7.4961, "trade_rev_share_pct": 68.4,
+      "note": "含12亿美元2027零息CB(80.45亿)；IXM贸易26H1净贸易营运资本247.07亿(隐含净债141.74亿)"
+    },
+    {
+      "name": "紫金矿业", "code_a": "601899.SH", "code_h": "02899.HK", "group": "Cu/Au", "ccy": "CNY_yi",
+      "px_a": 25.06, "px_h_hkd": 24.980, "shares_yi": 265.9078, "treasury_yi": 0.015,
+      "verified_ch4_summary": {"mv_a_yi": 6663.65, "mv_h_yi": 5682.23, "ev_a_yi": 8136.14, "ev_h_yi": 7154.72, "np_attr_ttm_yi": 714.39, "np_attr_fy25_yi": 517.77, "ebitda_ttm_yi": 1406.37, "ebitda_fy25_yi": 1013.63, "ocf_ttm_yi": 1075.98, "capex_ttm_yi": 347.72, "eq_attr_26q3_yi": 2124.74, "other_eq_26q3_yi": 38.99, "mi_eq_26q3_yi": 677.31, "net_debt_cash_26q3_yi": 795.18, "dy_a_ttm_pct": 3.19, "dy_h_pretax_pct": 3.74, "cu_25_kt": 1090.0, "au_25_t": 90.0},
+      "note": "直接复用紫金第4章28位Decimal复算精确对齐值"
+    },
+    {
+      "name": "西部矿业", "code_a": "601168.SH", "code_h": null, "group": "Cu/Poly", "ccy": "CNY_yi",
+      "px_a": 26.05, "px_h_hkd": null, "shares_yi": 23.8300,
+      "fy25": {"rev": 616.87, "pbt": 70.69, "int_exp": 5.55, "da": 22.60, "np_tot": 61.52, "np_attr": 36.43, "ocf": 102.11, "dps": 0.06},
+      "m9_25": {"rev": 484.42, "pbt": 59.64, "int_exp": 4.24, "np_tot": 51.83, "np_attr": 29.45, "ocf": 88.10, "capex": 22.16},
+      "m9_26": {"rev": 597.88, "pbt": 111.34, "int_exp": 4.20, "np_tot": 99.94, "np_attr": 67.89, "ocf": 126.53, "capex": 106.81},
+      "h1_26_da": 15.66, "bs_26q3": {"cash": 87.52, "tfa": 1.63, "ib_debt": 241.11, "eq_attr": 250.50, "perp": 0.0, "mi_eq": 85.52},
+      "ttm_dps": 0.06, "cu_25_kt": 156.0
+    },
+    {
+      "name": "江西铜业", "code_a": "600362.SH", "code_h": "00358.HK", "group": "Cu/Smelt", "ccy": "CNY_yi",
+      "px_a": 28.90, "px_h_hkd": 19.650, "shares_yi": 34.6273,
+      "fy25": {"rev": 5446.23, "pbt": 101.55, "int_exp": 25.30, "da": 33.98, "np_tot": 74.68, "np_attr": 71.30, "ocf": -69.14, "dps": 1.00},
+      "m9_25": {"rev": 3960.47, "pbt": 78.22, "int_exp": 17.43, "np_tot": 64.81, "np_attr": 60.23, "ocf": 62.88, "capex": 26.59},
+      "m9_26": {"rev": 4424.20, "pbt": 166.41, "int_exp": 17.95, "np_tot": 131.86, "np_attr": 116.87, "ocf": 141.63, "capex": 27.77},
+      "h1_26_da": 18.12, "bs_26q3": {"cash": 795.66, "tfa": 125.46, "ib_debt": 1185.08, "eq_attr": 911.42, "perp": 0.0, "mi_eq": 140.65},
+      "ttm_dps": 1.00, "cu_25_kt": 269.9
+    },
+    {
+      "name": "铜陵有色", "code_a": "000630.SZ", "code_h": null, "group": "Cu/Smelt", "ccy": "CNY_yi",
+      "px_a": 4.36, "px_h_hkd": null, "shares_yi": 134.0947,
+      "fy25": {"rev": 1727.26, "pbt": 72.05, "int_exp": 6.94, "da": 32.11, "np_tot": 35.26, "np_attr": 24.15, "ocf": -2.27, "dps": 0.05},
+      "m9_25": {"rev": 1219.65, "pbt": 53.60, "int_exp": 5.37, "np_tot": 23.08, "np_attr": 17.72, "ocf": 2.79, "capex": 28.48},
+      "m9_26": {"rev": 1845.37, "pbt": 93.31, "int_exp": 5.92, "np_tot": 63.37, "np_attr": 50.47, "ocf": -41.43, "capex": 54.97},
+      "h1_26_da": 14.04, "bs_26q3": {"cash": 63.01, "tfa": 5.45, "ib_debt": 409.29, "eq_attr": 400.74, "perp": 0.0, "mi_eq": 99.10},
+      "ttm_dps": 0.05, "cu_25_kt": 197.7
+    },
+    {
+      "name": "金钼股份", "code_a": "601958.SH", "code_h": null, "group": "Mo Peer", "ccy": "CNY_yi",
+      "px_a": 17.45, "px_h_hkd": null, "shares_yi": 32.266044,
+      "fy25": {"rev": 138.3428, "pbt": 41.1154, "int_exp": 0.1443, "da": 7.0278, "np_tot": 35.0853, "np_attr": 31.5481, "ocf": 16.2795, "capex": 1.9919, "dps": 0.40},
+      "m9_25": {"rev": 108.8503, "pbt": 30.0515, "int_exp": 0.0267, "np_tot": 25.5246, "np_attr": 22.8638, "ocf": 8.1241, "capex": 1.1483},
+      "m9_26": {"rev": 124.4555, "pbt": 39.7440, "int_exp": 0.0321, "np_tot": 32.9761, "np_attr": 29.9384, "ocf": 15.5875, "capex": 1.6559},
+      "h1_25_da": 3.5069, "h1_26_da": 3.5625,
+      "bs_26q3": {"cash": 66.5796, "tfa": 0.0, "ib_debt": 1.1217, "eq_attr": 206.4654, "perp": 0.0, "mi_eq": 14.0303},
+      "ttm_dps": 0.40, "mo_rsv_attr_mt": 2.27, "note": "纯钼龙头锚定标杆；TTM D&A以FY25+(26H1-25H1)近似7.08亿；几乎零有息债(净现金65.46亿)；保有钼资源227万t含金沙34%"
+    },
+    {
+      "name": "五矿资源", "code_a": null, "code_h": "01208.HK", "group": "HK Cu", "ccy": "USD_m",
+      "px_h_hkd": 5.890, "shares_m": 12846.422416,
+      "fy25": {"rev": 6218.0, "ebitda_rep": 3412.1, "impairment_kinsevere": 290.0, "da": 1123.0, "pbt": 1727.0, "fin_costs": 289.5, "net_fin": 272.1, "np_tot": 955.2, "np_attr": 509.4, "ocf": 2689.5, "capex_inv": 1081.4, "dps": 0.0},
+      "h1_25": {"rev": 2817.0, "ebitda_rep": 1539.9, "da": 481.1, "pbt": 919.3, "fin_costs": 146.4, "net_fin": 139.5, "np_tot": 566.3, "np_attr": 340.0, "ocf": 1185.0, "capex_inv": 424.2, "cu_kt": 258.659},
+      "h1_26": {"rev": 4540.1, "ebitda_rep": 2727.4, "da": 550.2, "pbt": 2064.7, "fin_costs": 129.6, "net_fin": 112.5, "np_tot": 1366.0, "np_attr": 897.2, "ocf": 2233.9, "capex_inv": 553.8, "cu_kt": 266.541},
+      "bs_26h1": {"cash": 3131.3, "borrowings_ex_prepay": 2566.4, "cb_debt_comp": 1173.3, "lease": 131.0, "net_debt_ex_lease": 608.4, "net_debt_incl_lease": 739.4, "eq_attr": 5730.2, "nci_eq": 3720.9},
+      "ttm_dps_hkd": 0.0, "cu_25_kt": 506.899, "cu_rsv_attr_mt": 10.0, "note": "重要避坑：行情表PE 19.09x基于过时FY25；26H1归母暴增至$897.2M且配售+CB将净债降至$739.4M(含租)，真实TTM PE骤降。Las Bambas 62.5%/Khoemacau 55%合并全额负债"
+    },
+    {
+      "name": "中国有色矿业", "code_a": null, "code_h": "01258.HK", "group": "HK Cu/Africa", "ccy": "USD_m",
+      "px_h_hkd": 9.755, "shares_m": 3902.036,
+      "fy25": {"rev": 3420.059, "ebit": 817.985, "pbt": 812.874, "fin_costs": 5.111, "da_mining_only": 61.30, "da_total_disclosed": null, "np_tot": 583.212, "np_attr": 404.311, "ocf": 938.657, "capex_rep": 314.934, "dps_usd_cents": 4.1446},
+      "h1_25": {"rev": 1751.533, "ebit": 533.730, "pbt": 532.505, "fin_costs": 1.225, "np_tot": 371.326, "np_attr": 263.328, "ocf": 525.901, "capex_rep": 108.352, "cu_self_kt": 85.206},
+      "h1_26": {"rev": 2261.086, "ebit": 896.944, "pbt": 891.908, "fin_costs": 5.036, "da_mining_only": 34.65, "da_total_disclosed": null, "np_tot": 622.800, "np_attr": 433.641, "ocf": 1042.842, "capex_rep": 122.777, "cu_self_kt": 82.031, "dps_usd_cents": 1.1113},
+      "bs_26h1": {"cash": 2016.562, "borrowings": 10.565, "lease": 75.813, "ib_debt": 86.378, "eq_attr": 2757.698, "nci_eq": 1115.649},
+      "ttm_dps_usd_cents": 5.2559, "cu_25_self_kt": 143.144, "cu_rsv_mt": 1.6894, "cu_res_mt": 7.1826, "note": "赞比亚+刚果金纯非洲铜矿商；净现金$1,930.18M；HKEX业绩公告未单独列示冶炼端总折旧，故EV/EBITDA标N/A，以EV/EBIT与PE横比"
+    }
+  ],
+  "global_peers_usd_m": [
+    {
+      "name": "Freeport-McMoRan", "ticker": "FCX.N", "group": "Global Cu/Au",
+      "px_usd": 51.18, "shares_m": 1434.936, "adr_ratio": 1, "period_type": "FY25_plus_9M26_minus_9M25",
+      "fy25": {"rev": 25186, "pbt": 6372, "int_exp": 369, "da": 2244, "np_tot": 4152, "np_attr": 2204, "nci_pnl": 1948, "ocf": 5610, "capex": 4494, "div": 865},
+      "m9_25": {"rev": 19919, "pbt": 5606, "int_exp": 259, "da": 1759, "np_tot": 3587, "np_attr": 1798, "nci_pnl": 1789, "ocf": 4917, "capex": 3489, "div": 649},
+      "m9_26": {"rev": 20596, "pbt": 6256, "int_exp": 295, "da": 1557, "np_tot": 4466, "np_attr": 3039, "nci_pnl": 1427, "ocf": 5524, "capex": 3236, "div": 650},
+      "bs_latest": {"date": "2026-09-30", "cash": 4335, "ib_debt": 9398, "eq_attr": 20981, "nci_eq": 12632},
+      "cu_25_kt": 1740.0, "cu_rsv_mt": 50.94, "note": "Grasberg 51%归属印尼政府致NCI占合并净利约31.5%"
+    },
+    {
+      "name": "Southern Copper", "ticker": "SCCO.N", "group": "Global Cu",
+      "px_usd": 142.69, "shares_m": 844.343, "adr_ratio": 1, "period_type": "FY25_plus_9M26_minus_9M25",
+      "fy25": {"rev": 13420.0, "pbt": 6784.3, "int_exp": 369.3, "da": 868.4, "np_tot": 4348.2, "np_attr": 4334.9, "nci_pnl": 13.3, "ocf": 4752.1, "capex": 1325.3, "div": 2485.1},
+      "m9_25": {"rev": 9550.2, "pbt": 4746.6, "int_exp": 276.0, "da": 637.7, "np_tot": 3036.7, "np_attr": 3027.0, "nci_pnl": 9.7, "ocf": 3257.8, "capex": 902.7, "div": 1754.0},
+      "m9_26": {"rev": 13237.0, "pbt": 7823.6, "int_exp": 279.1, "da": 682.1, "np_tot": 5063.5, "np_attr": 5048.6, "nci_pnl": 14.9, "ocf": 5907.3, "capex": 1380.5, "div": 2563.2},
+      "bs_latest": {"date": "2026-09-30", "cash": 8062.9, "ib_debt": 7995.9, "eq_attr": 13516.9, "nci_eq": 78.7},
+      "cu_25_kt": 954.3, "cu_rsv_mt": 49.4, "note": "几乎零NCI漏损；全球纯铜估值天花板"
+    },
+    {
+      "name": "Glencore ADR", "ticker": "GLNCY.PS", "group": "Trade+Mine",
+      "px_usd": 12.33, "shares_m": 11690.588039, "adr_ratio": 2, "period_type": "FY25_plus_26H1_minus_25H1",
+      "fy25": {"rev": 247535, "adj_ebitda": 13511, "mktg_ebitda": 3563, "ind_ebitda": 9948, "adj_ebit": 5978, "da": 7533, "net_fin": 2729, "np_tot": 120, "np_attr": 363, "nci_pnl": -243, "ocf": 5640, "capex_ppe": 5932, "dist_paid": 1192, "buyback": 1992},
+      "h1_25": {"rev": 117396, "adj_ebitda": 5430, "np_attr": -655, "ocf": 1082, "capex_ppe": 2680, "dist_buyback": 1813, "cu_kt": 343.9},
+      "h1_26": {"rev": 174430, "adj_ebitda": 10115, "mktg_ebitda": 3644, "ind_ebitda": 6471, "adj_ebit": 6651, "np_attr": 4405, "ocf": 853, "capex_ppe": 3504, "dist_paid": 995, "dist_buyback": 1104, "cu_kt": 397.0},
+      "bs_latest": {"date": "2026-06-30", "cash": 3626, "borrowings": 45256, "net_funding": 42418, "rmi": 32224, "net_debt_ex_rmi": 10194, "eq_attr": 41723, "nci_eq": -4911},
+      "cu_25_kt": 851.6, "note": "关键双面镜：1 ADR = 2 sh；总净资金$42.42B扣减高流动存货RMI $32.22B后净债$10.19B；少数股东权益为负$(4.91)B"
+    },
+    {
+      "name": "Teck Resources", "ticker": "TECK.N", "group": "Global Cu/Zn",
+      "px_usd": 48.56, "shares_m": 491.0, "adr_ratio": 1, "period_type": "CAD_FY25_plus_9M26_minus_9M25",
+      "usd_to_cad": 1.436315,
+      "cad_fy25": {"rev": 10756, "pbt": 1656, "net_fin": 641, "fin_exp": 912, "da": 1757, "np_tot": 1072, "np_attr": 1401, "ocf": 1479, "capex": 2062, "cu_kt": 453.5, "dps_cad": 0.50},
+      "cad_m9_25": {"rev": 7698, "pbt": 864, "net_fin": 469, "fin_exp": 682, "da": 1344, "np_tot": 547, "np_attr": 857, "ocf": 220, "capex": 1332, "cu_kt": 319.0},
+      "cad_m9_26": {"rev": 12065, "pbt": 5071, "net_fin": 466, "fin_exp": 641, "da": 1521, "np_tot": 3274, "np_attr": 3265, "trail_imp_rev_pretax": 888, "trail_imp_rev_posttax": 667, "ocf": 4332, "capex": 2330, "cu_kt": 392.0},
+      "cad_bs_26q3": {"date": "2026-09-30", "cash": 6685, "ib_debt": 4786, "net_debt": -1899, "eq_attr": 29175, "nci_eq": 981},
+      "cu_25_kt": 453.5, "note": "重要避坑：财报记CAD而NYSE报USD；9M26含C$888M税前(C$667M税后)Trail减值转回，须剔除计算Adjusted TTM PE"
+    },
+    {
+      "name": "BHP Group", "ticker": "BHP.N", "group": "Global Div",
+      "px_usd": 76.24, "shares_m": 5075.992, "adr_ratio": 2, "period_type": "FY26_annual_ended_20260630",
+      "fy26": {"rev": 58760, "pbt": 22414, "int_exp": 1455, "da": 6201, "np_tot": 13026, "np_attr": 9833, "underlying_npa": 13204, "nci_pnl": 3193, "ocf": 21778, "capex": 9849, "div": 6751},
+      "bs_latest": {"date": "2026-06-30", "cash": 18532, "ib_debt": 27121, "eq_attr": 50923, "nci_eq": 5398},
+      "cu_26_kt": 2000.0, "cu_rsv_attr_mt": 39.2, "note": "1 ADR = 2股普通股；Underlying归母$13,204M"
+    },
+    {
+      "name": "Rio Tinto", "ticker": "RIO.N", "group": "Global Div",
+      "px_usd": 78.29, "shares_m": 1626.8, "adr_ratio": 1, "period_type": "FY25_plus_26H1_minus_25H1",
+      "fy25": {"rev": 57638, "pbt": 14568, "int_exp": 1062, "da": 6577, "np_tot": 10249, "np_attr": 9966, "nci_pnl": 283, "ocf": 16832, "capex": 12285, "div": 6100},
+      "h1_25": {"rev": 26873, "pbt": 6737, "int_exp": 544, "da": 2958, "np_tot": 4536, "np_attr": 4528, "nci_pnl": 8, "ocf": 6924, "capex": 4734, "div": 3800},
+      "h1_26": {"rev": 31028, "pbt": 9313, "int_exp": 429, "da": 3613, "np_tot": 7194, "np_attr": 6664, "nci_pnl": 530, "ocf": 9173, "capex": 5947, "div": 4200},
+      "bs_latest": {"date": "2026-06-30", "cash": 7353, "ib_debt": 21414, "net_debt_reported": 14061, "eq_attr": 65461, "nci_eq": 6239},
+      "cu_25_kt": 883.0, "note": "PLC+Ltd合计1,626.8M，1 ADR = 1 sh"
+    },
+    {
+      "name": "Vale S.A.", "ticker": "VALE.N", "group": "Global Fe+Cu/Ni",
+      "px_usd": 9.71, "shares_m": 4255.762795, "adr_ratio": 1, "period_type": "FY25_plus_9M26_minus_9M25",
+      "fy25": {"rev": 38403, "adj_ebitda": 15458, "pbt": 4653, "fin_exp": 1647, "da": 3105, "imp_and_writeoff": 4599, "np_tot": 1983, "np_attr": 2352, "nci_pnl": -369, "ocf": 8801, "capex": 6006, "div_paid": 3561},
+      "m9_25": {"rev": 27343, "adj_ebitda": 10870, "pbt": 6758, "fin_exp": 1182, "da": 2245, "imp_and_other": 1245, "np_tot": 6226, "np_attr": 6196, "nci_pnl": 30, "ocf": 6102, "capex": 3817, "div_paid": 3464},
+      "m9_26": {"rev": 30355, "adj_ebitda": 10833, "pbt": 5761, "fin_exp": 1261, "da": 2682, "imp_and_other": 1132, "np_tot": 4629, "np_attr": 4523, "nci_pnl": 106, "ocf": 6810, "capex": 3876, "div_paid": 4421, "cu_kt": 286.2},
+      "bs_latest": {"date": "2026-09-30", "cash": 4841, "sti": 195, "loans_and_leases": 18133, "eq_attr": 37618, "nci_eq": 959},
+      "note": "重要避坑：FY25含$4,599M减值与资产核销导致25Q4表观亏损，TTM表观PE失真；须看Adjusted EBITDA TTM $15,421M与9M26年化净利$6,031M；铜资源+储量53Mt"
+    }
+  ]
+}
