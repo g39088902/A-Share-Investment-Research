@@ -1,0 +1,1175 @@
+{
+  "meta": {
+    "chapter": "Chapter 3",
+    "title": "资产负债表穿透与现金流闭环",
+    "freeze_date": "2026-12-24",
+    "precision": "28-digit Decimal",
+    "assertions_passed": 95,
+    "assertions_failed": 0
+  },
+  "module_1_leverage_and_perpetuals": {
+    "four_period_bs_leverage": {
+      "24YE": {
+        "assets_yi": 1606.6,
+        "liab_yi": 1020.9,
+        "perp_yi": 129.41,
+        "lev_reported_pct": 63.54,
+        "lev_true_pct": 71.6,
+        "perp_mask_pct": 8.06,
+        "ib_ex_perp_yi": 639.02,
+        "ib_inc_perp_yi": 768.43,
+        "ib_broad_incl_notes_yi": 797.11,
+        "net_debt_ex_perp_yi": 528.24,
+        "net_debt_inc_perp_yi": 657.66,
+        "eq_ord_yi": 248.56,
+        "st_tot_yi": 331.68,
+        "st_share_ib_ex_pct": 51.9,
+        "cash_st_cce_x": 0.3,
+        "cash_st_cash_x": 0.33
+      },
+      "25YE": {
+        "assets_yi": 1703.74,
+        "liab_yi": 1059.95,
+        "perp_yi": 139.43,
+        "lev_reported_pct": 62.21,
+        "lev_true_pct": 70.4,
+        "perp_mask_pct": 8.18,
+        "ib_ex_perp_yi": 655.63,
+        "ib_inc_perp_yi": 795.06,
+        "ib_broad_incl_notes_yi": 856.02,
+        "net_debt_ex_perp_yi": 480.72,
+        "net_debt_inc_perp_yi": 620.15,
+        "eq_ord_yi": 309.56,
+        "st_tot_yi": 398.89,
+        "st_share_ib_ex_pct": 60.84,
+        "cash_st_cce_x": 0.4,
+        "cash_st_cash_x": 0.44
+      },
+      "26H1": {
+        "assets_yi": 1775.54,
+        "liab_yi": 1098.98,
+        "perp_yi": 140.05,
+        "lev_reported_pct": 61.9,
+        "lev_true_pct": 69.78,
+        "perp_mask_pct": 7.89,
+        "ib_ex_perp_yi": 672.68,
+        "ib_inc_perp_yi": 812.73,
+        "ib_broad_incl_notes_yi": 877.13,
+        "net_debt_ex_perp_yi": 499.42,
+        "net_debt_inc_perp_yi": 639.47,
+        "eq_ord_yi": 331.32,
+        "st_tot_yi": 398.74,
+        "st_share_ib_ex_pct": 59.28,
+        "cash_st_cce_x": 0.37,
+        "cash_st_cash_x": 0.43
+      },
+      "26Q3": {
+        "assets_yi": 1794.93,
+        "liab_yi": 1123.19,
+        "perp_yi": 140.38,
+        "lev_reported_pct": 62.58,
+        "lev_true_pct": 70.4,
+        "perp_mask_pct": 7.82,
+        "ib_ex_perp_yi": 694.6,
+        "ib_inc_perp_yi": 834.98,
+        "ib_broad_incl_notes_yi": 887.88,
+        "net_debt_ex_perp_yi": 550.96,
+        "net_debt_inc_perp_yi": 691.34,
+        "eq_ord_yi": 320.53,
+        "st_tot_yi": 386.89,
+        "st_share_ib_ex_pct": 55.7,
+        "cash_st_cce_x": 0.31,
+        "cash_st_cash_x": 0.37
+      }
+    },
+    "perpetuals_26h1": [
+      {
+        "name": "平安-山东黄金基础设施债权投资计划-第一期",
+        "face_yi": 22.5,
+        "rate_pct": 4.75,
+        "start": "2021-12-23",
+        "term": "5+N",
+        "reprice": "2026-12-23"
+      },
+      {
+        "name": "平安-山东黄金基础设施债权投资计划-第二期",
+        "face_yi": 6.7,
+        "rate_pct": 4.35,
+        "start": "2022-11-08",
+        "term": "5+N",
+        "reprice": "2027-11-08"
+      },
+      {
+        "name": "鲁金KY01 (240265.SH)",
+        "face_yi": 20.0,
+        "rate_pct": 3.19,
+        "start": "2023-11-17",
+        "term": "3+N",
+        "reprice": "2026-11-17"
+      },
+      {
+        "name": "鲁金KY02 (240334.SH)",
+        "face_yi": 20.0,
+        "rate_pct": 3.22,
+        "start": "2023-11-27",
+        "term": "3+N",
+        "reprice": "2026-11-27"
+      },
+      {
+        "name": "中信信托·国丰88号永续投资集合资金信托计划",
+        "face_yi": 30.0,
+        "rate_pct": 3.23,
+        "start": "2024-12-12",
+        "term": "3+N",
+        "reprice": "2027-12-12"
+      },
+      {
+        "name": "重庆信托·山东黄金永续集合资金信托计划(1期)",
+        "face_yi": 25.0,
+        "rate_pct": 3.28,
+        "start": "2025-06-25",
+        "term": "7+N",
+        "reprice": "2032-06-25"
+      },
+      {
+        "name": "重庆信托·山东黄金永续集合资金信托计划(2期)",
+        "face_yi": 15.0,
+        "rate_pct": 3.28,
+        "start": "2025-08-08",
+        "term": "7+N",
+        "reprice": "2032-08-08"
+      }
+    ],
+    "perp_face_sum_yi": 139.2,
+    "perp_ann_coupon_yi": 4.92,
+    "perp_wavg_rate_pct": 3.54,
+    "q4_2026_reprice_wall": {
+      "face_yi": 62.5,
+      "share_of_total_pct": 44.9,
+      "old_wavg_rate_pct": 3.76,
+      "old_ann_coupon_yi": 2.35,
+      "new_refi_demo_rate_pct": 1.9,
+      "annual_coupon_saving_yi": 1.16,
+      "post_refi_wavg_rate_pct": 2.7,
+      "new_issues_2026_nov_dec": [
+        {
+          "code": "246512.SH",
+          "name": "26鲁金Y1",
+          "rate_pct": 1.85,
+          "term": "3+N",
+          "note": "第一期品种一（第一期总发行规模<=20亿）"
+        },
+        {
+          "code": "246513.SH",
+          "name": "26鲁金Y2",
+          "rate_pct": 2.05,
+          "term": "[待确认]",
+          "note": "第一期品种二（与Y1合计<=20亿）"
+        },
+        {
+          "code": "246583.SH",
+          "name": "26鲁金Y3",
+          "rate_pct": 1.8,
+          "size_yi": 15.0,
+          "term": "3+N",
+          "note": "第二期品种一"
+        },
+        {
+          "code": "246584.SH",
+          "name": "26鲁金Y4",
+          "rate_pct": 1.9,
+          "size_yi": 5.0,
+          "term": "5+N",
+          "note": "第二期品种二"
+        }
+      ]
+    },
+    "ordinary_bonds_26h1": {
+      "items": [
+        {
+          "name": "24鲁金K1 (240785.SH)",
+          "face_yi": 20.0,
+          "rate_pct": 2.8,
+          "maturity": "2029-03-27"
+        },
+        {
+          "name": "24鲁金K3 (241624.SH)",
+          "face_yi": 10.0,
+          "rate_pct": 2.12,
+          "maturity": "2027-09-12"
+        },
+        {
+          "name": "24鲁金K4 (241625.SH)",
+          "face_yi": 10.0,
+          "rate_pct": 2.5,
+          "maturity": "2034-09-12"
+        }
+      ],
+      "total_yi": 40.0,
+      "wavg_rate_pct": 2.56
+    }
+  },
+  "module_2_cash_core_parent_finco": {
+    "cash_26h1_breakdown_yi": {
+      "vault": 0.0049,
+      "bank_deposits": 69.61,
+      "finco_deposits": 37.9,
+      "other_cash_free": 38.88,
+      "other_cash_restricted": 26.87,
+      "total_cash": 173.26,
+      "total_cce": 146.39,
+      "overseas_cash": 31.79
+    },
+    "core_ex_shanjin_26q3": {
+      "shanjin_cash_yi": 46.67,
+      "shanjin_oca_yi": 37.54,
+      "shanjin_ib_debt_yi": 22.83,
+      "shanjin_net_cash_yi": 23.84,
+      "core_cash_yi": 96.97,
+      "core_cce_yi": 90.46,
+      "core_restricted_yi": 6.51,
+      "core_st_tot_yi": 384.89,
+      "core_cash_st_x": 0.252,
+      "core_cce_st_x": 0.235,
+      "core_net_debt_inc_perp_yi": 715.18
+    },
+    "parent_mismatch_26h1": {
+      "cash_yi": 12.0,
+      "cash_share_of_cons_pct": 6.93,
+      "other_receivables_yi": 345.87,
+      "st_tot_yi": 320.8,
+      "ib_ex_perp_yi": 512.12,
+      "ib_inc_perp_yi": 652.17,
+      "cash_st_ratio_x": 0.037,
+      "parent_ocf_26h1_yi": 8.51,
+      "sub_div_received_26h1_yi": 4.0,
+      "div_and_int_paid_26h1_yi": 6.96
+    },
+    "finco_26h1": {
+      "assets_yi": 136.01,
+      "total_deposits_yi": 98.52,
+      "total_loans_yi": 65.22,
+      "car_pct": 39.77,
+      "liquidity_ratio_pct": 97.01,
+      "npl_pct": 0.0,
+      "listed_deposits_yi": 37.9,
+      "listed_loans_yi": 16.62,
+      "net_funds_exported_yi": 21.28,
+      "unlisted_group_loans_yi": 48.6
+    }
+  },
+  "module_3_debt_wall_leasing_offbs": {
+    "gold_leasing_26h1_st_yi": 136.48,
+    "gold_leasing_26h1_lt_yi": 26.92,
+    "gold_leasing_26h1_tot_yi": 163.4,
+    "gold_leasing_st_share_of_st_borrow_pct": 45.28,
+    "gold_leasing_net_inflow_26h1_yi": 30.86,
+    "avg_debt_interest_rate_fy25_pct": 2.98,
+    "avg_debt_interest_rate_26h1_ann_pct": 2.62,
+    "guarantees_26h1_yi": 58.63,
+    "commitments_26h1_yi": 13.6,
+    "restricted_assets_26h1_yi": 28.59
+  },
+  "module_4_xiling_and_goodwill": {
+    "xiling_ap": {
+      "contract_total_incl_vat_yi": 103.3425,
+      "contract_rem_incl_vat_yi": 36.2631,
+      "ap_25ye_ex_vat_yi": 34.2104,
+      "ap_26h1_ex_vat_yi": 33.2104,
+      "cash_outflow_if_paid_incl_6pct_vat_yi": 35.2031,
+      "core_cash_post_xl_yi": 61.77,
+      "core_cash_st_post_xl_x": 0.16,
+      "cons_net_debt_post_xl_yi": 726.54
+    },
+    "goodwill_26q3_net_yi": 126.25,
+    "goodwill_pct_of_ord_eq": 39.39,
+    "shanjin_goodwill_stress": {
+      "goodwill_yi": 97.84,
+      "cgu_book_yi": 595.36,
+      "recov_25ye_official_yi": 882.17,
+      "bare_recov_26_12_24_yi": 706.89,
+      "crit_px_bare_cny": 21.53,
+      "buffer_bare_pct": -15.78,
+      "crit_px_with_prem_cny": 15.52
+    },
+    "dcf_cgus_25ye": [
+      {
+        "name": "西和中宝",
+        "gw_yi": 1.78,
+        "book_yi": 22.82,
+        "recov_yi": 22.88,
+        "headroom_yi": 0.062,
+        "headroom_pct": 0.27,
+        "life": "14.4/12.1年",
+        "wacc": "9.52%"
+      },
+      {
+        "name": "山金期货",
+        "gw_yi": 0.54,
+        "book_yi": 3.11,
+        "recov_yi": 3.18,
+        "headroom_yi": 0.069,
+        "headroom_pct": 2.21,
+        "life": "5年+永续",
+        "wacc": "15.20%"
+      },
+      {
+        "name": "赤峰柴胡栏子",
+        "gw_yi": 1.18,
+        "book_yi": 22.3,
+        "recov_yi": 25.86,
+        "headroom_yi": 3.557,
+        "headroom_pct": 15.95,
+        "life": "2.76年(储量1.71年)",
+        "wacc": "10.88%"
+      },
+      {
+        "name": "恒兴黄金",
+        "gw_yi": 0.87,
+        "book_yi": 14.68,
+        "recov_yi": 17.58,
+        "headroom_yi": 2.904,
+        "headroom_pct": 19.79,
+        "life": "11.41年",
+        "wacc": "12.05%"
+      },
+      {
+        "name": "新城金矿",
+        "gw_yi": 12.09,
+        "book_yi": 145.7,
+        "recov_yi": 208.41,
+        "headroom_yi": 62.715,
+        "headroom_pct": 43.04,
+        "life": "18年",
+        "wacc": "12.01%"
+      },
+      {
+        "name": "贝拉德罗(26H1)",
+        "gw_yi": 10.49,
+        "book_yi": 78.79,
+        "recov_yi": 124.76,
+        "headroom_yi": 45.968,
+        "headroom_pct": 58.34,
+        "life": "8年",
+        "wacc": "9.50%(税后)"
+      },
+      {
+        "name": "归来庄",
+        "gw_yi": 0.57,
+        "book_yi": 8.54,
+        "recov_yi": 16.94,
+        "headroom_yi": 8.398,
+        "headroom_pct": 98.32,
+        "life": "13.30年",
+        "wacc": "10.68%"
+      },
+      {
+        "name": "内蒙昶泰",
+        "gw_yi": 1.02,
+        "book_yi": 10.1,
+        "recov_yi": 25.86,
+        "headroom_yi": 15.757,
+        "headroom_pct": 156.03,
+        "life": "17.90年",
+        "wacc": "14.38%"
+      }
+    ]
+  },
+  "module_5_cash_flow_and_2027_matrix": {
+    "fy25_sust_capex_yi": 51.71,
+    "fy25_sust_only_true_fcfe_yi": 126.85,
+    "ttm_sust_capex_yi": 53.76,
+    "ttm_all_in_true_fcfe_yi": -15.57,
+    "ttm_sust_only_true_fcfe_yi": 65.07,
+    "ttm_sust_fcfe_yield_h_pct": 9.93,
+    "ttm_sust_fcfe_yield_a_pct": 5.77,
+    "ord_div_fy25_yi": 16.35,
+    "ord_div_ttm_yi": 12.91,
+    "matrix_2027_3x4": [
+      {
+        "scenario": "S1 缩支+西岭延期",
+        "capex_yi": 100.0,
+        "xl_cash_yi": 0.0,
+        "cells": [
+          {
+            "ocf_yi": 130.0,
+            "true_fcfe_yi": -5.0,
+            "post_xl_and_div_yi": -18.0,
+            "delta_net_debt_yi": 18.0,
+            "end_net_debt_yi": 709.34,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 180.0,
+            "true_fcfe_yi": 45.0,
+            "post_xl_and_div_yi": 32.0,
+            "delta_net_debt_yi": -32.0,
+            "end_net_debt_yi": 659.34,
+            "can_self_fund_div_and_xl": true
+          },
+          {
+            "ocf_yi": 230.0,
+            "true_fcfe_yi": 95.0,
+            "post_xl_and_div_yi": 82.0,
+            "delta_net_debt_yi": -82.0,
+            "end_net_debt_yi": 609.34,
+            "can_self_fund_div_and_xl": true
+          },
+          {
+            "ocf_yi": 280.0,
+            "true_fcfe_yi": 145.0,
+            "post_xl_and_div_yi": 132.0,
+            "delta_net_debt_yi": -132.0,
+            "end_net_debt_yi": 559.34,
+            "can_self_fund_div_and_xl": true
+          }
+        ]
+      },
+      {
+        "scenario": "S2 基准Capex+西岭付现",
+        "capex_yi": 135.0,
+        "xl_cash_yi": 35.2,
+        "cells": [
+          {
+            "ocf_yi": 130.0,
+            "true_fcfe_yi": -40.0,
+            "post_xl_and_div_yi": -88.2,
+            "delta_net_debt_yi": 88.2,
+            "end_net_debt_yi": 779.54,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 180.0,
+            "true_fcfe_yi": 10.0,
+            "post_xl_and_div_yi": -38.2,
+            "delta_net_debt_yi": 38.2,
+            "end_net_debt_yi": 729.54,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 230.0,
+            "true_fcfe_yi": 60.0,
+            "post_xl_and_div_yi": 11.8,
+            "delta_net_debt_yi": -11.8,
+            "end_net_debt_yi": 679.54,
+            "can_self_fund_div_and_xl": true
+          },
+          {
+            "ocf_yi": 280.0,
+            "true_fcfe_yi": 110.0,
+            "post_xl_and_div_yi": 61.8,
+            "delta_net_debt_yi": -61.8,
+            "end_net_debt_yi": 629.54,
+            "can_self_fund_div_and_xl": true
+          }
+        ]
+      },
+      {
+        "scenario": "S3 深井/海外重投+西岭付现",
+        "capex_yi": 175.0,
+        "xl_cash_yi": 35.2,
+        "cells": [
+          {
+            "ocf_yi": 130.0,
+            "true_fcfe_yi": -80.0,
+            "post_xl_and_div_yi": -128.2,
+            "delta_net_debt_yi": 128.2,
+            "end_net_debt_yi": 819.54,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 180.0,
+            "true_fcfe_yi": -30.0,
+            "post_xl_and_div_yi": -78.2,
+            "delta_net_debt_yi": 78.2,
+            "end_net_debt_yi": 769.54,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 230.0,
+            "true_fcfe_yi": 20.0,
+            "post_xl_and_div_yi": -28.2,
+            "delta_net_debt_yi": 28.2,
+            "end_net_debt_yi": 719.54,
+            "can_self_fund_div_and_xl": false
+          },
+          {
+            "ocf_yi": 280.0,
+            "true_fcfe_yi": 70.0,
+            "post_xl_and_div_yi": 21.8,
+            "delta_net_debt_yi": -21.8,
+            "end_net_debt_yi": 669.54,
+            "can_self_fund_div_and_xl": true
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "26Q3表观资产负债率(%)",
+      "actual": "62.58",
+      "expected": "62.58",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26Q3穿透永续债真资产负债率(%)",
+      "actual": "70.4",
+      "expected": "70.40",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26Q3永续债压降表观负债率(pct)",
+      "actual": "7.82",
+      "expected": "7.82",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26Q3短债占不含永续金融有息债(%)",
+      "actual": "55.7",
+      "expected": "55.70",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26Q3广义含应付票据及永续有息负债(亿)",
+      "actual": "887.88",
+      "expected": "887.88",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1永续工具面值合计(亿)",
+      "actual": "139.20",
+      "expected": "139.20",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1永续工具年化票息(亿)",
+      "actual": "4.92320",
+      "expected": "4.92",
+      "diff": "0.00320",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1永续工具面值加权平均利率(%)",
+      "actual": "3.536781609195402298850574713",
+      "expected": "3.54",
+      "diff": "0.003218390804597701149425287",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1账面价值含应计未付息(亿)",
+      "actual": "0.8545962327",
+      "expected": "0.85",
+      "diff": "0.0045962327",
+      "status": "PASS"
+    },
+    {
+      "name": "2026Q4重定价永续债规模(亿)",
+      "actual": "62.50",
+      "expected": "62.50",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2026Q4重定价永续占面值比(%)",
+      "actual": "44.89942528735632183908045977",
+      "expected": "44.90",
+      "diff": "0.00057471264367816091954023",
+      "status": "PASS"
+    },
+    {
+      "name": "2026Q4重定价旧永续加权票面(%)",
+      "actual": "3.761200",
+      "expected": "3.76",
+      "diff": "0.001200",
+      "status": "PASS"
+    },
+    {
+      "name": "2026Q4重定价旧永续年化票息(亿)",
+      "actual": "2.350750",
+      "expected": "2.35",
+      "diff": "0.000750",
+      "status": "PASS"
+    },
+    {
+      "name": "Q4集中置换为1.90%年节省票息(亿)",
+      "actual": "1.163250",
+      "expected": "1.16",
+      "diff": "0.003250",
+      "status": "PASS"
+    },
+    {
+      "name": "Q4集中置换后整体永续加权利率(%)",
+      "actual": "2.701113505747126436781609195",
+      "expected": "2.70",
+      "diff": "0.001113505747126436781609195",
+      "status": "PASS"
+    },
+    {
+      "name": "普通公司债合计(亿)",
+      "actual": "40.00",
+      "expected": "40.00",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "普通公司债加权票面(%)",
+      "actual": "2.55500",
+      "expected": "2.56",
+      "diff": "0.00500",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1货币资金四项加总闭合(亿)",
+      "actual": "173.2604647604",
+      "expected": "173.2604647604",
+      "diff": "0E-10",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1银行存款+财务公司存款=可随时支付银行存款(亿)",
+      "actual": "107.5082058311",
+      "expected": "107.5081588311",
+      "diff": "0.0000470000",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1其他货币资金=自由+受限(亿)",
+      "actual": "65.7474249684",
+      "expected": "65.7473779684",
+      "diff": "0.0000470000",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1境外存放资金(亿)",
+      "actual": "31.7920784885",
+      "expected": "31.79",
+      "diff": "0.0020784885",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际26Q3有息负债(亿)",
+      "actual": "22.8287863062",
+      "expected": "22.83",
+      "diff": "0.0012136938",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际26Q3净现金(亿)",
+      "actual": "23.8400656354",
+      "expected": "23.84",
+      "diff": "0.0000656354",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际货币资金占合并26Q3(%)",
+      "actual": "32.49039513695151099083961211",
+      "expected": "32.49",
+      "diff": "0.00039513695151099083961211",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际其他流动资产占合并26Q3(%)",
+      "actual": "71.93084342381444260405021312",
+      "expected": "71.93",
+      "diff": "0.00084342381444260405021312",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘(剔除山金)26Q3货币资金(亿)",
+      "actual": "96.9700657905",
+      "expected": "96.97",
+      "diff": "0.0000657905",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘(剔除山金)26Q3可用CCE(亿)",
+      "actual": "90.4638489834",
+      "expected": "90.46",
+      "diff": "0.0038489834",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘(剔除山金)26Q3受限资金(亿)",
+      "actual": "6.5062168071",
+      "expected": "6.51",
+      "diff": "0.0037831929",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘(剔除山金)26Q3短债(亿)",
+      "actual": "384.8947832780",
+      "expected": "384.89",
+      "diff": "0.0047832780",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘短债占合并短债(%)",
+      "actual": "99.48341544294411313155062406",
+      "expected": "99.48",
+      "diff": "0.00341544294411313155062406",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘26Q3现金/短债比(x)",
+      "actual": "0.2519391532528538205614146708",
+      "expected": "0.252",
+      "diff": "0.0000608467471461794385853292",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘26Q3可用CCE/短债比(x)",
+      "actual": "0.2350352691531810010930069730",
+      "expected": "0.235",
+      "diff": "0.0000352691531810010930069730",
+      "status": "PASS"
+    },
+    {
+      "name": "核心盘26Q3穿透含永续净负债(亿)",
+      "actual": "715.1804868233",
+      "expected": "715.18",
+      "diff": "0.0004868233",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司短债(含应付一年内到期,亿)",
+      "actual": "320.8006707055",
+      "expected": "320.80",
+      "diff": "0.0006707055",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司表内有息债不含永续(亿)",
+      "actual": "512.1168759096",
+      "expected": "512.12",
+      "diff": "0.0031240904",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司含永续全部有息负担(亿)",
+      "actual": "652.1714721423",
+      "expected": "652.17",
+      "diff": "0.0014721423",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司现金占合并现金(%)",
+      "actual": "6.925830013612331418258138738",
+      "expected": "6.93",
+      "diff": "0.004169986387668581741861262",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司现金/短债比(x)",
+      "actual": "0.03740554919573698222764796295",
+      "expected": "0.037",
+      "diff": "0.00040554919573698222764796295",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司一年内到期非流动负债超合并差额(亿)",
+      "actual": "37.8738595935",
+      "expected": "37.87",
+      "diff": "0.0038595935",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1母公司前五大内部借款占其他应收款(%)",
+      "actual": "91.85842970316772478501325218",
+      "expected": "91.86",
+      "diff": "0.00157029683227521498674782",
+      "status": "PASS"
+    },
+    {
+      "name": "财务公司存款占公司货币资金(%)",
+      "actual": "21.87311858323131715329416662",
+      "expected": "21.87",
+      "diff": "0.00311858323131715329416662",
+      "status": "PASS"
+    },
+    {
+      "name": "公司存款占财务公司全部吸收存款(%)",
+      "actual": "38.46677518767762890783597239",
+      "expected": "38.47",
+      "diff": "0.00322481232237109216402761",
+      "status": "PASS"
+    },
+    {
+      "name": "公司贷款占财务公司全部放款(%)",
+      "actual": "25.47684759276295614842072984",
+      "expected": "25.48",
+      "diff": "0.00315240723704385157927016",
+      "status": "PASS"
+    },
+    {
+      "name": "非上市集团成员占财务公司放款(亿)",
+      "actual": "48.6040",
+      "expected": "48.60",
+      "diff": "0.0040",
+      "status": "PASS"
+    },
+    {
+      "name": "上市公司对集团财务公司净资金输出(亿)",
+      "actual": "21.2814669149",
+      "expected": "21.28",
+      "diff": "0.0014669149",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1短期黄金租赁占短期借款(%)",
+      "actual": "45.27882053779361071576084632",
+      "expected": "45.28",
+      "diff": "0.00117946220638928423915368",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1黄金租赁占合并表内有息债(%)",
+      "actual": "24.29035450944370521471503472",
+      "expected": "24.29",
+      "diff": "0.00035450944370521471503472",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1黄金租赁筹资净流入(亿)",
+      "actual": "30.8616892431",
+      "expected": "30.86",
+      "diff": "0.0016892431",
+      "status": "PASS"
+    },
+    {
+      "name": "FY25估算表内债务平均利率(%)",
+      "actual": "2.982783099824800334685682646",
+      "expected": "2.98",
+      "diff": "0.002783099824800334685682646",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1年化估算表内债务平均利率(%)",
+      "actual": "2.619047360972940175170234393",
+      "expected": "2.62",
+      "diff": "0.000952639027059824829765607",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1对外担保余额(全部为体系内子公司担保,亿)",
+      "actual": "58.63",
+      "expected": "58.63",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1已签约未确认承诺(亿)",
+      "actual": "13.598227",
+      "expected": "13.60",
+      "diff": "0.001773",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1受限资产合计(亿)",
+      "actual": "28.586926943",
+      "expected": "28.59",
+      "diff": "0.003073057",
+      "status": "PASS"
+    },
+    {
+      "name": "西岭协议对价拆分闭合(亿)",
+      "actual": "103.342487",
+      "expected": "103.342487",
+      "diff": "0.000000",
+      "status": "PASS"
+    },
+    {
+      "name": "西岭原尾款剔除6%增值税=25YE挂账(亿)",
+      "actual": "34.21044245283018867924528302",
+      "expected": "34.2104424523",
+      "diff": "5.3018867924528302E-10",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1西岭应付尾款较25YE减少整1.00亿",
+      "actual": "1.0000000000",
+      "expected": "1.00",
+      "diff": "0E-10",
+      "status": "PASS"
+    },
+    {
+      "name": "26H1西岭挂账还原含6%增值税现金压力(亿)",
+      "actual": "35.203068999438",
+      "expected": "35.2031",
+      "diff": "0.000031000562",
+      "status": "PASS"
+    },
+    {
+      "name": "支付西岭含税尾款后核心盘剩余现金(亿)",
+      "actual": "61.766996791062",
+      "expected": "61.77",
+      "diff": "0.003003208938",
+      "status": "PASS"
+    },
+    {
+      "name": "支付西岭含税尾款后核心盘现金/短债比(x)",
+      "actual": "0.1604776148562377969928625726",
+      "expected": "0.160",
+      "diff": "0.0004776148562377969928625726",
+      "status": "PASS"
+    },
+    {
+      "name": "支付西岭含税尾款后穿透含永续净负债(亿)",
+      "actual": "726.543490187338",
+      "expected": "726.54",
+      "diff": "0.003490187338",
+      "status": "PASS"
+    },
+    {
+      "name": "26Q3商誉占普通股净资产(%)",
+      "actual": "39.38957605144390742818346766",
+      "expected": "39.39",
+      "diff": "0.00042394855609257181653234",
+      "status": "PASS"
+    },
+    {
+      "name": "25YE山金国际商誉占比(占26Q3净商誉%)",
+      "actual": "77.49528348576641480082458764",
+      "expected": "77.50",
+      "diff": "0.00471651423358519917541236",
+      "status": "PASS"
+    },
+    {
+      "name": "25YE山金国际可收回金额官方公式核验(亿)",
+      "actual": "882.167487140948778000",
+      "expected": "882.19",
+      "diff": "0.022512859051222000",
+      "status": "PASS"
+    },
+    {
+      "name": "25YE山金国际官方安全垫(%)",
+      "actual": "48.17408702056249023635014160",
+      "expected": "48.18",
+      "diff": "0.00591297943750976364985840",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际26-12-24裸市值扣除处置费(亿)",
+      "actual": "706.886367609996000",
+      "expected": "706.89",
+      "diff": "0.003632390004000",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际剥除主观双溢价临界触发股价(元)",
+      "actual": "21.52732317825054188739204027",
+      "expected": "21.53",
+      "diff": "0.00267682174945811260795973",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际剥除双溢价距现价缓冲(%)",
+      "actual": "-15.77729585973966397733943556",
+      "expected": "-15.78",
+      "diff": "0.00270414026033602266056444",
+      "status": "PASS"
+    },
+    {
+      "name": "山金国际保留38.67%溢价临界触发股价(元)",
+      "actual": "15.52413873098041529342470633",
+      "expected": "15.52",
+      "diff": "0.00413873098041529342470633",
+      "status": "PASS"
+    },
+    {
+      "name": "西和中宝商誉安全垫仅(亿元)",
+      "actual": "0.061866",
+      "expected": "0.0619",
+      "diff": "0.000034",
+      "status": "PASS"
+    },
+    {
+      "name": "西和中宝商誉安全垫(%)",
+      "actual": "0.271141935918185311615565200",
+      "expected": "0.27",
+      "diff": "0.001141935918185311615565200",
+      "status": "PASS"
+    },
+    {
+      "name": "山金期货商誉安全垫(%)",
+      "actual": "2.210609782712457448405337700",
+      "expected": "2.21",
+      "diff": "0.000609782712457448405337700",
+      "status": "PASS"
+    },
+    {
+      "name": "赤峰柴胡栏子商誉安全垫(%)",
+      "actual": "15.95116349608281610338631880",
+      "expected": "15.95",
+      "diff": "0.00116349608281610338631880",
+      "status": "PASS"
+    },
+    {
+      "name": "恒兴黄金商誉安全垫(%)",
+      "actual": "19.78805058250829636125223700",
+      "expected": "19.79",
+      "diff": "0.00194941749170363874776300",
+      "status": "PASS"
+    },
+    {
+      "name": "FY25 Sustaining Capex(40%, 亿)",
+      "actual": "51.714008036400",
+      "expected": "51.71",
+      "diff": "0.004008036400",
+      "status": "PASS"
+    },
+    {
+      "name": "FY25 Sustaining-Only True FCFE(亿)",
+      "actual": "126.846043567600",
+      "expected": "126.85",
+      "diff": "0.003956432400",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM Sustaining Capex(40%, 亿)",
+      "actual": "53.759186821840",
+      "expected": "53.76",
+      "diff": "0.000813178160",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM All-in True FCFE(亿)",
+      "actual": "-15.5688219157",
+      "expected": "-15.56",
+      "diff": "0.0088219157",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM Sustaining-Only True FCFE(亿)",
+      "actual": "65.069958317060",
+      "expected": "65.07",
+      "diff": "0.000041682940",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM Sustaining FCFE Yield_全H(%)",
+      "actual": "9.927978749055567422416160630",
+      "expected": "9.93",
+      "diff": "0.002021250944432577583839370",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM Sustaining FCFE Yield_全A(%)",
+      "actual": "5.768357636368955276805106157",
+      "expected": "5.77",
+      "diff": "0.001642363631044723194893843",
+      "status": "PASS"
+    },
+    {
+      "name": "FY25普通股现金股利(亿)",
+      "actual": "16.3500370463175",
+      "expected": "16.35",
+      "diff": "0.0000370463175",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM普通股现金股利(亿)",
+      "actual": "12.90780267",
+      "expected": "12.91",
+      "diff": "0.00219733",
+      "status": "PASS"
+    },
+    {
+      "name": "TTM分红后普通股净现金流缺口(含分红,亿)",
+      "actual": "-28.4766245857",
+      "expected": "-28.47",
+      "diff": "0.0066245857",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S2@180 True FCFE(亿)",
+      "actual": "10.0",
+      "expected": "10.00",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S2@180 净负债变动(亿)",
+      "actual": "38.2",
+      "expected": "38.20",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S2@180 期末穿透净负债(亿)",
+      "actual": "729.54",
+      "expected": "729.54",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S2@230 期末穿透净负债(亿)",
+      "actual": "679.54",
+      "expected": "679.54",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S1@230 期末穿透净负债(亿)",
+      "actual": "609.34",
+      "expected": "609.34",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "2027矩阵 S3@180 期末穿透净负债(亿)",
+      "actual": "769.54",
+      "expected": "769.54",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=立项 26Q3穿透净负债(亿)",
+      "actual": "691.34",
+      "expected": "691.34",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=立项 26Q3永续债(亿)",
+      "actual": "140.38",
+      "expected": "140.38",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=立项 TTM True FCFE(亿)",
+      "actual": "-15.5688219157",
+      "expected": "-15.57",
+      "diff": "0.0011780843",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=Ch1 七大CIP总待投余投(亿)",
+      "actual": "211.01",
+      "expected": "211.01",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=Ch2 26H1黄金租赁合计(亿)",
+      "actual": "163.3958980603",
+      "expected": "163.4",
+      "diff": "0.0041019397",
+      "status": "PASS"
+    },
+    {
+      "name": "跨表校验=Ch2 维持性Capex比例40%对齐",
+      "actual": "106.8780612660813595009629854",
+      "expected": "106.88",
+      "diff": "0.0019387339186404990370146",
+      "status": "PASS"
+    }
+  ]
+}

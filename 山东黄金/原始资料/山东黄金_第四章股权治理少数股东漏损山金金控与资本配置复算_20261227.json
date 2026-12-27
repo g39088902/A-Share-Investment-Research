@@ -1,0 +1,831 @@
+{
+  "meta": {
+    "chapter": "Chapter 4",
+    "title": "股权治理穿透：少数股东漏损、山金金控与资本配置复盘",
+    "freeze_date": "2026-12-24",
+    "precision": "28-digit Decimal",
+    "assertions_passed": 82,
+    "assertions_failed": 0
+  },
+  "module_1_minority_leakage_and_shanjin": {
+    "mi_share_of_np_pct": {
+      "FY23": 19.47,
+      "FY24": 33.52,
+      "FY25": 28.49,
+      "26H1": 38.19,
+      "26Q3": 172.89,
+      "9M26": 48.96,
+      "TTM_26Q3": 46.73
+    },
+    "non_wholly_26h1_yi": {
+      "山金国际": {
+        "mi_pct": 71.06,
+        "mi_pnl_26h1": 18.6149,
+        "mi_div_26h1": 10.3986,
+        "mi_eq_26h1": 149.8015
+      },
+      "西和中宝": {
+        "mi_pct": 30.0,
+        "mi_pnl_26h1": 0.477,
+        "mi_div_26h1": 0.0,
+        "mi_eq_26h1": 5.0458
+      },
+      "赤峰柴胡栏子": {
+        "mi_pct": 26.48,
+        "mi_pnl_26h1": 0.1925,
+        "mi_div_26h1": 0.0,
+        "mi_eq_26h1": 3.6484
+      },
+      "归来庄": {
+        "mi_pct": 29.35,
+        "mi_pnl_26h1": 0.156,
+        "mi_div_26h1": 0.0,
+        "mi_eq_26h1": 2.6408
+      },
+      "内蒙山金昶泰": {
+        "mi_pct": 30.0,
+        "mi_pnl_26h1": 0.0209,
+        "mi_div_26h1": 0.0,
+        "mi_eq_26h1": 1.8839
+      },
+      "福建源鑫": {
+        "mi_pct": 9.69,
+        "mi_pnl_26h1": -0.0037,
+        "mi_div_26h1": 0.0,
+        "mi_eq_26h1": 0.4276
+      }
+    },
+    "unlisted_mi_pnl_26h1_yi": 2.43,
+    "unlisted_mi_pnl_fy25_yi": 3.74,
+    "shanjin_intl": {
+      "stake_25ye_pct": 28.892,
+      "stake_26q3_pct": 28.9358,
+      "parent_cost_yi": 157.6732,
+      "parent_cost_per_share_cny": 19.6538,
+      "held_mv_yi": 205.06,
+      "unrealized_gain_yi": 47.38,
+      "unrealized_gain_pct": 30.05,
+      "fy25_div_to_parent_yi": 3.8508,
+      "div_pct_of_parent_sub_div_in": 96.27,
+      "ppa_gap_fy25_yi": 11.05,
+      "sa_np_9m26_yi": 32.01,
+      "sa_np_26q3_yi": 7.85,
+      "core_implied_26q3_pre_ppa_yi": -7.15,
+      "h_ipo_dilution_matrix": [
+        {
+          "new_h_pct_of_pre_shares": 5.0,
+          "post_shares_yi": 29.1115,
+          "sd_stake_pct": 27.56,
+          "stake_drop_pct_pts": 1.38,
+          "steady_gold_lost_t": 0.173,
+          "steady_np_lost_yi": 0.55,
+          "above_25pct_line": true
+        },
+        {
+          "new_h_pct_of_pre_shares": 10.0,
+          "post_shares_yi": 30.4978,
+          "sd_stake_pct": 26.31,
+          "stake_drop_pct_pts": 2.63,
+          "steady_gold_lost_t": 0.33,
+          "steady_np_lost_yi": 1.05,
+          "above_25pct_line": true
+        },
+        {
+          "new_h_pct_of_pre_shares": 15.0,
+          "post_shares_yi": 31.8841,
+          "sd_stake_pct": 25.16,
+          "stake_drop_pct_pts": 3.77,
+          "steady_gold_lost_t": 0.473,
+          "steady_np_lost_yi": 1.51,
+          "above_25pct_line": true
+        },
+        {
+          "new_h_pct_of_pre_shares": 17.25,
+          "post_shares_yi": 32.5079,
+          "sd_stake_pct": 24.68,
+          "stake_drop_pct_pts": 4.26,
+          "steady_gold_lost_t": 0.534,
+          "steady_np_lost_yi": 1.7,
+          "above_25pct_line": false
+        }
+      ]
+    }
+  },
+  "module_2_shanjin_jinkong": {
+    "balance_sheet_trajectory_yi": {
+      "parent_cost": 20.0822,
+      "24YE": {
+        "assets": 154.8,
+        "eq": 19.91,
+        "lev_pct": 87.14,
+        "np": -2.03
+      },
+      "25YE": {
+        "assets": 153.37,
+        "eq": 8.96,
+        "lev_pct": 94.16,
+        "np": -10.95
+      },
+      "26H1": {
+        "assets": 166.31,
+        "eq": 1.88,
+        "lev_pct": 98.87,
+        "mult_x": 88.37,
+        "np": -7.08
+      },
+      "cum_loss_2_5y": -20.06,
+      "capital_eroded_pct": 99.89
+    },
+    "donghai_to_soochow": {
+      "sell_pct": 14.13,
+      "rem_pct": 4.58,
+      "sell_val_yi": 19.4508,
+      "dh_implied_px_cny": 7.4184,
+      "dw_issued_shares": 189161905,
+      "dw_issue_px_cny": 9.46,
+      "cash_received_yi": 1.5561,
+      "cash_pct_of_deal": 8.0,
+      "cash_pct_of_total_dh": 6.04,
+      "rem_458_book_yi": 6.3,
+      "dw_beta_20pct_pretax_yi": 3.58,
+      "dh_only_18m_fv_loss_yi": -18.79
+    },
+    "residual_non_core_fin_26h1_yi": {
+      "stock": 25.75,
+      "pe_funds": 16.85,
+      "trust": 5.77,
+      "wealth_other": 3.26,
+      "total_non_core": 51.63,
+      "pct_of_ord_eq": 16.11,
+      "pct_of_all_h_mv": 7.88,
+      "fv_l1": 8.8,
+      "fv_l2": 37.74,
+      "fv_l3": 6.46,
+      "fv_l3_pct": 12.19
+    }
+  },
+  "module_3_capital_allocation_and_voting": {
+    "h_placement_2509": {
+      "shares_yi": 1.365,
+      "price_hkd": 28.58,
+      "disc_to_prev_pct": -8.98,
+      "net_proceeds_hkd_yi": 38.9242
+    },
+    "ctrl_holder_trades": {
+      "inc_shares": 13545065,
+      "inc_amt_yi": 5.0996,
+      "inc_avg_px_cny": 37.65,
+      "inc_paper_loss_pct": -35.01,
+      "eb_converted_shares": 58906761,
+      "post_shares": 1981165286,
+      "post_pct": 42.976
+    },
+    "buyback_2026": {
+      "nov30_shares": 610000,
+      "dec18_shares": 710000,
+      "nov30_amt_wan": 1386.9928,
+      "nov30_avg_px_cny": 22.74,
+      "a_vs_h_efficiency": [
+        {
+          "budget_yi": 3.0,
+          "a_retire_wan": 1225.99,
+          "a_retire_pct_tot": 0.266,
+          "h_retire_wan": 2110.06,
+          "h_retire_pct_tot": 0.458,
+          "extra_retire_wan": 884.07,
+          "extra_retire_pct": 72.11
+        },
+        {
+          "budget_yi": 3.5,
+          "a_retire_wan": 1430.32,
+          "a_retire_pct_tot": 0.31,
+          "h_retire_wan": 2461.74,
+          "h_retire_pct_tot": 0.534,
+          "extra_retire_wan": 1031.42,
+          "extra_retire_pct": 72.11
+        },
+        {
+          "budget_yi": 4.0,
+          "a_retire_wan": 1634.65,
+          "a_retire_pct_tot": 0.355,
+          "h_retire_wan": 2813.42,
+          "h_retire_pct_tot": 0.61,
+          "extra_retire_wan": 1178.76,
+          "extra_retire_pct": 72.11
+        }
+      ]
+    },
+    "agm_20260615_item14_erratum": {
+      "h_for": 80473250,
+      "h_against": 163022394,
+      "h_against_pct": 66.9508,
+      "a_for_pct": 98.5807,
+      "merged_for_pct": 92.2986,
+      "legally_passed": true,
+      "max_20pct_new_h_shares_wan": 19909.72
+    }
+  },
+  "module_4_group_and_rpt": {
+    "group_vs_listed_yi": {
+      "FY25_unlisted_delta": {
+        "assets": 743.54,
+        "eq": 245.93,
+        "rev": 1683.88,
+        "np": -4.36
+      },
+      "26H1_unlisted_delta": {
+        "assets": 785.71,
+        "eq": 278.76,
+        "rev": 704.66,
+        "np": -24.37
+      }
+    },
+    "rpt_limits_yi": {
+      "2026_old": 57.01,
+      "2026_new": 62.29,
+      "2026_9m_actual": 33.11,
+      "2027_cap": 53.92,
+      "2028_cap": 60.72,
+      "2029_cap": 72.83,
+      "2027_2029_sum": 187.48,
+      "buy_dore_growth_pct": 66.91
+    },
+    "jinzhou_2026_auctions_yi": 1.0431
+  },
+  "checks": [
+    {
+      "name": "交叉校验: 冻结A/H溢价(%)",
+      "actual": "72.11087766770981191664206680",
+      "expected": "72.11",
+      "diff": "0.00087766770981191664206680",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 全A市值(亿)",
+      "actual": "1128.0497547675",
+      "expected": "1128.05",
+      "diff": "0.0002452325",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 全H市值(亿)",
+      "actual": "655.42037206119975",
+      "expected": "655.42",
+      "diff": "0.00037206119975",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: Ch3核心盘净债(亿)",
+      "actual": "715.18",
+      "expected": "715.18",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: Ch1 Twin Hills有效权益比(%)",
+      "actual": "27.49",
+      "expected": "27.49",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: Ch2 26H1核心盘克金成本(元/克)",
+      "actual": "513.47",
+      "expected": "513.47",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: FY23 少数股东损益占合并净利(%)",
+      "actual": "19.47423037011414735385679696",
+      "expected": "19.47",
+      "diff": "0.00423037011414735385679696",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: FY25 少数股东损益占合并净利(%)",
+      "actual": "28.48951259996982043156782858",
+      "expected": "28.49",
+      "diff": "0.00048740003017956843217142",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1 少数股东损益占合并净利(%)",
+      "actual": "38.18911374738311235170969993",
+      "expected": "38.19",
+      "diff": "0.00088625261688764829030007",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26Q3 少数股东损益占合并净利(%)",
+      "actual": "172.8915662650602409638554217",
+      "expected": "172.89",
+      "diff": "0.0015662650602409638554217",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 9M26 少数股东损益占合并净利(%)",
+      "actual": "48.95666131621187800963081862",
+      "expected": "48.96",
+      "diff": "0.00333868378812199036918138",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: TTM 少数股东损益占合并净利(%)",
+      "actual": "46.73387096774193548387096774",
+      "expected": "46.73",
+      "diff": "0.00387096774193548387096774",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1 山金国际少股损益占合并少股损益(%)",
+      "actual": "85.03834737642759250799451804",
+      "expected": "85.04",
+      "diff": "0.00165262357240749200548196",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1 山金国际少股权益占合并少股权益(%)",
+      "actual": "73.00980142757578711375377717",
+      "expected": "73.01",
+      "diff": "0.00019857242421288624622283",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1 其余5家少股损益合计(亿)",
+      "actual": "0.8428102680",
+      "expected": "0.84",
+      "diff": "0.0028102680",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1 未单列少股损益差额(加纳15%等, 亿)",
+      "actual": "2.4322954913",
+      "expected": "2.43",
+      "diff": "0.0022954913",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: FY25 山金国际少股损益占合并少股损益(%)",
+      "actual": "73.31829302860169491525423729",
+      "expected": "73.32",
+      "diff": "0.00170697139830508474576271",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: FY25 未单列少股损益差额(亿)",
+      "actual": "3.7401325790",
+      "expected": "3.74",
+      "diff": "0.0001325790",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际持股比例(25YE, %)",
+      "actual": "28.89204477207589935178482822",
+      "expected": "28.89",
+      "diff": "0.00204477207589935178482822",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际持股比例(26Q3, %)",
+      "actual": "28.93575838360071687312240542",
+      "expected": "28.94",
+      "diff": "0.00424161639928312687759458",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际母公司长投单股成本(元/股)",
+      "actual": "19.65383250161196264753970524",
+      "expected": "19.65",
+      "diff": "0.00383250161196264753970524",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际持股市值(亿)",
+      "actual": "205.055570304",
+      "expected": "205.06",
+      "diff": "0.004429696",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际持仓浮盈(亿)",
+      "actual": "47.3823374293",
+      "expected": "47.38",
+      "diff": "0.0023374293",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际持仓浮盈率(%)",
+      "actual": "30.05097096407851713041894813",
+      "expected": "30.05",
+      "diff": "0.00097096407851713041894813",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际FY25分红贡献母公司现金(亿)",
+      "actual": "3.850808832",
+      "expected": "3.85",
+      "diff": "0.000808832",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际分红占母公司26H1收分子公司分红(%)",
+      "actual": "96.270220800",
+      "expected": "96.27",
+      "diff": "0.000220800",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: FY25 山金国际单体归母与合并附注净利差(PPA口径, 亿)",
+      "actual": "11.0470482814",
+      "expected": "11.05",
+      "diff": "0.0029517186",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 9M26 山金国际单体归母反超山东黄金合并表观归母(亿)",
+      "actual": "0.2035988724",
+      "expected": "0.20",
+      "diff": "0.0035988724",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26Q3 剔除山金国际(PPA前)核心盘推算普通股亏损(亿)",
+      "actual": "-7.151125586240197924591430446",
+      "expected": "-7.15",
+      "diff": "0.001125586240197924591430446",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际增发10%后持股比例(%)",
+      "actual": "26.31",
+      "expected": "26.31",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际增发15%后持股比例(%)",
+      "actual": "25.16",
+      "expected": "25.16",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际增发17.25%(含绿鞋)后持股比例(%)",
+      "actual": "24.68",
+      "expected": "24.68",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际增发15%年化稳态净利流失(亿@40亿基准)",
+      "actual": "1.51",
+      "expected": "1.51",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 山金金控24YE负债率(%)",
+      "actual": "87.13931636833924758680549669",
+      "expected": "87.14",
+      "diff": "0.00068363166075241319450331",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 山金金控25YE负债率(%)",
+      "actual": "94.15666866346695703890162818",
+      "expected": "94.16",
+      "diff": "0.00333133653304296109837182",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 山金金控26H1负债率(%)",
+      "actual": "98.86838506354365269393387150",
+      "expected": "98.87",
+      "diff": "0.00161493645634730606612850",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 山金金控26H1权益乘数(x)",
+      "actual": "88.36928249917772028461771034",
+      "expected": "88.37",
+      "diff": "0.00071750082227971538228966",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 山金金控2.5年累计亏损(亿)",
+      "actual": "-20.0605232774",
+      "expected": "-20.06",
+      "diff": "0.0005232774",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 累计亏损吞噬母公司出资比例(%)",
+      "actual": "99.89184933676574512509233078",
+      "expected": "99.89",
+      "diff": "0.00184933676574512509233078",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 东海卖出股数 = 换股股数 + 兑现股数",
+      "actual": "262198067",
+      "expected": "262198067",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 东海交易折合每股对价(元/股)",
+      "actual": "7.418353316845772169632356596",
+      "expected": "7.4184",
+      "diff": "0.000046683154227830367643404",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 东吴证券发行价(元/股)",
+      "actual": "9.460000416045714912841462450",
+      "expected": "9.4600",
+      "diff": "4.16045714912841462450E-7",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 东海换东吴股数比例",
+      "actual": "0.7841810900821566928439951109",
+      "expected": "0.7842",
+      "diff": "0.0000189099178433071560048891",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 18.71%东海估值倒算(亿) ≈ 26H1股票期末(25.75亿)",
+      "actual": "25.75541932696390658174097665",
+      "expected": "25.754235",
+      "diff": "0.00118432696390658174097665",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 交易现金占比(占本次14.13%交易, %)",
+      "actual": "7.999998354821675779669287282",
+      "expected": "8.00",
+      "diff": "0.000001645178324220330712718",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 交易现金占比(占18.71%全部东海持仓, %)",
+      "actual": "6.041965525281570196125025651",
+      "expected": "6.04",
+      "diff": "0.001965525281570196125025651",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 交易后残余4.58%未上市东海账面(亿)",
+      "actual": "6.303456",
+      "expected": "6.30",
+      "diff": "0.003456",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 股票类别2.5年累计公允价值亏损(亿)",
+      "actual": "-21.787517",
+      "expected": "-21.79",
+      "diff": "0.002483",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 25年+26H1明文披露东海公允价值亏损(亿)",
+      "actual": "-18.7875692432",
+      "expected": "-18.79",
+      "diff": "0.0024307568",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 东吴证券持仓±20%对应税前利润波动(亿)",
+      "actual": "3.57894340",
+      "expected": "3.58",
+      "diff": "0.00105660",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 26H1 残余非主业金融敞口(剔除套保期货/衍生品, 亿)",
+      "actual": "51.626814",
+      "expected": "51.63",
+      "diff": "0.003186",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 非主业金融敞口占普通股净资产(%)",
+      "actual": "16.10670264873802764171840389",
+      "expected": "16.11",
+      "diff": "0.00329735126197235828159611",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 非主业金融敞口占全H市值(%)",
+      "actual": "7.876901024245147550191578469",
+      "expected": "7.88",
+      "diff": "0.003098975754852449808421531",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: 公允价值三层级加总闭环(亿)",
+      "actual": "53.0005054911",
+      "expected": "53.0005054911",
+      "diff": "0E-10",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: Level 3 非流动性资产占比(%)",
+      "actual": "12.18813962573384215494003534",
+      "expected": "12.19",
+      "diff": "0.00186037426615784505996466",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 25-09 H股配售较前日折让(%)",
+      "actual": "-8.980891719745222929936305730",
+      "expected": "-8.98",
+      "diff": "0.000891719745222929936305730",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: H股配售股本变动闭环",
+      "actual": "995486178",
+      "expected": "995486178",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 现价较配售价跌幅(%)",
+      "actual": "-41.84744576627011896431070679",
+      "expected": "-41.85",
+      "diff": "0.00255423372988103568929321",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 控股股东增持均价(元/股)",
+      "actual": "37.64947480060080922461427834",
+      "expected": "37.65",
+      "diff": "0.00052519939919077538572166",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 控股股东增持至今浮亏(%)",
+      "actual": "-35.00573346747055167100983727",
+      "expected": "-35.01",
+      "diff": "0.00426653252944832899016273",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 控股股东及一致行动人最新持股比例(%)",
+      "actual": "42.97604280620754175195335551",
+      "expected": "42.9760",
+      "diff": "0.00004280620754175195335551",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 11-30 回购均价(元/股)",
+      "actual": "22.73758688524590163934426230",
+      "expected": "22.74",
+      "diff": "0.00241311475409836065573770",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 11-30 回购金额完成3亿下限比例(%)",
+      "actual": "4.623309333333333333333333333",
+      "expected": "4.62",
+      "diff": "0.003309333333333333333333333",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 4亿买H股比买A股多注销股数(万股)",
+      "actual": "1178.76",
+      "expected": "1178.79",
+      "diff": "0.03",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 同等资金买H比买A多注销比例(%)",
+      "actual": "72.11",
+      "expected": "72.11087766770981191664206680",
+      "diff": "0.00087766770981191664206680",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: [勘误实证] 25AGM议案14 H股反对率(%)",
+      "actual": "66.95084615148187209459894897",
+      "expected": "66.9508",
+      "diff": "0.00004615148187209459894897",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: [勘误实证] 25AGM议案14 A股赞成率(%)",
+      "actual": "98.58070644784222267504050327",
+      "expected": "98.5807",
+      "diff": "0.00000644784222267504050327",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: [勘误实证] 25AGM议案14 合并赞成率(强行通过 >66.67%, %)",
+      "actual": "92.29862702639842321891075901",
+      "expected": "92.2986",
+      "diff": "0.00002702639842321891075901",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 现存20%一般性授权可再增发H股上限(万股)",
+      "actual": "19909.72356",
+      "expected": "19909.72",
+      "diff": "0.00356",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: FY25 集团体外资产增量(亿)",
+      "actual": "743.537083",
+      "expected": "743.54",
+      "diff": "0.002917",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: FY25 集团体外营收增量(亿)",
+      "actual": "1683.877094",
+      "expected": "1683.88",
+      "diff": "0.002906",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: FY25 集团净利低于上市公司差额(隐含体外亏损+抵消, 亿)",
+      "actual": "-4.362004",
+      "expected": "-4.36",
+      "diff": "0.002004",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 26H1 集团体外资产增量(亿)",
+      "actual": "785.712882",
+      "expected": "785.71",
+      "diff": "0.002882",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 26H1 集团体外净资产增量(亿)",
+      "actual": "278.758154",
+      "expected": "278.76",
+      "diff": "0.001846",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 26H1 集团净利大幅低于上市公司差额(亿)",
+      "actual": "-24.370551",
+      "expected": "-24.37",
+      "diff": "0.000551",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 2026 日常关联交易上限调增闭环(亿)",
+      "actual": "62.2927",
+      "expected": "62.2927",
+      "diff": "0.0000",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 2026 调增幅度(%)",
+      "actual": "9.261094457901485107704072952",
+      "expected": "9.26",
+      "diff": "0.001094457901485107704072952",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 2027-2029 关联交易总上限(亿)",
+      "actual": "187.4758",
+      "expected": "187.476",
+      "diff": "0.0002",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 2027-2029 关联采购合质金上限3年增幅(%)",
+      "actual": "66.90583949663318247047135450",
+      "expected": "66.91",
+      "diff": "0.00416050336681752952864550",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 金洲矿业2026两次公开竞拍合计对价(亿)",
+      "actual": "1.0431",
+      "expected": "1.04",
+      "diff": "0.0031",
+      "status": "PASS"
+    },
+    {
+      "name": "M5: 山金国际现表内现金+其他流动资产盾牌(亿)",
+      "actual": "84.21",
+      "expected": "84.21",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5: 东海(25.75)+私募(16.85)+信托(5.77)+理财(3.26)闭环",
+      "actual": "51.626814",
+      "expected": "51.63",
+      "diff": "0.003186",
+      "status": "PASS"
+    }
+  ]
+}

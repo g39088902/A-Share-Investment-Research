@@ -1,0 +1,812 @@
+{
+  "meta": {
+    "chapter": "Chapter 5",
+    "title": "多维估值体系、防双计嵌套SOTP、三大梦想期权与港股通税务剪刀差",
+    "freeze_date": "2026-12-24",
+    "precision": "28-digit Decimal",
+    "assertions_passed": 45,
+    "assertions_failed": 0
+  },
+  "module_1_ev_distortion_and_ah_history": {
+    "market_anchor": {
+      "px_a": 24.47,
+      "px_h_hkd": 16.62,
+      "px_h_cny": 14.2176,
+      "ah_premium_pct": 72.11,
+      "h_discount_pct": 41.9,
+      "mv_all_a_yi": 1128.05,
+      "mv_hybrid_yi": 1025.99,
+      "mv_all_h_yi": 655.42
+    },
+    "mi_ev_distortion": {
+      "book_mi_26q3_yi": 210.84,
+      "book_non_sj_mi_26h1_yi": 55.38,
+      "book_sj_mi_implied_26q3_yi": 155.46,
+      "sj_pub_mi_7106_mv_yi": 503.6,
+      "sj_sub_mi_26q3_yi": 19.18,
+      "sj_total_mi_mv_level_yi": 522.78,
+      "mi_understatement_yi": 367.32,
+      "true_cons_mi_mv_basis_yi": 578.16,
+      "ev_h_book_yi": 1557.6,
+      "ev_h_true_mv_yi": 1924.92,
+      "ev_h_book_ebitda_x": 7.58,
+      "ev_h_true_mv_ebitda_x": 9.37,
+      "ev_a_book_yi": 2030.23,
+      "ev_a_true_mv_yi": 2397.55,
+      "ev_a_book_ebitda_x": 9.88,
+      "ev_a_true_mv_ebitda_x": 11.67,
+      "ev_mix_true_mv_yi": 2295.49,
+      "ev_mix_true_mv_ebitda_x": 11.17
+    },
+    "ah_history_99m": {
+      "count": 99,
+      "min_ym": "2025-11",
+      "min_pct": 15.91,
+      "p10_pct": 38.96,
+      "p25_pct": 54.47,
+      "p50_pct": 72.41,
+      "mean_pct": 71.39,
+      "p75_pct": 88.19,
+      "p90_pct": 97.8,
+      "max_ym": "2019-07",
+      "max_pct": 210.69,
+      "cur_pct": 72.11,
+      "cur_percentile": 49.49,
+      "recent_36m_p50_pct": 63.29,
+      "adt_20d_a_cny_yi": 13.5,
+      "adt_20d_h_hkd_yi": 2.07,
+      "adt_20d_h_cny_yi": 1.77,
+      "adt_h_pct_of_a": 13.1
+    }
+  },
+  "module_2_stub_and_reverse_gold": {
+    "core_denominators": {
+      "core_ttm_ebitda_yi": 141.69,
+      "core_fy25_prod_t": 41.25,
+      "core_26e_prod_t": 30.7,
+      "core_res_eq_t": 1834.22,
+      "core_rsv_eq_t": 737.43,
+      "core_rem_capex_yi": 187.21,
+      "shaling_book_yi": 15.07,
+      "finco_book_yi": 11.07,
+      "jinkong_mid_yi": 30.98,
+      "non_mining_ded_mid_yi": 57.12,
+      "non_mining_ded_cons_yi": 26.14
+    },
+    "stub_valuation": {
+      "All_H": {
+        "mv_yi": 655.42,
+        "stub_eq_yi": 450.36,
+        "stub_ev_ex_xl_yi": 1220.92,
+        "stub_ev_inc_xl_yi": 1256.13,
+        "pure_mining_ev_mid_yi": 1199.01,
+        "pure_mining_ev_cons_yi": 1229.99,
+        "core_ev_ttm_ebitda_inc_xl_x": 8.87,
+        "core_ev_ttm_ebitda_pure_mid_x": 8.46,
+        "core_ev_per_t_fy25_yi": 29.06,
+        "core_ev_per_t_26e_yi": 39.06,
+        "core_ev_per_t_res_wan": 6536.9,
+        "core_ev_per_t_rsv_wan": 16259.3,
+        "debt_inc_xl_to_stub_eq_x": 1.67,
+        "stub_eq_elasticity_per_10pct_ev_pct": 27.9
+      },
+      "Hybrid": {
+        "mv_yi": 1025.99,
+        "stub_eq_yi": 820.93,
+        "stub_ev_ex_xl_yi": 1591.49,
+        "stub_ev_inc_xl_yi": 1626.69,
+        "pure_mining_ev_mid_yi": 1569.58,
+        "pure_mining_ev_cons_yi": 1600.55,
+        "core_ev_ttm_ebitda_inc_xl_x": 11.48,
+        "core_ev_ttm_ebitda_pure_mid_x": 11.08,
+        "core_ev_per_t_fy25_yi": 38.05,
+        "core_ev_per_t_26e_yi": 51.13,
+        "core_ev_per_t_res_wan": 8557.2,
+        "core_ev_per_t_rsv_wan": 21284.4,
+        "debt_inc_xl_to_stub_eq_x": 0.91,
+        "stub_eq_elasticity_per_10pct_ev_pct": 19.8
+      },
+      "All_A": {
+        "mv_yi": 1128.05,
+        "stub_eq_yi": 922.99,
+        "stub_ev_ex_xl_yi": 1693.55,
+        "stub_ev_inc_xl_yi": 1728.76,
+        "pure_mining_ev_mid_yi": 1671.64,
+        "pure_mining_ev_cons_yi": 1702.62,
+        "core_ev_ttm_ebitda_inc_xl_x": 12.2,
+        "core_ev_ttm_ebitda_pure_mid_x": 11.8,
+        "core_ev_per_t_fy25_yi": 40.52,
+        "core_ev_per_t_26e_yi": 54.45,
+        "core_ev_per_t_res_wan": 9113.6,
+        "core_ev_per_t_rsv_wan": 22668.4,
+        "debt_inc_xl_to_stub_eq_x": 0.81,
+        "stub_eq_elasticity_per_10pct_ev_pct": 18.7
+      }
+    },
+    "reverse_gold_price": [
+      {
+        "market": "山东黄金 H (01787.HK)",
+        "target_pe": 12,
+        "req_ord_np_yi": 54.62,
+        "scenarios": {
+          "37t_停产低谷": {
+            "gold_cny_g": 907.5,
+            "gold_usd_oz": 4210.0
+          },
+          "46t_温和修复": {
+            "gold_cny_g": 812.3,
+            "gold_usd_oz": 3769.0
+          },
+          "55t_整合释能": {
+            "gold_cny_g": 749.3,
+            "gold_usd_oz": 3476.0
+          }
+        }
+      },
+      {
+        "market": "山东黄金 H (01787.HK)",
+        "target_pe": 15,
+        "req_ord_np_yi": 43.69,
+        "scenarios": {
+          "37t_停产低谷": {
+            "gold_cny_g": 845.4,
+            "gold_usd_oz": 3922.0
+          },
+          "46t_温和修复": {
+            "gold_cny_g": 762.9,
+            "gold_usd_oz": 3539.0
+          },
+          "55t_整合释能": {
+            "gold_cny_g": 708.3,
+            "gold_usd_oz": 3286.0
+          }
+        }
+      },
+      {
+        "market": "山东黄金 A (600547.SH)",
+        "target_pe": 12,
+        "req_ord_np_yi": 94.0,
+        "scenarios": {
+          "37t_停产低谷": {
+            "gold_cny_g": 1131.3,
+            "gold_usd_oz": 5249.0
+          },
+          "46t_温和修复": {
+            "gold_cny_g": 990.5,
+            "gold_usd_oz": 4596.0
+          },
+          "55t_整合释能": {
+            "gold_cny_g": 897.4,
+            "gold_usd_oz": 4163.0
+          }
+        }
+      },
+      {
+        "market": "山东黄金 A (600547.SH)",
+        "target_pe": 15,
+        "req_ord_np_yi": 75.2,
+        "scenarios": {
+          "37t_停产低谷": {
+            "gold_cny_g": 1024.5,
+            "gold_usd_oz": 4753.0
+          },
+          "46t_温和修复": {
+            "gold_cny_g": 905.4,
+            "gold_usd_oz": 4201.0
+          },
+          "55t_整合释能": {
+            "gold_cny_g": 826.7,
+            "gold_usd_oz": 3836.0
+          }
+        }
+      }
+    ]
+  },
+  "module_3_fundamental_sotp_and_options": [
+    {
+      "scenario": "保守情景",
+      "gold_cny_g": 700.0,
+      "baseline_yi": {
+        "dom_ebitda": 73.1,
+        "dom_ev": 438.6,
+        "ov_ebitda": 43.5,
+        "ov_ev": 239.25,
+        "shanjin_held_val": 102.87,
+        "shaling_base": 15.07,
+        "finco_val": 7.75,
+        "jinkong_val": 25.82,
+        "gross_base_ev": 829.35,
+        "net_deduct_base": 808.38,
+        "base_equity_yi": 20.97,
+        "base_per_share_cny": 0.45,
+        "base_per_share_zero_jk_cny": -0.11
+      },
+      "options_yi": {
+        "jj_xc_npv_raw": 10.58,
+        "jj_xc_opt_val": 10.58,
+        "xl_npv_raw": -7.88,
+        "xl_opt_val": 0.0,
+        "opt1_deep_expansion": 10.58,
+        "opt2_shaling_overseas": 0.0,
+        "opt3_governance": -18.0,
+        "total_options_yi": -7.42,
+        "options_per_share_cny": -0.16
+      },
+      "total_nav_yi": 13.55,
+      "total_per_share_cny": 0.29,
+      "vs_a_base_pct": -98.14,
+      "vs_h_base_pct": -96.8,
+      "vs_a_tot_pct": -98.8,
+      "vs_h_tot_pct": -97.93
+    },
+    {
+      "scenario": "中性情景",
+      "gold_cny_g": 850.0,
+      "baseline_yi": {
+        "dom_ebitda": 128.08,
+        "dom_ev": 960.56,
+        "ov_ebitda": 69.6,
+        "ov_ev": 452.4,
+        "shanjin_held_val": 151.55,
+        "shaling_base": 15.07,
+        "finco_val": 9.41,
+        "jinkong_val": 33.56,
+        "gross_base_ev": 1622.55,
+        "net_deduct_base": 815.38,
+        "base_equity_yi": 807.16,
+        "base_per_share_cny": 17.51,
+        "base_per_share_zero_jk_cny": 16.78
+      },
+      "options_yi": {
+        "jj_xc_npv_raw": 85.36,
+        "jj_xc_opt_val": 85.36,
+        "xl_npv_raw": 60.82,
+        "xl_opt_val": 60.82,
+        "opt1_deep_expansion": 146.18,
+        "opt2_shaling_overseas": 22.0,
+        "opt3_governance": 0.0,
+        "total_options_yi": 168.18,
+        "options_per_share_cny": 3.65
+      },
+      "total_nav_yi": 975.34,
+      "total_per_share_cny": 21.16,
+      "vs_a_base_pct": -28.45,
+      "vs_h_base_pct": 23.15,
+      "vs_a_tot_pct": -13.54,
+      "vs_h_tot_pct": 48.81
+    },
+    {
+      "scenario": "乐观情景",
+      "gold_cny_g": 1000.0,
+      "baseline_yi": {
+        "dom_ebitda": 190.63,
+        "dom_ev": 1715.63,
+        "ov_ebitda": 99.8,
+        "ov_ev": 748.5,
+        "shanjin_held_val": 220.48,
+        "shaling_base": 15.07,
+        "finco_val": 11.07,
+        "jinkong_val": 41.3,
+        "gross_base_ev": 2752.05,
+        "net_deduct_base": 825.38,
+        "base_equity_yi": 1926.66,
+        "base_per_share_cny": 41.79,
+        "base_per_share_zero_jk_cny": 40.9
+      },
+      "options_yi": {
+        "jj_xc_npv_raw": 178.46,
+        "jj_xc_opt_val": 178.46,
+        "xl_npv_raw": 145.65,
+        "xl_opt_val": 145.65,
+        "opt1_deep_expansion": 324.1,
+        "opt2_shaling_overseas": 45.0,
+        "opt3_governance": 35.0,
+        "total_options_yi": 404.1,
+        "options_per_share_cny": 8.77
+      },
+      "total_nav_yi": 2330.77,
+      "total_per_share_cny": 50.56,
+      "vs_a_base_pct": 70.8,
+      "vs_h_base_pct": 193.96,
+      "vs_a_tot_pct": 106.62,
+      "vs_h_tot_pct": 255.61
+    }
+  ],
+  "module_4_dividend_tax_and_5y_compounding": {
+    "parity_20_pct": 25.0,
+    "parity_10_pct": 11.11,
+    "dividend_yields": [
+      {
+        "case": "TTM 实派 (25末0.18+26中0.10)",
+        "dps_cny": 0.28,
+        "dy_a_pct": 1.14,
+        "dy_h_0tax_pct": 1.97,
+        "dy_h_10tax_pct": 1.77,
+        "dy_h_20tax_pct": 1.58,
+        "h20_minus_a_bps": 43.1,
+        "h10_minus_a_bps": 62.8
+      },
+      {
+        "case": "FY25 完整年度",
+        "dps_cny": 0.35467,
+        "dy_a_pct": 1.45,
+        "dy_h_0tax_pct": 2.49,
+        "dy_h_10tax_pct": 2.25,
+        "dy_h_20tax_pct": 2.0,
+        "h20_minus_a_bps": 54.6,
+        "h10_minus_a_bps": 79.6
+      },
+      {
+        "case": "红线压缩档",
+        "dps_cny": 0.15,
+        "dy_a_pct": 0.61,
+        "dy_h_0tax_pct": 1.06,
+        "dy_h_10tax_pct": 0.95,
+        "dy_h_20tax_pct": 0.84,
+        "h20_minus_a_bps": 23.1,
+        "h10_minus_a_bps": 33.7
+      },
+      {
+        "case": "70%线触发停派档",
+        "dps_cny": 0.0,
+        "dy_a_pct": 0.0,
+        "dy_h_0tax_pct": 0.0,
+        "dy_h_10tax_pct": 0.0,
+        "dy_h_20tax_pct": 0.0,
+        "h20_minus_a_bps": 0.0,
+        "h10_minus_a_bps": 0.0
+      }
+    ],
+    "compounding_5y_matrix": [
+      {
+        "dps_cny": 0.28,
+        "end_prem_case": "溢价扩至 +90% (折价恶化)",
+        "a_5y_cagr_pct": 6.14,
+        "h20_5y_cagr_pct": 4.52,
+        "h20_minus_a_cagr_bps": -162.0
+      },
+      {
+        "dps_cny": 0.28,
+        "end_prem_case": "溢价维持 +72.11% (现状不变)",
+        "a_5y_cagr_pct": 6.14,
+        "h20_5y_cagr_pct": 6.58,
+        "h20_minus_a_cagr_bps": 43.0
+      },
+      {
+        "dps_cny": 0.28,
+        "end_prem_case": "溢价温和收敛至 +50%",
+        "a_5y_cagr_pct": 6.14,
+        "h20_5y_cagr_pct": 9.5,
+        "h20_minus_a_cagr_bps": 336.0
+      },
+      {
+        "dps_cny": 0.28,
+        "end_prem_case": "溢价强收敛至 +35%",
+        "a_5y_cagr_pct": 6.14,
+        "h20_5y_cagr_pct": 11.8,
+        "h20_minus_a_cagr_bps": 566.0
+      },
+      {
+        "dps_cny": 0.35,
+        "end_prem_case": "溢价扩至 +90% (折价恶化)",
+        "a_5y_cagr_pct": 6.43,
+        "h20_5y_cagr_pct": 4.91,
+        "h20_minus_a_cagr_bps": -152.0
+      },
+      {
+        "dps_cny": 0.35,
+        "end_prem_case": "溢价维持 +72.11% (现状不变)",
+        "a_5y_cagr_pct": 6.43,
+        "h20_5y_cagr_pct": 6.97,
+        "h20_minus_a_cagr_bps": 54.0
+      },
+      {
+        "dps_cny": 0.35,
+        "end_prem_case": "溢价温和收敛至 +50%",
+        "a_5y_cagr_pct": 6.43,
+        "h20_5y_cagr_pct": 9.9,
+        "h20_minus_a_cagr_bps": 347.0
+      },
+      {
+        "dps_cny": 0.35,
+        "end_prem_case": "溢价强收敛至 +35%",
+        "a_5y_cagr_pct": 6.43,
+        "h20_5y_cagr_pct": 12.2,
+        "h20_minus_a_cagr_bps": 577.0
+      }
+    ],
+    "buyback_4yi_a_retire_pct": 0.355,
+    "buyback_4yi_h_retire_pct": 0.61
+  },
+  "module_5_diy_peer_comparison": {
+    "sd_a": {
+      "label": "山东黄金 A",
+      "pe_ord_ttm": 32.56,
+      "pb_ord": 3.52,
+      "ev_ebitda_ttm": 9.88,
+      "fcf_yield_pct": 1.94,
+      "nd_ebitda_x": 3.36,
+      "unit_cost_cny_g": 449.85
+    },
+    "sd_h_book_ev": {
+      "label": "山东黄金 H",
+      "pe_ord_ttm": 18.92,
+      "pb_ord": 2.04,
+      "ev_ebitda_ttm": 7.58,
+      "fcf_yield_pct": 3.33,
+      "nd_ebitda_x": 3.36,
+      "unit_cost_cny_g": 449.85
+    },
+    "sd_h_true_mv_ev_ebitda": 9.37,
+    "diy_1": {
+      "name": "DIY-1(31.3%山金国际+68.7%紫金黄金国际)",
+      "pe_ord_ttm": 16.38,
+      "pb_ord": 4.19,
+      "ev_ebitda_ttm": 8.13,
+      "fcf_yield_pct": 5.71,
+      "nd_ebitda_x": -0.58,
+      "unit_cost_cny_g": 299.65
+    },
+    "diy_2": {
+      "name": "DIY-2(31.3%山金国际+34.4%招金H+34.3%赤峰H)",
+      "pe_ord_ttm": 16.93,
+      "pb_ord": 2.75,
+      "ev_ebitda_ttm": 8.71,
+      "fcf_yield_pct": 5.22,
+      "nd_ebitda_x": 0.29,
+      "unit_cost_cny_g": 300.68
+    }
+  },
+  "module_6_kill_q2_downside_interface": {
+    "core_prior_claims_yi": 805.76,
+    "stress_curve": [
+      {
+        "core_gross_ev_yi": 1350.0,
+        "core_stub_eq_rem_yi": 544.24,
+        "tot_eq_with_sj_low_yi": 647.11,
+        "per_share_cny": 14.04
+      },
+      {
+        "core_gross_ev_yi": 1150.0,
+        "core_stub_eq_rem_yi": 344.24,
+        "tot_eq_with_sj_low_yi": 447.11,
+        "per_share_cny": 9.7
+      },
+      {
+        "core_gross_ev_yi": 950.0,
+        "core_stub_eq_rem_yi": 144.24,
+        "tot_eq_with_sj_low_yi": 247.11,
+        "per_share_cny": 5.36
+      },
+      {
+        "core_gross_ev_yi": 805.76,
+        "core_stub_eq_rem_yi": -0.0,
+        "tot_eq_with_sj_low_yi": 102.87,
+        "per_share_cny": 2.23
+      },
+      {
+        "core_gross_ev_yi": 700.0,
+        "core_stub_eq_rem_yi": -105.76,
+        "tot_eq_with_sj_low_yi": -2.89,
+        "per_share_cny": -0.06
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "交叉校验: 全A市值(亿)",
+      "actual": "1128.04975476750",
+      "expected": "1128.05",
+      "diff": "0.00024523250",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 全H市值(亿)",
+      "actual": "655.4203720611997500",
+      "expected": "655.42",
+      "diff": "0.0003720611997500",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 混合实值市值(亿)",
+      "actual": "1025.98832080213062",
+      "expected": "1025.99",
+      "diff": "0.00167919786938",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 所持山金国际市值(亿)",
+      "actual": "205.055570304",
+      "expected": "205.06",
+      "diff": "0.004429696",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 山金国际100%穿透EV(亿)",
+      "actual": "703.9976274599",
+      "expected": "704.00",
+      "diff": "0.0023725401",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 核心盘含永续净债 = 合并净债 + 山金净现金",
+      "actual": "715.18",
+      "expected": "715.18",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "交叉校验: 西岭含6%增值税尾款(亿)",
+      "actual": "35.2031",
+      "expected": "35.20",
+      "diff": "0.0031",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际71.06%公众少股市值(亿)",
+      "actual": "503.6024423376000000000000000",
+      "expected": "503.60",
+      "diff": "0.0024423376000000000000000",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 山金国际层级全部少股(公众市值+二级少股, 亿)",
+      "actual": "522.7820571559000000000000000",
+      "expected": "522.78",
+      "diff": "0.0020571559000000000000000",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 26H1核心非山金账面少股权益(亿)",
+      "actual": "55.3790132771",
+      "expected": "55.38",
+      "diff": "0.0009867229",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 账面MI低估山金国际市价黑洞(亿)",
+      "actual": "367.3214117126000000000000000",
+      "expected": "367.32",
+      "diff": "0.0014117126000000000000000",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 表观All-H EV/TTM EBITDA(x)",
+      "actual": "7.579931046676722711567472870",
+      "expected": "7.58",
+      "diff": "0.000068953323277288432527130",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 还原市价MI后 All-H True EV/TTM EBITDA(x)",
+      "actual": "9.367470156670396369653024478",
+      "expected": "9.37",
+      "diff": "0.002529843329603630346975522",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 还原市价MI后 All-A True EV/TTM EBITDA(x)",
+      "actual": "11.66748175191250182490632148",
+      "expected": "11.67",
+      "diff": "0.00251824808749817509367852",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 99个月A/H样本数",
+      "actual": "99",
+      "expected": "99",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 99个月A/H中位数(%)",
+      "actual": "72.41168704390428619271224070",
+      "expected": "72.41",
+      "diff": "0.00168704390428619271224070",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 近36个月(2024-2026)A/H中位数(%)",
+      "actual": "63.29481088088338096619040065",
+      "expected": "63.30",
+      "diff": "0.00518911911661903380959935",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: 当前溢价72.11%历史分位(%)",
+      "actual": "49.49494949494949494949494949",
+      "expected": "49.49",
+      "diff": "0.00494949494949494949494949",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: A股20日日均成交额样本天数",
+      "actual": "20",
+      "expected": "20",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M1: H股20日日均成交额(亿人民币)约占A股~13%",
+      "actual": "13.10455768956645562891626042",
+      "expected": "13.1",
+      "diff": "0.00455768956645562891626042",
+      "status": "PASS"
+    },
+    {
+      "name": "M2代数闭合[All_H]: TrueConsEV - SJ_EV == CoreStubEV",
+      "actual": "1220.923815034299750000000000",
+      "expected": "1220.9238150342997500",
+      "diff": "0E-24",
+      "status": "PASS"
+    },
+    {
+      "name": "M2代数闭合[Hybrid]: TrueConsEV - SJ_EV == CoreStubEV",
+      "actual": "1591.491763775230620000000000",
+      "expected": "1591.49176377523062",
+      "diff": "0E-24",
+      "status": "PASS"
+    },
+    {
+      "name": "M2代数闭合[All_A]: TrueConsEV - SJ_EV == CoreStubEV",
+      "actual": "1693.553197740600000000000000",
+      "expected": "1693.55319774060",
+      "diff": "0E-24",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-H Core Stub Equity(亿)",
+      "actual": "450.36",
+      "expected": "450.36",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-A Core Stub Equity(亿)",
+      "actual": "922.99",
+      "expected": "922.99",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-H Core Stub EV(含西岭尾款, 亿)",
+      "actual": "1256.13",
+      "expected": "1256.12",
+      "diff": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-A Core Stub EV(含西岭尾款, 亿)",
+      "actual": "1728.76",
+      "expected": "1728.75",
+      "diff": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-H 纯矿山隐含EV(中档, 亿)",
+      "actual": "1199.01",
+      "expected": "1199.00",
+      "diff": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-H 纯矿山隐含EV/Core TTM EBITDA(x)",
+      "actual": "8.46",
+      "expected": "8.46",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: All-A 纯矿山隐含EV/Core TTM EBITDA(x)",
+      "actual": "11.8",
+      "expected": "11.79",
+      "diff": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: H股15x@46t隐含国内金价(元/克)",
+      "actual": "762.9",
+      "expected": "762.9",
+      "diff": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "M2: A股15x@46t隐含国内金价(元/克)",
+      "actual": "905.4",
+      "expected": "905.4",
+      "diff": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 保守情景基线每股价值 < A股现价",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M3: 中性情景总含权每股价值区间检验",
+      "actual": "21.16",
+      "expected": "21.16",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 港股通个人20%红利税平价溢价线(%)",
+      "actual": "25.00",
+      "expected": "25.00",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 10%非居民企业税平价溢价线(%)",
+      "actual": "11.11111111111111111111111110",
+      "expected": "11.11",
+      "diff": "0.00111111111111111111111110",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: TTM 0.28元 A股股息率(%)",
+      "actual": "1.14",
+      "expected": "1.14",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: TTM 0.28元 港股通20%税后股息率(%)",
+      "actual": "1.58",
+      "expected": "1.58",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: TTM 0.28元 H20%反超A股(bps)",
+      "actual": "43.1",
+      "expected": "43.1",
+      "diff": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 4亿买A注销总股本比例(%)",
+      "actual": "0.3545942883365487473894691672",
+      "expected": "0.355",
+      "diff": "0.0004057116634512526105308328",
+      "status": "PASS"
+    },
+    {
+      "name": "M4: 4亿买H注销总股本比例(%)",
+      "actual": "0.6102953418156036163836550881",
+      "expected": "0.610",
+      "diff": "0.0002953418156036163836550881",
+      "status": "PASS"
+    },
+    {
+      "name": "M5: DIY-1 谐波PE < 山东黄金H (18.92x)",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M5: DIY-1 单位成本显著低于山东黄金449.85",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M5: DIY-1 净杠杆为负净现金(<0)",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M6: Core总EV跌至805.76亿时核心Stub残余清零",
+      "actual": "-0.0",
+      "expected": "0.00",
+      "diff": "0.00",
+      "status": "PASS"
+    }
+  ]
+}

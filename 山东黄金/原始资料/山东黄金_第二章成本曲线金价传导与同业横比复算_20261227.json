@@ -1,0 +1,1063 @@
+{
+  "meta": {
+    "chapter": "Chapter 2",
+    "title": "成本曲线、金价传导机制与全球/本土同业横比",
+    "freeze_date": "2026-12-24",
+    "precision": "28-digit Decimal",
+    "assertions_passed": 37,
+    "assertions_failed": 0
+  },
+  "module_1_cost_curve": {
+    "self_gold_series": {
+      "FY23": {
+        "rev_yi": 178.65,
+        "cost_yi": 91.28,
+        "prod_t": 41.78,
+        "sales_t": 39.62,
+        "asp_cny_g": 450.89,
+        "unit_cost_cny_g": 230.38,
+        "unit_gp_cny_g": 220.51,
+        "gm_pct": 48.91,
+        "source": "24AR p.18同比反推 & 23AR摘要 p.4"
+      },
+      "FY24": {
+        "rev_yi": 250.26,
+        "cost_yi": 132.51,
+        "prod_t": 46.17,
+        "sales_t": 45.24,
+        "asp_cny_g": 553.17,
+        "unit_cost_cny_g": 292.91,
+        "unit_gp_cny_g": 260.26,
+        "gm_pct": 47.05,
+        "source": "24AR p.18 / 25AR p.267"
+      },
+      "25H1": {
+        "rev_yi": 170.06,
+        "cost_yi": 81.37,
+        "prod_t": 24.71,
+        "sales_t": 23.6,
+        "asp_cny_g": 720.6,
+        "unit_cost_cny_g": 344.8,
+        "unit_gp_cny_g": 375.8,
+        "gm_pct": 52.15,
+        "source": "25H1 p.10/159/200"
+      },
+      "FY25": {
+        "rev_yi": 383.96,
+        "cost_yi": 189.78,
+        "prod_t": 48.89,
+        "sales_t": 48.39,
+        "asp_cny_g": 793.53,
+        "unit_cost_cny_g": 392.23,
+        "unit_gp_cny_g": 401.3,
+        "gm_pct": 50.57,
+        "source": "25AR p.18/267"
+      },
+      "26H1": {
+        "rev_yi": 205.58,
+        "cost_yi": 89.79,
+        "prod_t": 19.1,
+        "sales_t": 19.96,
+        "asp_cny_g": 1029.98,
+        "unit_cost_cny_g": 449.85,
+        "unit_gp_cny_g": 580.12,
+        "gm_pct": 56.32,
+        "source": "26H1 p.12/170"
+      }
+    },
+    "q3_2026_volume": {
+      "prod_9m26_t": 26.21,
+      "sales_9m26_t": 28.61,
+      "prod_26q3_t": 7.11,
+      "sales_26q3_t": 8.65
+    },
+    "stripped_mining_cost_structure": {
+      "FY24": {
+        "reported_gold_ind_yi": 599.67,
+        "ext_gold_plus_bar_yi": 465.35,
+        "stripped_mining_plus_byprod_yi": 134.32,
+        "implied_byprod_cost_yi": 8.3,
+        "reconciled_self_gold_cost_yi": 126.02,
+        "pure_raw_and_consumables_yi": 19.73,
+        "power_yi": 8.75,
+        "labor_yi": 17.26,
+        "outsourcing_yi": 27.23,
+        "moh_yi": 61.35
+      },
+      "FY25": {
+        "reported_gold_ind_yi": 728.23,
+        "ext_gold_plus_bar_yi": 529.86,
+        "stripped_mining_plus_byprod_yi": 198.37,
+        "implied_byprod_cost_yi": 8.59,
+        "reconciled_self_gold_cost_yi": 189.78,
+        "pure_raw_and_consumables_yi": 37.13,
+        "power_yi": 9.73,
+        "labor_yi": 20.85,
+        "outsourcing_yi": 52.57,
+        "moh_yi": 78.1
+      }
+    },
+    "outsourcing_growth_pct": {
+      "fy25_yoy": 93.05,
+      "fy23_to_fy25_cum": 230.93
+    },
+    "da_decomposition": {
+      "FY23": {
+        "tot_da_yi": 40.17,
+        "fa_depr_yi": 28.52,
+        "intang_amort_yi": 10.7,
+        "mining_right_amort_yi": null,
+        "ga_rd_da_yi": null,
+        "mining_cogs_da_yi": null,
+        "mining_cogs_da_cny_g": null
+      },
+      "FY24": {
+        "tot_da_yi": 49.95,
+        "fa_depr_yi": 36.18,
+        "intang_amort_yi": 12.53,
+        "mining_right_amort_yi": null,
+        "ga_rd_da_yi": 3.84,
+        "mining_cogs_da_yi": 46.11,
+        "mining_cogs_da_cny_g": 101.92
+      },
+      "25H1": {
+        "tot_da_yi": 30.8,
+        "fa_depr_yi": 23.57,
+        "intang_amort_yi": 6.46,
+        "mining_right_amort_yi": null,
+        "ga_rd_da_yi": 2.52,
+        "mining_cogs_da_yi": 28.29,
+        "mining_cogs_da_cny_g": 119.86
+      },
+      "FY25": {
+        "tot_da_yi": 72.87,
+        "fa_depr_yi": 52.83,
+        "intang_amort_yi": 18.46,
+        "mining_right_amort_yi": 17.35,
+        "ga_rd_da_yi": 5.03,
+        "mining_cogs_da_yi": 67.84,
+        "mining_cogs_da_cny_g": 140.2
+      },
+      "26H1": {
+        "tot_da_yi": 32.7,
+        "fa_depr_yi": 25.2,
+        "intang_amort_yi": 6.85,
+        "mining_right_amort_yi": 6.3,
+        "ga_rd_da_yi": 2.66,
+        "mining_cogs_da_yi": 30.05,
+        "mining_cogs_da_cny_g": 150.53
+      }
+    },
+    "ex_shanjin_core_decomp": {
+      "FY24": {
+        "consol_sales_t": 45.24,
+        "consol_unit_cost_cny_g": 292.91,
+        "sj_sales_t": 8.05,
+        "sj_unit_cost_post_ppa_cny_g": 145.4,
+        "sj_unit_cost_pre_ppa_cny_g": 126.25,
+        "ex_sj_core_sales_t": 37.19,
+        "ex_sj_core_cost_yi": 120.81,
+        "ex_sj_core_unit_cost_cny_g": 324.83,
+        "core_vs_sj_multiple_x": 2.23,
+        "ex_sj_core_unit_cost_after_parent_ppa_mid_cny_g": 314.08,
+        "ex_sj_core_unit_cost_after_parent_ppa_high_cny_g": 308.7
+      },
+      "FY25": {
+        "consol_sales_t": 48.39,
+        "consol_unit_cost_cny_g": 392.23,
+        "sj_sales_t": 7.11,
+        "sj_unit_cost_post_ppa_cny_g": 142.18,
+        "sj_unit_cost_pre_ppa_cny_g": 123.09,
+        "ex_sj_core_sales_t": 41.27,
+        "ex_sj_core_cost_yi": 179.67,
+        "ex_sj_core_unit_cost_cny_g": 435.31,
+        "core_vs_sj_multiple_x": 3.06,
+        "ex_sj_core_unit_cost_after_parent_ppa_mid_cny_g": 425.62,
+        "ex_sj_core_unit_cost_after_parent_ppa_high_cny_g": 420.77
+      },
+      "26H1": {
+        "consol_sales_t": 19.96,
+        "consol_unit_cost_cny_g": 449.85,
+        "sj_sales_t": 3.63,
+        "sj_unit_cost_post_ppa_cny_g": 163.69,
+        "sj_unit_cost_pre_ppa_cny_g": 145.64,
+        "ex_sj_core_sales_t": 16.33,
+        "ex_sj_core_cost_yi": 83.85,
+        "ex_sj_core_unit_cost_cny_g": 513.47,
+        "core_vs_sj_multiple_x": 3.14,
+        "ex_sj_core_unit_cost_after_parent_ppa_mid_cny_g": 501.22,
+        "ex_sj_core_unit_cost_after_parent_ppa_high_cny_g": 495.1
+      }
+    }
+  },
+  "module_2_dual_track_and_aisc": {
+    "global_aisc_benchmarks_2025_usd_oz": {
+      "q1_cutoff": 1415,
+      "median": 1608,
+      "q3_cutoff": 1980
+    },
+    "periods": {
+      "FY24": {
+        "track_a_accounting_cny_g": {
+          "unit_cogs": 292.91,
+          "unit_tax_add": 28.65,
+          "unit_res_tax_only": 22.99,
+          "unit_sga_rd_90pct": 75.8,
+          "unit_fin_exp": 50.58,
+          "unit_byprod_gp_credit": -22.15,
+          "pretax_breakeven_gross": 447.93,
+          "pretax_breakeven_net_byprod": 425.77,
+          "unit_perp_pretax_equiv": 12.43,
+          "ord_breakeven_net_byprod": 438.21,
+          "ord_breakeven_usd_oz_frozen_fx": 2033.0
+        },
+        "track_b_wgc_aisc_proxy": {
+          "cash_op_cost_gross_cny_g": 190.99,
+          "cash_op_cost_net_byprod_cny_g": 168.83,
+          "sust_capex_35pct_cny_g": 155.52,
+          "sust_capex_40pct_cny_g": 177.74,
+          "sust_capex_da_anchor_cny_g": 101.92,
+          "aisc_base_40pct_gross_cny_g": 473.17,
+          "aisc_base_40pct_gross_usd_oz_frozen": 2195.0,
+          "aisc_base_40pct_gross_usd_oz_period_fx": 2067.0,
+          "aisc_base_40pct_byprod_cny_g": 451.02,
+          "aisc_base_40pct_byprod_usd_oz_frozen": 2093.0,
+          "aisc_base_40pct_byprod_usd_oz_period_fx": 1970.0,
+          "aisc_da_anchor_gross_usd_oz_frozen": 1844.0,
+          "aisc_35pct_byprod_usd_oz_frozen": 1989.0
+        }
+      },
+      "FY25": {
+        "track_a_accounting_cny_g": {
+          "unit_cogs": 392.23,
+          "unit_tax_add": 45.88,
+          "unit_res_tax_only": 41.79,
+          "unit_sga_rd_90pct": 88.8,
+          "unit_fin_exp": 39.47,
+          "unit_byprod_gp_credit": -23.0,
+          "pretax_breakeven_gross": 566.38,
+          "pretax_breakeven_net_byprod": 543.37,
+          "unit_perp_pretax_equiv": 14.55,
+          "ord_breakeven_net_byprod": 557.93,
+          "ord_breakeven_usd_oz_frozen_fx": 2589.0
+        },
+        "track_b_wgc_aisc_proxy": {
+          "cash_op_cost_gross_cny_g": 252.02,
+          "cash_op_cost_net_byprod_cny_g": 229.02,
+          "sust_capex_35pct_cny_g": 93.52,
+          "sust_capex_40pct_cny_g": 106.88,
+          "sust_capex_da_anchor_cny_g": 140.21,
+          "aisc_base_40pct_gross_cny_g": 493.59,
+          "aisc_base_40pct_gross_usd_oz_frozen": 2290.0,
+          "aisc_base_40pct_gross_usd_oz_period_fx": 2149.0,
+          "aisc_base_40pct_byprod_cny_g": 470.58,
+          "aisc_base_40pct_byprod_usd_oz_frozen": 2183.0,
+          "aisc_base_40pct_byprod_usd_oz_period_fx": 2049.0,
+          "aisc_da_anchor_gross_usd_oz_frozen": 2445.0,
+          "aisc_35pct_byprod_usd_oz_frozen": 2121.0
+        }
+      },
+      "26H1": {
+        "track_a_accounting_cny_g": {
+          "unit_cogs": 449.85,
+          "unit_tax_add": 64.73,
+          "unit_res_tax_only": 58.07,
+          "unit_sga_rd_90pct": 92.99,
+          "unit_fin_exp": 42.39,
+          "unit_byprod_gp_credit": -63.03,
+          "pretax_breakeven_gross": 649.97,
+          "pretax_breakeven_net_byprod": 586.93,
+          "unit_perp_pretax_equiv": 17.12,
+          "ord_breakeven_net_byprod": 604.05,
+          "ord_breakeven_usd_oz_frozen_fx": 2803.0
+        },
+        "track_b_wgc_aisc_proxy": {
+          "cash_op_cost_gross_cny_g": 299.3,
+          "cash_op_cost_net_byprod_cny_g": 236.27,
+          "sust_capex_35pct_cny_g": 102.93,
+          "sust_capex_40pct_cny_g": 117.64,
+          "sust_capex_da_anchor_cny_g": 150.55,
+          "aisc_base_40pct_gross_cny_g": 574.66,
+          "aisc_base_40pct_gross_usd_oz_frozen": 2666.0,
+          "aisc_base_40pct_gross_usd_oz_period_fx": 2561.0,
+          "aisc_base_40pct_byprod_cny_g": 511.63,
+          "aisc_base_40pct_byprod_usd_oz_frozen": 2374.0,
+          "aisc_base_40pct_byprod_usd_oz_period_fx": 2280.0,
+          "aisc_da_anchor_gross_usd_oz_frozen": 2819.0,
+          "aisc_35pct_byprod_usd_oz_frozen": 2306.0
+        }
+      }
+    }
+  },
+  "module_3_taxes_and_funnel": {
+    "ghana_cardinal_namdini_cliff": {
+      "gold_3500": {
+        "au_usd_oz": 3500.0,
+        "new_royalty_pct": 8.5,
+        "delta_vs_5pct_pct": 3.5,
+        "per_oz_pretax_usd": 122.5,
+        "fy25_5p424t": {
+          "pretax_hit_yi": 1.43,
+          "ord_np_hit_yi": 0.79
+        },
+        "steady_8p0t": {
+          "pretax_hit_yi": 2.11,
+          "ord_np_hit_yi": 1.17
+        }
+      },
+      "gold_4300": {
+        "au_usd_oz": 4300.0,
+        "new_royalty_pct": 10.5,
+        "delta_vs_5pct_pct": 5.5,
+        "per_oz_pretax_usd": 236.5,
+        "fy25_5p424t": {
+          "pretax_hit_yi": 2.76,
+          "ord_np_hit_yi": 1.53
+        },
+        "steady_8p0t": {
+          "pretax_hit_yi": 4.08,
+          "ord_np_hit_yi": 2.25
+        }
+      },
+      "gold_4600": {
+        "au_usd_oz": 4600.0,
+        "new_royalty_pct": 12.0,
+        "delta_vs_5pct_pct": 7.0,
+        "per_oz_pretax_usd": 322.0,
+        "fy25_5p424t": {
+          "pretax_hit_yi": 3.76,
+          "ord_np_hit_yi": 2.08
+        },
+        "steady_8p0t": {
+          "pretax_hit_yi": 5.55,
+          "ord_np_hit_yi": 3.07
+        }
+      },
+      "gold_5000": {
+        "au_usd_oz": 5000.0,
+        "new_royalty_pct": 12.0,
+        "delta_vs_5pct_pct": 7.0,
+        "per_oz_pretax_usd": 350.0,
+        "fy25_5p424t": {
+          "pretax_hit_yi": 4.09,
+          "ord_np_hit_yi": 2.26
+        },
+        "steady_8p0t": {
+          "pretax_hit_yi": 6.04,
+          "ord_np_hit_yi": 3.33
+        }
+      }
+    },
+    "gold_100_cny_g_retention_funnel": {
+      "sd_normal_fy25_mix": {
+        "desc": "山东黄金_常态结构(FY25销量48.39t / 常态少数股东占比28.5%)",
+        "rev_delta_per_100_yi": 48.39,
+        "retention_up_pct": 48.49,
+        "retention_down_pct": 50.37,
+        "ord_np_up_yi": 23.46,
+        "ord_np_down_yi": -24.37,
+        "elasticity_up_pct_of_base": 55.45,
+        "elasticity_down_pct_of_base": -57.59,
+        "asymmetry_down_vs_up_ratio": 1.039
+      },
+      "sd_stress_26_mix": {
+        "desc": "山东黄金_26年压力结构(减产40t / 本部承压致MI占比升至42%)",
+        "rev_delta_per_100_yi": 40.0,
+        "retention_up_pct": 37.54,
+        "retention_down_pct": 41.41,
+        "ord_np_up_yi": 15.02,
+        "ord_np_down_yi": -16.56,
+        "elasticity_up_pct_of_base": 43.33,
+        "elasticity_down_pct_of_base": -47.81,
+        "asymmetry_down_vs_up_ratio": 1.103
+      },
+      "shanjin_intl": {
+        "desc": "山金国际(FY25销量7.11t / 低税低少数股东)",
+        "rev_delta_per_100_yi": 7.11,
+        "retention_up_pct": 66.62,
+        "retention_down_pct": 66.76,
+        "ord_np_up_yi": 4.74,
+        "ord_np_down_yi": -4.75,
+        "elasticity_up_pct_of_base": 15.94,
+        "elasticity_down_pct_of_base": -15.97,
+        "asymmetry_down_vs_up_ratio": 1.002
+      }
+    }
+  },
+  "module_4_hedging_and_leasing": {
+    "derivatives_and_sge_spread": {
+      "FY23": {
+        "pure_deriv_pnl_yi": -1.53,
+        "incl_tfl_pnl_yi": -5.04,
+        "unit_deriv_impact_cny_g": -3.87,
+        "realized_asp_cny_g": 450.89,
+        "net_deriv_realized_asp_cny_g": 447.02,
+        "sge_au9999_avg_cny_g": null,
+        "gross_spread_vs_sge_cny_g": null,
+        "net_spread_vs_sge_cny_g": null
+      },
+      "FY24": {
+        "pure_deriv_pnl_yi": -3.3,
+        "incl_tfl_pnl_yi": -3.32,
+        "unit_deriv_impact_cny_g": -7.3,
+        "realized_asp_cny_g": 553.17,
+        "net_deriv_realized_asp_cny_g": 545.88,
+        "sge_au9999_avg_cny_g": 548.49,
+        "gross_spread_vs_sge_cny_g": 4.68,
+        "net_spread_vs_sge_cny_g": -2.61
+      },
+      "25H1": {
+        "pure_deriv_pnl_yi": -4.97,
+        "incl_tfl_pnl_yi": -5.09,
+        "unit_deriv_impact_cny_g": -21.07,
+        "realized_asp_cny_g": 720.6,
+        "net_deriv_realized_asp_cny_g": 699.53,
+        "sge_au9999_avg_cny_g": 725.55,
+        "gross_spread_vs_sge_cny_g": -4.95,
+        "net_spread_vs_sge_cny_g": -26.02
+      },
+      "FY25": {
+        "pure_deriv_pnl_yi": -10.42,
+        "incl_tfl_pnl_yi": -10.44,
+        "unit_deriv_impact_cny_g": -21.54,
+        "realized_asp_cny_g": 793.53,
+        "net_deriv_realized_asp_cny_g": 772.0,
+        "sge_au9999_avg_cny_g": 798.12,
+        "gross_spread_vs_sge_cny_g": -4.59,
+        "net_spread_vs_sge_cny_g": -26.12
+      },
+      "26H1": {
+        "pure_deriv_pnl_yi": 0.96,
+        "incl_tfl_pnl_yi": 0.96,
+        "unit_deriv_impact_cny_g": 4.79,
+        "realized_asp_cny_g": 1029.98,
+        "net_deriv_realized_asp_cny_g": 1034.77,
+        "sge_au9999_avg_cny_g": 1058.39,
+        "gross_spread_vs_sge_cny_g": -28.41,
+        "net_spread_vs_sge_cny_g": -23.62
+      }
+    },
+    "gold_leasing_debt_migration_yi": {
+      "24YE": {
+        "st_borrow": 97.31,
+        "lt_borrow": 0.0,
+        "tfl_fv": 8.57,
+        "total_yi": 105.88
+      },
+      "25YE": {
+        "st_borrow": 123.15,
+        "lt_borrow": 9.64,
+        "tfl_fv": 0.0,
+        "total_yi": 132.79
+      },
+      "26H1": {
+        "st_borrow": 136.48,
+        "lt_borrow": 26.92,
+        "tfl_fv": 0.0,
+        "total_yi": 163.4
+      }
+    },
+    "cas24_26q3_audit": {
+      "effective_date": "2026-07-01",
+      "deriv_assets_26q3_yi": 0.89,
+      "shanjin_standalone_deriv_assets_26q3_yi": 0.89,
+      "deriv_liab_26q3_yi": 0.0,
+      "cash_flow_hedge_reserve_oci_9m26_yi": 0.0
+    }
+  },
+  "module_5_peer_benchmarking": {
+    "peers": [
+      {
+        "pool": "A_PureGold",
+        "label": "山东黄金 A",
+        "code": "600547.SH",
+        "mv_yi": 1128.05,
+        "net_debt_pen_yi": 691.34,
+        "perp_yi": 140.38,
+        "ev_pen_yi": 2030.23,
+        "ord_eq_yi": 320.53,
+        "np_ord_ttm_yi": 34.65,
+        "ebitda_ttm_yi": 205.49,
+        "pe_ord_ttm": 32.56,
+        "pb_ord": 3.52,
+        "ev_ebitda_ttm": 9.88,
+        "nd_ebitda_x": 3.36,
+        "capex_ocf_ttm_pct": 86.0,
+        "fcf_yield_pct": 1.94,
+        "au_25_t": 48.89,
+        "au_reserves_t": 615.96,
+        "ev_per_t_au_25_yi": 41.53,
+        "ev_per_t_res_wan": 32960.4,
+        "unit_cost_cny_g": 449.85,
+        "aisc_usd_oz": 2666.0,
+        "cost_basis": "26H1财报自产金单位成本449.85(剔除山金后~513) / WGC AISC Proxy(Co-Prod $2,666 / By-Prod $2,374)"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "山东黄金 H",
+        "code": "01787.HK",
+        "mv_yi": 655.42,
+        "net_debt_pen_yi": 691.34,
+        "perp_yi": 140.38,
+        "ev_pen_yi": 1557.6,
+        "ord_eq_yi": 320.53,
+        "np_ord_ttm_yi": 34.65,
+        "ebitda_ttm_yi": 205.49,
+        "pe_ord_ttm": 18.92,
+        "pb_ord": 2.04,
+        "ev_ebitda_ttm": 7.58,
+        "nd_ebitda_x": 3.36,
+        "capex_ocf_ttm_pct": 86.0,
+        "fcf_yield_pct": 3.33,
+        "au_25_t": 48.89,
+        "au_reserves_t": 615.96,
+        "ev_per_t_au_25_yi": 31.86,
+        "ev_per_t_res_wan": 25287.4,
+        "unit_cost_cny_g": 449.85,
+        "aisc_usd_oz": 2666.0,
+        "cost_basis": "同上，按H股全股本折算市值与穿透EV"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "山金国际",
+        "code": "000975.SZ",
+        "mv_yi": 708.66,
+        "net_debt_pen_yi": -23.84,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 704.0,
+        "ord_eq_yi": 166.74,
+        "np_ord_ttm_yi": 37.13,
+        "ebitda_ttm_yi": 63.8,
+        "pe_ord_ttm": 19.09,
+        "pb_ord": 4.25,
+        "ev_ebitda_ttm": 11.03,
+        "nd_ebitda_x": -0.37,
+        "capex_ocf_ttm_pct": 43.5,
+        "fcf_yield_pct": 4.25,
+        "au_25_t": 7.6,
+        "au_reserves_t": 149.48,
+        "ev_per_t_au_25_yi": 92.63,
+        "ev_per_t_res_wan": 47096.5,
+        "unit_cost_cny_g": 163.69,
+        "aisc_usd_oz": null,
+        "cost_basis": "26H1摊销后克金成本163.69(9M26为173.18);另含37.54亿大额存单未入现金"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "紫金黄金国际 H",
+        "code": "02259.HK",
+        "mv_yi": 2612.29,
+        "net_debt_pen_yi": -225.14,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 2424.95,
+        "ord_eq_yi": 626.09,
+        "np_ord_ttm_yi": 169.74,
+        "ebitda_ttm_yi": 333.94,
+        "pe_ord_ttm": 15.39,
+        "pb_ord": 4.17,
+        "ev_ebitda_ttm": 7.26,
+        "nd_ebitda_x": -0.67,
+        "capex_ocf_ttm_pct": null,
+        "fcf_yield_pct": 6.37,
+        "au_25_t": 46.9,
+        "au_reserves_t": null,
+        "ev_per_t_au_25_yi": 51.7,
+        "ev_per_t_res_wan": null,
+        "unit_cost_cny_g": 361.6,
+        "aisc_usd_oz": 1678.0,
+        "cost_basis": "26H1官方AISC $1,678/oz (按6.7040折361.6元/克); 净现金$3,358M(-225.14亿)"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "赤峰黄金 A",
+        "code": "600988.SH",
+        "mv_yi": 742.78,
+        "net_debt_pen_yi": -136.76,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 641.74,
+        "ord_eq_yi": 246.73,
+        "np_ord_ttm_yi": 33.09,
+        "ebitda_ttm_yi": 71.15,
+        "pe_ord_ttm": 22.45,
+        "pb_ord": 3.01,
+        "ev_ebitda_ttm": 9.02,
+        "nd_ebitda_x": -1.92,
+        "capex_ocf_ttm_pct": 56.2,
+        "fcf_yield_pct": 3.32,
+        "au_25_t": 14.51,
+        "au_reserves_t": 105.76,
+        "ev_per_t_au_25_yi": 44.23,
+        "ev_per_t_res_wan": 60678.9,
+        "unit_cost_cny_g": 403.33,
+        "aisc_usd_oz": 2293.0,
+        "cost_basis": "9M26单位成本403.33/官方AISC 494.31元/克($2,293/oz@6.704);总股本含10月定增"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "赤峰黄金 H",
+        "code": "06693.HK",
+        "mv_yi": 567.12,
+        "net_debt_pen_yi": -136.76,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 466.08,
+        "ord_eq_yi": 246.73,
+        "np_ord_ttm_yi": 33.09,
+        "ebitda_ttm_yi": 71.15,
+        "pe_ord_ttm": 17.14,
+        "pb_ord": 2.3,
+        "ev_ebitda_ttm": 6.55,
+        "nd_ebitda_x": -1.92,
+        "capex_ocf_ttm_pct": 56.2,
+        "fcf_yield_pct": 4.35,
+        "au_25_t": 14.51,
+        "au_reserves_t": 105.76,
+        "ev_per_t_au_25_yi": 32.12,
+        "ev_per_t_res_wan": 44069.8,
+        "unit_cost_cny_g": 403.33,
+        "aisc_usd_oz": 2293.0,
+        "cost_basis": "同上，按H股全股本折算市值与穿透EV(含定增募资备考净现金136.76亿)"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "招金矿业 H",
+        "code": "01818.HK",
+        "mv_yi": 492.73,
+        "net_debt_pen_yi": 236.53,
+        "perp_yi": 66.47,
+        "ev_pen_yi": 775.68,
+        "ord_eq_yi": 202.3,
+        "np_ord_ttm_yi": 32.44,
+        "ebitda_ttm_yi": 76.88,
+        "pe_ord_ttm": 15.19,
+        "pb_ord": 2.44,
+        "ev_ebitda_ttm": 10.09,
+        "nd_ebitda_x": 3.08,
+        "capex_ocf_ttm_pct": 42.4,
+        "fcf_yield_pct": 6.96,
+        "au_25_t": 19.79,
+        "au_reserves_t": 521.24,
+        "ev_per_t_au_25_yi": 39.2,
+        "ev_per_t_res_wan": 14881.5,
+        "unit_cost_cny_g": 322.97,
+        "aisc_usd_oz": null,
+        "cost_basis": "26H1境内克金成本322.97元/克(海外$1,838/oz);同口径穿透66.47亿永续债及利息"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "Newmont",
+        "code": "NEM.N",
+        "mv_yi": 7572.16,
+        "net_debt_pen_yi": -250.73,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 7333.16,
+        "ord_eq_yi": 2391.65,
+        "np_ord_ttm_yi": 619.45,
+        "ebitda_ttm_yi": 1120.17,
+        "pe_ord_ttm": 12.22,
+        "pb_ord": 3.17,
+        "ev_ebitda_ttm": 6.55,
+        "nd_ebitda_x": -0.22,
+        "capex_ocf_ttm_pct": 23.1,
+        "fcf_yield_pct": 8.92,
+        "au_25_t": 183.17,
+        "au_reserves_t": 3676.4,
+        "ev_per_t_au_25_yi": 40.03,
+        "ev_per_t_res_wan": 19946.6,
+        "unit_cost_cny_g": 402.84,
+        "aisc_usd_oz": 1869.0,
+        "cost_basis": "9M26 Co-Product AISC $1,869/oz (By-Product $1,365/oz);归母产量183.17t"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "Barrick Mining",
+        "code": "B.N",
+        "mv_yi": 3898.73,
+        "net_debt_pen_yi": -60.94,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 4492.71,
+        "ord_eq_yi": 1848.56,
+        "np_ord_ttm_yi": 438.58,
+        "ebitda_ttm_yi": 991.99,
+        "pe_ord_ttm": 8.89,
+        "pb_ord": 2.11,
+        "ev_ebitda_ttm": 4.53,
+        "nd_ebitda_x": -0.06,
+        "capex_ocf_ttm_pct": 48.5,
+        "fcf_yield_pct": 8.38,
+        "au_25_t": 101.24,
+        "au_reserves_t": 2643.8,
+        "ev_per_t_au_25_yi": 44.38,
+        "ev_per_t_res_wan": 16993.4,
+        "unit_cost_cny_g": 394.65,
+        "aisc_usd_oz": 1831.0,
+        "cost_basis": "9M26 AISC $1,831/oz (Q3 $1,911/oz); 净现金$909M但MI 97.69B$较重"
+      },
+      {
+        "pool": "A_PureGold",
+        "label": "Agnico Eagle",
+        "code": "AEM.N",
+        "mv_yi": 5810.75,
+        "net_debt_pen_yi": -220.23,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 5590.52,
+        "ord_eq_yi": 1985.51,
+        "np_ord_ttm_yi": 413.76,
+        "ebitda_ttm_yi": 734.64,
+        "pe_ord_ttm": 14.04,
+        "pb_ord": 2.93,
+        "ev_ebitda_ttm": 7.61,
+        "nd_ebitda_x": -0.3,
+        "capex_ocf_ttm_pct": 42.5,
+        "fcf_yield_pct": 4.88,
+        "au_25_t": 107.23,
+        "au_reserves_t": 1724.4,
+        "ev_per_t_au_25_yi": 52.14,
+        "ev_per_t_res_wan": 32420.1,
+        "unit_cost_cny_g": 329.56,
+        "aisc_usd_oz": 1529.0,
+        "cost_basis": "9M26 By-Product AISC $1,529/oz (Co-Product $1,613/oz); Tier-1司法区+0 MI"
+      },
+      {
+        "pool": "B_MultiMetal",
+        "label": "中金黄金 A",
+        "code": "600489.SH",
+        "mv_yi": 946.68,
+        "net_debt_pen_yi": 78.22,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 1097.2,
+        "ord_eq_yi": 338.56,
+        "np_ord_ttm_yi": 69.44,
+        "ebitda_ttm_yi": 138.72,
+        "pe_ord_ttm": 13.63,
+        "pb_ord": 2.8,
+        "ev_ebitda_ttm": 7.91,
+        "nd_ebitda_x": 0.56,
+        "capex_ocf_ttm_pct": null,
+        "fcf_yield_pct": 5.28,
+        "au_25_t": 18.4,
+        "au_reserves_t": null,
+        "ev_per_t_au_25_yi": null,
+        "ev_per_t_res_wan": null,
+        "unit_cost_cny_g": null,
+        "aisc_usd_oz": null,
+        "cost_basis": "含矿产铜6.62万t(采矿业整体毛利率53.9%); 未单拆矿产金克金成本"
+      },
+      {
+        "pool": "B_MultiMetal",
+        "label": "紫金矿业 A",
+        "code": "601899.SH",
+        "mv_yi": 6663.65,
+        "net_debt_pen_yi": 837.64,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 7967.29,
+        "ord_eq_yi": 2124.74,
+        "np_ord_ttm_yi": 714.43,
+        "ebitda_ttm_yi": 1375.95,
+        "pe_ord_ttm": 9.33,
+        "pb_ord": 3.14,
+        "ev_ebitda_ttm": 5.79,
+        "nd_ebitda_x": 0.61,
+        "capex_ocf_ttm_pct": null,
+        "fcf_yield_pct": 10.93,
+        "au_25_t": 90.0,
+        "au_reserves_t": null,
+        "ev_per_t_au_25_yi": null,
+        "ev_per_t_res_wan": null,
+        "unit_cost_cny_g": 298.53,
+        "aisc_usd_oz": null,
+        "cost_basis": "9M26矿产金加权成本298.53元/克($1,385/oz);铜金锂多元巨头"
+      },
+      {
+        "pool": "B_MultiMetal",
+        "label": "紫金矿业 H",
+        "code": "02899.HK",
+        "mv_yi": 5682.23,
+        "net_debt_pen_yi": 837.64,
+        "perp_yi": 0.0,
+        "ev_pen_yi": 6985.87,
+        "ord_eq_yi": 2124.74,
+        "np_ord_ttm_yi": 714.43,
+        "ebitda_ttm_yi": 1375.95,
+        "pe_ord_ttm": 7.95,
+        "pb_ord": 2.67,
+        "ev_ebitda_ttm": 5.08,
+        "nd_ebitda_x": 0.61,
+        "capex_ocf_ttm_pct": null,
+        "fcf_yield_pct": 12.82,
+        "au_25_t": 90.0,
+        "au_reserves_t": null,
+        "ev_per_t_au_25_yi": null,
+        "ev_per_t_res_wan": null,
+        "unit_cost_cny_g": 298.53,
+        "aisc_usd_oz": null,
+        "cost_basis": "同上，按H股折算总市值(含铜109万t等非金资产)"
+      }
+    ],
+    "zhaojin_ex_other_curr_liab_sensitivity": {
+      "net_debt_ex_ocl_yi": 204.01,
+      "ev_ex_ocl_yi": 743.16,
+      "ev_ebitda_ex_ocl_x": 9.67
+    }
+  },
+  "checks": [
+    {
+      "name": "M0_立项汇率HKD/CNY",
+      "actual": "0.85545",
+      "expected": "0.85545",
+      "diff": "0.00000",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_立项汇率USD/CNY",
+      "actual": "6.7040",
+      "expected": "6.7040",
+      "diff": "0.0000",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_全A市值(亿)",
+      "actual": "1128.0497547675",
+      "expected": "1128.05",
+      "diff": "0.0002452325",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_全H市值(亿)",
+      "actual": "655.42037206119975",
+      "expected": "655.42",
+      "diff": "0.00037206119975",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_26Q3普通股权益(亿)",
+      "actual": "320.53",
+      "expected": "320.53",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_26Q3含永续净债(亿)",
+      "actual": "691.34",
+      "expected": "691.34",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_TTM普通股归母净利(亿)",
+      "actual": "34.65",
+      "expected": "34.65",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_TTM_EBITDA估(亿)",
+      "actual": "205.49",
+      "expected": "205.49",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_TTM_TrueFCFE(亿)",
+      "actual": "-15.57",
+      "expected": "-15.57",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_Ch1_FY25自产金单位成本",
+      "actual": "392.23",
+      "expected": "392.23",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M0_Ch1_26H1自产金单位成本",
+      "actual": "449.85",
+      "expected": "449.85",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_FY23_GM匹配24AR倒推(48.91%)",
+      "actual": "48.91",
+      "expected": "48.91",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_FY24单位成本",
+      "actual": "292.91",
+      "expected": "292.91",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_25H1单位成本",
+      "actual": "344.8",
+      "expected": "344.80",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_FY25单位成本",
+      "actual": "392.23",
+      "expected": "392.23",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_26H1单位成本",
+      "actual": "449.85",
+      "expected": "449.85",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_单位成本26H1较FY23涨幅(%)",
+      "actual": "95.26434586335619411407240210",
+      "expected": "95.26",
+      "diff": "0.00434586335619411407240210",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_单位成本26H1较FY24涨幅(%)",
+      "actual": "53.57959782868457888088491350",
+      "expected": "53.58",
+      "diff": "0.00040217131542111911508650",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_单位成本26H1同比涨幅(%)",
+      "actual": "30.46693735498839907192575410",
+      "expected": "30.47",
+      "diff": "0.00306264501160092807424590",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_FY25剥壳后矿产总成本勾稽自产金+伴生矿",
+      "actual": "189.78",
+      "expected": "189.78",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_外包费用FY25同比增速(%)",
+      "actual": "93.05080303617914322120702810",
+      "expected": "93.05",
+      "diff": "0.00080303617914322120702810",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_外包费用2年累计增速(%)",
+      "actual": "230.9252779031507755605117233",
+      "expected": "230.92",
+      "diff": "0.0052779031507755605117233",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_FY25总DA(亿)",
+      "actual": "72.87",
+      "expected": "72.87",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_26H1总DA(亿)",
+      "actual": "32.7",
+      "expected": "32.70",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M1_26H1剔除山金核心盘单位成本破500",
+      "actual": "513.47",
+      "expected": "513.46",
+      "diff": "0.01",
+      "status": "PASS"
+    },
+    {
+      "name": "M2_26H1单位资源税跃升(元/克)",
+      "actual": "58.07",
+      "expected": "58.07",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M2_26H1_AISC_CoProd_冻结汇率高于Q3阈值1980",
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "M3_加纳4600美元8吨满格增负普通股归母(亿)",
+      "actual": "3.07",
+      "expected": "3.07",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4_FY25衍生品净亏损(亿)",
+      "actual": "-10.42",
+      "expected": "-10.42",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4_26H1衍生品净收益(亿)",
+      "actual": "0.96",
+      "expected": "0.96",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M4_26H1黄金租赁全额转入摊余成本借款余额(亿)",
+      "actual": "163.40",
+      "expected": "163.40",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_山东黄金A穿透EV(亿)",
+      "actual": "2030.23",
+      "expected": "2030.23",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_山东黄金H穿透EV(亿)",
+      "actual": "1557.6",
+      "expected": "1557.60",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_紫金黄金国际EV/EBITDA对齐第四章(7.26x)",
+      "actual": "7.26",
+      "expected": "7.26",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_Newmont_EV/EBITDA对齐第四章(6.55x)",
+      "actual": "6.55",
+      "expected": "6.55",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_Agnico_PE对齐第四章(14.04x)",
+      "actual": "14.04",
+      "expected": "14.04",
+      "diff": "0.00",
+      "status": "PASS"
+    },
+    {
+      "name": "M5_招金穿透永续债净杠杆高于1.5x",
+      "actual": "3.08",
+      "expected": "3.08",
+      "diff": "0.00",
+      "status": "PASS"
+    }
+  ]
+}
