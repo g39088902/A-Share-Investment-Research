@@ -1,0 +1,1301 @@
+{
+  "meta": {
+    "company": "锦江酒店",
+    "codes": [
+      "600754.SH",
+      "900934.SH"
+    ],
+    "chapter": "第三章：资产负债表排雷 —— 112 亿商誉、22 亿闲置募资、98.6 亿欧元担保与 True FCFE",
+    "price_date": "2026-12-25",
+    "checks_passed": 112,
+    "checks_failed": 0
+  },
+  "tangible_equity_and_hidden_liabilities": {
+    "tangible_eq_series": {
+      "24YE": {
+        "gw_plus_intang_b": 182.39,
+        "gw_plus_intang_pct_eq": 118.37,
+        "tangible_attr_eq_b": -28.3
+      },
+      "25YE": {
+        "gw_plus_intang_b": 187.04,
+        "gw_plus_intang_pct_eq": 116.86,
+        "tangible_attr_eq_b": -26.99
+      },
+      "26H1": {
+        "gw_plus_intang_b": 182.26,
+        "gw_plus_intang_pct_eq": 114.11,
+        "tangible_attr_eq_b": -22.54
+      },
+      "26Q3": {
+        "gw_plus_intang_b": 180.23,
+        "gw_plus_intang_pct_eq": 114.13,
+        "tangible_attr_eq_b": -22.32
+      }
+    },
+    "litigation_frozen_24_25_26h1_m": [
+      1171.36,
+      4506.89,
+      4845.6
+    ],
+    "put_option_sarovar_hp_26h1_m": 15302.34,
+    "dta_loss_26h1_b": 13.17,
+    "dta_loss_pct_of_net_dta": 91.62,
+    "unrec_loss_26h1_b": 21.85
+  },
+  "goodwill_and_gdl_stress": {
+    "cgu_summary": {
+      "GDL": {
+        "24YE_carrying_b": 98.28,
+        "24YE_rec_b": 120.01,
+        "24YE_headroom_b": 21.73,
+        "24YE_headroom_pct": 22.11,
+        "25YE_carrying_b": 112.26,
+        "25YE_rec_b": 123.79,
+        "25YE_headroom_b": 11.52,
+        "25YE_headroom_pct": 10.27
+      },
+      "Keystone": {
+        "24YE_carrying_b": 110.7,
+        "24YE_rec_b": 141.03,
+        "24YE_headroom_b": 30.33,
+        "24YE_headroom_pct": 27.39,
+        "25YE_carrying_b": 107.06,
+        "25YE_rec_b": 147.2,
+        "25YE_headroom_b": 40.14,
+        "25YE_headroom_pct": 37.49
+      },
+      "维也纳&百岁村": {
+        "24YE_carrying_b": 33.59,
+        "24YE_rec_b": 48.88,
+        "24YE_headroom_b": 15.29,
+        "24YE_headroom_pct": 45.52,
+        "25YE_carrying_b": 30.39,
+        "25YE_rec_b": 50.0,
+        "25YE_headroom_b": 19.61,
+        "25YE_headroom_pct": 64.53
+      },
+      "上海齐程": {
+        "24YE_carrying_b": 4.45,
+        "24YE_rec_b": 13.77,
+        "24YE_headroom_b": 9.32,
+        "24YE_headroom_pct": 209.64,
+        "25YE_carrying_b": 4.35,
+        "25YE_rec_b": 14.19,
+        "25YE_headroom_b": 9.84,
+        "25YE_headroom_pct": 226.51
+      }
+    },
+    "gdl_rollback_tests": [
+      {
+        "wacc_anchor_pct": 8.5,
+        "pv_drop_pct": -7.54,
+        "pv_drop_b": 9.33,
+        "headroom_eaten_pct": 81.0,
+        "remaining_headroom_b": 2.19,
+        "wacc_plus100bps_impairment_b": 5.17
+      },
+      {
+        "wacc_anchor_pct": 9.5,
+        "pv_drop_pct": -6.87,
+        "pv_drop_b": 8.51,
+        "headroom_eaten_pct": 73.8,
+        "remaining_headroom_b": 3.02,
+        "wacc_plus100bps_impairment_b": 3.23
+      },
+      {
+        "wacc_anchor_pct": 10.5,
+        "pv_drop_pct": -6.35,
+        "pv_drop_b": 7.86,
+        "headroom_eaten_pct": 68.2,
+        "remaining_headroom_b": 3.67,
+        "wacc_plus100bps_impairment_b": 1.69
+      }
+    ],
+    "gdl_4x4_impairment_matrix_wacc95": [
+      {
+        "delta_wacc_bps": 0,
+        "cells": [
+          {
+            "cf_shock_pct": 0,
+            "rec_b": 123.79,
+            "headroom_or_deficit_b": 11.52,
+            "impairment_b": 0.0
+          },
+          {
+            "cf_shock_pct": -10,
+            "rec_b": 111.41,
+            "headroom_or_deficit_b": -0.85,
+            "impairment_b": 0.85
+          },
+          {
+            "cf_shock_pct": -20,
+            "rec_b": 99.03,
+            "headroom_or_deficit_b": -13.23,
+            "impairment_b": 13.23
+          },
+          {
+            "cf_shock_pct": -30,
+            "rec_b": 86.65,
+            "headroom_or_deficit_b": -25.61,
+            "impairment_b": 25.61
+          }
+        ]
+      },
+      {
+        "delta_wacc_bps": 50,
+        "cells": [
+          {
+            "cf_shock_pct": 0,
+            "rec_b": 115.95,
+            "headroom_or_deficit_b": 3.69,
+            "impairment_b": 0.0
+          },
+          {
+            "cf_shock_pct": -10,
+            "rec_b": 104.35,
+            "headroom_or_deficit_b": -7.91,
+            "impairment_b": 7.91
+          },
+          {
+            "cf_shock_pct": -20,
+            "rec_b": 92.76,
+            "headroom_or_deficit_b": -19.5,
+            "impairment_b": 19.5
+          },
+          {
+            "cf_shock_pct": -30,
+            "rec_b": 81.16,
+            "headroom_or_deficit_b": -31.1,
+            "impairment_b": 31.1
+          }
+        ]
+      },
+      {
+        "delta_wacc_bps": 100,
+        "cells": [
+          {
+            "cf_shock_pct": 0,
+            "rec_b": 109.03,
+            "headroom_or_deficit_b": -3.23,
+            "impairment_b": 3.23
+          },
+          {
+            "cf_shock_pct": -10,
+            "rec_b": 98.13,
+            "headroom_or_deficit_b": -14.13,
+            "impairment_b": 14.13
+          },
+          {
+            "cf_shock_pct": -20,
+            "rec_b": 87.23,
+            "headroom_or_deficit_b": -25.04,
+            "impairment_b": 25.04
+          },
+          {
+            "cf_shock_pct": -30,
+            "rec_b": 76.32,
+            "headroom_or_deficit_b": -35.94,
+            "impairment_b": 35.94
+          }
+        ]
+      },
+      {
+        "delta_wacc_bps": 150,
+        "cells": [
+          {
+            "cf_shock_pct": 0,
+            "rec_b": 102.89,
+            "headroom_or_deficit_b": -9.37,
+            "impairment_b": 9.37
+          },
+          {
+            "cf_shock_pct": -10,
+            "rec_b": 92.6,
+            "headroom_or_deficit_b": -19.66,
+            "impairment_b": 19.66
+          },
+          {
+            "cf_shock_pct": -20,
+            "rec_b": 82.31,
+            "headroom_or_deficit_b": -29.95,
+            "impairment_b": 29.95
+          },
+          {
+            "cf_shock_pct": -30,
+            "rec_b": 72.02,
+            "headroom_or_deficit_b": -40.24,
+            "impairment_b": 40.24
+          }
+        ]
+      }
+    ],
+    "gdl_headroom_25ye_cny_b": 11.52,
+    "gdl_headroom_25ye_eur_b": 1.4,
+    "gdl_headroom_at_spot71619_b": 10.02,
+    "consol_vs_parent_ret_earn_26h1_b": [
+      38.39,
+      51.44
+    ]
+  },
+  "cash_parent_and_finco": {
+    "cash_26h1_layers_b": {
+      "gross": 85.92,
+      "broad_incl_noncur_td": 87.72,
+      "free_l1_ex_ipo_restr": 63.3,
+      "free_l2_ex_coll": 44.2,
+      "free_l3_ex_dep": 34.89
+    },
+    "ipo_weighted_yield_pct": 1.1294,
+    "parent_cash_26h1_b": 22.23,
+    "parent_ipo_frozen_26h1_b": 19.18,
+    "parent_free_cash_26h1_b": 3.06,
+    "parent_ext_free_cash_26h1_b": 1.33,
+    "parent_internal_pool_24_25_26h1_b": [
+      9.01,
+      31.02,
+      29.01
+    ],
+    "finco_dep_share_of_finco_liab_pct": 34.66,
+    "fx_bank_cash_26h1_b": 6.13,
+    "eur_debt_vs_fx_cash_x": 18.73
+  },
+  "debt_maturity_and_guarantees": {
+    "undiscounted_26h1_b": {
+      "fin_1y": 37.17,
+      "fin_plus_lease_1y": 50.97,
+      "fin_1_5y": 91.53,
+      "lease_tot": 86.89,
+      "lease_unrec_fin_cost": 15.68
+    },
+    "peak_28q1_eur_b": 6.794,
+    "peak_28q1_cny_b": 52.77,
+    "guar_261215_eur_b": 13.66,
+    "guar_261215_cny_b": 98.6,
+    "guar_usage_pct": 85.35
+  },
+  "ocf_and_true_fcfe": {
+    "wc_swing_26h1_b": 6.81,
+    "wc_share_of_ocf_delta_pct": 88.32,
+    "ocf_26q3_b": 12.58,
+    "minority_buyout_tot_24_26q3_b": 25.21,
+    "asset_disposal_tot_24_26q3_b": 31.02,
+    "fcfe_series_b": {
+      "FY23": {
+        "ocf_b": 51.62,
+        "capex_b": 8.0,
+        "lease_b": 17.33,
+        "net_fin_int_b": 2.65,
+        "apparent_fcf_b": 43.62,
+        "true_fcfe_consol_b": 23.64,
+        "mi_div_b": 2.23,
+        "true_fcfe_attr_b": 21.41
+      },
+      "FY24": {
+        "ocf_b": 35.62,
+        "capex_b": 9.82,
+        "lease_b": 18.54,
+        "net_fin_int_b": 3.72,
+        "apparent_fcf_b": 25.8,
+        "true_fcfe_consol_b": 3.54,
+        "mi_div_b": 3.26,
+        "true_fcfe_attr_b": 0.28
+      },
+      "FY25": {
+        "ocf_b": 33.01,
+        "capex_b": 18.45,
+        "lease_b": 14.69,
+        "net_fin_int_b": 2.77,
+        "apparent_fcf_b": 14.56,
+        "true_fcfe_consol_b": -2.9,
+        "mi_div_b": 0.59,
+        "true_fcfe_attr_b": -3.49
+      },
+      "25H1": {
+        "ocf_b": 13.31,
+        "capex_b": 6.88,
+        "lease_b": 7.6,
+        "net_fin_int_b": 1.49,
+        "apparent_fcf_b": 6.43,
+        "true_fcfe_consol_b": -2.66,
+        "mi_div_b": 0.0,
+        "true_fcfe_attr_b": -2.66
+      },
+      "26H1": {
+        "ocf_b": 21.03,
+        "capex_b": 10.09,
+        "lease_b": 6.74,
+        "net_fin_int_b": 1.2,
+        "apparent_fcf_b": 10.94,
+        "true_fcfe_consol_b": 3.0,
+        "mi_div_b": 0.46,
+        "true_fcfe_attr_b": 2.54
+      },
+      "TTM26Q3_est": {
+        "ocf_b": 38.72,
+        "capex_b": 17.55,
+        "lease_b": 13.83,
+        "net_fin_int_b": 2.56,
+        "apparent_fcf_b": 21.16,
+        "true_fcfe_consol_b": 4.78,
+        "mi_div_b": 0.6,
+        "true_fcfe_attr_b": 4.18
+      }
+    },
+    "dividend_stress_27e": [
+      {
+        "ocf_b": 30.0,
+        "cells": [
+          {
+            "capex_b": 18.0,
+            "true_fcfe_attr_b": -4.05,
+            "div_coverage_pct": 0.0,
+            "post_div_surplus_b": -9.49
+          },
+          {
+            "capex_b": 12.0,
+            "true_fcfe_attr_b": 1.95,
+            "div_coverage_pct": 35.9,
+            "post_div_surplus_b": -3.49
+          },
+          {
+            "capex_b": 8.0,
+            "true_fcfe_attr_b": 5.95,
+            "div_coverage_pct": 109.4,
+            "post_div_surplus_b": 0.51
+          }
+        ]
+      },
+      {
+        "ocf_b": 36.0,
+        "cells": [
+          {
+            "capex_b": 18.0,
+            "true_fcfe_attr_b": 1.95,
+            "div_coverage_pct": 35.9,
+            "post_div_surplus_b": -3.49
+          },
+          {
+            "capex_b": 12.0,
+            "true_fcfe_attr_b": 7.95,
+            "div_coverage_pct": 146.2,
+            "post_div_surplus_b": 2.51
+          },
+          {
+            "capex_b": 8.0,
+            "true_fcfe_attr_b": 11.95,
+            "div_coverage_pct": 219.7,
+            "post_div_surplus_b": 6.51
+          }
+        ]
+      },
+      {
+        "ocf_b": 42.0,
+        "cells": [
+          {
+            "capex_b": 18.0,
+            "true_fcfe_attr_b": 7.95,
+            "div_coverage_pct": 146.2,
+            "post_div_surplus_b": 2.51
+          },
+          {
+            "capex_b": 12.0,
+            "true_fcfe_attr_b": 13.95,
+            "div_coverage_pct": 256.5,
+            "post_div_surplus_b": 8.51
+          },
+          {
+            "capex_b": 8.0,
+            "true_fcfe_attr_b": 17.95,
+            "div_coverage_pct": 330.1,
+            "post_div_surplus_b": 12.51
+          }
+        ]
+      }
+    ]
+  },
+  "checks_passed_detail": [
+    {
+      "check": "冻结_B股折人民币(元)",
+      "calc": "10.278414",
+      "reported": "10.278414",
+      "diff": "4E-7",
+      "tol": "0.0001",
+      "ok": true
+    },
+    {
+      "check": "冻结_A股对B股溢价(%)",
+      "calc": "115.792056",
+      "reported": "115.790000",
+      "diff": "0.0020556923297968861653903",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "冻结_全A市值(亿元)",
+      "calc": "236.012603",
+      "reported": "236.010000",
+      "diff": "0.0026028716",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "冻结_混合市值(亿元)",
+      "calc": "217.446128",
+      "reported": "217.450000",
+      "diff": "0.003871912400000",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "冻结_全B市值(亿元)",
+      "calc": "109.370385",
+      "reported": "109.370000",
+      "diff": "0.000385352878832",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "冻结_26Q3_BVPS(元)",
+      "calc": "14.840199",
+      "reported": "14.840000",
+      "diff": "0.00019908381530609347114104",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "24YE_总资产=负债+权益",
+      "calc": "46109968568.560000",
+      "reported": "46109968568.560000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_总资产=负债+权益",
+      "calc": "45904903702.480000",
+      "reported": "45904903702.480000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_总资产=负债+权益",
+      "calc": "45040355849.200000",
+      "reported": "45040355849.200000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26Q3_总资产=负债+权益",
+      "calc": "45620738841.240000",
+      "reported": "45620738841.240000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "24YE_有形归母净资产(亿元)",
+      "calc": "-28.303548",
+      "reported": "-28.300000",
+      "diff": "0.0035482758",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_有形归母净资产(亿元)",
+      "calc": "-26.990907",
+      "reported": "-26.990000",
+      "diff": "0.0009071052",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_有形归母净资产(亿元)",
+      "calc": "-22.537639",
+      "reported": "-22.540000",
+      "diff": "0.0023611475",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3_有形归母净资产(亿元)",
+      "calc": "-22.317797",
+      "reported": "-22.320000",
+      "diff": "0.0022032473",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3_商誉无形占归母净资产(%)",
+      "calc": "114.133116",
+      "reported": "114.130000",
+      "diff": "0.0031164814114511781473143",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE受限资产分项加总",
+      "calc": "45499081.590000",
+      "reported": "45499081.590000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1受限资产分项加总",
+      "calc": "48786218.330000",
+      "reported": "48786218.330000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "诉讼冻结资金_24YE至26H1增幅(%)",
+      "calc": "313.671417",
+      "reported": "313.670000",
+      "diff": "0.0014168820439296257537410",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "24-25募资专户遭法院划扣合计(万元)",
+      "calc": "27.600000",
+      "reported": "27.600000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_欧印少数股看跌期权重分类至其他应付款",
+      "calc": "166701898.150000",
+      "reported": "166701898.150000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_欧印少数股看跌期权重分类至其他应付款",
+      "calc": "153023422.010000",
+      "reported": "153023422.010000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_已确认可抵扣亏损DTA占净列示DTA(%)",
+      "calc": "91.622114",
+      "reported": "91.620000",
+      "diff": "0.00211387234982018536687224",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_未确认DTA可抵扣亏损到期分项加总",
+      "calc": "2184867240.360000",
+      "reported": "2184867240.360000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_可抵扣亏损DTA隐含平均税率(%)",
+      "calc": "25.577326",
+      "reported": "25.580000",
+      "diff": "0.00267367224106147291364869",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_全额减值商誉加总",
+      "calc": "43912174.440000",
+      "reported": "43912174.440000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_合并商誉净值勾稽",
+      "calc": "11643527119.500000",
+      "reported": "11643527119.500000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_商誉原值勾稽",
+      "calc": "11687439293.940000",
+      "reported": "11687439293.940000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_Keystone占商誉净值(%)",
+      "calc": "49.528590",
+      "reported": "49.530000",
+      "diff": "0.00141035664420775431853023",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_GDL占商誉净值(%)",
+      "calc": "41.049670",
+      "reported": "41.050000",
+      "diff": "0.00033030038368349248039899",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_GDL商誉期末余额勾稽",
+      "calc": "4491852295.140000",
+      "reported": "4491852295.140000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_合并商誉净值勾稽",
+      "calc": "11355749990.700000",
+      "reported": "11355749990.700000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "24YE_不确定寿命品牌加总",
+      "calc": "6059106205.670000",
+      "reported": "6059106205.670000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_不确定寿命品牌加总",
+      "calc": "6262235935.590000",
+      "reported": "6262235935.590000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_GDL品牌余额倒算(亿元)",
+      "calc": "23.922502",
+      "reported": "23.920000",
+      "diff": "0.0025024067",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "24YE_四大CGU账面价值加总",
+      "calc": "24702477411.470000",
+      "reported": "24702477411.470000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "24YE_四大CGU可收回金额加总",
+      "calc": "32368858256.890000",
+      "reported": "32368858256.890000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_四大CGU账面价值加总",
+      "calc": "25405914485.200000",
+      "reported": "25405914485.200000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25YE_四大CGU可收回金额加总",
+      "calc": "33517780050.000000",
+      "reported": "33517780050.000000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "GDL_24YE安全垫(亿元)",
+      "calc": "21.726265",
+      "reported": "21.730000",
+      "diff": "0.0037346331",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_25YE安全垫(亿元)",
+      "calc": "11.524666",
+      "reported": "11.520000",
+      "diff": "0.0046659456",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_25YE安全垫比例(%)",
+      "calc": "10.265762",
+      "reported": "10.270000",
+      "diff": "0.00423823292995119540877112",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_25YE欧元安全垫(亿欧@8.2355)",
+      "calc": "1.399389",
+      "reported": "1.400000",
+      "diff": "0.000611262752716896363305203",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_25YE商誉加品牌合计(亿元)",
+      "calc": "73.181654",
+      "reported": "73.180000",
+      "diff": "0.0016535953",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "三大WACC锚下参数回退均吞噬68%-82%安全垫",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "三大WACC锚下+100bps均直接击穿11.52亿安全垫",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "GDL_25YE安全垫折算现汇7.1619(亿元)",
+      "calc": "10.022282",
+      "reported": "10.020000",
+      "diff": "0.00228219729131685993564447",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_25YE人民币安全垫汇率缩水幅度(%)",
+      "calc": "-13.036246",
+      "reported": "-13.040000",
+      "diff": "0.00375447756663226276485945",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "合并未分配利润低于母公司(孰低原则紧约束端)",
+      "ok": true,
+      "detail": "26H1合并38.39亿 < 母公司51.44亿"
+    },
+    {
+      "check": "26H1_定增闲置专款=定存+专户",
+      "calc": "2213827700.000000",
+      "reported": "2213827700.000000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_广义含非流动存款(亿元)",
+      "calc": "87.721509",
+      "reported": "87.720000",
+      "diff": "0.0015088920",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_一层剥壳自由经营现金(亿元)",
+      "calc": "63.297131",
+      "reported": "63.300000",
+      "diff": "0.0028691068",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_二层剥壳剔代收款后(亿元)",
+      "calc": "44.198567",
+      "reported": "44.200000",
+      "diff": "0.0014325414",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_三层剥壳剔代收押金后(亿元)",
+      "calc": "34.890762",
+      "reported": "34.890000",
+      "diff": "0.0007620862",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_酒店装修升级募投进度(%)",
+      "calc": "18.799809",
+      "reported": "18.800000",
+      "diff": "0.00019108823830514431298703",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_17亿定增定存加权收益率(%)",
+      "calc": "1.129412",
+      "reported": "1.130000",
+      "diff": "0.000588235294117647058823529",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_母公司名下定增冻款(亿元)",
+      "calc": "19.177472",
+      "reported": "19.180000",
+      "diff": "0.0025280000",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_母公司名下定增冻款占母公司现金(%)",
+      "calc": "86.258339",
+      "reported": "86.260000",
+      "diff": "0.00166052867401830562469142",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_母公司真实自由现金(亿元)",
+      "calc": "3.055128",
+      "reported": "3.060000",
+      "diff": "0.0048715146",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_母公司外部商业银行自由现金(亿元)",
+      "calc": "1.325663",
+      "reported": "1.330000",
+      "diff": "0.0043373724",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_母公司真实自由现金(亿元)",
+      "calc": "8.588300",
+      "reported": "8.590000",
+      "diff": "0.0016997320",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_母公司内部拆入资金池(亿元)",
+      "calc": "31.018373",
+      "reported": "31.020000",
+      "diff": "0.0016269458",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_母公司内部拆入资金池(亿元)",
+      "calc": "29.013936",
+      "reported": "29.010000",
+      "diff": "0.0039356918",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "25YE_内部拆入资金池较24YE增幅(%)",
+      "calc": "244.393228",
+      "reported": "244.390000",
+      "diff": "0.0032282874372911027642667",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_财务公司存款本金与风险报告400714万勾稽(万元)",
+      "calc": "400713.945317",
+      "reported": "400714.000000",
+      "diff": "0.054683",
+      "tol": "0.5",
+      "ok": true
+    },
+    {
+      "check": "26H1_上市公司存款占财务公司总负债(%)",
+      "calc": "34.661215",
+      "reported": "34.660000",
+      "diff": "0.00121528187537466006221042",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_财务公司存款占公司自由经营现金(%)",
+      "calc": "63.366767",
+      "reported": "63.370000",
+      "diff": "0.00323290027835975298357238",
+      "tol": "0.10",
+      "ok": true
+    },
+    {
+      "check": "FY25_财务公司存款隐含年化收益率(%)",
+      "calc": "1.205117",
+      "reported": "1.210000",
+      "diff": "0.004882757693409628265680323",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_MasterMelon欧元借款折人民币",
+      "calc": "2334790260.000000",
+      "reported": "2334790260.000000",
+      "diff": "0.0000",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "MasterMelon额外利差年多付(万欧_35bps)",
+      "calc": "105.210000",
+      "reported": "105.210000",
+      "diff": "0E-8",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "MasterMelon额外利差年多付(万欧_50bps)",
+      "calc": "150.300000",
+      "reported": "150.300000",
+      "diff": "0E-8",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_全部外币银行存款合计(亿元)",
+      "calc": "6.127267",
+      "reported": "6.130000",
+      "diff": "0.0027328024",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_境外有息债/全部外币现金倍数(x)",
+      "calc": "18.727169",
+      "reported": "18.730000",
+      "diff": "0.00283090105076438685778785",
+      "tol": "0.05",
+      "ok": true
+    },
+    {
+      "check": "26H1_境外有息债/欧元现金倍数(x)",
+      "calc": "23.477266",
+      "reported": "23.480000",
+      "diff": "0.00273444929601875061958119",
+      "tol": "0.05",
+      "ok": true
+    },
+    {
+      "check": "26H1_表观纯金融净负债(亿元)",
+      "calc": "40.193004",
+      "reported": "40.190000",
+      "diff": "0.0030039381",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_剥离闲置募资及受限后真实净负债(亿元)",
+      "calc": "62.819143",
+      "reported": "62.820000",
+      "diff": "0.0008568786",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_1年内未折现纯金融还本付息(亿元)",
+      "calc": "37.174881",
+      "reported": "37.170000",
+      "diff": "0.0048812494",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_1年内未折现金融+租赁(亿元)",
+      "calc": "50.967385",
+      "reported": "50.970000",
+      "diff": "0.0026145227",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_1-5年未折现纯金融还本付息(亿元)",
+      "calc": "91.533414",
+      "reported": "91.530000",
+      "diff": "0.0034138763",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_未折现总租赁负债(亿元)",
+      "calc": "86.886610",
+      "reported": "86.890000",
+      "diff": "0.0033902843",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_租赁未确认融资费用(亿元)",
+      "calc": "15.676909",
+      "reported": "15.680000",
+      "diff": "0.0030905477",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "2028Q1_欧元债务集中到期规模(亿欧)",
+      "calc": "6.794008",
+      "reported": "6.794000",
+      "diff": "0.0000083332",
+      "tol": "0.001",
+      "ok": true
+    },
+    {
+      "check": "2028Q1_欧元到期墙折合人民币(@7.7671,亿元)",
+      "calc": "52.769742",
+      "reported": "52.770000",
+      "diff": "0.00025787520228",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "独立EURIBOR+100bps年增息(万欧)",
+      "calc": "1220.070400",
+      "reported": "1220.070000",
+      "diff": "0.000400",
+      "tol": "0.05",
+      "ok": true
+    },
+    {
+      "check": "独立EURIBOR+100bps年增息(@7.1619,万元)",
+      "calc": "8738.022198",
+      "reported": "8738.020000",
+      "diff": "0.0021977600",
+      "tol": "0.5",
+      "ok": true
+    },
+    {
+      "check": "20261215_担保额度使用率(%)",
+      "calc": "85.347575",
+      "reported": "85.350000",
+      "diff": "0.00242500",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "20261215_担保占25YE归母净资产(%)",
+      "calc": "61.606927",
+      "reported": "61.610000",
+      "diff": "0.00307275284509211373342704",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "GDL_26Q1资产负债率(%)",
+      "calc": "80.025443",
+      "reported": "80.030000",
+      "diff": "0.00455665282017870815262108",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY23_间接法OCF完全闭合",
+      "calc": "5161718935.930000",
+      "reported": "5161718935.930000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "FY24_间接法OCF完全闭合",
+      "calc": "3561684405.750000",
+      "reported": "3561684405.750000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "FY25_间接法OCF完全闭合",
+      "calc": "3301352168.190000",
+      "reported": "3301352168.190000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "25H1_间接法OCF完全闭合",
+      "calc": "1331212716.010000",
+      "reported": "1331212716.010000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_间接法OCF完全闭合",
+      "calc": "2102645031.620000",
+      "reported": "2102645031.620000",
+      "diff": "0.00",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "26H1_WC单项摇摆(亿元)",
+      "calc": "6.813488",
+      "reported": "6.810000",
+      "diff": "0.0034882908",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_WC摇摆占OCF增量(%)",
+      "calc": "88.322568",
+      "reported": "88.320000",
+      "diff": "0.00256768258824329082088244",
+      "tol": "0.05",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季OCF(亿元)",
+      "calc": "12.575536",
+      "reported": "12.580000",
+      "diff": "0.0044644344",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季OCF同比(%)",
+      "calc": "-13.780408",
+      "reported": "-13.780000",
+      "diff": "0.00040799064072732776366671",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季_支付其他筹资现金(亿元)",
+      "calc": "8.348281",
+      "reported": "8.350000",
+      "diff": "0.0017187564",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季_其他应付款净增加(亿元)",
+      "calc": "4.261726",
+      "reported": "4.260000",
+      "diff": "0.0017255735",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季_资本公积下降(亿元)",
+      "calc": "7.329249",
+      "reported": "7.330000",
+      "diff": "0.0007506855",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26Q3单季_少数股东权益下降(亿元)",
+      "calc": "1.136750",
+      "reported": "1.140000",
+      "diff": "0.0032496165",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY24至9M26_少数股买断总现金消耗(亿元)",
+      "calc": "25.212324",
+      "reported": "25.210000",
+      "diff": "0.0023244919",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY24至9M26_处置子公司及长期资产现金总回血(亿元)",
+      "calc": "31.018197",
+      "reported": "31.020000",
+      "diff": "0.0018028038",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY23_归母TrueFCFE(亿元)",
+      "calc": "21.410000",
+      "reported": "21.410000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY24_归母TrueFCFE(亿元)",
+      "calc": "0.280000",
+      "reported": "0.280000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY25_合并TrueFCFE(亿元)",
+      "calc": "-2.900000",
+      "reported": "-2.900000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "FY25_归母TrueFCFE(亿元)",
+      "calc": "-3.490000",
+      "reported": "-3.490000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_合并TrueFCFE(亿元)",
+      "calc": "3.000000",
+      "reported": "3.000000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "26H1_归母TrueFCFE(亿元)",
+      "calc": "2.540000",
+      "reported": "2.540000",
+      "diff": "0.00",
+      "tol": "0.01",
+      "ok": true
+    },
+    {
+      "check": "TTM26Q3_估算合并TrueFCFE(亿元)",
+      "calc": "4.780000",
+      "reported": "4.800000",
+      "diff": "0.02",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "TTM26Q3_估算归母TrueFCFE(亿元)",
+      "calc": "4.180000",
+      "reported": "4.200000",
+      "diff": "0.02",
+      "tol": "0.02",
+      "ok": true
+    },
+    {
+      "check": "2027E_Capex=18亿时OCF=36亿仍无法覆5.44亿分红",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "2027E_Capex压降至12亿且OCF=36亿时足额覆盖分红",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "checks_failed_detail": []
+}

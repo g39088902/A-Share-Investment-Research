@@ -1,0 +1,1901 @@
+{
+  "meta": {
+    "company": "锦江酒店",
+    "codes": [
+      "600754.SH",
+      "900934.SH"
+    ],
+    "chapter": "第四章：估值体系、+115.79% A/B 溢价成因、防双计 SOTP 与全球/本土酒店龙头穿透横比",
+    "price_date_ab": "2026-12-25",
+    "price_date_global": "2026-12-24",
+    "checks_passed": 208,
+    "checks_failed": 0
+  },
+  "module1_ev_and_multiples": {
+    "market_anchors": {
+      "a_price_cny": 22.18,
+      "b_price_usd": 1.534,
+      "b_price_cny": 10.2784,
+      "usd_cny": 6.7004,
+      "eur_cny": 7.1619,
+      "hkd_cny": 0.85483,
+      "ab_premium_pct": 115.79,
+      "ba_discount_pct": 53.66,
+      "total_shares": 1064078462,
+      "a_shares": 908078462,
+      "b_shares": 156000000,
+      "mcap_full_a_b": 236.01,
+      "mcap_blended_b": 217.45,
+      "mcap_full_b_cny_b": 109.37,
+      "mcap_full_b_usd_b": 16.32,
+      "ctrl_pct": 48.19,
+      "ctrl_b_share_of_total_b_pct": 19.72
+    },
+    "net_debt_bridge_b": {
+      "cash_26q3": 89.69,
+      "pure_fin_debt_26q3": 124.63,
+      "book_net_debt_26q3": 34.95,
+      "ipo_frozen_plus_restricted_26h1": 22.63,
+      "free_cash_net_debt_26q3_proxy": 57.57,
+      "ch3_true_net_debt_26h1_audited": 62.82,
+      "quasi_debt_vienna_p2_plus_put": 5.59,
+      "true_net_debt_26q3_full": 63.16,
+      "minority_interest_26q3": 1.17,
+      "lease_liab_26q3": 75.8
+    },
+    "ev_bridge_b": {
+      "book_ev_post": {
+        "A": 272.13,
+        "MIX": 253.56,
+        "B": 145.48
+      },
+      "book_ev_pre": {
+        "A": 347.92,
+        "MIX": 329.36,
+        "B": 221.28
+      },
+      "free_ev_post": {
+        "A": 294.75,
+        "MIX": 276.19,
+        "B": 168.11
+      },
+      "true_ev_post": {
+        "A": 300.34,
+        "MIX": 281.78,
+        "B": 173.7
+      },
+      "true_ev_pre": {
+        "A": 376.14,
+        "MIX": 357.57,
+        "B": 249.5
+      }
+    },
+    "multiples_and_yields": {
+      "fy25_ebitda_post_b": 29.5,
+      "fy25_ebitdar_pre_b": 43.34,
+      "book_ev_post_ebitda": {
+        "A": 9.23,
+        "MIX": 8.6,
+        "B": 4.93
+      },
+      "book_ev_pre_ebitdar": {
+        "A": 8.03,
+        "MIX": 7.6,
+        "B": 5.11
+      },
+      "true_ev_post_ebitda": {
+        "A": 10.18,
+        "MIX": 9.55,
+        "B": 5.89
+      },
+      "true_ev_pre_ebitdar": {
+        "A": 8.68,
+        "MIX": 8.25,
+        "B": 5.76
+      },
+      "mismatch_error_full_a_x": 6.28,
+      "mismatch_understatement_x": 2.95,
+      "mismatch_understatement_pct": 31.94,
+      "ttm_pe_attr": {
+        "A": 19.12,
+        "MIX": 17.61,
+        "B": 8.86
+      },
+      "ttm_pe_ded": {
+        "A": 19.87,
+        "MIX": 18.31,
+        "B": 9.21
+      },
+      "true_fcfe_attr_yield_pct": {
+        "A": 1.77,
+        "MIX": 1.92,
+        "B": 3.82
+      },
+      "true_fcfe_consol_yield_pct": {
+        "A": 2.03,
+        "MIX": 2.2,
+        "B": 4.37
+      },
+      "apparent_fcf_yield_pct": {
+        "A": 8.97,
+        "B": 19.35
+      }
+    }
+  },
+  "module2_11y_zero_lookahead": {
+    "ab_premium_142m": {
+      "count": 142,
+      "min": 53.33,
+      "p10": 77.65,
+      "p25": 94.91,
+      "median": 134.53,
+      "mean": 167.06,
+      "p75": 242.61,
+      "p90": 317.52,
+      "max": 396.68,
+      "current": 115.79,
+      "current_percentile": 42.96
+    },
+    "ab_premium_regimes": [
+      {
+        "regime": "2015-01~2016-12（铂涛并购与股灾去杠杆）",
+        "months": 22,
+        "mean_prem_pct": 96.63,
+        "median_prem_pct": 99.49,
+        "min_prem_pct": 63.61,
+        "max_prem_pct": 136.56
+      },
+      {
+        "regime": "2017-01~2019-12（常态成长与A/B平稳期）",
+        "months": 36,
+        "mean_prem_pct": 88.62,
+        "median_prem_pct": 86.94,
+        "min_prem_pct": 53.33,
+        "max_prem_pct": 134.64
+      },
+      {
+        "regime": "2020-01~2022-12（疫情期A股景区/免税预期炒作）",
+        "months": 36,
+        "mean_prem_pct": 289.32,
+        "median_prem_pct": 303.74,
+        "min_prem_pct": 114.75,
+        "max_prem_pct": 396.68
+      },
+      {
+        "regime": "2023-01~2025-01（疫后RevPAR退潮、B股控盘前夜）",
+        "months": 25,
+        "mean_prem_pct": 200.9,
+        "median_prem_pct": 175.19,
+        "min_prem_pct": 119.3,
+        "max_prem_pct": 333.97
+      },
+      {
+        "regime": "2025-02~2026-12（控股股东连续扫货B股窗口）",
+        "months": 23,
+        "mean_prem_pct": 129.05,
+        "median_prem_pct": 134.94,
+        "min_prem_pct": 82.19,
+        "max_prem_pct": 179.32
+      }
+    ],
+    "drawdowns_from_142m_monthly_peak": {
+      "a_peak_ym": "2023-03",
+      "a_peak_cny": 62.91,
+      "a_dd_pct": 64.74,
+      "b_cny_peak_ym": "2015-12",
+      "b_cny_peak": 23.3,
+      "b_cny_dd_pct": 55.89,
+      "b_usd_peak_ym": "2015-12",
+      "b_usd_peak": 3.595,
+      "b_usd_dd_pct": 57.33
+    },
+    "zero_lookahead_130m": {
+      "start_ym": "2016-03",
+      "end_ym": "2026-12",
+      "months_total": 130,
+      "months_ex_covid": 93,
+      "a_pb": {
+        "count": 130,
+        "min": 1.2,
+        "p10": 1.57,
+        "p25": 1.76,
+        "median": 2.18,
+        "mean": 2.52,
+        "p75": 3.25,
+        "p90": 3.94,
+        "max": 4.72,
+        "current": 1.49,
+        "current_percentile": 6.92
+      },
+      "b_pb": {
+        "count": 130,
+        "min": 0.57,
+        "p10": 0.67,
+        "p25": 0.71,
+        "median": 0.9,
+        "mean": 0.95,
+        "p75": 1.07,
+        "p90": 1.28,
+        "max": 1.92,
+        "current": 0.69,
+        "current_percentile": 19.23
+      },
+      "a_pe_ex_covid": {
+        "count": 93,
+        "min": 16.12,
+        "p10": 21.32,
+        "p25": 24.58,
+        "median": 28.79,
+        "mean": 31.69,
+        "p75": 38.77,
+        "p90": 43.69,
+        "max": 51.72,
+        "current": 19.12,
+        "current_percentile": 3.23
+      },
+      "b_pe_ex_covid": {
+        "count": 93,
+        "min": 7.96,
+        "p10": 9.98,
+        "p25": 11.26,
+        "median": 12.04,
+        "mean": 14.42,
+        "p75": 18.36,
+        "p90": 21.75,
+        "max": 24.9,
+        "current": 8.86,
+        "current_percentile": 6.45
+      },
+      "a_pe_all_130m_median": 37.27,
+      "b_pe_all_130m_median": 16.97,
+      "a_dy": {
+        "count": 130,
+        "min": 0.08,
+        "p10": 0.1,
+        "p25": 0.19,
+        "median": 1.61,
+        "mean": 1.42,
+        "p75": 2.16,
+        "p90": 2.49,
+        "max": 2.83,
+        "current": 2.3,
+        "current_percentile": 84.62
+      },
+      "b_dy": {
+        "count": 130,
+        "min": 0.37,
+        "p10": 0.42,
+        "p25": 0.56,
+        "median": 3.59,
+        "mean": 3.19,
+        "p75": 4.81,
+        "p90": 5.22,
+        "max": 6.61,
+        "current": 4.96,
+        "current_percentile": 81.54
+      }
+    }
+  },
+  "module3_ab_premium_anatomy": {
+    "ab_cross_section_16": {
+      "all16_prem_median": 154.09,
+      "all16_prem_mean": 171.03,
+      "sse13_prem_median": 160.4,
+      "szse3_prem_median": 149.93,
+      "all16_ba_turnover_median_pct": 1.505,
+      "jinjiang_prem_rank_asc_1_is_lowest": 4,
+      "rows": [
+        {
+          "name": "鄂尔多斯",
+          "a_code": "sh600295",
+          "b_code": "sh900936",
+          "b_currency": "USD",
+          "a_close": 15.13,
+          "b_close": 1.391,
+          "b_cny": 9.3203,
+          "ab_prem_pct": 62.33,
+          "ba_disc_pct": 38.4,
+          "a_amt_wan_rmb": 6759.0,
+          "b_amt_wan_rmb": 234.51,
+          "ba_turnover_ratio_pct": 3.47
+        },
+        {
+          "name": "老凤祥",
+          "a_code": "sh600612",
+          "b_code": "sh900905",
+          "b_currency": "USD",
+          "a_close": 33.76,
+          "b_close": 2.475,
+          "b_cny": 16.5835,
+          "ab_prem_pct": 103.58,
+          "ba_disc_pct": 50.88,
+          "a_amt_wan_rmb": 2365.0,
+          "b_amt_wan_rmb": 254.62,
+          "ba_turnover_ratio_pct": 10.766
+        },
+        {
+          "name": "外高桥",
+          "a_code": "sh600648",
+          "b_code": "sh900912",
+          "b_currency": "USD",
+          "a_close": 8.42,
+          "b_close": 0.606,
+          "b_cny": 4.0604,
+          "ab_prem_pct": 107.37,
+          "ba_disc_pct": 51.78,
+          "a_amt_wan_rmb": 1079.0,
+          "b_amt_wan_rmb": 13.4,
+          "ba_turnover_ratio_pct": 1.242
+        },
+        {
+          "name": "锦江酒店",
+          "a_code": "sh600754",
+          "b_code": "sh900934",
+          "b_currency": "USD",
+          "a_close": 22.18,
+          "b_close": 1.534,
+          "b_cny": 10.2784,
+          "ab_prem_pct": 115.79,
+          "ba_disc_pct": 53.66,
+          "a_amt_wan_rmb": 11793.0,
+          "b_amt_wan_rmb": 46.9,
+          "ba_turnover_ratio_pct": 0.398
+        },
+        {
+          "name": "古井贡",
+          "a_code": "sz000596",
+          "b_code": "sz200596",
+          "b_currency": "HKD",
+          "a_close": 104.55,
+          "b_close": 54.41,
+          "b_cny": 46.5113,
+          "ab_prem_pct": 124.78,
+          "ba_disc_pct": 55.51,
+          "a_amt_wan_rmb": 24677.0,
+          "b_amt_wan_rmb": 306.88,
+          "ba_turnover_ratio_pct": 1.244
+        },
+        {
+          "name": "氯碱化工",
+          "a_code": "sh600618",
+          "b_code": "sh900908",
+          "b_currency": "USD",
+          "a_close": 8.05,
+          "b_close": 0.525,
+          "b_cny": 3.5177,
+          "ab_prem_pct": 128.84,
+          "ba_disc_pct": 56.3,
+          "a_amt_wan_rmb": 1672.0,
+          "b_amt_wan_rmb": 100.51,
+          "ba_turnover_ratio_pct": 6.011
+        },
+        {
+          "name": "华谊集团",
+          "a_code": "sh600623",
+          "b_code": "sh900909",
+          "b_currency": "USD",
+          "a_close": 7.99,
+          "b_close": 0.506,
+          "b_cny": 3.3904,
+          "ab_prem_pct": 135.67,
+          "ba_disc_pct": 57.57,
+          "a_amt_wan_rmb": 7166.0,
+          "b_amt_wan_rmb": 67.0,
+          "ba_turnover_ratio_pct": 0.935
+        },
+        {
+          "name": "长安汽车",
+          "a_code": "sz000625",
+          "b_code": "sz200625",
+          "b_currency": "HKD",
+          "a_close": 6.26,
+          "b_close": 2.93,
+          "b_cny": 2.5047,
+          "ab_prem_pct": 149.93,
+          "ba_disc_pct": 59.99,
+          "a_amt_wan_rmb": 15091.0,
+          "b_amt_wan_rmb": 519.74,
+          "ba_turnover_ratio_pct": 3.444
+        },
+        {
+          "name": "张裕A/B",
+          "a_code": "sz000869",
+          "b_code": "sz200869",
+          "b_currency": "HKD",
+          "a_close": 15.85,
+          "b_close": 7.18,
+          "b_cny": 6.1377,
+          "ab_prem_pct": 158.24,
+          "ba_disc_pct": 61.28,
+          "a_amt_wan_rmb": 1803.0,
+          "b_amt_wan_rmb": 135.92,
+          "ba_turnover_ratio_pct": 7.538
+        },
+        {
+          "name": "陆家嘴",
+          "a_code": "sh600663",
+          "b_code": "sh900932",
+          "b_currency": "USD",
+          "a_close": 6.7,
+          "b_close": 0.384,
+          "b_cny": 2.573,
+          "ab_prem_pct": 160.4,
+          "ba_disc_pct": 61.6,
+          "a_amt_wan_rmb": 5940.0,
+          "b_amt_wan_rmb": 100.51,
+          "ba_turnover_ratio_pct": 1.692
+        },
+        {
+          "name": "振华重工",
+          "a_code": "sh600320",
+          "b_code": "sh900947",
+          "b_currency": "USD",
+          "a_close": 5.08,
+          "b_close": 0.26,
+          "b_cny": 1.7421,
+          "ab_prem_pct": 191.6,
+          "ba_disc_pct": 65.71,
+          "a_amt_wan_rmb": 23885.0,
+          "b_amt_wan_rmb": 442.23,
+          "ba_turnover_ratio_pct": 1.851
+        },
+        {
+          "name": "锦江在线",
+          "a_code": "sh600650",
+          "b_code": "sh900914",
+          "b_currency": "USD",
+          "a_close": 9.4,
+          "b_close": 0.413,
+          "b_cny": 2.7673,
+          "ab_prem_pct": 239.69,
+          "ba_disc_pct": 70.56,
+          "a_amt_wan_rmb": 8089.0,
+          "b_amt_wan_rmb": 53.6,
+          "ba_turnover_ratio_pct": 0.663
+        },
+        {
+          "name": "大众交通",
+          "a_code": "sh600611",
+          "b_code": "sh900903",
+          "b_currency": "USD",
+          "a_close": 3.8,
+          "b_close": 0.161,
+          "b_cny": 1.0788,
+          "ab_prem_pct": 252.25,
+          "ba_disc_pct": 71.61,
+          "a_amt_wan_rmb": 23831.0,
+          "b_amt_wan_rmb": 53.6,
+          "ba_turnover_ratio_pct": 0.225
+        },
+        {
+          "name": "海立股份",
+          "a_code": "sh600619",
+          "b_code": "sh900910",
+          "b_currency": "USD",
+          "a_close": 14.37,
+          "b_close": 0.601,
+          "b_cny": 4.0269,
+          "ab_prem_pct": 256.85,
+          "ba_disc_pct": 71.98,
+          "a_amt_wan_rmb": 79512.0,
+          "b_amt_wan_rmb": 422.13,
+          "ba_turnover_ratio_pct": 0.531
+        },
+        {
+          "name": "宝信软件",
+          "a_code": "sh600845",
+          "b_code": "sh900926",
+          "b_currency": "USD",
+          "a_close": 18.78,
+          "b_close": 0.776,
+          "b_cny": 5.1995,
+          "ab_prem_pct": 261.19,
+          "ba_disc_pct": 72.31,
+          "a_amt_wan_rmb": 39558.0,
+          "b_amt_wan_rmb": 958.16,
+          "ba_turnover_ratio_pct": 2.422
+        },
+        {
+          "name": "市北高新",
+          "a_code": "sh600604",
+          "b_code": "sh900902",
+          "b_currency": "USD",
+          "a_close": 3.77,
+          "b_close": 0.145,
+          "b_cny": 0.9716,
+          "ab_prem_pct": 288.04,
+          "ba_disc_pct": 74.23,
+          "a_amt_wan_rmb": 3052.0,
+          "b_amt_wan_rmb": 40.2,
+          "ba_turnover_ratio_pct": 1.317
+        }
+      ]
+    },
+    "liquidity_1800d": {
+      "w20": {
+        "days": 20,
+        "avg_a_shares": 11458505.0,
+        "avg_b_shares": 153485.0,
+        "avg_a_amt_wan_rmb": 25704.56,
+        "avg_b_amt_wan_rmb": 157.05,
+        "ba_turnover_ratio_pct": 0.611
+      },
+      "w60": {
+        "days": 60,
+        "avg_a_shares": 10533407.0,
+        "avg_b_shares": 161942.0,
+        "avg_a_amt_wan_rmb": 21931.4,
+        "avg_b_amt_wan_rmb": 161.86,
+        "ba_turnover_ratio_pct": 0.738
+      },
+      "w250": {
+        "days": 250,
+        "avg_a_shares": 12328815.0,
+        "avg_b_shares": 213792.0,
+        "avg_a_amt_wan_rmb": 27604.47,
+        "avg_b_amt_wan_rmb": 213.36,
+        "ba_turnover_ratio_pct": 0.773
+      },
+      "pre_acc_2401_2502_avg_b_shares": 404879.0,
+      "acc_2503_2609_avg_b_shares": 260291.0,
+      "acc_2503_2609_total_mkt_b_shares": 100993000.0,
+      "ctrl_bought_shares": 30759950,
+      "ctrl_share_of_mkt_b_vol_pct": 30.46,
+      "participation_20pct_days_60d": {
+        "100万": {
+          "b_days": 3.1,
+          "a_days": 0.023
+        },
+        "1000万": {
+          "b_days": 30.9,
+          "a_days": 0.228
+        },
+        "1亿": {
+          "b_days": 308.9,
+          "a_days": 2.28
+        }
+      }
+    },
+    "tax_parity_and_breakeven": {
+      "dy_a_0_pct": 2.3,
+      "dy_a_10_pct": 2.07,
+      "dy_b_c1_c90_spot_pct": 4.96,
+      "dy_b_c99_spot_pct": 4.47,
+      "dy_b_c1_c90_actual_pct": 4.84,
+      "dy_b_c99_actual_pct": 4.36,
+      "tax_parity_prem_pct": 11.11,
+      "non_tax_prem_pctpt": 104.68,
+      "non_tax_explain_share_pct": 90.4,
+      "spread_vs_a0_c1_pctpt": 2.66,
+      "spread_vs_a0_c99_pctpt": 2.17,
+      "breakeven_years": [
+        {
+          "shock": "溢价再拉阔/汇率贬值5%",
+          "c1_c90_years": 1.88,
+          "c99_years": 2.31
+        },
+        {
+          "shock": "溢价再拉阔/汇率贬值10%",
+          "c1_c90_years": 3.76,
+          "c99_years": 4.62
+        },
+        {
+          "shock": "折价再扩大20%",
+          "c1_c90_years": 7.51,
+          "c99_years": 9.23
+        },
+        {
+          "shock": "折价极端再扩大30%",
+          "c1_c90_years": 11.27,
+          "c99_years": 13.85
+        }
+      ]
+    }
+  },
+  "module4_sotp_and_reverse": {
+    "anti_double_count_anchors": {
+      "kfc_base_b": 21.4,
+      "quasi_debt_vienna_put_b": 5.59,
+      "gdl_eur_debt_b": 114.75,
+      "gdl_est_net_debt_b": 109.87
+    },
+    "sotp_3_cases": [
+      {
+        "case": "保守压力（Bear）",
+        "china_hotel_np_b": 13.5,
+        "china_hotel_pe": 10.0,
+        "china_hotel_eq_b": 135.0,
+        "kfc_eq_b": 15.56,
+        "gdl_eq_b": -30.0,
+        "quasi_debt_deduct_b": 5.59,
+        "hq_ipo_drag_b": 10.0,
+        "sotp_equity_b": 104.97,
+        "per_share_cny": 9.86,
+        "vs_full_a_pct": -55.52,
+        "vs_blended_pct": -51.73,
+        "vs_full_b_pct": -4.02,
+        "track2_gdl_ev_implied_b": 79.87,
+        "track2_china_ev_implied_b": 83.87
+      },
+      {
+        "case": "中性基准（Base）",
+        "china_hotel_np_b": 15.5,
+        "china_hotel_pe": 13.0,
+        "china_hotel_eq_b": 201.5,
+        "kfc_eq_b": 21.4,
+        "gdl_eq_b": -15.0,
+        "quasi_debt_deduct_b": 5.59,
+        "hq_ipo_drag_b": 5.0,
+        "sotp_equity_b": 197.31,
+        "per_share_cny": 18.54,
+        "vs_full_a_pct": -16.4,
+        "vs_blended_pct": -9.26,
+        "vs_full_b_pct": 80.41,
+        "track2_gdl_ev_implied_b": 94.87,
+        "track2_china_ev_implied_b": 150.37
+      },
+      {
+        "case": "改善乐观（Bull）",
+        "china_hotel_np_b": 17.5,
+        "china_hotel_pe": 16.0,
+        "china_hotel_eq_b": 280.0,
+        "kfc_eq_b": 27.23,
+        "gdl_eq_b": 0.0,
+        "quasi_debt_deduct_b": 5.59,
+        "hq_ipo_drag_b": 0.0,
+        "sotp_equity_b": 301.64,
+        "per_share_cny": 28.35,
+        "vs_full_a_pct": 27.81,
+        "vs_blended_pct": 38.72,
+        "vs_full_b_pct": 175.8,
+        "track2_gdl_ev_implied_b": 109.87,
+        "track2_china_ev_implied_b": 228.87
+      }
+    ],
+    "reverse_valuation": [
+      {
+        "market_cap_label": "全A市值(236.01亿)",
+        "mcap_b": 236.01,
+        "implied_china_plus_gdl_b": 220.2,
+        "implied_china_pe_at_15_5b": {
+          "gdl_neg30": 16.14,
+          "gdl_neg15": 15.17,
+          "gdl_0": 14.21
+        }
+      },
+      {
+        "market_cap_label": "混合市值(217.45亿)",
+        "mcap_b": 217.45,
+        "implied_china_plus_gdl_b": 201.64,
+        "implied_china_pe_at_15_5b": {
+          "gdl_neg30": 14.94,
+          "gdl_neg15": 13.98,
+          "gdl_0": 13.01
+        }
+      },
+      {
+        "market_cap_label": "全B市值(109.37亿)",
+        "mcap_b": 109.37,
+        "implied_china_plus_gdl_b": 93.56,
+        "implied_china_pe_at_15_5b": {
+          "gdl_neg30": 7.97,
+          "gdl_neg15": 7.0,
+          "gdl_0": 6.04
+        }
+      }
+    ]
+  },
+  "module5_global_peers_14": {
+    "peer_comparison_rows": [
+      {
+        "key": "jinjiang_a",
+        "name": "锦江酒店 (全A/账面EV)",
+        "ticker": "600754.SH",
+        "ccy": "CNY",
+        "standard": "CAS 21",
+        "mcap_rmb_b": 236.01,
+        "ev_post_rmb_b": 272.13,
+        "ev_pre_rmb_b": 347.92,
+        "rev_ex_reimb_rmb_b": 139.62,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 94.3,
+        "rooms_26q3": 1406461,
+        "pe_ttm": 19.12,
+        "pb": 1.49,
+        "pb_note": "",
+        "ev_post_ebitda": 9.23,
+        "ev_pre_ebitdar": 8.03,
+        "ev_post_per_room_wan_rmb": 1.93,
+        "ev_post_per_room_usd": 2888.0,
+        "ebitda_margin_ex_pct": 21.36,
+        "fcf_conv_pct": 16.21,
+        "fcf_yield_pct": 2.03,
+        "div_yield_pct": 2.3,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 2.3,
+        "ebitda_post_loc": 2949.64,
+        "ebitdar_pre_loc": 4333.72,
+        "fcf_loc": 478.0,
+        "ebitda_basis_note": "FY25经审计租后EBITDA 29.50亿 / 租前EBITDAR 43.34亿"
+      },
+      {
+        "key": "jinjiang_b",
+        "name": "锦江酒店 (全B/账面EV)",
+        "ticker": "900934.SH",
+        "ccy": "CNY",
+        "standard": "CAS 21",
+        "mcap_rmb_b": 109.37,
+        "ev_post_rmb_b": 145.48,
+        "ev_pre_rmb_b": 221.28,
+        "rev_ex_reimb_rmb_b": 139.62,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 94.3,
+        "rooms_26q3": 1406461,
+        "pe_ttm": 8.86,
+        "pb": 0.69,
+        "pb_note": "",
+        "ev_post_ebitda": 4.93,
+        "ev_pre_ebitdar": 5.11,
+        "ev_post_per_room_wan_rmb": 1.03,
+        "ev_post_per_room_usd": 1544.0,
+        "ebitda_margin_ex_pct": 21.36,
+        "fcf_conv_pct": 16.21,
+        "fcf_yield_pct": 4.37,
+        "div_yield_pct": 4.97,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 4.97,
+        "ebitda_post_loc": 2949.64,
+        "ebitdar_pre_loc": 4333.72,
+        "fcf_loc": 478.0,
+        "ebitda_basis_note": "FY25经审计租后EBITDA 29.50亿 / 租前EBITDAR 43.34亿"
+      },
+      {
+        "key": "jinjiang_a_true",
+        "name": "锦江酒店 (全A/真债EV)",
+        "ticker": "600754.SH(真债)",
+        "ccy": "CNY",
+        "standard": "CAS 21",
+        "mcap_rmb_b": 236.01,
+        "ev_post_rmb_b": 300.34,
+        "ev_pre_rmb_b": 376.14,
+        "rev_ex_reimb_rmb_b": 139.62,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 94.3,
+        "rooms_26q3": 1406461,
+        "pe_ttm": 19.12,
+        "pb": 1.49,
+        "pb_note": "",
+        "ev_post_ebitda": 10.18,
+        "ev_pre_ebitdar": 8.68,
+        "ev_post_per_room_wan_rmb": 2.14,
+        "ev_post_per_room_usd": 3187.0,
+        "ebitda_margin_ex_pct": 21.36,
+        "fcf_conv_pct": 14.17,
+        "fcf_yield_pct": 1.77,
+        "div_yield_pct": 2.3,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 2.3,
+        "ebitda_post_loc": 2949.64,
+        "ebitdar_pre_loc": 4333.72,
+        "fcf_loc": 418.0,
+        "ebitda_basis_note": "FY25经审计租后EBITDA 29.50亿 / 租前EBITDAR 43.34亿"
+      },
+      {
+        "key": "htht",
+        "name": "华住集团",
+        "ticker": "01179.HK/HTHT.OQ",
+        "ccy": "CNY",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 1129.16,
+        "ev_post_rmb_b": 1053.37,
+        "ev_pre_rmb_b": 1318.02,
+        "rev_ex_reimb_rmb_b": 273.92,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 93.7,
+        "rooms_26q3": 1381324,
+        "pe_ttm": 21.04,
+        "pb": 8.2,
+        "pb_note": "",
+        "ev_post_ebitda": 10.68,
+        "ev_pre_ebitdar": 9.46,
+        "ev_post_per_room_wan_rmb": 7.63,
+        "ev_post_per_room_usd": 11381.0,
+        "ebitda_margin_ex_pct": 36.01,
+        "fcf_conv_pct": 80.83,
+        "fcf_yield_pct": 7.06,
+        "div_yield_pct": 4.15,
+        "bb_yield_pct": 2.28,
+        "tot_sh_yield_pct": 6.43,
+        "ebitda_post_loc": 9863.0,
+        "ebitdar_pre_loc": 13936.0,
+        "fcf_loc": 7972.0,
+        "ebitda_basis_note": "公司口径TTM Adj EBITDA（GAAP OpInc+D&A=93.83亿）"
+      },
+      {
+        "key": "atat",
+        "name": "亚朵集团",
+        "ticker": "ATAT.OQ",
+        "ccy": "CNY",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 345.11,
+        "ev_post_rmb_b": 284.79,
+        "ev_pre_rmb_b": 294.62,
+        "rev_ex_reimb_rmb_b": 125.19,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 98.89,
+        "rooms_26q3": 254800,
+        "pe_ttm": 17.79,
+        "pb": 8.82,
+        "pb_note": "",
+        "ev_post_ebitda": 9.09,
+        "ev_pre_ebitdar": 8.66,
+        "ev_post_per_room_wan_rmb": 11.18,
+        "ev_post_per_room_usd": 16681.0,
+        "ebitda_margin_ex_pct": 25.02,
+        "fcf_conv_pct": 73.39,
+        "fcf_yield_pct": 6.66,
+        "div_yield_pct": 2.45,
+        "bb_yield_pct": 3.09,
+        "tot_sh_yield_pct": 5.54,
+        "ebitda_post_loc": 3131.66,
+        "ebitdar_pre_loc": 3402.36,
+        "fcf_loc": 2298.34,
+        "ebitda_basis_note": "公司口径TTM Adj EBITDA"
+      },
+      {
+        "key": "ghg",
+        "name": "格林酒店",
+        "ticker": "GHG.N",
+        "ccy": "CNY",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 6.28,
+        "ev_post_rmb_b": 1.46,
+        "ev_pre_rmb_b": 12.62,
+        "rev_ex_reimb_rmb_b": 9.37,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 98.57,
+        "rooms_26q3": 333590,
+        "pe_ttm": 49.81,
+        "pb": 0.38,
+        "pb_note": "",
+        "ev_post_ebitda": 0.59,
+        "ev_pre_ebitdar": 2.56,
+        "ev_post_per_room_wan_rmb": 0.04,
+        "ev_post_per_room_usd": 65.0,
+        "ebitda_margin_ex_pct": 26.42,
+        "fcf_conv_pct": -470.36,
+        "fcf_yield_pct": -185.34,
+        "div_yield_pct": 6.85,
+        "bb_yield_pct": 0.07,
+        "tot_sh_yield_pct": 6.92,
+        "ebitda_post_loc": 247.47,
+        "ebitdar_pre_loc": 493.59,
+        "fcf_loc": -1164.01,
+        "ebitda_basis_note": "公司口径TTM Adj EBITDA（注：TTM Capex含13.1亿购置上海物业）"
+      },
+      {
+        "key": "btg",
+        "name": "首旅酒店",
+        "ticker": "600258.SH",
+        "ccy": "CNY",
+        "standard": "CAS 21 (IFRS 16-equivalent)",
+        "mcap_rmb_b": 159.45,
+        "ev_post_rmb_b": 136.31,
+        "ev_pre_rmb_b": 210.72,
+        "rev_ex_reimb_rmb_b": 73.98,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 89.29,
+        "rooms_26q3": 570328,
+        "pe_ttm": 18.16,
+        "pb": 1.28,
+        "pb_note": "",
+        "ev_post_ebitda": 7.63,
+        "ev_pre_ebitdar": 6.35,
+        "ev_post_per_room_wan_rmb": 2.39,
+        "ev_post_per_room_usd": 3567.0,
+        "ebitda_margin_ex_pct": 23.49,
+        "fcf_conv_pct": 75.15,
+        "fcf_yield_pct": 8.42,
+        "div_yield_pct": 3.15,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 3.15,
+        "ebitda_post_loc": 1787.09,
+        "ebitdar_pre_loc": 3317.73,
+        "fcf_loc": 1342.91,
+        "ebitda_basis_note": "FY25经审计CAS21租后EBITDA 17.87亿 / EBITDAR 33.18亿"
+      },
+      {
+        "key": "junting",
+        "name": "君亭酒店",
+        "ticker": "301073.SZ",
+        "ccy": "CNY",
+        "standard": "CAS 21 (IFRS 16-equivalent)",
+        "mcap_rmb_b": 29.26,
+        "ev_post_rmb_b": 25.51,
+        "ev_pre_rmb_b": 39.14,
+        "rev_ex_reimb_rmb_b": 6.65,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 87.5,
+        "rooms_26q3": 57723,
+        "pe_ttm": 114.0,
+        "pb": 3.36,
+        "pb_note": "",
+        "ev_post_ebitda": 22.66,
+        "ev_pre_ebitdar": 12.82,
+        "ev_post_per_room_wan_rmb": 4.42,
+        "ev_post_per_room_usd": 6597.0,
+        "ebitda_margin_ex_pct": 16.73,
+        "fcf_conv_pct": 38.68,
+        "fcf_yield_pct": 1.49,
+        "div_yield_pct": 0.5,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 0.5,
+        "ebitda_post_loc": 112.61,
+        "ebitdar_pre_loc": 305.38,
+        "fcf_loc": 43.56,
+        "ebitda_basis_note": "FY25经审计CAS21租后EBITDA 1.13亿 / EBITDAR 3.05亿"
+      },
+      {
+        "key": "jinling",
+        "name": "金陵饭店",
+        "ticker": "601007.SH",
+        "ccy": "CNY",
+        "standard": "CAS 21 (IFRS 16-equivalent)",
+        "mcap_rmb_b": 23.17,
+        "ev_post_rmb_b": 24.01,
+        "ev_pre_rmb_b": 24.6,
+        "rev_ex_reimb_rmb_b": 17.86,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": null,
+        "rooms_26q3": null,
+        "pe_ttm": 34.1,
+        "pb": 1.45,
+        "pb_note": "",
+        "ev_post_ebitda": 10.78,
+        "ev_pre_ebitdar": 9.91,
+        "ev_post_per_room_wan_rmb": null,
+        "ev_post_per_room_usd": null,
+        "ebitda_margin_ex_pct": 12.23,
+        "fcf_conv_pct": 128.19,
+        "fcf_yield_pct": 12.33,
+        "div_yield_pct": 2.27,
+        "bb_yield_pct": 0.0,
+        "tot_sh_yield_pct": 2.27,
+        "ebitda_post_loc": 222.84,
+        "ebitdar_pre_loc": 248.27,
+        "fcf_loc": 285.65,
+        "ebitda_basis_note": "FY25经审计CAS21；含58.83%酒水贸易及33.2%少数股东"
+      },
+      {
+        "key": "mar",
+        "name": "万豪国际 (Marriott)",
+        "ticker": "MAR.OQ",
+        "ccy": "USD",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 6961.06,
+        "ev_post_rmb_b": 8059.25,
+        "ev_pre_rmb_b": 8121.83,
+        "rev_ex_reimb_rmb_b": 507.96,
+        "reimb_share_pct": 72.35,
+        "mf_rooms_pct": 99.4,
+        "rooms_26q3": 1833801,
+        "pe_ttm": 39.16,
+        "pb": null,
+        "pb_note": "负权益(长期大额回购)",
+        "ev_post_ebitda": 23.72,
+        "ev_pre_ebitdar": 23.27,
+        "ev_post_per_room_wan_rmb": 43.95,
+        "ev_post_per_room_usd": 65591.0,
+        "ebitda_margin_ex_pct": 66.89,
+        "fcf_conv_pct": 68.72,
+        "fcf_yield_pct": 3.35,
+        "div_yield_pct": 0.71,
+        "bb_yield_pct": 3.93,
+        "tot_sh_yield_pct": 4.64,
+        "ebitda_post_loc": 5071.0,
+        "ebitdar_pre_loc": 5210.0,
+        "fcf_loc": 3485.0,
+        "ebitda_basis_note": "US GAAP TTM(OpInc+CF总D&A)"
+      },
+      {
+        "key": "hlt",
+        "name": "希尔顿 (Hilton)",
+        "ticker": "HLT.OQ",
+        "ccy": "USD",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 5326.57,
+        "ev_post_rmb_b": 6171.96,
+        "ev_pre_rmb_b": 6221.28,
+        "rev_ex_reimb_rmb_b": 347.01,
+        "reimb_share_pct": 59.19,
+        "mf_rooms_pct": 98.87,
+        "rooms_26q3": 1408417,
+        "pe_ttm": 46.76,
+        "pb": null,
+        "pb_note": "负权益(长期大额回购)",
+        "ev_post_ebitda": 28.39,
+        "ev_pre_ebitdar": 27.71,
+        "ev_post_per_room_wan_rmb": 43.82,
+        "ev_post_per_room_usd": 65402.0,
+        "ebitda_margin_ex_pct": 62.66,
+        "fcf_conv_pct": 56.67,
+        "fcf_yield_pct": 2.31,
+        "div_yield_pct": 0.17,
+        "bb_yield_pct": 4.29,
+        "tot_sh_yield_pct": 4.47,
+        "ebitda_post_loc": 3245.0,
+        "ebitdar_pre_loc": 3351.0,
+        "fcf_loc": 1839.0,
+        "ebitda_basis_note": "US GAAP TTM(OpInc+CF总D&A)"
+      },
+      {
+        "key": "ihg",
+        "name": "洲际酒店 (IHG)",
+        "ticker": "IHG.N",
+        "ccy": "USD",
+        "standard": "IFRS 16 (UK-adopted IAS)",
+        "mcap_rmb_b": 1699.79,
+        "ev_post_rmb_b": 1919.09,
+        "ev_pre_rmb_b": 1945.49,
+        "rev_ex_reimb_rmb_b": 170.73,
+        "reimb_share_pct": 52.19,
+        "mf_rooms_pct": 99.6,
+        "rooms_26q3": 1060000,
+        "pe_ttm": 35.48,
+        "pb": null,
+        "pb_note": "负权益(长期大额回购)",
+        "ev_post_ebitda": 21.28,
+        "ev_pre_ebitdar": 20.86,
+        "ev_post_per_room_wan_rmb": 18.1,
+        "ev_post_per_room_usd": 27020.0,
+        "ebitda_margin_ex_pct": 52.83,
+        "fcf_conv_pct": 70.65,
+        "fcf_yield_pct": 3.75,
+        "div_yield_pct": 1.1,
+        "bb_yield_pct": 3.4,
+        "tot_sh_yield_pct": 4.5,
+        "ebitda_post_loc": 1346.0,
+        "ebitdar_pre_loc": 1392.0,
+        "fcf_loc": 951.0,
+        "ebitda_basis_note": "IFRS 16 TTM(26H1) Adj EBITDA $1,392m 扣租赁现金折算租后 $1,346m"
+      },
+      {
+        "key": "accor",
+        "name": "雅高集团 (Accor)",
+        "ticker": "AC.PA",
+        "ccy": "EUR",
+        "standard": "IFRS 16",
+        "mcap_rmb_b": 836.42,
+        "ev_post_rmb_b": 1120.46,
+        "ev_pre_rmb_b": 1163.94,
+        "rev_ex_reimb_rmb_b": 311.83,
+        "reimb_share_pct": 22.99,
+        "mf_rooms_pct": 97.0,
+        "rooms_26q3": 885219,
+        "pe_ttm": 35.39,
+        "pb": 2.9,
+        "pb_note": "",
+        "ev_post_ebitda": 14.55,
+        "ev_pre_ebitdar": 13.41,
+        "ev_post_per_room_wan_rmb": 12.66,
+        "ev_post_per_room_usd": 18891.0,
+        "ebitda_margin_ex_pct": 24.69,
+        "fcf_conv_pct": 64.19,
+        "fcf_yield_pct": 5.91,
+        "div_yield_pct": 2.67,
+        "bb_yield_pct": 3.69,
+        "tot_sh_yield_pct": 6.36,
+        "ebitda_post_loc": 1075.0,
+        "ebitdar_pre_loc": 1212.0,
+        "fcf_loc": 690.0,
+        "ebitda_basis_note": "IFRS 16 TTM(26H1) Recurring EBITDA €1,212m 扣租赁还本付息折算租后 €1,075m"
+      },
+      {
+        "key": "wh",
+        "name": "温德姆 (Wyndham)",
+        "ticker": "WH.N",
+        "ccy": "USD",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 369.72,
+        "ev_post_rmb_b": 547.68,
+        "ev_pre_rmb_b": 548.28,
+        "rev_ex_reimb_rmb_b": 96.89,
+        "reimb_share_pct": 0.0,
+        "mf_rooms_pct": 99.9,
+        "rooms_26q3": 877400,
+        "pe_ttm": 27.32,
+        "pb": 11.62,
+        "pb_note": "",
+        "ev_post_ebitda": 16.85,
+        "ev_pre_ebitdar": 16.77,
+        "ev_post_per_room_wan_rmb": 6.24,
+        "ev_post_per_room_usd": 9316.0,
+        "ebitda_margin_ex_pct": 33.54,
+        "fcf_conv_pct": 68.04,
+        "fcf_yield_pct": 5.98,
+        "div_yield_pct": 2.34,
+        "bb_yield_pct": 4.33,
+        "tot_sh_yield_pct": 6.67,
+        "ebitda_post_loc": 485.0,
+        "ebitdar_pre_loc": 488.0,
+        "fcf_loc": 330.0,
+        "ebitda_basis_note": "US GAAP TTM(OpInc+CF总D&A)"
+      },
+      {
+        "key": "chh",
+        "name": "精选国际 (Choice Hotels)",
+        "ticker": "CHH.N",
+        "ccy": "USD",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 349.01,
+        "ev_post_rmb_b": 483.46,
+        "ev_pre_rmb_b": 490.87,
+        "rev_ex_reimb_rmb_b": 67.92,
+        "reimb_share_pct": 37.8,
+        "mf_rooms_pct": 98.0,
+        "rooms_26q3": 660614,
+        "pe_ttm": 25.26,
+        "pb": 39.53,
+        "pb_note": "",
+        "ev_post_ebitda": 15.63,
+        "ev_pre_ebitdar": 15.46,
+        "ev_post_per_room_wan_rmb": 7.32,
+        "ev_post_per_room_usd": 10922.0,
+        "ebitda_margin_ex_pct": 45.56,
+        "fcf_conv_pct": 24.01,
+        "fcf_yield_pct": 2.13,
+        "div_yield_pct": 1.01,
+        "bb_yield_pct": 3.68,
+        "tot_sh_yield_pct": 4.69,
+        "ebitda_post_loc": 461.78,
+        "ebitdar_pre_loc": 473.91,
+        "fcf_loc": 110.88,
+        "ebitda_basis_note": "US GAAP TTM(OpInc+CF总D&A)"
+      },
+      {
+        "key": "hyatt",
+        "name": "凯悦酒店 (Hyatt)",
+        "ticker": "H.N",
+        "ccy": "USD",
+        "standard": "US GAAP (ASC 842)",
+        "mcap_rmb_b": 1124.79,
+        "ev_post_rmb_b": 1400.04,
+        "ev_pre_rmb_b": 1416.99,
+        "rev_ex_reimb_rmb_b": 217.83,
+        "reimb_share_pct": 54.27,
+        "mf_rooms_pct": 92.0,
+        "rooms_26q3": 380217,
+        "pe_ttm": 90.25,
+        "pb": 5.04,
+        "pb_note": "",
+        "ev_post_ebitda": 24.96,
+        "ev_pre_ebitdar": 23.21,
+        "ev_post_per_room_wan_rmb": 36.82,
+        "ev_post_per_room_usd": 54955.0,
+        "ebitda_margin_ex_pct": 25.75,
+        "fcf_conv_pct": 21.98,
+        "fcf_yield_pct": 1.1,
+        "div_yield_pct": 0.33,
+        "bb_yield_pct": 2.43,
+        "tot_sh_yield_pct": 2.76,
+        "ebitda_post_loc": 837.0,
+        "ebitdar_pre_loc": 911.0,
+        "fcf_loc": 184.0,
+        "ebitda_basis_note": "US GAAP TTM(OpInc+CF总D&A)"
+      }
+    ],
+    "tier_medians": [
+      {
+        "tier": "第一梯队：中国连锁龙头（华住 / 亚朵 / 首旅）",
+        "pe_ttm_median": 18.16,
+        "ev_post_ebitda_median": 9.09,
+        "ev_pre_ebitdar_median": 8.66,
+        "ev_per_room_wan_rmb_median": 7.63,
+        "tot_sh_yield_median_pct": 5.54,
+        "fcf_yield_median_pct": 7.06
+      },
+      {
+        "tier": "第二梯队：A股/中概中小及混血酒店（君亭 / 金陵 / 格林）",
+        "pe_ttm_median": 49.81,
+        "ev_post_ebitda_median": 10.78,
+        "ev_pre_ebitdar_median": 9.91,
+        "ev_per_room_wan_rmb_median": 2.23,
+        "tot_sh_yield_median_pct": 2.27,
+        "fcf_yield_median_pct": 1.49
+      },
+      {
+        "tier": "第三梯队：欧美纯特许收租龙头（万豪 / 希尔顿 / IHG / 温德姆 / 精选国际）",
+        "pe_ttm_median": 35.48,
+        "ev_post_ebitda_median": 21.28,
+        "ev_pre_ebitdar_median": 20.86,
+        "ev_per_room_wan_rmb_median": 18.1,
+        "tot_sh_yield_median_pct": 4.64,
+        "fcf_yield_median_pct": 3.35
+      },
+      {
+        "tier": "第四梯队：欧陆多元及重资产剥离期龙头（雅高 / 凯悦）",
+        "pe_ttm_median": 62.82,
+        "ev_post_ebitda_median": 19.76,
+        "ev_pre_ebitdar_median": 18.31,
+        "ev_per_room_wan_rmb_median": 24.74,
+        "tot_sh_yield_median_pct": 4.56,
+        "fcf_yield_median_pct": 3.51
+      }
+    ],
+    "trap_checks": {
+      "mar_margin_on_total_rev_pct": 18.49,
+      "mar_margin_on_ex_reimb_rev_pct": 66.89,
+      "wh_ev_ebitda_gaap": 16.85,
+      "wh_ev_ebitda_ex_86m_imp": 14.31,
+      "btg_ev_ttm_proxy": 7.18,
+      "htht_vs_jinjiang_b_ev_per_room_x": 7.41,
+      "accor_vs_jinjiang_b_ev_per_room_x": 12.29
+    }
+  },
+  "module6_diy_frameworks": {
+    "diy1_irr_3y": {
+      "b_share": [
+        {
+          "np_2029e_b": 10,
+          "cells": [
+            {
+              "pe_2029e": 6,
+              "end_mcap_b": 60.0,
+              "cum_div_3y_b": 17.79,
+              "irr_b_c1_pct": -10.74,
+              "irr_b_c99_pct": -11.42
+            },
+            {
+              "pe_2029e": 8,
+              "end_mcap_b": 80.0,
+              "cum_div_3y_b": 17.79,
+              "irr_b_c1_pct": -3.66,
+              "irr_b_c99_pct": -4.25
+            },
+            {
+              "pe_2029e": 10,
+              "end_mcap_b": 100.0,
+              "cum_div_3y_b": 17.79,
+              "irr_b_c1_pct": 2.5,
+              "irr_b_c99_pct": 1.98
+            },
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 120.0,
+              "cum_div_3y_b": 17.79,
+              "irr_b_c1_pct": 8.0,
+              "irr_b_c99_pct": 7.54
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 13,
+          "cells": [
+            {
+              "pe_2029e": 6,
+              "end_mcap_b": 78.0,
+              "cum_div_3y_b": 21.09,
+              "irr_b_c1_pct": -3.24,
+              "irr_b_c99_pct": -3.93
+            },
+            {
+              "pe_2029e": 8,
+              "end_mcap_b": 104.0,
+              "cum_div_3y_b": 21.09,
+              "irr_b_c1_pct": 4.58,
+              "irr_b_c99_pct": 3.99
+            },
+            {
+              "pe_2029e": 10,
+              "end_mcap_b": 130.0,
+              "cum_div_3y_b": 21.09,
+              "irr_b_c1_pct": 11.37,
+              "irr_b_c99_pct": 10.85
+            },
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 156.0,
+              "cum_div_3y_b": 21.09,
+              "irr_b_c1_pct": 17.43,
+              "irr_b_c99_pct": 16.96
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 16,
+          "cells": [
+            {
+              "pe_2029e": 6,
+              "end_mcap_b": 96.0,
+              "cum_div_3y_b": 24.39,
+              "irr_b_c1_pct": 3.25,
+              "irr_b_c99_pct": 2.55
+            },
+            {
+              "pe_2029e": 8,
+              "end_mcap_b": 128.0,
+              "cum_div_3y_b": 24.39,
+              "irr_b_c1_pct": 11.69,
+              "irr_b_c99_pct": 11.09
+            },
+            {
+              "pe_2029e": 10,
+              "end_mcap_b": 160.0,
+              "cum_div_3y_b": 24.39,
+              "irr_b_c1_pct": 19.02,
+              "irr_b_c99_pct": 18.49
+            },
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 192.0,
+              "cum_div_3y_b": 24.39,
+              "irr_b_c1_pct": 25.54,
+              "irr_b_c99_pct": 25.07
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 19,
+          "cells": [
+            {
+              "pe_2029e": 6,
+              "end_mcap_b": 114.0,
+              "cum_div_3y_b": 27.69,
+              "irr_b_c1_pct": 9.01,
+              "irr_b_c99_pct": 8.3
+            },
+            {
+              "pe_2029e": 8,
+              "end_mcap_b": 152.0,
+              "cum_div_3y_b": 27.69,
+              "irr_b_c1_pct": 18.0,
+              "irr_b_c99_pct": 17.39
+            },
+            {
+              "pe_2029e": 10,
+              "end_mcap_b": 190.0,
+              "cum_div_3y_b": 27.69,
+              "irr_b_c1_pct": 25.79,
+              "irr_b_c99_pct": 25.25
+            },
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 228.0,
+              "cum_div_3y_b": 27.69,
+              "irr_b_c1_pct": 32.72,
+              "irr_b_c99_pct": 32.24
+            }
+          ]
+        }
+      ],
+      "a_share": [
+        {
+          "np_2029e_b": 10,
+          "cells": [
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 120.0,
+              "irr_a_0tax_pct": -16.42
+            },
+            {
+              "pe_2029e": 15,
+              "end_mcap_b": 150.0,
+              "irr_a_0tax_pct": -10.75
+            },
+            {
+              "pe_2029e": 18,
+              "end_mcap_b": 180.0,
+              "irr_a_0tax_pct": -5.72
+            },
+            {
+              "pe_2029e": 21,
+              "end_mcap_b": 210.0,
+              "irr_a_0tax_pct": -1.18
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 13,
+          "cells": [
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 156.0,
+              "irr_a_0tax_pct": -9.13
+            },
+            {
+              "pe_2029e": 15,
+              "end_mcap_b": 195.0,
+              "irr_a_0tax_pct": -2.9
+            },
+            {
+              "pe_2029e": 18,
+              "end_mcap_b": 234.0,
+              "irr_a_0tax_pct": 2.62
+            },
+            {
+              "pe_2029e": 21,
+              "end_mcap_b": 273.0,
+              "irr_a_0tax_pct": 7.61
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 16,
+          "cells": [
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 192.0,
+              "irr_a_0tax_pct": -2.85
+            },
+            {
+              "pe_2029e": 15,
+              "end_mcap_b": 240.0,
+              "irr_a_0tax_pct": 3.86
+            },
+            {
+              "pe_2029e": 18,
+              "end_mcap_b": 288.0,
+              "irr_a_0tax_pct": 9.8
+            },
+            {
+              "pe_2029e": 21,
+              "end_mcap_b": 336.0,
+              "irr_a_0tax_pct": 15.15
+            }
+          ]
+        },
+        {
+          "np_2029e_b": 19,
+          "cells": [
+            {
+              "pe_2029e": 12,
+              "end_mcap_b": 228.0,
+              "irr_a_0tax_pct": 2.71
+            },
+            {
+              "pe_2029e": 15,
+              "end_mcap_b": 285.0,
+              "irr_a_0tax_pct": 9.83
+            },
+            {
+              "pe_2029e": 18,
+              "end_mcap_b": 342.0,
+              "irr_a_0tax_pct": 16.14
+            },
+            {
+              "pe_2029e": 21,
+              "end_mcap_b": 399.0,
+              "irr_a_0tax_pct": 21.82
+            }
+          ]
+        }
+      ]
+    },
+    "diy2_sotp_4x4": [
+      {
+        "china_pe": 10,
+        "cells": [
+          {
+            "gdl_eq_b": -35,
+            "sotp_eq_b": 130.81,
+            "per_sh_cny": 12.29,
+            "vs_a_pct": -44.58,
+            "vs_b_pct": 19.6
+          },
+          {
+            "gdl_eq_b": -15,
+            "sotp_eq_b": 150.81,
+            "per_sh_cny": 14.17,
+            "vs_a_pct": -36.1,
+            "vs_b_pct": 37.89
+          },
+          {
+            "gdl_eq_b": 0,
+            "sotp_eq_b": 165.81,
+            "per_sh_cny": 15.58,
+            "vs_a_pct": -29.75,
+            "vs_b_pct": 51.6
+          },
+          {
+            "gdl_eq_b": 15,
+            "sotp_eq_b": 180.81,
+            "per_sh_cny": 16.99,
+            "vs_a_pct": -23.39,
+            "vs_b_pct": 65.32
+          }
+        ]
+      },
+      {
+        "china_pe": 12,
+        "cells": [
+          {
+            "gdl_eq_b": -35,
+            "sotp_eq_b": 161.81,
+            "per_sh_cny": 15.21,
+            "vs_a_pct": -31.44,
+            "vs_b_pct": 47.95
+          },
+          {
+            "gdl_eq_b": -15,
+            "sotp_eq_b": 181.81,
+            "per_sh_cny": 17.09,
+            "vs_a_pct": -22.97,
+            "vs_b_pct": 66.23
+          },
+          {
+            "gdl_eq_b": 0,
+            "sotp_eq_b": 196.81,
+            "per_sh_cny": 18.5,
+            "vs_a_pct": -16.61,
+            "vs_b_pct": 79.95
+          },
+          {
+            "gdl_eq_b": 15,
+            "sotp_eq_b": 211.81,
+            "per_sh_cny": 19.91,
+            "vs_a_pct": -10.25,
+            "vs_b_pct": 93.66
+          }
+        ]
+      },
+      {
+        "china_pe": 14,
+        "cells": [
+          {
+            "gdl_eq_b": -35,
+            "sotp_eq_b": 192.81,
+            "per_sh_cny": 18.12,
+            "vs_a_pct": -18.31,
+            "vs_b_pct": 76.29
+          },
+          {
+            "gdl_eq_b": -15,
+            "sotp_eq_b": 212.81,
+            "per_sh_cny": 20.0,
+            "vs_a_pct": -9.83,
+            "vs_b_pct": 94.58
+          },
+          {
+            "gdl_eq_b": 0,
+            "sotp_eq_b": 227.81,
+            "per_sh_cny": 21.41,
+            "vs_a_pct": -3.48,
+            "vs_b_pct": 108.29
+          },
+          {
+            "gdl_eq_b": 15,
+            "sotp_eq_b": 242.81,
+            "per_sh_cny": 22.82,
+            "vs_a_pct": 2.88,
+            "vs_b_pct": 122.01
+          }
+        ]
+      },
+      {
+        "china_pe": 16,
+        "cells": [
+          {
+            "gdl_eq_b": -35,
+            "sotp_eq_b": 223.81,
+            "per_sh_cny": 21.03,
+            "vs_a_pct": -5.17,
+            "vs_b_pct": 104.63
+          },
+          {
+            "gdl_eq_b": -15,
+            "sotp_eq_b": 243.81,
+            "per_sh_cny": 22.91,
+            "vs_a_pct": 3.3,
+            "vs_b_pct": 122.92
+          },
+          {
+            "gdl_eq_b": 0,
+            "sotp_eq_b": 258.81,
+            "per_sh_cny": 24.32,
+            "vs_a_pct": 9.66,
+            "vs_b_pct": 136.64
+          },
+          {
+            "gdl_eq_b": 15,
+            "sotp_eq_b": 273.81,
+            "per_sh_cny": 25.73,
+            "vs_a_pct": 16.01,
+            "vs_b_pct": 150.35
+          }
+        ]
+      }
+    ],
+    "diy3_fx_and_b_share_arithmetic": {
+      "fx_sensitivity": [
+        {
+          "usd_cny": 6.3,
+          "b_cny": 9.6642,
+          "dps_usd": 0.081,
+          "implied_ab_prem_if_a_flat_pct": 129.51
+        },
+        {
+          "usd_cny": 6.7004,
+          "b_cny": 10.2784,
+          "dps_usd": 0.0761,
+          "implied_ab_prem_if_a_flat_pct": 115.79
+        },
+        {
+          "usd_cny": 7.1,
+          "b_cny": 10.8914,
+          "dps_usd": 0.0718,
+          "implied_ab_prem_if_a_flat_pct": 103.65
+        },
+        {
+          "usd_cny": 7.5,
+          "b_cny": 11.505,
+          "dps_usd": 0.068,
+          "implied_ab_prem_if_a_flat_pct": 92.79
+        }
+      ],
+      "ctrl_accumulation": [
+        {
+          "target_ctrl_b_pct": 25,
+          "add_shares_w": 824.01,
+          "cost_usd_m": 12.64,
+          "cost_rmb_b": 0.85,
+          "rem_float_rmb_b": 12.03
+        },
+        {
+          "target_ctrl_b_pct": 30,
+          "add_shares_w": 1604.01,
+          "cost_usd_m": 24.61,
+          "cost_rmb_b": 1.65,
+          "rem_float_rmb_b": 11.22
+        },
+        {
+          "target_ctrl_b_pct": 50,
+          "add_shares_w": 4724.01,
+          "cost_usd_m": 72.47,
+          "cost_rmb_b": 4.86,
+          "rem_float_rmb_b": 8.02
+        }
+      ],
+      "full_rem_b_cancellation": [
+        {
+          "offer_prem_over_b_pct": 0,
+          "offer_cny": 10.28,
+          "cash_cost_rmb_b": 12.87,
+          "eps_accretion_pct": 13.34,
+          "bvps_accretion_pct": 4.1
+        },
+        {
+          "offer_prem_over_b_pct": 15,
+          "offer_cny": 11.82,
+          "cash_cost_rmb_b": 14.8,
+          "eps_accretion_pct": 13.34,
+          "bvps_accretion_pct": 2.72
+        },
+        {
+          "offer_prem_over_b_pct": 30,
+          "offer_cny": 13.36,
+          "cash_cost_rmb_b": 16.73,
+          "eps_accretion_pct": 13.34,
+          "bvps_accretion_pct": 1.33
+        },
+        {
+          "offer_prem_over_b_pct": 50,
+          "offer_cny": 15.42,
+          "cash_cost_rmb_b": 19.31,
+          "eps_accretion_pct": 13.34,
+          "bvps_accretion_pct": -0.52
+        }
+      ]
+    }
+  },
+  "checks_passed_detail": [
+    "[PASS] A股+B股=总股本: actual=1064078462.0 vs exp=1064078462.0 (diff=0.0)",
+    "[PASS] 冻结汇率USD/CNY校验: actual=6.7004 vs exp=6.7004 (diff=0.0)",
+    "[PASS] B股折人民币单价(元): actual=10.2784 vs exp=10.2784 (diff=1.4e-05)",
+    "[PASS] A/B溢价率(%): actual=115.7921 vs exp=115.79 (diff=0.002056)",
+    "[PASS] B/A折价率(%): actual=53.6591 vs exp=53.66 (diff=0.000909)",
+    "[PASS] 全A市值(亿元): actual=236.0126 vs exp=236.01 (diff=0.002603)",
+    "[PASS] A+B混合市值(亿元): actual=217.4461 vs exp=217.45 (diff=0.003872)",
+    "[PASS] 全B市值_人民币(亿元): actual=109.3704 vs exp=109.37 (diff=0.000385)",
+    "[PASS] 全B市值_美元(亿美元): actual=16.323 vs exp=16.32 (diff=0.002964)",
+    "[PASS] 26Q3账面纯金融净负债(亿元): actual=34.945 vs exp=34.95 (diff=0.004994)",
+    "[PASS] 26Q3剥离闲置募资受限代理净负债(亿元): actual=57.5712 vs exp=57.57 (diff=0.001168)",
+    "[PASS] 26Q3穿透全真净负债(含准债务5.59亿)(亿元): actual=63.1612 vs exp=63.16 (diff=0.001202)",
+    "[PASS] 硬准债务(维也纳二期+欧印看跌)(亿元): actual=5.59 vs exp=5.59 (diff=3.4e-05)",
+    "[PASS] 账面EV_Post_全A(亿元): actual=272.1255 vs exp=272.13 (diff=0.004527)",
+    "[PASS] 账面EV_Post_全B(亿元): actual=145.4833 vs exp=145.48 (diff=0.003255)",
+    "[PASS] 真债EV_Post_全A(亿元): actual=300.3417 vs exp=300.34 (diff=0.001669)",
+    "[PASS] 真债EV_Post_全B(亿元): actual=173.6995 vs exp=173.7 (diff=0.000549)",
+    "[PASS] 真债EV_Pre_全A(亿元): actual=376.1382 vs exp=376.14 (diff=0.001822)",
+    "[PASS] 真债EV_Pre_全B(亿元): actual=249.496 vs exp=249.5 (diff=0.00404)",
+    "[PASS] 账面全A租后EV/EBITDA(x): actual=9.2257 vs exp=9.22 (diff=0.005718)",
+    "[PASS] 账面全B租后EV/EBITDA(x): actual=4.9322 vs exp=4.93 (diff=0.002238)",
+    "[PASS] 穿透真债全A租后EV/EBITDA(x): actual=10.1823 vs exp=10.18 (diff=0.002316)",
+    "[PASS] 穿透真债全B租后EV/EBITDA(x): actual=5.8888 vs exp=5.89 (diff=0.001164)",
+    "[PASS] 跨准则错配(EV_Post/EBITDAR)低估(x): actual=6.2793 vs exp=6.28 (diff=0.000742)",
+    "[PASS] 跨准则错配低估幅度(%): actual=31.9375 vs exp=31.92 (diff=0.017458)",
+    "[PASS] 全A_TTM_PE: actual=19.1169 vs exp=19.12 (diff=0.003083)",
+    "[PASS] 全B_TTM_PE: actual=8.859 vs exp=8.86 (diff=0.001047)",
+    "[PASS] 全A_TTM_归母TrueFCFE收益率(%): actual=1.7711 vs exp=1.77 (diff=0.001092)",
+    "[PASS] 全B_TTM_归母TrueFCFE收益率(%): actual=3.8219 vs exp=3.82 (diff=0.001876)",
+    "[PASS] 全A表观FCF与TrueFCFE收益率虚高倍数(x): actual=5.0622 vs exp=5.06 (diff=0.002201)",
+    "[PASS] 142个月A/B溢价有效月度对齐(2015-01~2026-12，剔2015-08/09停牌): len=142",
+    "[PASS] 142月序列末点溢价率等于+115.79%: actual=115.7921 vs exp=115.79 (diff=0.002056)",
+    "[PASS] 零前视检验_2016-03: 2016-03-30 <= 2016-03-31",
+    "[PASS] 零前视检验_2021-03: 2021-03-30 <= 2021-03-31",
+    "[PASS] 零前视检验_2026-10: 2026-10-30 <= 2026-10-30",
+    "[PASS] 零前视检验_2026-12: 2026-10-30 <= 2026-12-25",
+    "[PASS] 130个月严格零前视全部满足disclosure<=trade_date: count=130, start=2016-03, end=2026-12",
+    "[PASS] 剔除2020-2022疫情净利润扭曲后样本月数(93个月): ex_covid=93",
+    "[PASS] 2026Q3_末点零前视A股PB: actual=1.4946 vs exp=1.49 (diff=0.004589)",
+    "[PASS] 2026Q3_末点零前视B股PB: actual=0.6926 vs exp=0.69 (diff=0.002606)",
+    "[PASS] 2026Q3_末点零前视A股PE: actual=19.1169 vs exp=19.12 (diff=0.003083)",
+    "[PASS] 2026Q3_末点零前视B股PE: actual=8.859 vs exp=8.86 (diff=0.001047)",
+    "[PASS] B股PB处于130个月20%以下极低分位: pct=19.23%",
+    "[PASS] B股股息率处于130个月80%以上高分位(81.54%): pct=81.54%",
+    "[PASS] 全市场正常交易A+B共16对: count=16",
+    "[PASS] 沪市美元B股13对且深市港元B股3对: SSE=13, SZSE=3",
+    "[PASS] 16对截面锦江A/B溢价率(%): actual=115.7921 vs exp=115.79 (diff=0.002056)",
+    "[PASS] 锦江当日B/A成交额比不足0.5%: ratio=0.398%",
+    "[PASS] 日度微观对齐天数>=1795: days=1800",
+    "[PASS] 16对A+B勾稽_锦江酒店: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_锦江酒店: ratio=0.398%",
+    "[PASS] 16对A+B勾稽_锦江在线: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_锦江在线: ratio=0.663%",
+    "[PASS] 16对A+B勾稽_老凤祥: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_老凤祥: ratio=10.766%",
+    "[PASS] 16对A+B勾稽_陆家嘴: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_陆家嘴: ratio=1.692%",
+    "[PASS] 16对A+B勾稽_华谊集团: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_华谊集团: ratio=0.935%",
+    "[PASS] 16对A+B勾稽_大众交通: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_大众交通: ratio=0.225%",
+    "[PASS] 16对A+B勾稽_海立股份: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_海立股份: ratio=0.531%",
+    "[PASS] 16对A+B勾稽_氯碱化工: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_氯碱化工: ratio=6.011%",
+    "[PASS] 16对A+B勾稽_市北高新: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_市北高新: ratio=1.317%",
+    "[PASS] 16对A+B勾稽_外高桥: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_外高桥: ratio=1.242%",
+    "[PASS] 16对A+B勾稽_振华重工: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_振华重工: ratio=1.851%",
+    "[PASS] 16对A+B勾稽_鄂尔多斯: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_鄂尔多斯: ratio=3.47%",
+    "[PASS] 16对A+B勾稽_宝信软件: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_宝信软件: ratio=2.422%",
+    "[PASS] 16对A+B勾稽_张裕A/B: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_张裕A/B: ratio=7.538%",
+    "[PASS] 16对A+B勾稽_古井贡: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_古井贡: ratio=1.244%",
+    "[PASS] 16对A+B勾稽_长安汽车: actual=1.0 vs exp=1.0 (diff=0.0)",
+    "[PASS] 16对B/A成交比<15%_长安汽车: ratio=3.444%",
+    "[PASS] B股60日日均成交额远小于A股1%: b=161.86万 vs a=21931.4万",
+    "[PASS] 控股7季扫货占同期B股全市场成交量超25%: share=30.46%",
+    "[PASS] A股免税股息率(%): actual=2.2994 vs exp=2.3 (diff=0.000631)",
+    "[PASS] B股C1/C90免税现汇股息率(%): actual=4.9619 vs exp=4.96 (diff=0.001855)",
+    "[PASS] B股C99扣10%税后股息率(%): actual=4.4657 vs exp=4.47 (diff=0.00433)",
+    "[PASS] 税制平价理论A/B溢价(%): actual=11.1111 vs exp=11.11 (diff=0.001111)",
+    "[PASS] 非税制度与流动性溢价贡献占比(%): actual=90.4043 vs exp=90.4 (diff=0.004254)",
+    "[PASS] SOTP双轨等价防双计_保守压力（Bear）: actual=104.97 vs exp=104.97 (diff=0.0)",
+    "[PASS] SOTP双轨等价防双计_中性基准（Base）: actual=197.31 vs exp=197.31 (diff=0.0)",
+    "[PASS] SOTP双轨等价防双计_改善乐观（Bull）: actual=301.64 vs exp=301.64 (diff=0.0)",
+    "[PASS] 全B扣KFC加准债后为中国+GDL仅标价(亿元): actual=93.56 vs exp=93.56 (diff=0.0)",
+    "[PASS] 全A在GDL=-15亿假设下隐含中国区PE(x): actual=15.17 vs exp=15.17 (diff=0.0)",
+    "[PASS] 全B在GDL=-15亿假设下隐含中国区PE(x): actual=7.0 vs exp=7.0 (diff=0.0)",
+    "[PASS] 同业底数JSON含14家酒店集团: count=14",
+    "[PASS] 华住01179.HK_Mcap_RMB(亿元): actual=1129.16 vs exp=1129.16 (diff=0.0)",
+    "[PASS] 华住_租后EV/EBITDA(x): actual=10.68 vs exp=10.67 (diff=0.01)",
+    "[PASS] 华住_含租EV/EBITDAR(x): actual=9.46 vs exp=9.45 (diff=0.01)",
+    "[PASS] 华住_股东总回报率(%): actual=6.43 vs exp=6.43 (diff=0.0)",
+    "[PASS] 亚朵_TTM_PE(x): actual=17.79 vs exp=17.79 (diff=0.0)",
+    "[PASS] 亚朵_股东总回报率(%): actual=5.54 vs exp=5.54 (diff=0.0)",
+    "[PASS] 格林_Mcap_RMB(亿元): actual=6.28 vs exp=6.28 (diff=0.0)",
+    "[PASS] 格林_净现金占市值显著正值且EV仅约1.15亿: actual=1.46 vs exp=1.46 (diff=0.0)",
+    "[PASS] 首旅_租后EV/FY25_EBITDA(x): actual=7.63 vs exp=7.63 (diff=0.0)",
+    "[PASS] 首旅_含租EV/FY25_EBITDAR(x): actual=6.35 vs exp=6.35 (diff=0.0)",
+    "[PASS] 君亭_租后EV/FY25_EBITDA(x): actual=22.66 vs exp=22.66 (diff=0.0)",
+    "[PASS] 金陵_TTM_PE(x): actual=34.1 vs exp=34.1 (diff=0.0)",
+    "[PASS] 万豪_TTM_PE(x): actual=39.16 vs exp=39.16 (diff=0.0)",
+    "[PASS] 万豪_租后EV/EBITDA(x): actual=23.72 vs exp=23.72 (diff=0.0)",
+    "[PASS] 希尔顿_TTM_PE(x): actual=46.76 vs exp=46.76 (diff=0.0)",
+    "[PASS] 希尔顿_租后EV/EBITDA(x): actual=28.39 vs exp=28.43 (diff=0.04)",
+    "[PASS] IHG_租后EV/EBITDA(x): actual=21.28 vs exp=21.28 (diff=0.0)",
+    "[PASS] IHG_单房EV(万美元/间): actual=2.702 vs exp=2.7 (diff=0.002)",
+    "[PASS] Accor_租后EV/EBITDA(x): actual=14.55 vs exp=14.55 (diff=0.0)",
+    "[PASS] Accor_股东回报率(%): actual=6.36 vs exp=6.36 (diff=0.0)",
+    "[PASS] 温德姆_GAAP租后EV/EBITDA(x): actual=16.85 vs exp=16.85 (diff=0.0)",
+    "[PASS] 温德姆_FCF收益率(%): actual=5.98 vs exp=5.98 (diff=0.0)",
+    "[PASS] 精选国际_TTM_PE(x): actual=25.26 vs exp=25.26 (diff=0.0)",
+    "[PASS] 精选国际_租后EV/EBITDA(x): actual=15.63 vs exp=15.62 (diff=0.01)",
+    "[PASS] 凯悦_租后EV/EBITDA(x): actual=24.96 vs exp=24.99 (diff=0.03)",
+    "[PASS] 万豪含代垫利润率虚低至18.49% vs 真实66.89%: actual=18.4938 vs exp=18.49 (diff=0.0038)",
+    "[PASS] 温德姆剔86M减值后租后EV/EBITDA: actual=14.315 vs exp=14.31 (diff=0.004957)",
+    "[PASS] 锦江全A单房EV(万RMB/间): actual=1.93 vs exp=1.93 (diff=0.0)",
+    "[PASS] 锦江全B单房EV(万RMB/间): actual=1.03 vs exp=1.03 (diff=0.0)",
+    "[PASS] 华住单房EV(万RMB/间): actual=7.63 vs exp=7.62 (diff=0.01)",
+    "[PASS] 华住单房EV是锦江全B的倍数(x): actual=7.4078 vs exp=7.36 (diff=0.047767)",
+    "[PASS] 跨章Ch1_GDL吞噬FY25_Capex占比(%): actual=89.01 vs exp=89.01 (diff=0.0)",
+    "[PASS] 跨章Ch2_三期权前核心权益基准(亿元): actual=207.9 vs exp=207.9 (diff=0.0)",
+    "[PASS] 跨章Ch2_全B扣KFC估值余下(亿元): actual=87.97 vs exp=87.97 (diff=0.0)",
+    "[PASS] 跨章Ch3_26H1自由现金L1(亿元): actual=63.3 vs exp=63.3 (diff=0.0)",
+    "[PASS] 跨章Ch3_TTM归母TrueFCFE(亿元): actual=4.18 vs exp=4.18 (diff=0.0)",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_jinjiang_a: 347.92 >= 272.13",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_jinjiang_a: 4333.72 >= 2949.64",
+    "[PASS] 同业股东总回报=股息+回购_jinjiang_a: actual=2.3 vs exp=2.3 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_jinjiang_a: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_jinjiang_b: 221.28 >= 145.48",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_jinjiang_b: 4333.72 >= 2949.64",
+    "[PASS] 同业股东总回报=股息+回购_jinjiang_b: actual=4.97 vs exp=4.97 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_jinjiang_b: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_jinjiang_a_true: 376.14 >= 300.34",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_jinjiang_a_true: 4333.72 >= 2949.64",
+    "[PASS] 同业股东总回报=股息+回购_jinjiang_a_true: actual=2.3 vs exp=2.3 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_jinjiang_a_true: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_htht: 1318.02 >= 1053.37",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_htht: 13936.0 >= 9863.0",
+    "[PASS] 同业股东总回报=股息+回购_htht: actual=6.43 vs exp=6.43 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_htht: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_atat: 294.62 >= 284.79",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_atat: 3402.36 >= 3131.66",
+    "[PASS] 同业股东总回报=股息+回购_atat: actual=5.54 vs exp=5.54 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_atat: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_ghg: 12.62 >= 1.46",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_ghg: 493.59 >= 247.47",
+    "[PASS] 同业股东总回报=股息+回购_ghg: actual=6.92 vs exp=6.92 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_ghg: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_btg: 210.72 >= 136.31",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_btg: 3317.73 >= 1787.09",
+    "[PASS] 同业股东总回报=股息+回购_btg: actual=3.15 vs exp=3.15 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_btg: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_junting: 39.14 >= 25.51",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_junting: 305.38 >= 112.61",
+    "[PASS] 同业股东总回报=股息+回购_junting: actual=0.5 vs exp=0.5 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_junting: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_jinling: 24.6 >= 24.01",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_jinling: 248.27 >= 222.84",
+    "[PASS] 同业股东总回报=股息+回购_jinling: actual=2.27 vs exp=2.27 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_jinling: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_mar: 8121.83 >= 8059.25",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_mar: 5210.0 >= 5071.0",
+    "[PASS] 同业股东总回报=股息+回购_mar: actual=4.64 vs exp=4.64 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_mar: reimb=72.35%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_hlt: 6221.28 >= 6171.96",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_hlt: 3351.0 >= 3245.0",
+    "[PASS] 同业股东总回报=股息+回购_hlt: actual=4.46 vs exp=4.47 (diff=0.01)",
+    "[PASS] 同业ExReimb<=TotalRev_hlt: reimb=59.19%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_ihg: 1945.49 >= 1919.09",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_ihg: 1392.0 >= 1346.0",
+    "[PASS] 同业股东总回报=股息+回购_ihg: actual=4.5 vs exp=4.5 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_ihg: reimb=52.19%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_accor: 1163.94 >= 1120.46",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_accor: 1212.0 >= 1075.0",
+    "[PASS] 同业股东总回报=股息+回购_accor: actual=6.36 vs exp=6.36 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_accor: reimb=22.99%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_wh: 548.28 >= 547.68",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_wh: 488.0 >= 485.0",
+    "[PASS] 同业股东总回报=股息+回购_wh: actual=6.67 vs exp=6.67 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_wh: reimb=0.0%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_chh: 490.87 >= 483.46",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_chh: 473.91 >= 461.78",
+    "[PASS] 同业股东总回报=股息+回购_chh: actual=4.69 vs exp=4.69 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_chh: reimb=37.8%",
+    "[PASS] 同业双轨EV_Pre>=EV_Post_hyatt: 1416.99 >= 1400.04",
+    "[PASS] 同业双轨EBITDAR>=EBITDA_Post_hyatt: 911.0 >= 837.0",
+    "[PASS] 同业股东总回报=股息+回购_hyatt: actual=2.76 vs exp=2.76 (diff=0.0)",
+    "[PASS] 同业ExReimb<=TotalRev_hyatt: reimb=54.27%",
+    "[PASS] DIY1同盈利路径下(如16亿×B8x vs A15x)B股IRR显著高于A股: B=11.69% vs A=3.86%",
+    "[PASS] DIY2基准格(12x, GDL=-15亿)权益市值(亿元): actual=181.81 vs exp=181.81 (diff=0.0)",
+    "[PASS] 注销非控股1.2524亿B股静态EPS增厚(%): actual=13.3399 vs exp=13.34 (diff=0.000106)",
+    "[PASS] 即使+30%溢价要约注销全部非控股B股仍增厚BVPS: bvps_acc=1.33%",
+    "[PASS] DIY1_B股IRR随盈利递增_0",
+    "[PASS] DIY2_SOTP估值随PE递增_0",
+    "[PASS] DIY3_汇率越高B股人民币越贵_0",
+    "[PASS] DIY1_B股IRR随盈利递增_1",
+    "[PASS] DIY2_SOTP估值随PE递增_1",
+    "[PASS] DIY3_汇率越高B股人民币越贵_1",
+    "[PASS] DIY1_B股IRR随盈利递增_2",
+    "[PASS] DIY2_SOTP估值随PE递增_2",
+    "[PASS] DIY3_汇率越高B股人民币越贵_2"
+  ],
+  "checks_failed_detail": []
+}
