@@ -1,0 +1,1522 @@
+{
+  "meta": {
+    "company": "盐湖股份 (000792.SZ)",
+    "chapter": "第5章：分红破冰临界、三层估值体系与全球钾锂同业横比修正（含 Kill Q4）",
+    "freeze_date_a": "2026-12-25",
+    "freeze_date_hk_us": "2026-12-24",
+    "report_date": "2026-12-28",
+    "fx_hkd_cny": "0.85545",
+    "fx_usd_cny": "6.7040",
+    "total_checks": 114,
+    "passed": 114,
+    "failed_count": 0
+  },
+  "frozen_anchors": {
+    "p_1225": "23.570",
+    "sh_total": "5291572541",
+    "mv_1225_yi": "1247.22",
+    "bv_attr_26q3_yi": "506.05",
+    "mi_book_26q3_yi": "55.11",
+    "nc_tier2_yi": "385.66",
+    "nc_tier3a_yi": "356.15",
+    "nc_adj20_yi": "315.12",
+    "nc_tier3b_yi": "150.98",
+    "ex_cash_mv_t3a_yi": "891.07",
+    "ex_cash_mv_adj20_yi": "932.11",
+    "ex_cash_mv_t3b_yi": "1096.25"
+  },
+  "dividend_breakeven": {
+    "parent_share_cap_yi": "52.9157",
+    "parent_surplus_cur_yi": "19.1366",
+    "parent_surplus_50cap_yi": "26.4579",
+    "parent_surplus_room_yi": "7.3213",
+    "st_3y_req_yi": "24.94",
+    "fy26_two_stage_ceiling": [
+      {
+        "q4_parent_np_yi": "18.00",
+        "fy26_parent_np_yi": "90.97",
+        "pre_surplus_up_yi": "6.77",
+        "surplus_add_yi": "0.68",
+        "max_distributable_26ye_yi": "6.09",
+        "max_payout_vs_118_cons_pct": "5.16",
+        "max_yield_26ye_pct": "0.49"
+      },
+      {
+        "q4_parent_np_yi": "25.00",
+        "fy26_parent_np_yi": "97.97",
+        "pre_surplus_up_yi": "13.77",
+        "surplus_add_yi": "1.38",
+        "max_distributable_26ye_yi": "12.39",
+        "max_payout_vs_118_cons_pct": "10.50",
+        "max_yield_26ye_pct": "0.99"
+      },
+      {
+        "q4_parent_np_yi": "32.00",
+        "fy26_parent_np_yi": "104.97",
+        "pre_surplus_up_yi": "20.77",
+        "surplus_add_yi": "2.08",
+        "max_distributable_26ye_yi": "18.69",
+        "max_payout_vs_118_cons_pct": "15.84",
+        "max_yield_26ye_pct": "1.50"
+      }
+    ]
+  },
+  "peers_adjusted_ev": [
+    {
+      "key": "sz000792_book",
+      "name": "盐湖股份(账面MI·T3a)",
+      "mv_cny_yi": "1247.22",
+      "net_debt_cny_yi": "-356.15",
+      "mi_cny_yi": "55.11",
+      "ev_cny_yi": "946.19",
+      "ebitda_ann_cny_yi": "178.45",
+      "ev_ebitda_ann": "5.30",
+      "ev_ebitda_25": "11.49",
+      "div_yield_pct": "0.0%(27E启)",
+      "payout_pct": "0%(26YE破冰)"
+    },
+    {
+      "key": "sz000792_adj",
+      "name": "盐湖股份(基准20%折+公允MI)",
+      "mv_cny_yi": "1247.22",
+      "net_debt_cny_yi": "-315.12",
+      "mi_cny_yi": "215.00",
+      "ev_cny_yi": "1147.11",
+      "ebitda_ann_cny_yi": "178.45",
+      "ev_ebitda_ann": "6.43",
+      "ev_ebitda_25": "13.93",
+      "div_yield_pct": "待26年报",
+      "payout_pct": "26YE破冰"
+    },
+    {
+      "key": "sz000408",
+      "name": "藏格矿业(000408.SZ)",
+      "mv_cny_yi": "1026.07",
+      "net_debt_cny_yi": "-42.83",
+      "mi_cny_yi": "0.00",
+      "ev_cny_yi": "983.24",
+      "ebitda_ann_cny_yi": "87.50",
+      "ev_ebitda_ann": "11.24",
+      "ev_ebitda_25": "23.14",
+      "div_yield_pct": "~3.8%",
+      "payout_pct": "102%(25FY)/43%(26H1)"
+    },
+    {
+      "key": "sz000893",
+      "name": "亚钾国际(000893.SZ)",
+      "mv_cny_yi": "295.33",
+      "net_debt_cny_yi": "4.04",
+      "mi_cny_yi": "0.08",
+      "ev_cny_yi": "299.45",
+      "ebitda_ann_cny_yi": "40.21",
+      "ev_ebitda_ann": "7.45",
+      "ev_ebitda_25": "10.17",
+      "div_yield_pct": "0.34%",
+      "payout_pct": "6.0%(25FY)"
+    },
+    {
+      "key": "sh600096",
+      "name": "云天化(600096.SH)",
+      "mv_cny_yi": "499.50",
+      "net_debt_cny_yi": "77.18",
+      "mi_cny_yi": "22.26",
+      "ev_cny_yi": "598.94",
+      "ebitda_ann_cny_yi": "91.40",
+      "ev_ebitda_ann": "6.55",
+      "ev_ebitda_25": "6.41",
+      "div_yield_pct": "5.11%",
+      "payout_pct": "49.50%(25FY)"
+    },
+    {
+      "key": "sz002545",
+      "name": "东方铁塔(002545.SZ)",
+      "mv_cny_yi": "130.63",
+      "net_debt_cny_yi": "-33.76",
+      "mi_cny_yi": "0.09",
+      "ev_cny_yi": "96.96",
+      "ebitda_ann_cny_yi": "22.50",
+      "ev_ebitda_ann": "4.31",
+      "ev_ebitda_25": "5.24",
+      "div_yield_pct": "3.81%",
+      "payout_pct": "30.9%(25FY)+中派"
+    },
+    {
+      "key": "sz002460",
+      "name": "赣锋锂业(002460.SZ·A股)",
+      "mv_cny_yi": "688.14",
+      "net_debt_cny_yi": "268.80",
+      "mi_cny_yi": "71.07",
+      "ev_cny_yi": "1028.01",
+      "ebitda_ann_cny_yi": "135.00",
+      "ev_ebitda_ann": "7.61",
+      "ev_ebitda_25": "19.80",
+      "div_yield_pct": "0.46%",
+      "payout_pct": "低(周期修复)"
+    },
+    {
+      "key": "sz002466",
+      "name": "天齐锂业(002466.SZ·A股)",
+      "mv_cny_yi": "540.48",
+      "net_debt_cny_yi": "17.48",
+      "mi_cny_yi": "115.67",
+      "ev_cny_yi": "673.63",
+      "ebitda_ann_cny_yi": "205.00",
+      "ev_ebitda_ann": "3.29",
+      "ev_ebitda_25": "19.25",
+      "div_yield_pct": "0.00%",
+      "payout_pct": "0%(25FY)"
+    },
+    {
+      "key": "sz002756",
+      "name": "永兴材料(002756.SZ)",
+      "mv_cny_yi": "171.43",
+      "net_debt_cny_yi": "-85.25",
+      "mi_cny_yi": "2.19",
+      "ev_cny_yi": "88.37",
+      "ebitda_ann_cny_yi": "25.50",
+      "ev_ebitda_ann": "3.47",
+      "ev_ebitda_25": "8.03",
+      "div_yield_pct": "1.26%",
+      "payout_pct": "56.07%(25FY)"
+    },
+    {
+      "key": "usSQM",
+      "name": "SQM(SQM.N·美股)",
+      "mv_cny_yi": "936.39",
+      "net_debt_cny_yi": "32.18",
+      "mi_cny_yi": "158.75",
+      "ev_cny_yi": "1127.32",
+      "ebitda_ann_cny_yi": "285.12",
+      "ev_ebitda_ann": "3.95",
+      "ev_ebitda_25": "10.64",
+      "div_yield_pct": "~2.94%",
+      "payout_pct": "30%+(25FY)/中派"
+    },
+    {
+      "key": "usNTR",
+      "name": "Nutrien(NTR.N·美股)",
+      "mv_cny_yi": "2130.60",
+      "net_debt_cny_yi": "796.90",
+      "mi_cny_yi": "0.00",
+      "ev_cny_yi": "2927.50",
+      "ebitda_ann_cny_yi": "433.55",
+      "ev_ebitda_ann": "6.75",
+      "ev_ebitda_25": "7.22",
+      "div_yield_pct": "3.28%",
+      "payout_pct": "股息+回购"
+    },
+    {
+      "key": "usALB",
+      "name": "雅保ALB(ALB.N·美股)",
+      "mv_cny_yi": "654.35",
+      "net_debt_cny_yi": "3.35",
+      "mi_cny_yi": "18.70",
+      "ev_cny_yi": "676.41",
+      "ebitda_ann_cny_yi": "177.66",
+      "ev_ebitda_ann": "3.81",
+      "ev_ebitda_25": "9.19",
+      "div_yield_pct": "1.98%",
+      "payout_pct": "固定微息"
+    },
+    {
+      "key": "usMOS",
+      "name": "美盛MOS(MOS.N·美股)",
+      "mv_cny_yi": "477.82",
+      "net_debt_cny_yi": "387.89",
+      "mi_cny_yi": "11.93",
+      "ev_cny_yi": "877.65",
+      "ebitda_ann_cny_yi": "100.56",
+      "ev_ebitda_ann": "8.73",
+      "ev_ebitda_25": "5.45",
+      "div_yield_pct": "3.93%",
+      "payout_pct": "固定微息"
+    }
+  ],
+  "three_layer_valuation": {
+    "hq_opex_post_tax_yi": "-3.83",
+    "hq_opex_val_yi": "-38.25",
+    "dta_pv_yi": "13.80",
+    "fcfe_post_tax_exhaust_range_yi": [
+      "82.27",
+      "87.07"
+    ],
+    "fcfe_post_tax_exhaust_yield_pct": [
+      "6.60",
+      "6.98"
+    ],
+    "implied_ops_adj20_yi": "956.56",
+    "implied_ops_t3a_yi": "915.52",
+    "implied_li_val_adj20_yi": "458.25",
+    "implied_ev_per_t_lce_wan": "65.70",
+    "implied_li_price_10x_wan_t": "11.03",
+    "opt_b_1wt_npv_yi": "46.68",
+    "opt_c_reval_yi": "270.00"
+  },
+  "matrices": {
+    "matrix_5a_dividend_reval": [
+      {
+        "steady_attr_np_yi": "70",
+        "cells": [
+          {
+            "payout_ratio_pct": "30",
+            "cash_div_yi": "21.00",
+            "div_yield_pct": "1.68",
+            "total_yield_w_15bb_pct": "2.89",
+            "retained_cash_yi": "49.00",
+            "csl_direct_div_yi": "2.70",
+            "mm_own_div_yi": "4.69",
+            "implied_mv_at_5pct_yield_yi": "420.00"
+          },
+          {
+            "payout_ratio_pct": "45",
+            "cash_div_yi": "31.50",
+            "div_yield_pct": "2.53",
+            "total_yield_w_15bb_pct": "3.73",
+            "retained_cash_yi": "38.50",
+            "csl_direct_div_yi": "4.06",
+            "mm_own_div_yi": "7.03",
+            "implied_mv_at_5pct_yield_yi": "630.00"
+          },
+          {
+            "payout_ratio_pct": "60",
+            "cash_div_yi": "42.00",
+            "div_yield_pct": "3.37",
+            "total_yield_w_15bb_pct": "4.57",
+            "retained_cash_yi": "28.00",
+            "csl_direct_div_yi": "5.41",
+            "mm_own_div_yi": "9.37",
+            "implied_mv_at_5pct_yield_yi": "840.00"
+          },
+          {
+            "payout_ratio_pct": "75",
+            "cash_div_yi": "52.50",
+            "div_yield_pct": "4.21",
+            "total_yield_w_15bb_pct": "5.41",
+            "retained_cash_yi": "17.50",
+            "csl_direct_div_yi": "6.76",
+            "mm_own_div_yi": "11.71",
+            "implied_mv_at_5pct_yield_yi": "1050.00"
+          }
+        ]
+      },
+      {
+        "steady_attr_np_yi": "85",
+        "cells": [
+          {
+            "payout_ratio_pct": "30",
+            "cash_div_yi": "25.50",
+            "div_yield_pct": "2.04",
+            "total_yield_w_15bb_pct": "3.25",
+            "retained_cash_yi": "59.50",
+            "csl_direct_div_yi": "3.28",
+            "mm_own_div_yi": "5.69",
+            "implied_mv_at_5pct_yield_yi": "510.00"
+          },
+          {
+            "payout_ratio_pct": "45",
+            "cash_div_yi": "38.25",
+            "div_yield_pct": "3.07",
+            "total_yield_w_15bb_pct": "4.27",
+            "retained_cash_yi": "46.75",
+            "csl_direct_div_yi": "4.92",
+            "mm_own_div_yi": "8.53",
+            "implied_mv_at_5pct_yield_yi": "765.00"
+          },
+          {
+            "payout_ratio_pct": "60",
+            "cash_div_yi": "51.00",
+            "div_yield_pct": "4.09",
+            "total_yield_w_15bb_pct": "5.29",
+            "retained_cash_yi": "34.00",
+            "csl_direct_div_yi": "6.57",
+            "mm_own_div_yi": "11.38",
+            "implied_mv_at_5pct_yield_yi": "1020.00"
+          },
+          {
+            "payout_ratio_pct": "75",
+            "cash_div_yi": "63.75",
+            "div_yield_pct": "5.11",
+            "total_yield_w_15bb_pct": "6.31",
+            "retained_cash_yi": "21.25",
+            "csl_direct_div_yi": "8.21",
+            "mm_own_div_yi": "14.22",
+            "implied_mv_at_5pct_yield_yi": "1275.00"
+          }
+        ]
+      },
+      {
+        "steady_attr_np_yi": "100",
+        "cells": [
+          {
+            "payout_ratio_pct": "30",
+            "cash_div_yi": "30.00",
+            "div_yield_pct": "2.41",
+            "total_yield_w_15bb_pct": "3.61",
+            "retained_cash_yi": "70.00",
+            "csl_direct_div_yi": "3.86",
+            "mm_own_div_yi": "6.69",
+            "implied_mv_at_5pct_yield_yi": "600.00"
+          },
+          {
+            "payout_ratio_pct": "45",
+            "cash_div_yi": "45.00",
+            "div_yield_pct": "3.61",
+            "total_yield_w_15bb_pct": "4.81",
+            "retained_cash_yi": "55.00",
+            "csl_direct_div_yi": "5.79",
+            "mm_own_div_yi": "10.04",
+            "implied_mv_at_5pct_yield_yi": "900.00"
+          },
+          {
+            "payout_ratio_pct": "60",
+            "cash_div_yi": "60.00",
+            "div_yield_pct": "4.81",
+            "total_yield_w_15bb_pct": "6.01",
+            "retained_cash_yi": "40.00",
+            "csl_direct_div_yi": "7.72",
+            "mm_own_div_yi": "13.39",
+            "implied_mv_at_5pct_yield_yi": "1200.00"
+          },
+          {
+            "payout_ratio_pct": "75",
+            "cash_div_yi": "75.00",
+            "div_yield_pct": "6.01",
+            "total_yield_w_15bb_pct": "7.22",
+            "retained_cash_yi": "25.00",
+            "csl_direct_div_yi": "9.66",
+            "mm_own_div_yi": "16.73",
+            "implied_mv_at_5pct_yield_yi": "1500.00"
+          }
+        ]
+      },
+      {
+        "steady_attr_np_yi": "120",
+        "cells": [
+          {
+            "payout_ratio_pct": "30",
+            "cash_div_yi": "36.00",
+            "div_yield_pct": "2.89",
+            "total_yield_w_15bb_pct": "4.09",
+            "retained_cash_yi": "84.00",
+            "csl_direct_div_yi": "4.63",
+            "mm_own_div_yi": "8.03",
+            "implied_mv_at_5pct_yield_yi": "720.00"
+          },
+          {
+            "payout_ratio_pct": "45",
+            "cash_div_yi": "54.00",
+            "div_yield_pct": "4.33",
+            "total_yield_w_15bb_pct": "5.53",
+            "retained_cash_yi": "66.00",
+            "csl_direct_div_yi": "6.95",
+            "mm_own_div_yi": "12.05",
+            "implied_mv_at_5pct_yield_yi": "1080.00"
+          },
+          {
+            "payout_ratio_pct": "60",
+            "cash_div_yi": "72.00",
+            "div_yield_pct": "5.77",
+            "total_yield_w_15bb_pct": "6.98",
+            "retained_cash_yi": "48.00",
+            "csl_direct_div_yi": "9.27",
+            "mm_own_div_yi": "16.06",
+            "implied_mv_at_5pct_yield_yi": "1440.00"
+          },
+          {
+            "payout_ratio_pct": "75",
+            "cash_div_yi": "90.00",
+            "div_yield_pct": "7.22",
+            "total_yield_w_15bb_pct": "8.42",
+            "retained_cash_yi": "30.00",
+            "csl_direct_div_yi": "11.59",
+            "mm_own_div_yi": "20.08",
+            "implied_mv_at_5pct_yield_yi": "1800.00"
+          }
+        ]
+      }
+    ],
+    "matrix_5b_sotp_attribution": [
+      {
+        "label": "偏悲观周期情景 (2,000元钾 + 7.0万锂)",
+        "attr_np_ex_int_yi": "53.86",
+        "k_np_attr_yi": "34.65",
+        "li_np_attr_yi": "23.03",
+        "mi_np_yi": "10.38",
+        "mi_fair_val_yi": "88.22",
+        "mi_understatement_vs_book_yi": "33.11",
+        "val_k_yi": "311.85",
+        "val_li_hq_yi": "118.88",
+        "val_li_sub_yi": "83.50",
+        "val_li_yi": "202.38",
+        "core_ops_val_yi": "489.78",
+        "tot_t3a_yi": "845.93",
+        "per_sh_t3a": "15.99",
+        "tot_adj20_yi": "804.90",
+        "per_sh_adj20": "15.21",
+        "tot_t3b_yi": "640.76",
+        "per_sh_t3b": "12.11"
+      },
+      {
+        "label": "中周期稳态基准 (2,400元钾 + 10.0万锂)",
+        "attr_np_ex_int_yi": "86.02",
+        "k_np_attr_yi": "49.83",
+        "li_np_attr_yi": "40.02",
+        "mi_np_yi": "17.72",
+        "mi_fair_val_yi": "168.33",
+        "mi_understatement_vs_book_yi": "113.22",
+        "val_k_yi": "498.31",
+        "val_li_hq_yi": "240.98",
+        "val_li_sub_yi": "162.15",
+        "val_li_yi": "403.12",
+        "core_ops_val_yi": "876.98",
+        "tot_t3a_yi": "1233.13",
+        "per_sh_t3a": "23.30",
+        "tot_adj20_yi": "1192.09",
+        "per_sh_adj20": "22.53",
+        "tot_t3b_yi": "1027.95",
+        "per_sh_t3b": "19.43"
+      },
+      {
+        "label": "偏景气周期情景 (2,800元钾 + 13.0万锂)",
+        "attr_np_ex_int_yi": "118.19",
+        "k_np_attr_yi": "65.01",
+        "li_np_attr_yi": "57.00",
+        "mi_np_yi": "25.06",
+        "mi_fair_val_yi": "263.12",
+        "mi_understatement_vs_book_yi": "208.00",
+        "val_k_yi": "715.12",
+        "val_li_hq_yi": "375.95",
+        "val_li_sub_yi": "255.28",
+        "val_li_yi": "631.23",
+        "core_ops_val_yi": "1321.89",
+        "tot_t3a_yi": "1678.04",
+        "per_sh_t3a": "31.71",
+        "tot_adj20_yi": "1637.01",
+        "per_sh_adj20": "30.94",
+        "tot_t3b_yi": "1472.87",
+        "per_sh_t3b": "27.83"
+      }
+    ],
+    "matrix_5c_kill_q4_trapped_cash": [
+      {
+        "payout_ratio_pct": "15",
+        "trapped_cash_yi": "522.90",
+        "cells": [
+          {
+            "cash_multiple": "0.40",
+            "discount_loss_yi": "313.74",
+            "loss_per_sh": "5.93",
+            "loss_pct_mv": "25.16"
+          },
+          {
+            "cash_multiple": "0.60",
+            "discount_loss_yi": "209.16",
+            "loss_per_sh": "3.95",
+            "loss_pct_mv": "16.77"
+          },
+          {
+            "cash_multiple": "0.80",
+            "discount_loss_yi": "104.58",
+            "loss_per_sh": "1.98",
+            "loss_pct_mv": "8.39"
+          },
+          {
+            "cash_multiple": "1.00",
+            "discount_loss_yi": "0.00",
+            "loss_per_sh": "0.00",
+            "loss_pct_mv": "0.00"
+          }
+        ]
+      },
+      {
+        "payout_ratio_pct": "30",
+        "trapped_cash_yi": "484.65",
+        "cells": [
+          {
+            "cash_multiple": "0.40",
+            "discount_loss_yi": "290.79",
+            "loss_per_sh": "5.50",
+            "loss_pct_mv": "23.31"
+          },
+          {
+            "cash_multiple": "0.60",
+            "discount_loss_yi": "193.86",
+            "loss_per_sh": "3.66",
+            "loss_pct_mv": "15.54"
+          },
+          {
+            "cash_multiple": "0.80",
+            "discount_loss_yi": "96.93",
+            "loss_per_sh": "1.83",
+            "loss_pct_mv": "7.77"
+          },
+          {
+            "cash_multiple": "1.00",
+            "discount_loss_yi": "0.00",
+            "loss_per_sh": "0.00",
+            "loss_pct_mv": "0.00"
+          }
+        ]
+      },
+      {
+        "payout_ratio_pct": "50",
+        "trapped_cash_yi": "433.65",
+        "cells": [
+          {
+            "cash_multiple": "0.40",
+            "discount_loss_yi": "260.19",
+            "loss_per_sh": "4.92",
+            "loss_pct_mv": "20.86"
+          },
+          {
+            "cash_multiple": "0.60",
+            "discount_loss_yi": "173.46",
+            "loss_per_sh": "3.28",
+            "loss_pct_mv": "13.91"
+          },
+          {
+            "cash_multiple": "0.80",
+            "discount_loss_yi": "86.73",
+            "loss_per_sh": "1.64",
+            "loss_pct_mv": "6.95"
+          },
+          {
+            "cash_multiple": "1.00",
+            "discount_loss_yi": "0.00",
+            "loss_per_sh": "0.00",
+            "loss_pct_mv": "0.00"
+          }
+        ]
+      },
+      {
+        "payout_ratio_pct": "70",
+        "trapped_cash_yi": "382.65",
+        "cells": [
+          {
+            "cash_multiple": "0.40",
+            "discount_loss_yi": "229.59",
+            "loss_per_sh": "4.34",
+            "loss_pct_mv": "18.41"
+          },
+          {
+            "cash_multiple": "0.60",
+            "discount_loss_yi": "153.06",
+            "loss_per_sh": "2.89",
+            "loss_pct_mv": "12.27"
+          },
+          {
+            "cash_multiple": "0.80",
+            "discount_loss_yi": "76.53",
+            "loss_per_sh": "1.45",
+            "loss_pct_mv": "6.14"
+          },
+          {
+            "cash_multiple": "1.00",
+            "discount_loss_yi": "0.00",
+            "loss_per_sh": "0.00",
+            "loss_pct_mv": "0.00"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "冻结总市值(亿元)",
+      "ok": true,
+      "actual": "1247.22",
+      "expected": "1247.22",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3归母净资产(亿元)",
+      "ok": true,
+      "actual": "506.05",
+      "expected": "506.05",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3账面少数股东权益(亿元)",
+      "ok": true,
+      "actual": "55.11",
+      "expected": "55.11",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Tier II 净现金(亿元)",
+      "ok": true,
+      "actual": "385.66",
+      "expected": "385.66",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "修正后 Tier IIIa 净现金(亿元)",
+      "ok": true,
+      "actual": "356.15",
+      "expected": "356.15",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "财务公司20%基准折价后净现金(亿元)",
+      "ok": true,
+      "actual": "315.12",
+      "expected": "315.12",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "修正后 Tier IIIb 独立银行净现金(亿元)",
+      "ok": true,
+      "actual": "150.98",
+      "expected": "150.98",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash MV (Tier II, 亿元)",
+      "ok": true,
+      "actual": "861.56",
+      "expected": "861.56",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash MV (Tier IIIa, 亿元)",
+      "ok": true,
+      "actual": "891.07",
+      "expected": "891.07",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash MV (20%折价, 亿元)",
+      "ok": true,
+      "actual": "932.11",
+      "expected": "932.11",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "Ex-Cash MV (Tier IIIb, 亿元)",
+      "ok": true,
+      "actual": "1096.25",
+      "expected": "1096.25",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "含账面MI合并EV_T2(亿元)",
+      "ok": true,
+      "actual": "916.68",
+      "expected": "916.68",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "含账面MI合并EV_T3a(亿元)",
+      "ok": true,
+      "actual": "946.19",
+      "expected": "946.19",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "母公司法定盈余公积50%封顶额(亿元)",
+      "ok": true,
+      "actual": "26.4579",
+      "expected": "26.4579",
+      "diff": "0.0000",
+      "tol": "0.0001"
+    },
+    {
+      "name": "母公司盈余公积尚可补提空间上限(亿元)",
+      "ok": true,
+      "actual": "7.3213",
+      "expected": "7.3213",
+      "diff": "0.0000",
+      "tol": "0.0002"
+    },
+    {
+      "name": "26Q4母公司净利25亿情景下26YE母公司法定派现物理上限(亿元)",
+      "ok": true,
+      "actual": "12.39",
+      "expected": "12.39",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "26Q4母公司净利32亿情景下26YE母公司法定派现物理上限(亿元)",
+      "ok": true,
+      "actual": "18.69",
+      "expected": "18.69",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "即使26年0分红，24回购14.99亿+本轮回购下限15亿已远超ST三年累计30%门槛",
+      "ok": true,
+      "detail": "3y_req=24.94"
+    },
+    {
+      "name": "24-26E三年年均归母30%红线(亿元)",
+      "ok": true,
+      "actual": "24.94",
+      "expected": "24.94",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5A基准(100亿×30%底线)分红/股息率",
+      "ok": true,
+      "actual": "2.41",
+      "expected": "2.41",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵5A基准(100亿×50%~60%档中60%)分红/股息率",
+      "ok": true,
+      "actual": "4.81",
+      "expected": "4.81",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵5A基准(100亿×60%含15亿回购总回报率)",
+      "ok": true,
+      "actual": "6.01",
+      "expected": "6.01",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "中国盐湖12.875%持股在60亿分红下年分红现金(亿元)",
+      "ok": true,
+      "actual": "7.72",
+      "expected": "7.72",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "100亿净利×45%分红即可向中国盐湖输送现金5.79亿>4.34亿并购贷年息",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "盐湖账面MI全口径EV_T3a(亿元)",
+      "ok": true,
+      "actual": "946.19",
+      "expected": "946.19",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "盐湖公允MI+20%资金池折价EV(亿元)",
+      "ok": true,
+      "actual": "1147.11",
+      "expected": "1147.11",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "盐湖账面MI EV/轨道B EBITDA(x)",
+      "ok": true,
+      "actual": "5.30",
+      "expected": "5.30",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "盐湖公允MI修正 EV/轨道B EBITDA(x)",
+      "ok": true,
+      "actual": "6.43",
+      "expected": "6.43",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "SQM全口径EV(亿元RMB)",
+      "ok": true,
+      "actual": "1127.32",
+      "expected": "1127.32",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "Nutrien全口径EV(亿元RMB)",
+      "ok": true,
+      "actual": "2927.50",
+      "expected": "2927.51",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "云天化2025股息率(%)",
+      "ok": true,
+      "actual": "5.11",
+      "expected": "5.11",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "盐湖(公允MI EV=1147亿)与SQM(1127亿)EV几乎等体量，但盐湖无2031 Codelco50%稀释",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "基准情景纯钾肥归母净利(亿元)",
+      "ok": true,
+      "actual": "49.83",
+      "expected": "49.84",
+      "diff": "0.01",
+      "tol": "0.02"
+    },
+    {
+      "name": "基准情景纯锂盐归母净利(亿元)",
+      "ok": true,
+      "actual": "40.02",
+      "expected": "40.02",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "基准情景少数股东净利(亿元)",
+      "ok": true,
+      "actual": "17.72",
+      "expected": "17.72",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "基准情景少数股东公允价值(亿元)",
+      "ok": true,
+      "actual": "168.33",
+      "expected": "168.33",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "账面55.11亿MI低估额(基准情景, 亿元)",
+      "ok": true,
+      "actual": "113.22",
+      "expected": "113.22",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "基准情景SOTP(Tier IIIa零折价, 亿元)",
+      "ok": true,
+      "actual": "1233.13",
+      "expected": "1233.13",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "基准情景SOTP(20%财务公司折价, 亿元)",
+      "ok": true,
+      "actual": "1192.09",
+      "expected": "1192.09",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "基准情景SOTP(Tier IIIb独立银行, 亿元)",
+      "ok": true,
+      "actual": "1027.95",
+      "expected": "1027.95",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏悲观情景SOTP(20%财务公司折价, 亿元)",
+      "ok": true,
+      "actual": "804.90",
+      "expected": "804.90",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏景气情景SOTP(20%财务公司折价, 亿元)",
+      "ok": true,
+      "actual": "1637.01",
+      "expected": "1637.01",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "税盾耗尽后9M26水平常态True FCFE区间下限(亿元)",
+      "ok": true,
+      "actual": "82.27",
+      "expected": "82.27",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "税盾耗尽后9M26水平常态True FCFE区间上限(亿元)",
+      "ok": true,
+      "actual": "87.07",
+      "expected": "87.07",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "税盾耗尽后常态True FCFE Yield下限(%)",
+      "ok": true,
+      "actual": "6.60",
+      "expected": "6.60",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "税盾耗尽后常态True FCFE Yield上限(%)",
+      "ok": true,
+      "actual": "6.98",
+      "expected": "6.98",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "现价隐含钾锂经营资产价值(基准20%折价净现金, 亿元)",
+      "ok": true,
+      "actual": "956.56",
+      "expected": "956.55",
+      "diff": "0.01",
+      "tol": "0.05"
+    },
+    {
+      "name": "现价隐含钾锂经营资产价值(Tier IIIa零折价, 亿元)",
+      "ok": true,
+      "actual": "915.52",
+      "expected": "915.52",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "扣10x中枢钾肥(498.4亿)后现价隐含锂盐价值(亿元)",
+      "ok": true,
+      "actual": "458.25",
+      "expected": "458.15",
+      "diff": "0.10",
+      "tol": "0.10"
+    },
+    {
+      "name": "现价隐含权益单吨LCE估值(万元/t)",
+      "ok": true,
+      "actual": "65.70",
+      "expected": "65.69",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "10x PE反推现价隐含长期碳酸锂不含税中枢价(万元/t)",
+      "ok": true,
+      "actual": "11.03",
+      "expected": "11.02",
+      "diff": "0.01",
+      "tol": "0.05"
+    },
+    {
+      "name": "矩阵5C: 30%低派息×0.60x现金估值系数滞留损耗(亿元)",
+      "ok": true,
+      "actual": "193.86",
+      "expected": "193.86",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "矩阵5C: 30%低派息×0.60x现金估值系数每股损耗(元/股)",
+      "ok": true,
+      "actual": "3.66",
+      "expected": "3.66",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5C: 70%高派息×0.80x现金估值系数滞留损耗(亿元)",
+      "ok": true,
+      "actual": "76.53",
+      "expected": "76.53",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "期权B: 每新增1万吨全资低成本复制产能条件NPV(亿元)",
+      "ok": true,
+      "actual": "46.68",
+      "expected": "46.68",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "期权C: 红利重估中枢+3x估值弹性(亿元)",
+      "ok": true,
+      "actual": "270.00",
+      "expected": "270.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "基准情景含公允MI合并经营EV(亿元)",
+      "ok": true,
+      "actual": "1045.31",
+      "expected": "1045.31",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "合并经营EV减公允MI等于归母经营价值",
+      "ok": true,
+      "actual": "876.98",
+      "expected": "876.98",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "现价按公允MI还原真实合并经营EV(亿元)",
+      "ok": true,
+      "actual": "1124.89",
+      "expected": "1124.88",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "公允MI还原EV比账面MI EV_T3a高出(亿元)",
+      "ok": true,
+      "actual": "178.70",
+      "expected": "178.69",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "税后净利息收入扣减项(亿元)",
+      "ok": true,
+      "actual": "4.42",
+      "expected": "4.42",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "轨道A*纯经营归母净利(扣利息, 亿元)",
+      "ok": true,
+      "actual": "96.91",
+      "expected": "96.91",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "轨道B纯经营归母净利(扣利息, 亿元)",
+      "ok": true,
+      "actual": "114.78",
+      "expected": "114.78",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash PE (Tier IIIa, 轨道A*含息)",
+      "ok": true,
+      "actual": "8.79",
+      "expected": "8.79",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash PE (Tier IIIa, 轨道A*纯经营去息)",
+      "ok": true,
+      "actual": "9.19",
+      "expected": "9.19",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash PE (20%折价, 轨道A*纯经营去息)",
+      "ok": true,
+      "actual": "9.62",
+      "expected": "9.62",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash PE (Tier IIIb, 轨道A*纯经营去息)",
+      "ok": true,
+      "actual": "11.31",
+      "expected": "11.31",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Ex-Cash PE (20%折价, 轨道B纯经营去息)",
+      "ok": true,
+      "actual": "8.12",
+      "expected": "8.12",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "现价PB(倍)",
+      "ok": true,
+      "actual": "2.46",
+      "expected": "2.46",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Tier II净现金每股含金量(元/股)",
+      "ok": true,
+      "actual": "7.29",
+      "expected": "7.29",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Tier IIIa净现金每股含金量(元/股)",
+      "ok": true,
+      "actual": "6.73",
+      "expected": "6.73",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "20%资金池折价净现金每股含金量(元/股)",
+      "ok": true,
+      "actual": "5.96",
+      "expected": "5.96",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Tier IIIb独立银行净现金每股含金量(元/股)",
+      "ok": true,
+      "actual": "2.85",
+      "expected": "2.85",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "20%资金池折价每股扣减(元/股)",
+      "ok": true,
+      "actual": "0.78",
+      "expected": "0.78",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "净现金Tier IIIa占总市值比例(%)",
+      "ok": true,
+      "actual": "28.56",
+      "expected": "28.56",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "基准20%折价净现金占总市值比例(%)",
+      "ok": true,
+      "actual": "25.27",
+      "expected": "25.27",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "基准SOTP中钾肥核心占比(%)",
+      "ok": true,
+      "actual": "41.80",
+      "expected": "41.81",
+      "diff": "0.01",
+      "tol": "0.05"
+    },
+    {
+      "name": "基准SOTP中锂盐核心占比(%)",
+      "ok": true,
+      "actual": "33.82",
+      "expected": "33.82",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "基准SOTP中净现金(20%折)占比(%)",
+      "ok": true,
+      "actual": "26.43",
+      "expected": "26.43",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "全资4万吨单独估值(基准10.5x, 亿元)",
+      "ok": true,
+      "actual": "240.98",
+      "expected": "240.98",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "蓝科+五矿盐湖归母锂估值(9.5x, 亿元)",
+      "ok": true,
+      "actual": "162.15",
+      "expected": "162.15",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "全资4万吨(241亿)占整个锂盐归母价值近60% (59.9%)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26Q4母公司净利18亿情景下法定派现上限(亿元)",
+      "ok": true,
+      "actual": "6.09",
+      "expected": "6.09",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "26Q4母公司净利18亿情景下占合并净利上限(%)",
+      "ok": true,
+      "actual": "5.16",
+      "expected": "5.16",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "26Q4母公司净利32亿情景下占合并净利上限(%)",
+      "ok": true,
+      "actual": "15.84",
+      "expected": "15.84",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "藏格矿业(000408)全口径EV(亿元)",
+      "ok": true,
+      "actual": "983.24",
+      "expected": "983.24",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "亚钾国际(000893)全口径EV(亿元)",
+      "ok": true,
+      "actual": "299.45",
+      "expected": "299.45",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "云天化(600096)全口径EV(亿元)",
+      "ok": true,
+      "actual": "598.94",
+      "expected": "598.94",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "东方铁塔(002545)全口径EV(亿元)",
+      "ok": true,
+      "actual": "96.96",
+      "expected": "96.96",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "赣锋锂业(002460)全口径EV(亿元)",
+      "ok": true,
+      "actual": "1028.01",
+      "expected": "1028.01",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "天齐锂业(002466)全口径EV(亿元)",
+      "ok": true,
+      "actual": "673.63",
+      "expected": "673.63",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "永兴材料(002756)全口径EV(亿元)",
+      "ok": true,
+      "actual": "88.37",
+      "expected": "88.37",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "雅保ALB全口径EV(亿元RMB)",
+      "ok": true,
+      "actual": "676.41",
+      "expected": "676.40",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "美盛MOS全口径EV(亿元RMB)",
+      "ok": true,
+      "actual": "877.65",
+      "expected": "877.64",
+      "diff": "0.01",
+      "tol": "0.10"
+    },
+    {
+      "name": "SQM全口径EV/轨道9M年化EBITDA(x)",
+      "ok": true,
+      "actual": "3.95",
+      "expected": "3.95",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "Nutrien全口径EV/9M年化EBITDA(x)",
+      "ok": true,
+      "actual": "6.75",
+      "expected": "6.75",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "云天化全口径EV/FY25 EBITDA(x)",
+      "ok": true,
+      "actual": "6.41",
+      "expected": "6.41",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "亚钾国际全口径EV/9M年化EBITDA(x)",
+      "ok": true,
+      "actual": "7.45",
+      "expected": "7.45",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "永兴材料全口径EV/9M年化EBITDA(x)",
+      "ok": true,
+      "actual": "3.47",
+      "expected": "3.47",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "盐湖6.43x(公允MI EV/轨道B EBITDA)低于亚钾7.45x和Nutrien6.75x",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "母公司资本公积(26H1)占母公司亏损40.16亿覆盖倍数(x)",
+      "ok": true,
+      "actual": "8.83",
+      "expected": "8.83",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "偏悲观情景SOTP(Tier IIIa零折价, 亿元)",
+      "ok": true,
+      "actual": "845.93",
+      "expected": "845.93",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏悲观情景SOTP(Tier IIIb独立银行, 亿元)",
+      "ok": true,
+      "actual": "640.76",
+      "expected": "640.76",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏景气情景SOTP(Tier IIIa零折价, 亿元)",
+      "ok": true,
+      "actual": "1678.04",
+      "expected": "1678.04",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏景气情景SOTP(Tier IIIb独立银行, 亿元)",
+      "ok": true,
+      "actual": "1472.87",
+      "expected": "1472.87",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "偏悲观情景每股条件中枢(20%折价, 元/股)",
+      "ok": true,
+      "actual": "15.21",
+      "expected": "15.21",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "中周期基准每股条件中枢(20%折价, 元/股)",
+      "ok": true,
+      "actual": "22.53",
+      "expected": "22.53",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "中周期基准每股条件中枢(Tier IIIa零折价, 元/股)",
+      "ok": true,
+      "actual": "23.30",
+      "expected": "23.30",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "偏景气情景每股条件中枢(20%折价, 元/股)",
+      "ok": true,
+      "actual": "30.94",
+      "expected": "30.94",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5C: 15%极低派息×0.40x现金估值系数滞留损耗(亿元)",
+      "ok": true,
+      "actual": "313.74",
+      "expected": "313.74",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "矩阵5C: 50%派息×0.80x现金估值系数滞留损耗(亿元)",
+      "ok": true,
+      "actual": "86.73",
+      "expected": "86.73",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "矩阵5C: 50%派息×0.80x每股滞留损耗(元/股)",
+      "ok": true,
+      "actual": "1.64",
+      "expected": "1.64",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "期权B: 复制2万吨全资低成本产能条件NPV(亿元)",
+      "ok": true,
+      "actual": "93.35",
+      "expected": "93.35",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "期权C: 红利重估弹性占现价总市值比例(%)",
+      "ok": true,
+      "actual": "21.65",
+      "expected": "21.65",
+      "diff": "0.00",
+      "tol": "0.01"
+    }
+  ]
+}

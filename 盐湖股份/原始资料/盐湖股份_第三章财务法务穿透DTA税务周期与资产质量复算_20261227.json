@@ -1,0 +1,1001 @@
+{
+  "meta": {
+    "company": "盐湖股份 (000792.SZ)",
+    "chapter": "第3章：财务法务穿透——DTA税务周期、26Q3附列异常与资产质量排雷",
+    "freeze_date_a": "2026-12-25",
+    "freeze_date_hk_us": "2026-12-24",
+    "report_date": "2026-12-27",
+    "fx_hkd_cny": "0.85545",
+    "fx_usd_cny": "6.7040",
+    "total_checks": 90,
+    "passed": 90,
+    "failed_count": 0
+  },
+  "frozen_baseline": {
+    "close_1225": "23.570",
+    "mv_1225_yi": "1247.22",
+    "nc_tier2_yi": "385.66",
+    "ex_cash_mv_yi": "861.56",
+    "ev_t2_yi": "916.67"
+  },
+  "dta_tax_cycle": {
+    "dta_net_series_yi": {
+      "23YE": "14.25",
+      "24YE": "7.14",
+      "25Q1": "6.10",
+      "25H1": "3.15",
+      "25Q3": "2.21",
+      "25YE_orig": "27.63",
+      "25YE_rest": "27.88",
+      "26Q1": "24.13",
+      "26H1": "20.88",
+      "26Q3": "15.86"
+    },
+    "unrec_24_total_yi": "259.32",
+    "unrec_25_total_yi": "71.40",
+    "unrec_26h1_total_yi": "71.92",
+    "unrec_2028_jump_yi": "60.88",
+    "parent_26h1_pbt_yi": "51.03",
+    "parent_26h1_tax_yi": "6.99",
+    "parent_26h1_dta_drop_yi": "7.00",
+    "parent_26q3_dta_rev_yi": "5.10",
+    "parent_26q3_rem_dta_yi": "14.56",
+    "rem_ded_loss_26q3_yi": "97.17",
+    "parent_up_26q3_est_yi": "-11.23",
+    "parent_q4_req_pbt_yi": "13.22"
+  },
+  "q3_anomaly_and_lti": {
+    "op_prof_9m26_calc": "12455120013.88",
+    "inv_inc_26q3_qtr_yi": "0.22",
+    "lti_26h1_yi": "4.93",
+    "lti_26q3_yi": "4.90",
+    "slbg_goodwill_yi": "1.33",
+    "slbg_goodwill_share_pct": "55.66",
+    "jidian_decons_gain_yi": "2.03"
+  },
+  "balance_sheet_quality": {
+    "bills_9m26_chg_pct": "78.29",
+    "other_rec_9m26_chg_pct": "-88.58",
+    "other_rec_bad_debt_cov_pct": "93.89",
+    "restr_margin_26h1_yi": "1.43",
+    "mining_full_total_yi": "17.30",
+    "mining_ap_other_26h1_yi": "2.17",
+    "nc_tier3a_rev_yi": "356.15",
+    "ev_t3a_rev_yi": "946.18"
+  },
+  "resource_tax_and_cit": {
+    "res_share_24_pct": "88.03",
+    "res_share_26h1_pct": "80.35",
+    "li_eff_rate_26h1_range_pct": [
+      "1.71",
+      "3.21"
+    ],
+    "li_eff_rate_9m26_range_pct": [
+      "3.67",
+      "4.79"
+    ],
+    "cit_15_to_25_drop_pct": "-11.76"
+  },
+  "matrices": {
+    "matrix_3a_dta_exhaustion": [
+      {
+        "parent_q_pbt_yi": "15",
+        "rem_quarters_from_26q4": "6.48",
+        "exhaust_quarter": "2028Q2",
+        "cash_tax_26q4_yi": "0.00",
+        "cash_tax_2027_yi": "0.00",
+        "cash_tax_2028_yi": "5.67",
+        "steady_annual_cash_tax_yi": "9.00"
+      },
+      {
+        "parent_q_pbt_yi": "22",
+        "rem_quarters_from_26q4": "4.42",
+        "exhaust_quarter": "2027Q4",
+        "cash_tax_26q4_yi": "0.00",
+        "cash_tax_2027_yi": "1.92",
+        "cash_tax_2028_yi": "13.20",
+        "steady_annual_cash_tax_yi": "13.20"
+      },
+      {
+        "parent_q_pbt_yi": "30",
+        "rem_quarters_from_26q4": "3.24",
+        "exhaust_quarter": "2027Q3",
+        "cash_tax_26q4_yi": "0.00",
+        "cash_tax_2027_yi": "7.92",
+        "cash_tax_2028_yi": "18.00",
+        "steady_annual_cash_tax_yi": "18.00"
+      },
+      {
+        "parent_q_pbt_yi": "38",
+        "rem_quarters_from_26q4": "2.56",
+        "exhaust_quarter": "2027Q2",
+        "cash_tax_26q4_yi": "0.00",
+        "cash_tax_2027_yi": "13.92",
+        "cash_tax_2028_yi": "22.80",
+        "steady_annual_cash_tax_yi": "22.80"
+      }
+    ],
+    "matrix_3b_cash_and_bills": [
+      {
+        "period": "FY23",
+        "rev_yi": "215.79",
+        "sales_cash_yi": "232.47",
+        "delta_bills_fin_yi": "-6.28",
+        "end_bills_fin_yi": "68.82",
+        "raw_cash_to_rev_pct": "107.73",
+        "bills_adj_coverage_pct": "104.82"
+      },
+      {
+        "period": "FY24",
+        "rev_yi": "151.34",
+        "sales_cash_yi": "157.46",
+        "delta_bills_fin_yi": "-24.75",
+        "end_bills_fin_yi": "44.08",
+        "raw_cash_to_rev_pct": "104.04",
+        "bills_adj_coverage_pct": "87.69"
+      },
+      {
+        "period": "FY25(原)",
+        "rev_yi": "155.01",
+        "sales_cash_yi": "184.90",
+        "delta_bills_fin_yi": "-25.34",
+        "end_bills_fin_yi": "18.74",
+        "raw_cash_to_rev_pct": "119.28",
+        "bills_adj_coverage_pct": "102.93"
+      },
+      {
+        "period": "26Q1(重述)",
+        "rev_yi": "64.32",
+        "sales_cash_yi": "58.17",
+        "delta_bills_fin_yi": "10.15",
+        "end_bills_fin_yi": "34.50",
+        "raw_cash_to_rev_pct": "90.43",
+        "bills_adj_coverage_pct": "106.22"
+      },
+      {
+        "period": "26H1(重述)",
+        "rev_yi": "130.52",
+        "sales_cash_yi": "118.56",
+        "delta_bills_fin_yi": "17.70",
+        "end_bills_fin_yi": "42.05",
+        "raw_cash_to_rev_pct": "90.83",
+        "bills_adj_coverage_pct": "104.39"
+      },
+      {
+        "period": "9M26(重述)",
+        "rev_yi": "189.85",
+        "sales_cash_yi": "183.18",
+        "delta_bills_fin_yi": "18.74",
+        "end_bills_fin_yi": "43.10",
+        "raw_cash_to_rev_pct": "96.48",
+        "bills_adj_coverage_pct": "106.36"
+      }
+    ],
+    "matrix_3c_li_resource_tax": [
+      {
+        "li_price_wan_t": "6.0",
+        "base_np_at_35pct_yi": "68.15",
+        "cells": [
+          {
+            "eff_tax_rate_pct": "3.50",
+            "unit_tax_inc_yuan_t": "0",
+            "attr_np_hit_yi": "0.00",
+            "profit_drag_pct": "0.00"
+          },
+          {
+            "eff_tax_rate_pct": "6.00",
+            "unit_tax_inc_yuan_t": "1500",
+            "attr_np_hit_yi": "-0.89",
+            "profit_drag_pct": "-1.30"
+          },
+          {
+            "eff_tax_rate_pct": "9.00",
+            "unit_tax_inc_yuan_t": "3300",
+            "attr_np_hit_yi": "-1.96",
+            "profit_drag_pct": "-2.87"
+          },
+          {
+            "eff_tax_rate_pct": "15.00",
+            "unit_tax_inc_yuan_t": "6900",
+            "attr_np_hit_yi": "-4.09",
+            "profit_drag_pct": "-6.00"
+          }
+        ]
+      },
+      {
+        "li_price_wan_t": "9.0",
+        "base_np_at_35pct_yi": "85.31",
+        "cells": [
+          {
+            "eff_tax_rate_pct": "3.50",
+            "unit_tax_inc_yuan_t": "0",
+            "attr_np_hit_yi": "0.00",
+            "profit_drag_pct": "0.00"
+          },
+          {
+            "eff_tax_rate_pct": "6.00",
+            "unit_tax_inc_yuan_t": "2250",
+            "attr_np_hit_yi": "-1.33",
+            "profit_drag_pct": "-1.56"
+          },
+          {
+            "eff_tax_rate_pct": "9.00",
+            "unit_tax_inc_yuan_t": "4950",
+            "attr_np_hit_yi": "-2.93",
+            "profit_drag_pct": "-3.44"
+          },
+          {
+            "eff_tax_rate_pct": "15.00",
+            "unit_tax_inc_yuan_t": "10350",
+            "attr_np_hit_yi": "-6.14",
+            "profit_drag_pct": "-7.19"
+          }
+        ]
+      },
+      {
+        "li_price_wan_t": "12.0",
+        "base_np_at_35pct_yi": "102.48",
+        "cells": [
+          {
+            "eff_tax_rate_pct": "3.50",
+            "unit_tax_inc_yuan_t": "0",
+            "attr_np_hit_yi": "0.00",
+            "profit_drag_pct": "0.00"
+          },
+          {
+            "eff_tax_rate_pct": "6.00",
+            "unit_tax_inc_yuan_t": "3000",
+            "attr_np_hit_yi": "-1.78",
+            "profit_drag_pct": "-1.74"
+          },
+          {
+            "eff_tax_rate_pct": "9.00",
+            "unit_tax_inc_yuan_t": "6600",
+            "attr_np_hit_yi": "-3.91",
+            "profit_drag_pct": "-3.82"
+          },
+          {
+            "eff_tax_rate_pct": "15.00",
+            "unit_tax_inc_yuan_t": "13800",
+            "attr_np_hit_yi": "-8.18",
+            "profit_drag_pct": "-7.98"
+          }
+        ]
+      },
+      {
+        "li_price_wan_t": "15.0",
+        "base_np_at_35pct_yi": "119.64",
+        "cells": [
+          {
+            "eff_tax_rate_pct": "3.50",
+            "unit_tax_inc_yuan_t": "0",
+            "attr_np_hit_yi": "0.00",
+            "profit_drag_pct": "0.00"
+          },
+          {
+            "eff_tax_rate_pct": "6.00",
+            "unit_tax_inc_yuan_t": "3750",
+            "attr_np_hit_yi": "-2.22",
+            "profit_drag_pct": "-1.86"
+          },
+          {
+            "eff_tax_rate_pct": "9.00",
+            "unit_tax_inc_yuan_t": "8250",
+            "attr_np_hit_yi": "-4.89",
+            "profit_drag_pct": "-4.09"
+          },
+          {
+            "eff_tax_rate_pct": "15.00",
+            "unit_tax_inc_yuan_t": "17250",
+            "attr_np_hit_yi": "-10.23",
+            "profit_drag_pct": "-8.55"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "冻结总市值(亿元)",
+      "ok": true,
+      "actual": "1247.22",
+      "expected": "1247.22",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "冻结Ex-Cash MV(亿元)",
+      "ok": true,
+      "actual": "861.56",
+      "expected": "861.56",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "冻结合并EV_T2(亿元)",
+      "ok": true,
+      "actual": "916.67",
+      "expected": "916.67",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25YE(原)已确认亏损*15%等于DTA",
+      "ok": true,
+      "actual": "2666495366.19",
+      "expected": "2666495366.19",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "25YE重述五矿并表增量DTA(亿元)",
+      "ok": true,
+      "actual": "0.25",
+      "expected": "0.25",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9M26合并净DTA降幅(%)",
+      "ok": true,
+      "actual": "-43.12",
+      "expected": "-43.12",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "23AR末未确认亏损分年加总",
+      "ok": true,
+      "actual": "26222302883.45",
+      "expected": "26222302883.45",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "24AR末未确认亏损分年加总",
+      "ok": true,
+      "actual": "25932438955.49",
+      "expected": "25932438955.49",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25AR末未确认亏损分年加总",
+      "ok": true,
+      "actual": "7139564954.35",
+      "expected": "7139564954.35",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1末未确认亏损分年加总",
+      "ok": true,
+      "actual": "7191598357.59",
+      "expected": "7191598357.59",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25AR中2028年到期桶跃升额(亿元)",
+      "ok": true,
+      "actual": "60.88",
+      "expected": "60.88",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25AR 2028年桶占全部未确认亏损比例(%)",
+      "ok": true,
+      "actual": "91.05",
+      "expected": "91.05",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1 2028年桶占全部未确认亏损比例(%)",
+      "ok": true,
+      "actual": "90.39",
+      "expected": "90.39",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25AR P158一次性抵免对应税前亏损(亿元)",
+      "ok": true,
+      "actual": "193.10",
+      "expected": "193.10",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1母公司所得税费用(亿元)",
+      "ok": true,
+      "actual": "6.99",
+      "expected": "6.99",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1母公司DTA净转回(亿元)",
+      "ok": true,
+      "actual": "7.00",
+      "expected": "7.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1母公司DTA转回与所得税费用基本等额(差额<50万元)",
+      "ok": true,
+      "detail": "diff=468942.23"
+    },
+    {
+      "name": "26Q3单季母公司DTA转回(亿元)",
+      "ok": true,
+      "actual": "5.10",
+      "expected": "5.10",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3单季母公司消耗可抵扣亏损(亿元)",
+      "ok": true,
+      "actual": "34.03",
+      "expected": "34.03",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3末剩余可抵扣亏损估算(亿元)",
+      "ok": true,
+      "actual": "97.17",
+      "expected": "97.17",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "26Q3末母公司剩余DTA估算(亿元)",
+      "ok": true,
+      "actual": "14.56",
+      "expected": "14.56",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1非母公司亏损类DTA余额(亿元)",
+      "ok": true,
+      "actual": "1.21",
+      "expected": "1.21",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3非母公司亏损类DTA余额(亿元)",
+      "ok": true,
+      "actual": "1.30",
+      "expected": "1.30",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3末母公司未分配利润推算(亿元)",
+      "ok": true,
+      "actual": "-11.23",
+      "expected": "-11.23",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q4母公司净利转正最低门槛(亿元)",
+      "ok": true,
+      "actual": "11.23",
+      "expected": "11.23",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q4母公司PBT转正最低门槛(亿元)",
+      "ok": true,
+      "actual": "13.22",
+      "expected": "13.21",
+      "diff": "0.01",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3A低迷(15亿/季)耗尽所需季数",
+      "ok": true,
+      "actual": "6.48",
+      "expected": "6.48",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3A低迷(15亿/季)在2028Q2耗尽",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵3A中枢(22亿/季)2027E母公司现金税(亿)",
+      "ok": true,
+      "actual": "1.92",
+      "expected": "1.92",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3A中枢(22亿/季)在2027Q4耗尽",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵3A景气(30亿/季)2027E母公司现金税(亿)",
+      "ok": true,
+      "actual": "7.92",
+      "expected": "7.92",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3A景气(30亿/季)在2027Q3耗尽",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵3A景气(30亿/季)稳态年现金所得税(亿)",
+      "ok": true,
+      "actual": "18.00",
+      "expected": "18.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3A强景气(38亿/季)2027E母公司现金税(亿)",
+      "ok": true,
+      "actual": "13.92",
+      "expected": "13.92",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3A强景气(38亿/季)在2027Q2耗尽",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "9M26营业利润精确至分加总(不含7.02亿附列)",
+      "ok": true,
+      "actual": "12455120013.88",
+      "expected": "12455120013.88",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "26Q3单季总投资收益(亿元)",
+      "ok": true,
+      "actual": "0.22",
+      "expected": "0.22",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "打印联营收益7.02亿超出总投资收益差额(亿元)",
+      "ok": true,
+      "actual": "4.23",
+      "expected": "4.23",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1至26Q3单季长投净变动(万元)",
+      "ok": true,
+      "actual": "-277.20",
+      "expected": "-277.20",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "打印联营收益7.02亿大于期末长投全部账面4.90亿",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26H1七家联营长投账面价值加总",
+      "ok": true,
+      "actual": "492984184.26",
+      "expected": "492984184.26",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "胜利宾馆占合并长投比例(%)",
+      "ok": true,
+      "actual": "48.38",
+      "expected": "48.38",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "胜利宾馆隐含商誉占其账面价值比例(%)",
+      "ok": true,
+      "actual": "55.66",
+      "expected": "55.66",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1投资收益四项加总",
+      "ok": true,
+      "actual": "257186201.97",
+      "expected": "257186201.97",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "机电装备出表收益占26H1总投资收益比例(%)",
+      "ok": true,
+      "actual": "78.79",
+      "expected": "78.79",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9M26应收票据较重述年初增幅(%)",
+      "ok": true,
+      "actual": "78.29",
+      "expected": "78.29",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9M26其他应收款较重述年初降幅(%)",
+      "ok": true,
+      "actual": "-88.58",
+      "expected": "-88.58",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B FY25(原)收现比(%)",
+      "ok": true,
+      "actual": "119.28",
+      "expected": "119.28",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B FY25(原)含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "102.93",
+      "expected": "102.93",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B 9M26收现比(%)",
+      "ok": true,
+      "actual": "96.48",
+      "expected": "96.48",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B 9M26含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "106.36",
+      "expected": "106.36",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1其他应收款总坏账计提比例(%)",
+      "ok": true,
+      "actual": "93.89",
+      "expected": "93.89",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1货币资金非定存受限保证金(亿元)",
+      "ok": true,
+      "actual": "1.43",
+      "expected": "1.43",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1非现金等价物货币资金总额",
+      "ok": true,
+      "actual": "5472359805.54",
+      "expected": "5472359805.54",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "采矿权全口径刚性负债总额(亿元)",
+      "ok": true,
+      "actual": "17.30",
+      "expected": "17.30",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "修正后Tier IIIa净现金(亿元)",
+      "ok": true,
+      "actual": "356.15",
+      "expected": "356.15",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "修正后合并EV_T3a(亿元)",
+      "ok": true,
+      "actual": "946.18",
+      "expected": "946.18",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "FY24资源税占税金及附加比例(%)",
+      "ok": true,
+      "actual": "88.03",
+      "expected": "88.03",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1资源税占税金及附加比例(%)",
+      "ok": true,
+      "actual": "80.35",
+      "expected": "80.35",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1反推锂有效资源税率下界(%)",
+      "ok": true,
+      "actual": "1.71",
+      "expected": "1.71",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "26H1反推锂有效资源税率上界(%)",
+      "ok": true,
+      "actual": "3.21",
+      "expected": "3.22",
+      "diff": "0.01",
+      "tol": "0.02"
+    },
+    {
+      "name": "9M26反推锂有效资源税率下界(%)",
+      "ok": true,
+      "actual": "3.67",
+      "expected": "3.67",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "9M26反推锂有效资源税率上界(%)",
+      "ok": true,
+      "actual": "4.79",
+      "expected": "4.79",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "矩阵3C 12万元锂价在9.0%有效税负下归母净利拖累(亿元)",
+      "ok": true,
+      "actual": "-3.91",
+      "expected": "-3.91",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3C 12万元锂价在15.0%极端成品征税下拖累(亿元)",
+      "ok": true,
+      "actual": "-8.18",
+      "expected": "-8.18",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3C 12万元锂价在15.0%极端成品征税下利润侵蚀(%)",
+      "ok": true,
+      "actual": "-7.98",
+      "expected": "-8.00",
+      "diff": "0.02",
+      "tol": "0.05"
+    },
+    {
+      "name": "西部大开发15%跳升至25%税后净利降幅(%)",
+      "ok": true,
+      "actual": "-11.76",
+      "expected": "-11.76",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1非经常性损益合计精确闭环",
+      "ok": true,
+      "actual": "167987855.09",
+      "expected": "167987855.09",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "26H1扣非归母净利(亿元)",
+      "ok": true,
+      "actual": "60.01",
+      "expected": "60.01",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9M26支付的各项税费同比增幅(%)",
+      "ok": true,
+      "actual": "116.51",
+      "expected": "116.51",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1应付股利现金清偿减少(亿元)",
+      "ok": true,
+      "actual": "11.03",
+      "expected": "11.03",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "24AR罚没滞纳金占当年PBT比例(%)",
+      "ok": true,
+      "actual": "2.69",
+      "expected": "2.69",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "24AR营业外支出占当年PBT比例(%)",
+      "ok": true,
+      "actual": "2.94",
+      "expected": "2.94",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1套期保值实际综合损益(万元)",
+      "ok": true,
+      "actual": "860.19",
+      "expected": "860.19",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "26H1套保期末净敞口(万元)",
+      "ok": true,
+      "actual": "-1390.75",
+      "expected": "-1390.75",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "矩阵3A低迷(15亿/季)2028E母公司现金税(亿)",
+      "ok": true,
+      "actual": "5.67",
+      "expected": "5.67",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3A低迷(15亿/季)稳态年现金税(亿)",
+      "ok": true,
+      "actual": "9.00",
+      "expected": "9.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3A中枢(22亿/季)稳态年现金税(亿)",
+      "ok": true,
+      "actual": "13.20",
+      "expected": "13.20",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3A强景气(38亿/季)稳态年现金税(亿)",
+      "ok": true,
+      "actual": "22.80",
+      "expected": "22.80",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B FY23含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "104.82",
+      "expected": "104.82",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B FY24含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "87.69",
+      "expected": "87.69",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B 26Q1含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "106.22",
+      "expected": "106.22",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3B 26H1含票还原覆盖率(%)",
+      "ok": true,
+      "actual": "104.39",
+      "expected": "104.39",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "矩阵3C 6万元锂价在15.0%极端税负拖累(亿元)",
+      "ok": true,
+      "actual": "-4.09",
+      "expected": "-4.09",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3C 9万元锂价在9.0%税负拖累(亿元)",
+      "ok": true,
+      "actual": "-2.93",
+      "expected": "-2.93",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3C 15万元锂价在15.0%极端税负拖累(亿元)",
+      "ok": true,
+      "actual": "-10.23",
+      "expected": "-10.23",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵3C 15万元锂价在15.0%极端税负侵蚀(%)",
+      "ok": true,
+      "actual": "-8.55",
+      "expected": "-8.55",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "9M26合同负债较重述年初增幅(%)",
+      "ok": true,
+      "actual": "27.65",
+      "expected": "27.65",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9M26货币资金较重述年初增幅(%)",
+      "ok": true,
+      "actual": "41.43",
+      "expected": "41.43",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26Q3其他应付款扣除应付股利余额(亿元)",
+      "ok": true,
+      "actual": "4.09",
+      "expected": "4.09",
+      "diff": "0.00",
+      "tol": "0.01"
+    }
+  ]
+}
