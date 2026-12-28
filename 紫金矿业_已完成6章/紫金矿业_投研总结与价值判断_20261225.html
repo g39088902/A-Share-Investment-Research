@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="updated" content="2026-12-25">
+  <meta name="description" content="零背景图解紫金矿业（601899.SH / 02899.HK）：8 格手绘风小漫画拆解挖矿家底、母空子满、海外硬刺、治理裂痕、全球比价与三年六剧本，锚定 2026-12-24。">
+  <title>紫金矿业（601899.SH / 02899.HK）｜腰斩后 8–9 倍 PE，是捡漏还是顶峰陷阱？</title>
+  <style>
+    @layer base, components;
+
+    :root {
+      color-scheme: light;
+      --paper: #f8f4eb;
+      --paper-desk: #e0dcd3;
+      --card: #fffefb;
+      --ink: #16222c;
+      --text: #2a3742;
+      --sub: #5c6a75;
+      --copper: #9a4b1f;
+      --copper-dark: #753714;
+      --copper-soft: #f9ebe2;
+      --gold: #d48a15;
+      --gold-bright: #ffcb6b;
+      --gold-soft: #fdf2da;
+      --jade: #136b58;
+      --jade-dark: #0d4c3e;
+      --jade-soft: #e2f2ee;
+      --red: #c23b2b;
+      --red-dark: #8c2618;
+      --red-soft: #fce8e5;
+      --steel: #275878;
+      --steel-soft: #e6f0f7;
+      --rule: #d5cfc1;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    @layer base {
+      html {
+        background-color: var(--paper-desk);
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-sans);
+        font-size: clamp(0.875rem, 0.78rem + 0.5vw, 0.96rem);
+        line-height: 1.56;
+        color: var(--text);
+        font-variant-numeric: tabular-nums;
+        overflow-x: clip;
+      }
+
+      h1, h2, h3, p, ul, ol, li, figure, figcaption, dl, dt, dd {
+        margin: 0;
+        padding: 0;
+      }
+
+      h1, h2, h3, th {
+        text-wrap: balance;
+      }
+
+      p {
+        text-wrap: pretty;
+      }
+
+      code {
+        font-family: inherit;
+        font-weight: 750;
+        font-size: 0.96em;
+      }
+
+      svg {
+        display: block;
+        inline-size: 100%;
+        block-size: auto;
+      }
+    }
+
+    @layer components {
+      .nb {
+        white-space: nowrap;
+      }
+
+      .comic-sheet {
+        container: sheet / inline-size;
+        inline-size: 100%;
+        max-inline-size: 430px;
+        margin-inline: auto;
+        background-color: var(--paper);
+        background-image: radial-gradient(rgba(22, 34, 44, 0.055) 1px, transparent 1px);
+        background-size: 14px 14px;
+        border-inline: 1px solid rgba(22, 34, 44, 0.14);
+        overflow-x: clip;
+      }
+
+      /* ── Cover ── */
+      .cover {
+        background-color: var(--ink);
+        color: var(--paper);
+        padding-block: 1rem 1.2rem;
+        padding-inline: 1rem;
+        border-block-end: 4px solid var(--gold);
+      }
+
+      .masthead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        font-size: 0.67rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #f3c87c;
+        padding-block-end: 0.6rem;
+        border-block-end: 1px dashed rgba(248, 244, 235, 0.24);
+      }
+
+      .masthead-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        background-color: var(--copper);
+        color: #fffefb;
+        padding-block: 0.16rem;
+        padding-inline: 0.48rem;
+        border-radius: 4px;
+        border: 1.5px solid var(--gold-bright);
+        font-weight: 800;
+        letter-spacing: 0.02em;
+      }
+
+      .cover h1 {
+        margin-block: 0.76rem 0.36rem;
+        font-size: clamp(1.36rem, 1.02rem + 2.2vw, 1.68rem);
+        line-height: 1.24;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        color: #fffefb;
+      }
+
+      .cover h1 .hl {
+        color: var(--gold-bright);
+      }
+
+      .cover-sub {
+        font-size: 0.8rem;
+        line-height: 1.48;
+        color: #d0dbe2;
+        margin-block-end: 0.72rem;
+      }
+
+      .cover-art {
+        background-color: #f5efe2;
+        border: 2.5px solid #09121a;
+        border-radius: 7px;
+        box-shadow: 0 4px 0 #09121a;
+        overflow: clip;
+      }
+
+      .verdict-strip {
+        margin-block-start: 0.86rem;
+        background-color: #1f303e;
+        border: 2px solid var(--gold-bright);
+        border-radius: 7px;
+        overflow: clip;
+      }
+
+      .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border-block-end: 1px dashed rgba(255, 203, 107, 0.36);
+      }
+
+      .kpi-cell {
+        padding-block: 0.5rem 0.44rem;
+        padding-inline: 0.2rem;
+        text-align: center;
+      }
+
+      .kpi-cell + .kpi-cell {
+        border-inline-start: 1px solid rgba(248, 244, 235, 0.14);
+      }
+
+      .kpi-label {
+        display: block;
+        font-size: 0.61rem;
+        color: #bacbd6;
+        line-height: 1.25;
+      }
+
+      .kpi-val {
+        display: block;
+        margin-block-start: 0.16rem;
+        font-size: 0.82rem;
+        font-weight: 850;
+        color: var(--gold-bright);
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+
+      .kpi-val.jade {
+        color: #7ee3c7;
+      }
+
+      .kpi-val.warn {
+        color: #ff9c8a;
+      }
+
+      .verdict-line {
+        padding-block: 0.56rem 0.62rem;
+        padding-inline: 0.7rem;
+        font-size: 0.76rem;
+        line-height: 1.52;
+        color: #f5f1e6;
+      }
+
+      .verdict-line strong {
+        color: var(--gold-bright);
+      }
+
+      .verdict-line .ok {
+        color: #7ee3c7;
+        font-weight: 800;
+      }
+
+      /* ── Main Stream ── */
+      .stream {
+        padding-block: 0.92rem 0.72rem;
+        padding-inline: 0.82rem;
+      }
+
+      .part-banner {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-block: 0.18rem 0.76rem;
+        padding-block: 0.46rem;
+        padding-inline: 0.7rem;
+        background-color: var(--copper);
+        color: #fffefb;
+        border: 2.2px solid var(--ink);
+        border-radius: 6px;
+        box-shadow: 3px 3px 0 var(--ink);
+      }
+
+      .part-banner.part-red {
+        background-color: var(--red);
+        margin-block-start: 1.12rem;
+      }
+
+      .part-banner.part-steel {
+        background-color: var(--steel);
+        margin-block-start: 1.12rem;
+      }
+
+      .part-banner.part-ink {
+        background-color: var(--ink);
+        margin-block-start: 1.12rem;
+      }
+
+      .part-tag {
+        flex: 0 0 auto;
+        font-size: 0.63rem;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        padding-block: 0.14rem;
+        padding-inline: 0.36rem;
+        background-color: #fffefb;
+        color: var(--ink);
+        border-radius: 3px;
+      }
+
+      .part-banner h2 {
+        font-size: 0.89rem;
+        font-weight: 900;
+        line-height: 1.3;
+        color: #fffefb;
+      }
+
+      /* ── Comic Panel Card ── */
+      .panel {
+        background-color: var(--card);
+        border: 2.2px solid var(--ink);
+        border-radius: 8px;
+        box-shadow: 4px 4px 0 var(--ink);
+        margin-block-end: 0.96rem;
+        overflow: clip;
+      }
+
+      .panel-head {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.54rem;
+        padding-block: 0.6rem 0.5rem;
+        padding-inline: 0.7rem;
+        border-block-end: 1.5px solid var(--rule);
+        background-color: #fcf1e8;
+      }
+
+      .panel.accent-gold .panel-head {
+        background-color: #fef6e4;
+      }
+
+      .panel.accent-red .panel-head {
+        background-color: #fdf1ef;
+      }
+
+      .panel.accent-jade .panel-head {
+        background-color: #edf7f4;
+      }
+
+      .panel.accent-steel .panel-head {
+        background-color: #eef4f9;
+      }
+
+      .panel-num {
+        flex: 0 0 auto;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-inline-size: 2.8rem;
+        padding-block: 0.2rem;
+        padding-inline: 0.28rem;
+        background-color: var(--copper);
+        color: #fffefb;
+        border-radius: 4px;
+        font-size: 0.74rem;
+        font-weight: 900;
+        line-height: 1.14;
+      }
+
+      .panel.accent-gold .panel-num {
+        background-color: var(--gold);
+        color: var(--ink);
+      }
+
+      .panel.accent-red .panel-num {
+        background-color: var(--red);
+        color: #fffefb;
+      }
+
+      .panel.accent-jade .panel-num {
+        background-color: var(--jade);
+        color: #fffefb;
+      }
+
+      .panel.accent-steel .panel-num {
+        background-color: var(--steel);
+        color: #fffefb;
+      }
+
+      .panel-num small {
+        font-size: 0.56rem;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        opacity: 0.94;
+        margin-block-start: 0.05rem;
+      }
+
+      .panel-head h3 {
+        font-size: 0.92rem;
+        font-weight: 900;
+        line-height: 1.32;
+        color: var(--ink);
+        padding-block-start: 0.05rem;
+      }
+
+      .scene {
+        margin: 0.6rem 0.64rem 0;
+        border: 2px solid var(--ink);
+        border-radius: 5px;
+        overflow: clip;
+        background-color: #f8f4ea;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0.58rem 0.64rem 0;
+        border-block: 1.5px solid var(--rule);
+      }
+
+      .metric {
+        padding-block: 0.46rem 0.5rem;
+        padding-inline: 0.34rem;
+        min-inline-size: 0;
+      }
+
+      .metric + .metric {
+        border-inline-start: 1.5px dashed var(--rule);
+        padding-inline-start: 0.6rem;
+      }
+
+      .metric-val {
+        display: block;
+        font-size: 0.95rem;
+        font-weight: 900;
+        line-height: 1.22;
+        color: var(--copper);
+        letter-spacing: -0.02em;
+      }
+
+      .metric-val.red { color: var(--red); }
+      .metric-val.jade { color: var(--jade); }
+      .metric-val.gold { color: #a16508; }
+      .metric-val.steel { color: var(--steel); }
+
+      .metric-desc {
+        display: block;
+        margin-block-start: 0.16rem;
+        font-size: 0.66rem;
+        line-height: 1.35;
+        color: var(--sub);
+      }
+
+      .panel-copy {
+        padding: 0.56rem 0.72rem 0.6rem;
+        font-size: 0.78rem;
+        line-height: 1.56;
+        color: var(--text);
+      }
+
+      .panel-copy strong {
+        color: var(--ink);
+        font-weight: 800;
+      }
+
+      .glossary {
+        margin: 0 0.64rem 0.62rem;
+        padding: 0.46rem 0.6rem;
+        background-color: #fbf6ec;
+        border: 1.4px solid var(--copper);
+        border-radius: 5px;
+        display: grid;
+        gap: 0.24rem;
+        font-size: 0.7rem;
+        line-height: 1.44;
+      }
+
+      .glossary b {
+        color: var(--copper-dark);
+      }
+
+      .panel-foot {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.4rem;
+        padding: 0.46rem 0.7rem 0.5rem;
+        background-color: var(--copper-soft);
+        border-block-start: 1.5px solid var(--ink);
+        font-size: 0.71rem;
+        line-height: 1.46;
+        color: #4f250e;
+      }
+
+      .panel.accent-gold .panel-foot {
+        background-color: var(--gold-soft);
+        color: #4e3106;
+      }
+
+      .panel.accent-red .panel-foot {
+        background-color: var(--red-soft);
+        color: #541b13;
+      }
+
+      .panel.accent-jade .panel-foot {
+        background-color: var(--jade-soft);
+        color: #0e3d32;
+      }
+
+      .panel.accent-steel .panel-foot {
+        background-color: var(--steel-soft);
+        color: #163649;
+      }
+
+      .foot-pill {
+        flex: 0 0 auto;
+        display: inline-block;
+        margin-block-start: 0.08rem;
+        padding: 0.08rem 0.34rem;
+        background-color: var(--ink);
+        color: #fffefb;
+        border-radius: 3px;
+        font-size: 0.6rem;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+      }
+
+      /* ── Peer Table & IRR Bars (Panel 08) ── */
+      .table-wrap {
+        margin: 0.6rem 0.64rem 0;
+        overflow-x: auto;
+        border: 1.5px solid var(--rule);
+        border-radius: 5px;
+        background-color: #fbf8f1;
+      }
+
+      .peer-table {
+        inline-size: 100%;
+        border-collapse: collapse;
+        font-size: 0.67rem;
+        line-height: 1.3;
+      }
+
+      .peer-table th,
+      .peer-table td {
+        padding: 0.35rem 0.3rem;
+        text-align: right;
+        border-block-end: 1px dashed rgba(22, 34, 44, 0.14);
+        white-space: nowrap;
+      }
+
+      .peer-table th:first-child,
+      .peer-table td:first-child {
+        text-align: left;
+        padding-inline-start: 0.44rem;
+      }
+
+      .peer-table th:last-child,
+      .peer-table td:last-child {
+        padding-inline-end: 0.44rem;
+      }
+
+      .peer-table thead th {
+        color: var(--sub);
+        font-weight: 750;
+        border-block-end: 1.5px solid var(--rule);
+        background-color: #f1ece0;
+      }
+
+      .peer-table tbody tr:not(:last-child) > * {
+        border-block-end: 1px dashed rgba(22, 34, 44, 0.14);
+      }
+
+      .peer-table tbody tr:last-child > * {
+        border-block-end: 0;
+      }
+
+      .peer-table .is-best {
+        background-color: var(--jade-soft);
+        color: var(--jade-dark);
+        font-weight: 850;
+      }
+
+      .peer-table .is-a {
+        background-color: var(--gold-soft);
+        color: #5c3a06;
+        font-weight: 800;
+      }
+
+      .peer-table .is-peer {
+        background-color: var(--steel-soft);
+        color: #163649;
+        font-weight: 750;
+      }
+
+      .irr-box {
+        margin: 0.56rem 0.64rem 0;
+        padding: 0.52rem 0.6rem 0.46rem;
+        background-color: #f6f8fa;
+        border: 1.5px solid var(--rule);
+        border-radius: 5px;
+      }
+
+      .irr-title {
+        font-size: 0.66rem;
+        font-weight: 850;
+        color: var(--ink);
+        margin-block-end: 0.36rem;
+      }
+
+      .irr-row {
+        display: grid;
+        grid-template-columns: 6.45rem minmax(0, 1fr) 3.2rem;
+        align-items: center;
+        gap: 0.32rem;
+        font-size: 0.64rem;
+        padding-block: 0.15rem;
+      }
+
+      .irr-label {
+        color: var(--text);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      .irr-label small {
+        display: block;
+        font-size: 0.55rem;
+        color: var(--sub);
+        font-weight: 600;
+        line-height: 1.15;
+      }
+
+      .irr-track {
+        position: relative;
+        block-size: 0.58rem;
+        background-color: #e6eaee;
+        border-radius: 2px;
+      }
+
+      .irr-zero {
+        position: absolute;
+        inset-block: -2px;
+        inset-inline-start: 30%;
+        inline-size: 1.5px;
+        background-color: var(--ink);
+      }
+
+      .irr-bar {
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: var(--s, 30%);
+        inline-size: var(--w, 10%);
+        background-color: var(--c, var(--jade));
+        border-radius: 2px;
+      }
+
+      .irr-val {
+        text-align: right;
+        font-weight: 850;
+        white-space: nowrap;
+      }
+
+      .irr-val.pos { color: var(--jade-dark); }
+      .irr-val.mid { color: #9c6106; }
+      .irr-val.neg { color: var(--red); }
+
+      .irr-axis {
+        margin-block-start: 0.14rem;
+        padding-inline-start: 6.77rem;
+        padding-inline-end: 3.52rem;
+        font-size: 0.55rem;
+        color: var(--sub);
+      }
+
+      .irr-axis-inner {
+        position: relative;
+        block-size: 0.8rem;
+      }
+
+      .irr-axis-inner span {
+        position: absolute;
+        inset-block-start: 0;
+        white-space: nowrap;
+      }
+
+      .irr-axis-inner .ax-l { inset-inline-start: 0; }
+      .irr-axis-inner .ax-0 { inset-inline-start: 30%; transform: translateX(-50%); font-weight: 750; color: var(--ink); }
+      .irr-axis-inner .ax-r { inset-inline-end: 0; }
+
+      /* ── Extra Cards ── */
+      .extra-card {
+        background-color: var(--card);
+        border: 2.2px solid var(--ink);
+        border-radius: 8px;
+        box-shadow: 4px 4px 0 var(--ink);
+        margin-block-end: 0.96rem;
+        overflow: clip;
+      }
+
+      .extra-head {
+        padding: 0.56rem 0.76rem 0.5rem;
+        background-color: var(--jade);
+        color: #fffefb;
+        border-block-end: 2px solid var(--ink);
+      }
+
+      .extra-head.is-dark {
+        background-color: var(--ink);
+      }
+
+      .extra-kicker {
+        display: block;
+        font-size: 0.59rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        color: #c8f0e2;
+      }
+
+      .extra-head.is-dark .extra-kicker {
+        color: var(--gold-bright);
+      }
+
+      .extra-head h3 {
+        margin-block-start: 0.1rem;
+        font-size: 0.9rem;
+        font-weight: 900;
+        line-height: 1.3;
+        color: #fffefb;
+      }
+
+      .safe-note {
+        padding: 0.54rem 0.74rem;
+        background-color: var(--jade-soft);
+        border-block-end: 1.5px dashed var(--jade);
+        font-size: 0.73rem;
+        line-height: 1.5;
+        color: #0e3b30;
+      }
+
+      .myth-list {
+        list-style: none;
+        padding: 0.24rem 0.74rem 0.46rem;
+      }
+
+      .myth-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.46rem;
+        padding-block: 0.34rem;
+        font-size: 0.72rem;
+        line-height: 1.46;
+      }
+
+      .myth-item:not(:first-child) {
+        border-block-start: 1px dashed var(--rule);
+      }
+
+      .myth-badge {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-inline-size: 1.15rem;
+        padding-block: 0.05rem;
+        margin-block-start: 0.12rem;
+        background-color: var(--red-soft);
+        border: 1.3px solid var(--red);
+        border-radius: 3px;
+        color: var(--red);
+        font-size: 0.62rem;
+        font-weight: 900;
+      }
+
+      .myth-badge.egg {
+        background-color: var(--gold-soft);
+        border-color: var(--gold);
+        color: #8f5705;
+      }
+
+      .subhead-bar {
+        padding: 0.32rem 0.74rem;
+        background-color: #fbf4e4;
+        border-block: 1.4px solid var(--rule);
+        font-size: 0.67rem;
+        font-weight: 850;
+        color: var(--copper-dark);
+        letter-spacing: 0.03em;
+      }
+
+      .role-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.4rem;
+        padding: 0.6rem 0.64rem;
+        background-color: #f4efe3;
+        border-block-end: 1.5px solid var(--rule);
+      }
+
+      .role-box {
+        padding: 0.44rem 0.42rem;
+        background-color: var(--card);
+        border: 1.5px solid var(--ink);
+        border-radius: 5px;
+        font-size: 0.64rem;
+        line-height: 1.42;
+      }
+
+      .role-title {
+        display: block;
+        font-size: 0.67rem;
+        font-weight: 900;
+        color: var(--jade);
+        margin-block-end: 0.16rem;
+      }
+
+      .role-box.wait .role-title { color: #a16508; }
+      .role-box.hold .role-title { color: var(--copper); }
+
+      .cal-list {
+        list-style: none;
+        padding: 0.32rem 0.72rem 0.62rem;
+      }
+
+      .cal-item {
+        padding-block: 0.4rem;
+      }
+
+      .cal-item:not(:first-child) {
+        border-block-start: 1.4px dashed var(--rule);
+      }
+
+      .cal-top {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-block-end: 0.18rem;
+      }
+
+      .cal-date {
+        flex: 0 0 auto;
+        font-size: 0.62rem;
+        font-weight: 900;
+        padding: 0.11rem 0.36rem;
+        background-color: var(--ink);
+        color: var(--gold-bright);
+        border-radius: 3px;
+      }
+
+      .cal-date.hot {
+        background-color: var(--red);
+        color: #fffefb;
+      }
+
+      .cal-name {
+        font-size: 0.73rem;
+        font-weight: 850;
+        color: var(--ink);
+      }
+
+      .cal-sig {
+        display: grid;
+        gap: 0.1rem;
+        font-size: 0.67rem;
+        line-height: 1.42;
+      }
+
+      .sig-g { color: #0e4c3d; }
+      .sig-r { color: #8c2618; }
+
+      /* ── Footer ── */
+      .footer {
+        background-color: var(--ink);
+        color: #cdd8e0;
+        padding: 0.9rem 0.94rem 1.12rem;
+        border-block-start: 4px solid var(--gold);
+        font-size: 0.66rem;
+        line-height: 1.54;
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-weight: 800;
+        color: var(--gold-bright);
+        padding-block-end: 0.44rem;
+        margin-block-end: 0.46rem;
+        border-block-end: 1px dashed rgba(248, 244, 235, 0.24);
+      }
+
+      .footer p + p {
+        margin-block-start: 0.34rem;
+      }
+
+      .disclaimer {
+        margin-block-start: 0.58rem;
+        padding: 0.42rem 0.56rem;
+        border: 1.5px solid var(--gold);
+        border-radius: 4px;
+        background-color: rgba(212, 138, 21, 0.14);
+        color: #ffe4b0;
+        font-weight: 700;
+        font-size: 0.66rem;
+      }
+    }
+
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      html { background: #fff; }
+      body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .comic-sheet { max-inline-size: 430px; border: 0; }
+      .cover, .panel, .extra-card, .footer { break-inside: avoid; }
+      .part-banner { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="comic-sheet">
+    <!-- ══════════ 封面 ══════════ -->
+    <header class="cover">
+      <div class="masthead">
+        <span class="masthead-badge">601899.SH / 02899.HK · 小漫画</span>
+        <span>锚定 2026-12-24</span>
+      </div>
+      <h1>紫金矿业：腰斩后 <span class="hl">8–9 倍 PE</span>，是捡漏还是顶峰陷阱？</h1>
+      <p class="cover-sub">A 股 25.06 元 vs H 股 24.98 港元（21.37 元）——8 格手绘漫画拆透底牌与建仓裁决。</p>
+
+      <div class="cover-art">
+        <svg viewBox="0 0 390 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面漫画：铜金矿业巨轮满载矿山独扛92.5%净利，船尾牵引4艘嵌套上市小船，前方风浪写着海外59%铜69%金；码头小散喊8–9倍PE抄底，账房先生举25.7–26.5元尺提示H股折价小步配、A股偏满别急追">
+          <defs>
+            <linearGradient id="zjSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f9f2e1"/>
+              <stop offset="100%" stop-color="#e3eef2"/>
+            </linearGradient>
+          </defs>
+          <!-- 天空与远景 -->
+          <rect width="390" height="140" fill="url(#zjSky)"/>
+          <circle cx="38" cy="29" r="15" fill="#f5c05b" stroke="#16222c" stroke-width="1.6"/>
+          <path d="M0 128 L42 94 L90 116 L132 88 L178 122 L240 100 L292 128 Z" fill="#d9cbb7" stroke="#16222c" stroke-width="1.2" opacity="0.65"/>
+
+          <!-- 前方风浪警示牌 -->
+          <g transform="translate(274 22)">
+            <rect width="102" height="38" rx="5" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.8"/>
+            <text x="51" y="15" text-anchor="middle" font-size="8.2" font-weight="900" fill="#8c2618">海外风浪区</text>
+            <text x="51" y="29" text-anchor="middle" font-size="8.4" font-weight="800" fill="#c23b2b">铜 59% · 金 69%</text>
+          </g>
+          <path d="M325 60 L318 82" stroke="#c23b2b" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+          <!-- 海水 -->
+          <rect y="128" width="390" height="68" fill="#2c698d"/>
+          <line x1="0" y1="128" x2="390" y2="128" stroke="#16222c" stroke-width="2"/>
+          <path d="M8 140 Q32 134 56 140 T104 140 T152 140 T200 140 T248 140 T296 140 T344 140 T390 140" fill="none" stroke="#8fd0eb" stroke-width="1.6"/>
+          <path d="M-10 156 Q18 150 46 156 T102 156 T158 156 T214 156 T270 156 T326 156 T382 156" fill="none" stroke="#75bcda" stroke-width="1.3" opacity="0.7"/>
+
+          <!-- 船尾牵引 4 艘上市小船 -->
+          <line x1="112" y1="116" x2="18" y2="116" stroke="#16222c" stroke-width="1.8" stroke-dasharray="4 2"/>
+          <g transform="translate(8 96)">
+            <rect width="38" height="22" rx="3" fill="#ffcb6b" stroke="#16222c" stroke-width="1.6"/>
+            <text x="19" y="13.5" text-anchor="middle" font-size="6.8" font-weight="900" fill="#16222c">ZGI</text>
+            <polygon points="0,22 38,22 32,32 6,32" fill="#9a4b1f" stroke="#16222c" stroke-width="1.5"/>
+          </g>
+          <g transform="translate(50 99)">
+            <rect width="38" height="19" rx="3" fill="#e2f2ee" stroke="#16222c" stroke-width="1.6"/>
+            <text x="19" y="12.5" text-anchor="middle" font-size="6.8" font-weight="900" fill="#0d4c3e">藏格/赤</text>
+            <polygon points="0,19 38,19 32,29 6,29" fill="#275878" stroke="#16222c" stroke-width="1.5"/>
+          </g>
+          <text x="48" y="88" text-anchor="middle" font-size="7.4" font-weight="800" fill="#16222c">4 艘嵌套小船</text>
+
+          <!-- 主体巨轮 -->
+          <polygon points="108,108 320,108 302,138 124,138" fill="#16222c" stroke="#16222c" stroke-width="2"/>
+          <rect x="128" y="96" width="168" height="12" fill="#9a4b1f" stroke="#16222c" stroke-width="1.8"/>
+          <!-- 烟囱 -->
+          <rect x="278" y="64" width="20" height="32" rx="2" fill="#c23b2b" stroke="#16222c" stroke-width="1.8"/>
+          <rect x="278" y="72" width="20" height="7" fill="#ffcb6b" stroke="#16222c" stroke-width="1.2"/>
+          <!-- 船舱大集装箱 -->
+          <rect x="136" y="66" width="128" height="30" rx="4" fill="#d48a15" stroke="#16222c" stroke-width="2"/>
+          <text x="200" y="79" text-anchor="middle" font-size="8.6" font-weight="900" fill="#16222c">紫金矿业核心矿山</text>
+          <text x="200" y="91" text-anchor="middle" font-size="8" font-weight="800" fill="#fffefb">独扛 92.5% 合并净利</text>
+          <text x="213" y="126" text-anchor="middle" font-size="9.5" font-weight="900" fill="#ffcb6b" letter-spacing="1">ZIJIN 601899 · 02899</text>
+
+          <!-- 底部双角色对话条 -->
+          <rect x="10" y="152" width="166" height="34" rx="6" fill="#fffefb" stroke="#16222c" stroke-width="1.8"/>
+          <circle cx="28" cy="169" r="10" fill="#fde3cb" stroke="#16222c" stroke-width="1.6"/>
+          <circle cx="25" cy="167" r="1.3" fill="#16222c"/>
+          <circle cx="31" cy="167" r="1.3" fill="#16222c"/>
+          <path d="M24 173 Q28 176 32 173" fill="none" stroke="#16222c" stroke-width="1.4"/>
+          <text x="106" y="166" text-anchor="middle" font-size="7.5" font-weight="800" fill="#c23b2b">小散：“跌四成多，8倍PE！”</text>
+          <text x="106" y="179" text-anchor="middle" font-size="7.3" font-weight="700" fill="#5c6a75">一把抄底是不是躺赢？</text>
+
+          <rect x="188" y="152" width="192" height="34" rx="6" fill="#fdf2da" stroke="#16222c" stroke-width="1.8"/>
+          <circle cx="206" cy="169" r="10" fill="#e2f2ee" stroke="#16222c" stroke-width="1.6"/>
+          <circle cx="203" cy="167" r="1.3" fill="#16222c"/>
+          <circle cx="209" cy="167" r="1.3" fill="#16222c"/>
+          <line x1="202" y1="173" x2="210" y2="173" stroke="#16222c" stroke-width="1.4"/>
+          <text x="300" y="166" text-anchor="middle" font-size="7.5" font-weight="900" fill="#0d4c3e">账房尺：“中性 25.7–26.5 元”</text>
+          <text x="300" y="179" text-anchor="middle" font-size="7.2" font-weight="750" fill="#16222c">H 股折价小步配 · A 股别急追</text>
+        </svg>
+      </div>
+
+      <div class="verdict-strip">
+        <div class="kpi-grid">
+          <div class="kpi-cell">
+            <span class="kpi-label">稀释中性价</span>
+            <span class="kpi-val">25.71 元</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">A 股 25.06</span>
+            <span class="kpi-val warn">中性偏满</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">H 股 21.37</span>
+            <span class="kpi-val jade">合理偏低</span>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">11 年 PB 位</span>
+            <span class="kpi-val">43–46%</span>
+          </div>
+        </div>
+        <p class="verdict-line"><strong>一句话结论：</strong>绝非债雷股，也不是闭眼捡漏的周期大底。基本中性价 <strong>26.54 元</strong>（扣期权 23.91 / 稀释 25.71）：<span class="ok">H 股 24.98 港元可分批小步建观察底仓</span>（忌一把满仓）；<strong>A 股 25.06 元安全垫偏薄，暂不建议急于重仓。</strong></p>
+      </div>
+    </header>
+
+    <!-- ══════════ 正文漫画流 ══════════ -->
+    <main class="stream">
+
+      <!-- ── PART 1 ── -->
+      <div class="part-banner">
+        <span class="part-tag">PART 1</span>
+        <h2>家底真相：谁在赚钱，8–9 倍 PE 藏什么错觉</h2>
+      </div>
+
+      <!-- Panel 01 -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="panel-num">01<small>家底</small></span>
+          <h3>3,800 亿营收一半是跑腿，<br>真正赚钱全靠“挖矿”</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="双车间对比图：左侧矿山车间只占对外营收40.7%，却独扛92.54%合并净利润、毛利率68.38%；右侧冶炼与贸易占51.2%营收，冶炼铜毛利率仅0.96%、冶炼锌倒亏4.81%；底部显示巨龙铜业交叉持股58.16%需防重复计算">
+              <rect width="370" height="156" fill="#f8f4ea"/>
+              <text x="185" y="18" text-anchor="middle" font-size="9.2" font-weight="900" fill="#16222c">2026H1 合并分部剥壳（别被“总营收”骗了）</text>
+
+              <!-- 左车间：挖矿 -->
+              <rect x="14" y="28" width="166" height="84" rx="6" fill="#fdf2da" stroke="#9a4b1f" stroke-width="2.2"/>
+              <rect x="26" y="36" width="84" height="17" rx="3" fill="#9a4b1f"/>
+              <text x="68" y="48" text-anchor="middle" font-size="8.2" font-weight="900" fill="#fffefb">⛏️ 矿山主车间</text>
+              <text x="97" y="71" text-anchor="middle" font-size="14.5" font-weight="900" fill="#9a4b1f">92.54% 净利</text>
+              <text x="97" y="87" text-anchor="middle" font-size="7.8" font-weight="750" fill="#16222c">对外营收仅占 40.70%</text>
+              <text x="97" y="101" text-anchor="middle" font-size="7.6" font-weight="800" fill="#136b58">9M26 矿山毛利率 68.38%</text>
+
+              <!-- 右车间：冶炼贸易 -->
+              <rect x="190" y="28" width="166" height="84" rx="6" fill="#eef1f3" stroke="#5c6a75" stroke-width="2"/>
+              <rect x="202" y="36" width="90" height="17" rx="3" fill="#5c6a75"/>
+              <text x="247" y="48" text-anchor="middle" font-size="8.2" font-weight="900" fill="#fffefb">🏭 冶炼与贸易</text>
+              <text x="273" y="71" text-anchor="middle" font-size="14.5" font-weight="900" fill="#5c6a75">3.35% 净利</text>
+              <text x="273" y="87" text-anchor="middle" font-size="7.8" font-weight="750" fill="#16222c">对外营收高达 51.19%</text>
+              <text x="273" y="101" text-anchor="middle" font-size="7.5" font-weight="800" fill="#c23b2b">冶炼铜 0.96% · 锌 -4.81%</text>
+
+              <!-- 底部嵌套关系条 -->
+              <rect x="14" y="120" width="342" height="27" rx="5" fill="#e6f0f7" stroke="#275878" stroke-width="1.6"/>
+              <text x="185" y="132" text-anchor="middle" font-size="7.3" font-weight="900" fill="#163649">嵌套 5 大上市平台：ZGI 85% · 藏格 26.2% · 赤峰 25.85% · 龙净 32.55% · 招金 18.2%</text>
+              <text x="185" y="143" text-anchor="middle" font-size="6.9" font-weight="750" fill="#9a4b1f">⚠ 巨龙 58.16% = 直持 50.1% + 藏格穿透 8.06%（藏格 77% 利润靠巨龙，严禁双计）</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val">92.54%</span>
+              <span class="metric-desc">矿产品独扛合并净利（460.96 / 498.13 亿）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val jade">68.38% vs 0.96%</span>
+              <span class="metric-desc">9M26 矿山毛利率 vs 冶炼铜毛利率</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">矿企常帮客户“代炼卖金属”，流水看着大却只赚薄薄加工费。看紫金永远别盯营收增速，只需盯<strong>“矿山产量 × 金属价 − 矿山成本”</strong>。</p>
+        <div class="glossary">
+          <span><b>大白话：</b>手里还串着 4 家控股 + 1 家参股上市公司，三组交叉持股极易把同一座矿算两遍。</span>
+        </div>
+        <div class="panel-foot">
+          <span class="foot-pill">真相</span>
+          <span>剥开冶炼流水和子公司重叠，才是紫金真实的赚钱底盘。</span>
+        </div>
+      </section>
+
+      <!-- Panel 02 -->
+      <section class="panel accent-gold">
+        <div class="panel-head">
+          <span class="panel-num">02<small>错觉</small></span>
+          <h3>8–9 倍 PE 是极峰滤镜，<br>“前 20% 低成本”已悄悄摘牌</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左右双图：左侧为11年历史分位对比，H股PE居0.76%极低谷但PB仍居46.2%中位，且26Q3金锭、金精矿、白银、锂价环比集体下跌而成本反涨；右侧为全球成本梯子，铜C1约1.25美元每磅仍抗打，但海外金加权AISC涨至1799美元每盎司，高于NEM的1454和AEM的1648，加纳瓦萨飙至2789美元">
+              <rect width="370" height="156" fill="#f8f4ea"/>
+
+              <!-- 左框：11年分位撕裂 -->
+              <rect x="12" y="14" width="166" height="130" rx="6" fill="#fffefb" stroke="#16222c" stroke-width="1.8"/>
+              <text x="95" y="30" text-anchor="middle" font-size="8.4" font-weight="900" fill="#16222c">11 年分位撕裂（132 月）</text>
+
+              <text x="22" y="50" font-size="7.4" font-weight="800" fill="#136b58">H 股 PE 7.94×</text>
+              <text x="168" y="50" text-anchor="end" font-size="7.4" font-weight="900" fill="#136b58">0.76% 位</text>
+              <rect x="22" y="55" width="146" height="9" rx="3" fill="#e5e9ec"/>
+              <rect x="22" y="55" width="4" height="9" rx="2" fill="#136b58"/>
+
+              <text x="22" y="80" font-size="7.4" font-weight="800" fill="#a16508">H 股 PB 2.67×</text>
+              <text x="168" y="80" text-anchor="end" font-size="7.4" font-weight="900" fill="#a16508">46.2% 位</text>
+              <rect x="22" y="85" width="146" height="9" rx="3" fill="#e5e9ec"/>
+              <rect x="22" y="85" width="68" height="9" rx="2" fill="#d48a15"/>
+
+              <rect x="20" y="103" width="150" height="33" rx="4" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.4"/>
+              <text x="95" y="116" text-anchor="middle" font-size="7" font-weight="900" fill="#8c2618">26Q3 回调苗头已现（环比）</text>
+              <text x="95" y="129" text-anchor="middle" font-size="6.7" font-weight="750" fill="#c23b2b">金精 -11.8% · 银 -16.8% · 锂精 -25.5%</text>
+
+              <!-- 右框：成本梯子 -->
+              <rect x="190" y="14" width="168" height="130" rx="6" fill="#fffefb" stroke="#16222c" stroke-width="1.8"/>
+              <text x="274" y="30" text-anchor="middle" font-size="8.4" font-weight="900" fill="#16222c">海外金 AISC 梯子（$/oz）</text>
+
+              <!-- NEM -->
+              <text x="198" y="51" font-size="6.9" font-weight="800" fill="#136b58">NEM</text>
+              <rect x="230" y="43" width="43" height="10" rx="2" fill="#136b58"/>
+              <text x="278" y="51" font-size="6.9" font-weight="800" fill="#136b58">$1,454</text>
+
+              <!-- AEM -->
+              <text x="198" y="70" font-size="6.9" font-weight="800" fill="#275878">AEM</text>
+              <rect x="230" y="62" width="49" height="10" rx="2" fill="#275878"/>
+              <text x="284" y="70" font-size="6.9" font-weight="800" fill="#275878">$1,648</text>
+
+              <!-- ZGI+赤峰 -->
+              <text x="198" y="89" font-size="6.9" font-weight="900" fill="#a16508">ZGI+赤</text>
+              <rect x="230" y="81" width="53" height="10" rx="2" fill="#d48a15"/>
+              <text x="288" y="89" font-size="6.9" font-weight="900" fill="#a16508">$1,799</text>
+
+              <!-- 瓦萨 -->
+              <text x="198" y="108" font-size="6.9" font-weight="900" fill="#c23b2b">瓦萨</text>
+              <rect x="230" y="100" width="82" height="10" rx="2" fill="#c23b2b"/>
+              <text x="317" y="108" font-size="6.9" font-weight="900" fill="#c23b2b">$2,789</text>
+
+              <rect x="198" y="118" width="152" height="18" rx="3" fill="#e2f2ee" stroke="#136b58" stroke-width="1.2"/>
+              <text x="274" y="130" text-anchor="middle" font-size="6.8" font-weight="850" fill="#0d4c3e">✓ 铜 C1 仍抗打（穿透约 $1.25/lb）</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val gold">11.90× / 10.14×</span>
+              <span class="metric-desc">切回中周期（铜70k/金700）A/H 真实 PE</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">+33% ~ +59%</span>
+              <span class="metric-desc">FY22→9M26 铜精矿 / 电积铜单位成本累涨</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">强周期铁律：<strong>顶峰低 PE、底部高 PE</strong>。且 2025 年报起紫金悄悄删掉了“全球前 20% 最低成本”表述——ZGI 成本从 <strong>$1,458</strong> 升至 <strong>$1,678/oz</strong>，新并赤峰高达 <strong>$2,293/oz</strong>。</p>
+        <div class="glossary">
+          <span><b>C1 / AISC：</b>C1 只算基础挖矿费；<b>AISC</b> 把打井维护、权利金与管理费全算进去，更近保本线。</span>
+        </div>
+        <div class="panel-foot">
+          <span class="foot-pill">警惕</span>
+          <span>金、银、锂单季单单位毛利已骤缩 13%–21%，别拿峰期利润线性外推。</span>
+        </div>
+      </section>
+
+      <!-- ── PART 2 ── -->
+      <div class="part-banner part-red">
+        <span class="part-tag">PART 2</span>
+        <h2>暗雷拆解：合并报表藏不住的 6 颗硬刺</h2>
+      </div>
+
+      <!-- Panel 03 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">03<small>暗雷</small></span>
+          <h3>账躺 904 亿现金，母公司口袋<br>却只有 61 亿 + 近 24% 利润外漏</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 154" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="左图三刀切开904亿合并现金：海外沉486亿占53%，子平台隔离ZGI 259亿、藏格41亿、龙净17亿，母公司单体仅61.19亿且负债率69.4%，拆壳后核心本体穿透净债达1234.83亿；右图少数股东漏斗：每赚100块近24块分给少数股东，赤峰新增净利78.98%流向别人">
+              <rect width="370" height="154" fill="#f8f4ea"/>
+
+              <!-- 左：现金大水箱切三刀 -->
+              <text x="98" y="18" text-anchor="middle" font-size="8.4" font-weight="900" fill="#16222c">904 亿合并现金切三刀</text>
+              <rect x="16" y="25" width="164" height="86" rx="6" fill="#fffefb" stroke="#16222c" stroke-width="2"/>
+              <rect x="18" y="27" width="160" height="32" rx="4" fill="#dcebf4"/>
+              <text x="98" y="41" text-anchor="middle" font-size="7.5" font-weight="900" fill="#275878">境外现金 486.05 亿（53.2%）</text>
+              <text x="98" y="53" text-anchor="middle" font-size="6.4" fill="#5c6a75">较 25 年末猛增 3.6 倍</text>
+
+              <rect x="18" y="61" width="160" height="24" fill="#fdf2da"/>
+              <text x="98" y="76" text-anchor="middle" font-size="7.1" font-weight="800" fill="#a16508">上市子隔离：ZGI 259 / 藏格 41 / 龙净 17</text>
+
+              <rect x="18" y="87" width="160" height="22" fill="#fce8e5"/>
+              <text x="98" y="101" text-anchor="middle" font-size="7.6" font-weight="900" fill="#c23b2b">母公司仅 61.19 亿（负债率 69.4%）</text>
+
+              <rect x="16" y="118" width="164" height="24" rx="4" fill="#16222c"/>
+              <text x="98" y="133" text-anchor="middle" font-size="7.3" font-weight="850" fill="#ffcb6b">核心本体穿透净债：1,234.8 亿</text>
+
+              <!-- 右：少数股东漏斗 -->
+              <text x="278" y="18" text-anchor="middle" font-size="8.4" font-weight="900" fill="#16222c">利润漏斗（每赚 100 块）</text>
+              <polygon points="204,28 352,28 318,74 238,74" fill="#e2f2ee" stroke="#16222c" stroke-width="2"/>
+              <text x="278" y="48" text-anchor="middle" font-size="8.4" font-weight="900" fill="#0d4c3e">合并净利 100 元</text>
+              <text x="278" y="63" text-anchor="middle" font-size="6.8" font-weight="750" fill="#2a3742">归母约 76 元</text>
+
+              <!-- 侧漏管 -->
+              <path d="M318 68 L348 86 L342 96 L310 76 Z" fill="#c23b2b" stroke="#16222c" stroke-width="1.5"/>
+              <rect x="292" y="96" width="66" height="44" rx="4" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.8"/>
+              <text x="325" y="112" text-anchor="middle" font-size="7.1" font-weight="900" fill="#8c2618">分给别人</text>
+              <text x="325" y="128" text-anchor="middle" font-size="11" font-weight="900" fill="#c23b2b">23.85 元</text>
+
+              <!-- 主流下管 -->
+              <rect x="200" y="96" width="84" height="44" rx="4" fill="#fdf2da" stroke="#9a4b1f" stroke-width="1.6"/>
+              <text x="242" y="111" text-anchor="middle" font-size="6.7" font-weight="800" fill="#753714">9M26 少数损益</text>
+              <text x="242" y="124" text-anchor="middle" font-size="8.6" font-weight="900" fill="#c23b2b">+103.96%</text>
+              <text x="242" y="135" text-anchor="middle" font-size="6.3" fill="#5c6a75">派现暴增 +205%</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">0.39× 短债比</span>
+              <span class="metric-desc">母公司广义流动 127.6 亿 vs 短债 324.0 亿</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val red">78.98% 外漏</span>
+              <span class="metric-desc">赤峰（仅持 25.85%）新增净利流向少数股东</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">另有隐蔽细节：表上常被当成“准现金”的 <strong>135.18 亿</strong> 交易性金融资产中，<strong>70.1%（94.77 亿）其实是股票投资而非理财！</strong></p>
+        <div class="panel-foot">
+          <span class="foot-pill">暗雷</span>
+          <span>母体不能直接花上市子公司的钱，发 200 亿+ 股息全靠子公司层层上抽（巨龙年派 200 亿）。</span>
+        </div>
+      </section>
+
+      <!-- Panel 04 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">04<small>硬刺</small></span>
+          <h3>卡莫阿淹井 -74%、赤峰 125 亿<br>新溢价与两道税收悬崖</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三张并排警报卡：卡莫阿26H1净利暴跌74.3%、流动比跌破1至0.77、27年指引下修至30至35万吨且未见大额保险理赔；赤峰黄金26Q4并表产生约124.99亿收购溢价为存量商誉18.5倍，目前已浮亏21.58亿；两道税收悬崖显示金价高位每涨1元归母仅留0.456元，加纳税升至12%，西藏9%税盾27年底到期">
+              <rect width="370" height="150" fill="#f8f4ea"/>
+
+              <!-- 卡 1：卡莫阿 -->
+              <rect x="10" y="14" width="112" height="122" rx="6" fill="#eef4f9" stroke="#16222c" stroke-width="1.9"/>
+              <rect x="10" y="14" width="112" height="22" rx="4" fill="#275878"/>
+              <text x="66" y="28.5" text-anchor="middle" font-size="8" font-weight="900" fill="#fffefb">① 卡莫阿淹井</text>
+              <text x="66" y="55" text-anchor="middle" font-size="13.5" font-weight="900" fill="#c23b2b">-74.3%</text>
+              <text x="66" y="68" text-anchor="middle" font-size="6.8" font-weight="750" fill="#5c6a75">26H1 净利 18.8→4.8亿</text>
+              <line x1="20" y1="76" x2="112" y2="76" stroke="#c8d5de" stroke-width="1.2"/>
+              <text x="66" y="90" text-anchor="middle" font-size="6.9" font-weight="800" fill="#16222c">流动比跌破 1：0.77×</text>
+              <text x="66" y="103" text-anchor="middle" font-size="6.8" font-weight="750" fill="#c23b2b">有效税率飙至 75.95%</text>
+              <text x="66" y="116" text-anchor="middle" font-size="6.7" fill="#5c6a75">27E 降至 30–35 万t</text>
+              <text x="66" y="128" text-anchor="middle" font-size="6.4" font-weight="700" fill="#9a4b1f">未见大额保险理赔</text>
+
+              <!-- 卡 2：赤峰溢价 -->
+              <rect x="129" y="14" width="112" height="122" rx="6" fill="#fce8e5" stroke="#16222c" stroke-width="1.9"/>
+              <rect x="129" y="14" width="112" height="22" rx="4" fill="#c23b2b"/>
+              <text x="185" y="28.5" text-anchor="middle" font-size="8" font-weight="900" fill="#fffefb">② 赤峰 PPA 溢价</text>
+              <text x="185" y="55" text-anchor="middle" font-size="13.5" font-weight="900" fill="#c23b2b">~125 亿</text>
+              <text x="185" y="68" text-anchor="middle" font-size="6.8" font-weight="750" fill="#5c6a75">存量商誉的 18.5 倍</text>
+              <line x1="139" y1="76" x2="231" y2="76" stroke="#e4c2bc" stroke-width="1.2"/>
+              <text x="185" y="90" text-anchor="middle" font-size="6.9" font-weight="800" fill="#16222c">182.6 亿收购已浮亏</text>
+              <text x="185" y="103" text-anchor="middle" font-size="7.1" font-weight="900" fill="#c23b2b">-21.58 亿（-11.8%）</text>
+              <text x="185" y="116" text-anchor="middle" font-size="6.7" fill="#5c6a75">若减值 20%–50%</text>
+              <text x="185" y="128" text-anchor="middle" font-size="6.6" font-weight="800" fill="#8c2618">伤归母 25–62.5 亿</text>
+
+              <!-- 卡 3：税收双悬崖 -->
+              <rect x="248" y="14" width="112" height="122" rx="6" fill="#fdf2da" stroke="#16222c" stroke-width="1.9"/>
+              <rect x="248" y="14" width="112" height="22" rx="4" fill="#d48a15"/>
+              <text x="304" y="28.5" text-anchor="middle" font-size="8" font-weight="900" fill="#16222c">③ 税收双悬崖</text>
+              <text x="304" y="55" text-anchor="middle" font-size="13.5" font-weight="900" fill="#9a4b1f">留 0.456 元</text>
+              <text x="304" y="68" text-anchor="middle" font-size="6.7" font-weight="750" fill="#5c6a75">金高位每多卖 1 元归母</text>
+              <line x1="258" y1="76" x2="350" y2="76" stroke="#e4cfa6" stroke-width="1.2"/>
+              <text x="304" y="90" text-anchor="middle" font-size="6.9" font-weight="800" fill="#16222c">加纳税 5%→12%</text>
+              <text x="304" y="103" text-anchor="middle" font-size="6.7" font-weight="750" fill="#c23b2b">顶格年抽 2.5–2.8 亿</text>
+              <text x="304" y="116" text-anchor="middle" font-size="6.8" font-weight="800" fill="#16222c">西藏 9% 27 底到期</text>
+              <text x="304" y="128" text-anchor="middle" font-size="6.6" font-weight="800" fill="#9a4b1f">升 15% 年损 10.8 亿</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">+72.84%</span>
+              <span class="metric-desc">26H1 资源税飙升（占税金及附加 83.2%）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val gold">18.06% → 22.81%</span>
+              <span class="metric-desc">合并有效税率持续攀升（ZGI 更达 30.0%）</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">矿在别人地盘上，金价越飙政府越容易“眼红加税”，形成<strong>涨价少赚（留 0.456 元）、跌价多亏（亏 0.518 元）</strong>的非对称抽成。</p>
+        <div class="glossary">
+          <span><b>PPA 溢价：</b>收购价高出净资产的差额，年报拆为采矿权增值（增加折旧）与商誉（跌价就减值）。</span>
+        </div>
+        <div class="panel-foot">
+          <span class="foot-pill">待核</span>
+          <span>2027-03 年报看清赤峰 PPA 拆分与减值，2027-12-31 盯西藏 9% 税盾能否续期。</span>
+        </div>
+      </section>
+
+      <!-- Panel 05 -->
+      <section class="panel accent-red">
+        <div class="panel-head">
+          <span class="panel-num">05<small>治理</small></span>
+          <h3>顺周期豪掷 513 亿买矿，<br>H 股机构怒投 63% 反对票</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="上下对比图：上栏展示2015至2022逆周期10宗并购453.6亿抄底封神（巨龙245元每吨铜、金矿均值61.6美元每盎司）对比2024至2026顺周期5宗签约513.3亿（藏格大赚116亿、止损Allied避亏71亿、赤峰浮亏11.8%）；下栏展示H股股东会投票分裂：分红99.8%赞成、人事96.7%赞成，但取消监事会打包修章反对45至49%，20%增发授权反对率飙至63.43%">
+              <rect width="370" height="156" fill="#f8f4ea"/>
+
+              <!-- 上栏：两代并购 -->
+              <rect x="12" y="12" width="168" height="60" rx="5" fill="#e2f2ee" stroke="#136b58" stroke-width="1.8"/>
+              <text x="96" y="27" text-anchor="middle" font-size="7.8" font-weight="900" fill="#0d4c3e">2015–22 逆周期（453.6 亿）</text>
+              <text x="96" y="42" text-anchor="middle" font-size="7.2" font-weight="800" fill="#16222c">卡莫阿 $36/t · 巨龙 245 元/t</text>
+              <text x="96" y="56" text-anchor="middle" font-size="7.1" font-weight="750" fill="#136b58">金矿均价 $61.6/oz → 封神</text>
+
+              <rect x="190" y="12" width="168" height="60" rx="5" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.8"/>
+              <text x="274" y="27" text-anchor="middle" font-size="7.8" font-weight="900" fill="#8c2618">2024–26 顺周期（513.3 亿）</text>
+              <text x="274" y="42" text-anchor="middle" font-size="7.1" font-weight="800" fill="#16222c">✓ 藏格 +116 亿 · 弃 Allied 省 237 亿</text>
+              <text x="274" y="56" text-anchor="middle" font-size="7.1" font-weight="800" fill="#c23b2b">× 赤峰 -11.8% · 金价翻 2–6 倍</text>
+
+              <!-- 下栏：H 股投票分层 -->
+              <rect x="12" y="80" width="346" height="66" rx="5" fill="#fffefb" stroke="#16222c" stroke-width="1.8"/>
+              <text x="185" y="95" text-anchor="middle" font-size="8.2" font-weight="900" fill="#16222c">两场股东会 H 股真实投票：不是反对换帅，是反对摊薄！</text>
+
+              <text x="22" y="112" font-size="7" font-weight="800" fill="#0d4c3e">分红 / 换帅</text>
+              <rect x="86" y="104" width="190" height="10" rx="2" fill="#e2f2ee"/>
+              <rect x="86" y="104" width="184" height="10" rx="2" fill="#136b58"/>
+              <text x="282" y="112" font-size="7" font-weight="900" fill="#0d4c3e">赞成 96.7%–99.8%</text>
+
+              <text x="22" y="126" font-size="7" font-weight="800" fill="#a16508">修章打包</text>
+              <rect x="86" y="118" width="190" height="10" rx="2" fill="#f1ece0"/>
+              <rect x="86" y="118" width="90" height="10" rx="2" fill="#d48a15"/>
+              <text x="282" y="126" font-size="7" font-weight="900" fill="#a16508">反对 45%–49%</text>
+
+              <text x="22" y="140" font-size="7" font-weight="900" fill="#c23b2b">20% 增发权</text>
+              <rect x="86" y="132" width="190" height="10" rx="2" fill="#fce8e5"/>
+              <rect x="86" y="132" width="121" height="10" rx="2" fill="#c23b2b"/>
+              <text x="282" y="140" font-size="7" font-weight="900" fill="#c23b2b">反对 63.43%</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val red">0.00% 注销率</span>
+              <span class="metric-desc">三轮 42.26 亿回购 100% 发员工（零股注销）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val gold">234.61 亿墙</span>
+              <span class="metric-desc">若熊市跌破 HK$18.68，2029 双 CB 撞车刚兑</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">好在现价 <strong>HK$24.98</strong> 已越过 2029 CB 强赎线 <strong>HK$24.284</strong>（+2.87%），顺风期可转股消债 <strong>125.88 亿</strong>（稀释 3.25%、增厚 BVPS +2.72%）。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">痛点</span>
+          <span>外资惩罚的是“1,000 亿发债授权 + 20% 增发授权 + 零注销回购”的稀释焦虑。</span>
+        </div>
+      </section>
+
+      <!-- ── PART 3 ── -->
+      <div class="part-banner part-steel">
+        <span class="part-tag">PART 3</span>
+        <h2>反直觉与硬底座：剥壳估值与四把慢刀</h2>
+      </div>
+
+      <!-- Panel 06 -->
+      <section class="panel accent-steel">
+        <div class="panel-head">
+          <span class="panel-num">06<small>反直觉</small></span>
+          <h3>剥掉上市股权，H 股非上市<br>旗舰只卖 3.46 倍 EV/EBITDA！</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="拆壳减法漫画：紫金H股总市值5682.2亿，减去零重叠上市股权3016.5亿（破案ZGI软件24.53倍是滞后旧账，真TTM为15.39倍，但金跌至3250美元将缩水1064亿），残值给非上市铜金旗舰本体仅2665.7亿，对应3.46倍EV/EBITDA和中周期6.00倍PE；底部展示A与H税差：纯吃息A赢20bp，三年总回报H赢4.8至5.2个百分点">
+              <rect width="370" height="148" fill="#f8f4ea"/>
+              <text x="185" y="18" text-anchor="middle" font-size="8.6" font-weight="900" fill="#16222c">轨道 1 市价拆壳：买 H 股紫金到底买到了什么？</text>
+
+              <!-- 减法三盒 -->
+              <rect x="12" y="29" width="96" height="62" rx="6" fill="#275878" stroke="#16222c" stroke-width="2"/>
+              <text x="60" y="48" text-anchor="middle" font-size="7.5" font-weight="800" fill="#cfe2f0">紫金 H 股总市值</text>
+              <text x="60" y="70" text-anchor="middle" font-size="13.5" font-weight="900" fill="#fffefb">5,682 亿</text>
+              <text x="60" y="83" text-anchor="middle" font-size="6.4" fill="#cfe2f0">24.980 港元/股</text>
+
+              <text x="119" y="65" text-anchor="middle" font-size="16" font-weight="900" fill="#c23b2b">−</text>
+
+              <rect x="130" y="29" width="110" height="62" rx="6" fill="#fdf2da" stroke="#16222c" stroke-width="2"/>
+              <text x="185" y="46" text-anchor="middle" font-size="7.2" font-weight="900" fill="#753714">零重叠上市股权</text>
+              <text x="185" y="64" text-anchor="middle" font-size="13" font-weight="900" fill="#9a4b1f">3,016.5 亿</text>
+              <text x="185" y="76" text-anchor="middle" font-size="6.3" font-weight="750" fill="#5c6a75">ZGI 真 TTM 15.39×</text>
+              <text x="185" y="86" text-anchor="middle" font-size="6.1" font-weight="700" fill="#c23b2b">非软件误标 24.53×</text>
+
+              <text x="251" y="65" text-anchor="middle" font-size="16" font-weight="900" fill="#136b58">=</text>
+
+              <rect x="262" y="29" width="96" height="62" rx="6" fill="#e2f2ee" stroke="#136b58" stroke-width="2.2"/>
+              <text x="310" y="46" text-anchor="middle" font-size="7.2" font-weight="900" fill="#0d4c3e">直持旗舰残值</text>
+              <text x="310" y="65" text-anchor="middle" font-size="13" font-weight="900" fill="#136b58">2,666 亿</text>
+              <text x="310" y="77" text-anchor="middle" font-size="6.8" font-weight="900" fill="#0d4c3e">3.46× EV/EBITDA</text>
+              <text x="310" y="87" text-anchor="middle" font-size="6.3" font-weight="750" fill="#16222c">中周期 6.00× PE</text>
+
+              <!-- 底部 A/H 税务尺 -->
+              <rect x="12" y="101" width="346" height="36" rx="5" fill="#fffefb" stroke="#16222c" stroke-width="1.6"/>
+              <text x="185" y="116" text-anchor="middle" font-size="7.4" font-weight="900" fill="#16222c">内地注册 H 股扣 20% 红利税（比红筹 28% 轻！）· 吃息平价线 +25%</text>
+              <text x="185" y="130" text-anchor="middle" font-size="7.1" font-weight="750" fill="#275878">现溢价 +17.27% → 纯吃息 A 赢 20bp（3.19% vs 2.99%），但 3 年总回报 <tspan font-weight="900" fill="#136b58">H 稳赢 4.8–5.2%/年</tspan></text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val jade">26.54 / 25.71 元</span>
+              <span class="metric-desc">ZGI 去泡沫后基本 / 稀释绝对中性价</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val gold">23.91 元</span>
+              <span class="metric-desc">不含任何梦想期权的纯家底尺</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy">别被 <strong>ZGI 24.5×</strong> 吓跑——那是软件抓了滞后的 2025 年报；但要防金价跌回 <strong>$3,250/oz</strong> 时 ZGI 85% 权益市值蒸发 <strong>1,064 亿元</strong>（跌到 $2,800 蒸发 1,449 亿）。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">彩蛋</span>
+          <span>扣净上市股权后，市场相当于打大折卖掉巨龙 50.1%、塞紫矿/塞紫铜与多宝山等核心矿山。</span>
+        </div>
+      </section>
+
+      <!-- Panel 07 -->
+      <section class="panel accent-jade">
+        <div class="panel-head">
+          <span class="panel-num">07<small>慢刀</small></span>
+          <h3>头顶四把颠覆“慢刀”，<br>境内三大期权极端仍保底 338 亿</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="四把颠覆慢刀射向中国大后方盾牌：四把刀为地缘冷战封锁、钠电与铝代铜、黄金去货币化与高利率、品位衰竭跑步机（巨龙0.29%降至0.27%）；盾牌保护境内三大期权与铜占比提升至48%至51%：西藏铜增量中性362.4亿极端209.5亿、沙坪沟钼113亿极端59.7亿、海域金30%为157.3亿极端69.3亿，极端合计保底338.49亿，而碳酸锂中性66.5亿极端归零">
+              <rect width="370" height="156" fill="#f8f4ea"/>
+
+              <!-- 左侧：四把飞刀 -->
+              <g font-size="7.1" font-weight="850">
+                <rect x="10" y="16" width="144" height="25" rx="4" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.6"/>
+                <text x="18" y="32" fill="#8c2618">🗡️ 地缘冷战：极限损 1,410–2,467 亿</text>
+
+                <rect x="10" y="48" width="144" height="25" rx="4" fill="#fce8e5" stroke="#c23b2b" stroke-width="1.6"/>
+                <text x="18" y="64" fill="#8c2618">🗡️ 钠电/铝代铜：压死锂期权</text>
+
+                <rect x="10" y="80" width="144" height="25" rx="4" fill="#fdf2da" stroke="#d48a15" stroke-width="1.6"/>
+                <text x="18" y="96" fill="#753714">🗡️ 实际利率回归：砸金价与瓦萨</text>
+
+                <rect x="10" y="112" width="144" height="25" rx="4" fill="#fdf2da" stroke="#d48a15" stroke-width="1.6"/>
+                <text x="18" y="128" fill="#753714">🗡️ 品位衰竭：巨龙 0.29%→0.27%</text>
+              </g>
+
+              <!-- 箭头 -->
+              <text x="166" y="79" text-anchor="middle" font-size="14" font-weight="900" fill="#c23b2b">➜</text>
+
+              <!-- 右侧：中国大后方盾牌 -->
+              <path d="M180 14 L358 14 L358 98 Q358 134 269 148 Q180 134 180 98 Z" fill="#e2f2ee" stroke="#136b58" stroke-width="2.3"/>
+              <text x="269" y="32" text-anchor="middle" font-size="8.6" font-weight="900" fill="#0d4c3e">🛡️ 境内“大后方”期权盾</text>
+              <text x="269" y="46" text-anchor="middle" font-size="6.8" font-weight="800" fill="#136b58">28E 境内铜占比升至 47.8%–51.4%</text>
+
+              <text x="192" y="65" font-size="7" font-weight="800" fill="#16222c">西藏铜增量</text>
+              <text x="346" y="65" text-anchor="end" font-size="7" font-weight="900" fill="#0d4c3e">中 362 / 极 210 亿</text>
+
+              <text x="192" y="81" font-size="7" font-weight="800" fill="#16222c">海域金 30%</text>
+              <text x="346" y="81" text-anchor="end" font-size="7" font-weight="900" fill="#0d4c3e">中 157 / 极 69 亿</text>
+
+              <text x="192" y="97" font-size="7" font-weight="800" fill="#16222c">沙坪沟钼 60%</text>
+              <text x="346" y="97" text-anchor="end" font-size="7" font-weight="900" fill="#0d4c3e">中 113 / 极 60 亿</text>
+
+              <text x="192" y="113" font-size="7" font-weight="750" fill="#5c6a75">碳酸锂第二曲线</text>
+              <text x="346" y="113" text-anchor="end" font-size="7" font-weight="800" fill="#c23b2b">中 67 / 极 0 亿</text>
+
+              <text x="269" y="132" text-anchor="middle" font-size="7.4" font-weight="900" fill="#9a4b1f">极端保底：338.49 亿</text>
+            </svg>
+          </div>
+          <figcaption class="metrics">
+            <div class="metric">
+              <span class="metric-val jade">699.27 亿</span>
+              <span class="metric-desc">防双计中性净期权（2.63 元/股）</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">338.49 亿</span>
+              <span class="metric-desc">四重颠覆联合压力下境内铜钼金保底</span>
+            </div>
+          </figcaption>
+        </figure>
+        <p class="panel-copy"><strong>锂成本别看错：</strong>三季报锂精矿 <strong>1.52 万/吨</strong> 不含冶炼费与回收率；真实是<strong>盐湖抗寒</strong>（藏格 3.65 万/t），<strong>刚果金马诺诺硬岩</strong>（6.8 万/t）怕低价。</p>
+        <div class="panel-foot">
+          <span class="foot-pill">双刃剑</span>
+          <span>全球绿地新铜矿审批拉长至 15–17 年、资本强度破 $22,000/t，既压现金流也挡住新对手。</span>
+        </div>
+      </section>
+
+      <!-- ── PART 4 ── -->
+      <div class="part-banner part-ink">
+        <span class="part-tag">PART 4</span>
+        <h2>全球比价与赔率：横比 14 巨头与三年六剧本</h2>
+      </div>
+
+      <!-- Panel 08 -->
+      <section class="panel accent-jade">
+        <div class="panel-head">
+          <span class="panel-num">08<small>赔率</small></span>
+          <h3>比美股 FCX 深折价 63%，<br>最大彩蛋在转向 II-B 注销 H 股！</h3>
+        </div>
+        <figure>
+          <div class="scene">
+            <svg viewBox="0 0 370 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全球矿业货架三盒对比：紫金H股7.95倍PE、5.09倍EV/EBITDA、FCF收益率12.82%绿标全面胜出；中间DIY-AH组合9.16倍PE、5.41倍EV、FCF收益率4.90%、唯一优势少数漏损更低13.82%；右侧美股孪生龙头FCX为21.32倍PE、9.62倍EV，紫金H相对深折价62.69%">
+              <rect width="370" height="128" fill="#f8f4ea"/>
+              <rect x="8" y="26" width="354" height="78" rx="5" fill="#eae4d7" stroke="#16222c" stroke-width="1.8"/>
+              <rect x="5" y="102" width="360" height="9" rx="2" fill="#9a4b1f" stroke="#16222c" stroke-width="1.6"/>
+              <text x="185" y="18" text-anchor="middle" font-size="8.8" font-weight="900" fill="#16222c">全球铜金矿业货架（统一冻结 2026-12-24）</text>
+
+              <!-- 紫金 H -->
+              <g transform="translate(18 36)">
+                <rect width="104" height="62" rx="5" fill="#e2f2ee" stroke="#136b58" stroke-width="2.2"/>
+                <rect x="2" y="-10" width="60" height="14" rx="3" fill="#136b58"/>
+                <text x="32" y="-0.5" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fffefb">赔率首选 ★</text>
+                <text x="52" y="17" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0d4c3e">紫金矿业 H</text>
+                <text x="52" y="33" text-anchor="middle" font-size="11.2" font-weight="900" fill="#136b58">7.95× PE</text>
+                <rect x="8" y="40" width="88" height="15" rx="3" fill="#136b58"/>
+                <text x="52" y="50.5" text-anchor="middle" font-size="7.3" font-weight="800" fill="#fffefb">FCF 12.8% · EV 5.1×</text>
+              </g>
+
+              <!-- DIY-AH -->
+              <g transform="translate(133 36)">
+                <rect width="104" height="62" rx="5" fill="#e6f0f7" stroke="#275878" stroke-width="2"/>
+                <text x="52" y="17" text-anchor="middle" font-size="8.8" font-weight="900" fill="#163649">DIY-AH 组合</text>
+                <text x="52" y="33" text-anchor="middle" font-size="11.2" font-weight="900" fill="#275878">9.16× PE</text>
+                <rect x="8" y="40" width="88" height="15" rx="3" fill="#275878"/>
+                <text x="52" y="50.5" text-anchor="middle" font-size="7.1" font-weight="800" fill="#fffefb">FCF 4.9% · 漏损少</text>
+              </g>
+
+              <!-- FCX -->
+              <g transform="translate(248 36)">
+                <rect width="104" height="62" rx="5" fill="#fdf2da" stroke="#9a4b1f" stroke-width="2"/>
+                <rect x="2" y="-10" width="58" height="14" rx="3" fill="#9a4b1f"/>
+                <text x="31" y="-0.5" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fffefb">美股孪生锚</text>
+                <text x="52" y="17" text-anchor="middle" font-size="9.2" font-weight="900" fill="#753714">Freeport FCX</text>
+                <text x="52" y="33" text-anchor="middle" font-size="11.2" font-weight="900" fill="#9a4b1f">21.32× PE</text>
+                <rect x="8" y="40" width="88" height="15" rx="3" fill="#9a4b1f"/>
+                <text x="52" y="50.5" text-anchor="middle" font-size="7.1" font-weight="800" fill="#fffefb">EV 9.6× · 息 1.18%</text>
+              </g>
+
+              <text x="185" y="122" text-anchor="middle" font-size="7.2" font-weight="800" fill="#5c6a75">折价拆解：-62.7% = 港股折价(-14.7%) × 国别/治理/控股折价(-56.3%)</text>
+            </svg>
+          </div>
+          <div class="table-wrap" role="region" aria-label="全球主要矿企同业横比" tabindex="0">
+            <table class="peer-table">
+              <thead>
+                <tr>
+                  <th scope="col">标的 / 组合</th>
+                  <th scope="col">TTM PE</th>
+                  <th scope="col">EV/EBITDA</th>
+                  <th scope="col">息率*</th>
+                  <th scope="col">特点</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="is-best">
+                  <th scope="row">紫金矿业 H</th>
+                  <td>7.95×</td>
+                  <td>5.09×</td>
+                  <td>2.99%</td>
+                  <td>FCF 12.8%</td>
+                </tr>
+                <tr class="is-a">
+                  <th scope="row">紫金矿业 A</th>
+                  <td>9.33×</td>
+                  <td>5.79×</td>
+                  <td>3.19%</td>
+                  <td>溢价+17.3%</td>
+                </tr>
+                <tr>
+                  <th scope="row">洛阳钼业 H</th>
+                  <td>6.88×</td>
+                  <td>3.89×</td>
+                  <td>3.15%</td>
+                  <td>漏损14.6%</td>
+                </tr>
+                <tr>
+                  <th scope="row">紫金黄金国际</th>
+                  <td>15.39×</td>
+                  <td>7.26×</td>
+                  <td>1.05%</td>
+                  <td>净现225亿</td>
+                </tr>
+                <tr class="is-peer">
+                  <th scope="row">FCX（美）</th>
+                  <td>21.32×</td>
+                  <td>9.62×</td>
+                  <td>1.18%</td>
+                  <td>漏损31.5%</td>
+                </tr>
+                <tr>
+                  <th scope="row">NEM（美）</th>
+                  <td>12.22×</td>
+                  <td>6.55×</td>
+                  <td>0.98%</td>
+                  <td>狂注销回购</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barrick（美）</th>
+                  <td>8.89×</td>
+                  <td>4.53×</td>
+                  <td>3.04%</td>
+                  <td>另大额回购</td>
+                </tr>
+                <tr>
+                  <th scope="row">DIY-AH 组合</th>
+                  <td>9.16×</td>
+                  <td>5.41×</td>
+                  <td>2.21%</td>
+                  <td>45ZGI+55洛</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="irr-box">
+            <div class="irr-title">三年年化 IRR｜PE 12× 退出轨（H 股扣 20% 税；副标 A 股 0% 税）</div>
+            <div class="irr-row">
+              <span class="irr-label">I 超级周期<small>A +23.9% · 净现621亿</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:30%;--w:59.8%;--c:#136b58"></span></span>
+              <span class="irr-val pos">+29.9%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">II-B 注销H★<small>A +7.4% · 股本-3.7%</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:30%;--w:25.6%;--c:#1f8a70"></span></span>
+              <span class="irr-val pos">+12.8%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">II-A 常态惯性<small>A +4.8% · 年并购150亿</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:30%;--w:20%;--c:#d48a15"></span></span>
+              <span class="irr-val mid">+10.0%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">III 通胀滞量<small>A -4.1% · 未转股</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:30%;--w:1.4%;--c:#d9a441"></span></span>
+              <span class="irr-val mid">+0.7%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">IV-A 双杀紧缩<small>A -10.2% · 净现177亿</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:18.6%;--w:11.4%;--c:#df6b47"></span></span>
+              <span class="irr-val neg">-5.7%</span>
+            </div>
+            <div class="irr-row">
+              <span class="irr-label">IV-B 双杀盲购<small>A -12.4% · 净债315亿</small></span>
+              <span class="irr-track"><span class="irr-zero"></span><span class="irr-bar" style="--s:14.2%;--w:15.8%;--c:#c23b2b"></span></span>
+              <span class="irr-val neg">-7.9%</span>
+            </div>
+            <div class="irr-axis"><div class="irr-axis-inner"><span class="ax-l">-15%</span><span class="ax-0">0%</span><span class="ax-r">+35%</span></div></div>
+          </div>
+        </figure>
+        <p class="panel-copy">*港股通已扣 20% 税（美股列税前）。不赌金属涨价，仅从 <strong>II-A 切到 II-B</strong>（停并购+年 150 亿注销 H 股），就能白赚 <strong>+2.3~+2.8 pct/年</strong>！若按 <strong>10× PE</strong> 退出，II-A 下 A 股仅 <strong>-1.1%</strong>、H 股 <strong>+3.8%</strong>。</p>
+      </section>
+
+      <!-- ── 番外 ── -->
+      <div class="part-banner part-ink">
+        <span class="part-tag">番外</span>
+        <h2>定心丸、伪鬼故事清场与手机日历</h2>
+      </div>
+
+      <!-- 番外卡 1 -->
+      <section class="extra-card">
+        <div class="extra-head">
+          <span class="extra-kicker">REASSURANCE · 排雷</span>
+          <h3>先吃定心丸：5 个伪鬼故事 + 2 个大彩蛋</h3>
+        </div>
+        <div class="safe-note">
+          <strong>绝非债雷股：</strong>境内发债加权票息仅 <strong>2.18%</strong>；只要停手高价并购，哪怕跌回 <strong>60k 铜 / 550 金</strong> 低谷且维持 320 亿开支，一年仍净生 <strong>261 亿</strong> 真现金（覆 35% 分红 <strong>1.74×</strong>）。
+        </div>
+        <ul class="myth-list">
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>38.99 亿隐藏永续债？</b>100% 是两笔美元可转债权益成分，零永续债。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>存量商誉大暴雷？</b>26Q3 仅 6.77 亿（0.32%）；真正要防的是赤峰 <b>~125 亿</b>新溢价。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>181 亿黄金租赁爆仓？</b>同步签了远期锁价合约，纯属低息贷款、零金价敞口。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>复垦激增 74% 环境暴雷？</b>净增里 94.3% 系新并购矿山正常入表。</span></li>
+          <li class="myth-item"><span class="myth-badge">×</span><span><b>兴杭 2.08 亿股司法冻结？</b>2011 年转持社保基金政策冻结，2023 起零质押。</span></li>
+        </ul>
+        <div class="subhead-bar">反直觉彩蛋（别被表象误杀）</div>
+        <ul class="myth-list">
+          <li class="myth-item"><span class="myth-badge egg">!</span><span><b>员工持股并非白送：</b>14 名高管真放弃了 1.22 亿现金奖金，年净折价仅占 25 年归母 0.53%。</span></li>
+          <li class="myth-item"><span class="myth-badge egg">!</span><span><b>海外现金恰配注销 H 股：</b>486 亿现成境外钱无需境内换汇，年注销 150 亿即可反超 CB 稀释 <b>2.52×</b>。</span></li>
+        </ul>
+      </section>
+
+      <!-- 番外卡 2 -->
+      <section class="extra-card">
+        <div class="extra-head is-dark">
+          <span class="extra-kicker">CALENDAR · 行动标尺</span>
+          <h3>对号入座与 6 个手机日历节点</h3>
+        </div>
+        <div class="role-grid">
+          <div class="role-box">
+            <span class="role-title">有港股通</span>
+            盯 <span class="nb">02899.HK</span>，可小步分批建底仓，忌一把满仓。
+          </div>
+          <div class="role-box wait">
+            <span class="role-title">纯 A 账户</span>
+            25.06 元偏满，暂不急于重仓，等回调或年报。
+          </div>
+          <div class="role-box hold">
+            <span class="role-title">已经持有</span>
+            别因低 PE 乱补仓；盯 27-03 年报与注销转向。
+          </div>
+        </div>
+        <ul class="cal-list">
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2026-12-30</span><span class="cal-name">第一次临时股东会 H 股投票</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 外资反对率从 45–63% 降至 &lt;20%</span>
+              <span class="sig-r">🔴 反对率继续高企 &gt;45%</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-01</span><span class="cal-name">业绩快报 + 2027 产量/开支指引</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 卡莫阿恢复 ≥40 万t、朱诺顺利出矿</span>
+              <span class="sig-r">🔴 卡莫阿 &lt;30 万t、成本通胀 &gt;+12%</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date hot">2027-03 ★核心窗</span><span class="cal-name">26 年报 + 赤峰 PPA + 分红方案</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 减值 &lt;10 亿、母现金 ≥120 亿、派息 ≥40%</span>
+              <span class="sig-r">🔴 减值 &gt;30 亿、漏损破 25.5%、母现 &lt;50 亿</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-06</span><span class="cal-name">年度股东大会（AGM）</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 撤回/缩减 20% 增发权，回购改注销 H</span>
+              <span class="sig-r">🔴 续提 20% 增发权、再启百亿高位并购</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-06/07</span><span class="cal-name">2029 CB 回售日与强赎窗口开启</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 稳守 HK$24.284 上，转股消债 125.9 亿</span>
+              <span class="sig-r">🔴 跌破 HK$18.68，埋下 235 亿撞车雷</span>
+            </div>
+          </li>
+          <li class="cal-item">
+            <div class="cal-top"><span class="cal-date">2027-12-31</span><span class="cal-name">西藏 9% 优惠到期 + 现货红线</span></div>
+            <div class="cal-sig">
+              <span class="sig-g">🟢 西藏续期至 2030；铜 ≥75k、金 ≥800 元/g</span>
+              <span class="sig-r">🔴 跳至 15%；铜 &lt;65k 或金 &lt;$2,800 连跌两季</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ══════════ 页脚 ══════════ -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <span>紫金矿业（601899.SH / 02899.HK）· 图解漫画</span>
+        <span>2026-12-25</span>
+      </div>
+      <p><strong>截面与来源：</strong>统一冻结 2026-12-24 收盘（A 25.06 元 / H 24.980 港元 = 21.3691 元；<span class="nb">USD/CNY 6.7040</span>、<span class="nb">HKD/CNY 0.85545</span>）。汇总第 1–6 章报告，核验 110 份官方 PDF 原件及 1,159/1,159 项 Decimal 断言零失败。</p>
+      <p class="disclaimer">合规提示：严格区分已核事实与条件测算，不设目标价、不分配主观概率，仅供研究参考，不构成任何买入、卖出或持有建议。</p>
+    </footer>
+  </article>
+</body>
+</html>
