@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "company": "深高速",
+    "codes": [
+      "600548.SH",
+      "00548.HK"
+    ],
+    "calc_date": "2026-12-29",
+    "report_ref_date": "2026-12-08",
+    "report_fx_hkd_cny": 0.8513,
+    "fx_1228_hkd_cny": 0.85507,
+    "report_close_a_cny": 8.37,
+    "report_close_h_hkd": 6.76,
+    "close_20261228_a_cny": 8.87,
+    "close_20261228_h_hkd": 6.915,
+    "shares_billion": 25.37856127,
+    "ord_bvps_q3_cny": 9.297,
+    "adj_bvps_base_impairment_cny": 9.0371,
+    "disclaimer": "多轨条件估值中枢（已扣40亿永续债并纳入基准环保减值-6.59亿），不设主观目标价、不分配主观概率。"
+  },
+  "tracks_pure_base_cny": {
+    "track_a_pb_roe": {
+      "name": "修正Gordon PB-ROE(ROE=5.8%,Ke=8.0%,g=1.0%×调后BVPS 9.0371)",
+      "pb": 0.6857,
+      "value_per_share": 6.2
+    },
+    "track_b_dividend": {
+      "name": "S1基准26-29E均值DPS 0.290元÷4.75%税前要求息率",
+      "avg_dps_cny": 0.29,
+      "req_yield": 0.0475,
+      "value_per_share": 6.11
+    },
+    "track_c_sotp_ev_ebitda": {
+      "name": "剔联营EBITDA 42.43亿×8.0×+长投192.74亿×0.85×−含永续净债278.79亿−NCI 48.17亿",
+      "value_per_share": 6.95
+    },
+    "pure_base_avg_cny": 6.42,
+    "pure_base_avg_hkd_1208": 7.54
+  },
+  "options_and_frictions": {
+    "jihe_guangshen_life_extension_reit_lockup_gross_b": 25.0,
+    "cap_120pct_env_tail_gov_friction_b": -13.0,
+    "net_option_b": 12.0,
+    "net_option_per_share_cny": 0.47
+  },
+  "neutral_anchor": {
+    "neutral_cny": 6.89,
+    "neutral_hkd_at_1208_fx": 8.09,
+    "neutral_hkd_at_1228_fx": 8.06,
+    "reasonable_range_cny": [
+      6.1,
+      7.3
+    ],
+    "reasonable_range_hkd_1208": [
+      7.17,
+      8.58
+    ],
+    "dev_a_vs_report_1208_pct": 21.48,
+    "dev_h_vs_report_1208_pct": -16.48,
+    "dev_a_vs_close_1228_pct": 28.74,
+    "dev_h_vs_close_1228_pct": -14.18
+  }
+}

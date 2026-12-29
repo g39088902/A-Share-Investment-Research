@@ -1,0 +1,478 @@
+{
+  "meta": {
+    "chapter": "第2章｜54.87亿参股与金融资产组合穿透及三大梦想期权审计",
+    "benchmark_date": "2026-12-28",
+    "generated_at": "2026-12-29",
+    "precision": "Decimal(28)",
+    "checks_passed": 71,
+    "checks_failed": 0,
+    "failed_checks": []
+  },
+  "market_and_b_share_fix": {
+    "a_price_cny": 14.41,
+    "b_price_hkd": 9.5,
+    "b_price_cny": 8.1232,
+    "hkd_cny": "0.85507",
+    "total_shares": 2090806126,
+    "b_shares_total": 348750000,
+    "xinyue_b_shares": 13201086,
+    "b_public_shares": 335548914,
+    "b_public_mcap_hkd_yi": 31.88,
+    "b_public_mcap_cny_yi": 27.26,
+    "plan_typo_note": "总纲误将人民币27.26亿元当作港元二次乘0.85507得出23.33亿元；精准公允公众流通盘为31.88亿港元≈27.26亿元人民币",
+    "a_avg_daily_amt_cny_wan_2026": 10629.32,
+    "b_avg_daily_amt_hkd_wan_2026": 560.44,
+    "b_avg_daily_amt_cny_wan_2026": 479.22,
+    "ab_liquidity_ratio": 22.18,
+    "b_daily_turnover_pct": 0.169
+  },
+  "portfolio_bridge_yi": {
+    "fy25_total_avg_yi": 53.68,
+    "fy25_inv_inc_yi": 2.4006,
+    "fy25_inv_cash_in_yi": 1.7244,
+    "fy25_inv_pay_yi": 4.5504,
+    "fy25_cash_conv_pct": 71.83,
+    "h1_26_lti_yi": 44.2033,
+    "h1_26_fvoci_yi": 7.5073,
+    "h1_26_fvtpl_yi": 2.2522,
+    "h1_26_total_yi": 53.9629,
+    "q3_26_lti_yi": 44.7599,
+    "q3_26_fvoci_yi": 7.8602,
+    "q3_26_fvtpl_yi": 2.2522,
+    "q3_26_total_yi": 54.8723,
+    "q3_26_pct_eq_attr": 49.45,
+    "q3_26_pct_assets": 19.05,
+    "pf_2612_no_consol_yi": 61.77,
+    "pf_2612_with_yuezhao_consol_yi": 47.46,
+    "baskets_26h1_yi": {
+      "roads_6": 30.615,
+      "roads_6_share_pct": 56.73,
+      "listed_fin_2_book": 18.0278,
+      "listed_fin_2_share_pct": 33.41,
+      "yuepu_loan_book": 2.2242,
+      "yuepu_share_pct": 4.12,
+      "unlisted_vc_6_book": 3.0959,
+      "unlisted_share_pct": 5.74
+    }
+  },
+  "associates_fy25_26h1_summary": {
+    "jiangzhong_100pct_np_fy25_wan": -9728.68,
+    "jiangzhong_100pct_np_26h1_wan": -233.59,
+    "guangle_lev_25ye_pct": 57.12,
+    "guangle_lev_26h1_pct": 57.89,
+    "guangle_26h1_div_yield_on_book_pct": 4.99,
+    "guangle_oci_reclass_diff_wan": 2161.52,
+    "kd_gk_roe_25_pct": 11.22,
+    "kd_gk_payout_25_pct": 82.33,
+    "kd_gk_roe_26h1_ann_pct": 14.03,
+    "huiyan_roe_25_pct": 7.67,
+    "huiyan_roe_26h1_ann_pct": 4.41,
+    "yuepu_roe_24_pct": 5.73,
+    "yuepu_roe_25_pct": 2.95,
+    "yuepu_roe_26h1_ann_pct": 0.63,
+    "nonlisted_cash_yield_25_pct": 0.63
+  },
+  "listed_financials_mark_to_market": {
+    "guoyuan_shares": 103482582,
+    "guoyuan_price_261228": 6.63,
+    "guoyuan_mv_261228_yi": 6.8609,
+    "guoyuan_book_26h1_yi": 11.2289,
+    "guoyuan_nav_26h1_yi": 9.158,
+    "guoyuan_goodwill_yi": 2.071,
+    "guoyuan_diff_vs_book_yi": -4.3681,
+    "guoyuan_diff_vs_book_pct": -38.9,
+    "guoyuan_diff_vs_nav_yi": -2.2971,
+    "guoyuan_cash_yield_on_book_pct": 1.68,
+    "guoyuan_imp_gw_pct_ttm_nongaap": 13.46,
+    "guoyuan_imp_mv_pct_ttm_nongaap": 28.38,
+    "guoyuan_history": [
+      {
+        "period": "2022YE",
+        "price": 6.33,
+        "book_yi": 9.8793,
+        "nav_share_yi": 7.8084,
+        "goodwill_yi": 2.071,
+        "mv_yi": 6.5504,
+        "diff_vs_book_yi": -3.3289,
+        "diff_pct": -33.7,
+        "diff_vs_nav_yi": -1.2579
+      },
+      {
+        "period": "2023YE",
+        "price": 6.83,
+        "book_yi": 10.271,
+        "nav_share_yi": 8.2,
+        "goodwill_yi": 2.071,
+        "mv_yi": 7.0679,
+        "diff_vs_book_yi": -3.2031,
+        "diff_pct": -31.19,
+        "diff_vs_nav_yi": -1.1322
+      },
+      {
+        "period": "2024YE",
+        "price": 8.36,
+        "book_yi": 10.8644,
+        "nav_share_yi": 8.7934,
+        "goodwill_yi": 2.071,
+        "mv_yi": 8.6511,
+        "diff_vs_book_yi": -2.2132,
+        "diff_pct": -20.37,
+        "diff_vs_nav_yi": -0.1423
+      },
+      {
+        "period": "2025YE",
+        "price": 8.35,
+        "book_yi": 11.1133,
+        "nav_share_yi": 9.0423,
+        "goodwill_yi": 2.071,
+        "mv_yi": 8.6408,
+        "diff_vs_book_yi": -2.4725,
+        "diff_pct": -22.25,
+        "diff_vs_nav_yi": -0.4015
+      },
+      {
+        "period": "2026H1",
+        "price": 7.49,
+        "book_yi": 11.2289,
+        "nav_share_yi": 9.158,
+        "goodwill_yi": 2.071,
+        "mv_yi": 7.7508,
+        "diff_vs_book_yi": -3.4781,
+        "diff_pct": -30.97,
+        "diff_vs_nav_yi": -1.4071
+      }
+    ],
+    "ceb_shares": 235254944,
+    "ceb_cost_yi": 5.1756,
+    "ceb_price_261228": 3.23,
+    "ceb_mv_261228_yi": 7.5987,
+    "ceb_book_26h1_yi": 6.7989,
+    "ceb_diff_vs_26h1_yi": 0.7999,
+    "ceb_gain_vs_cost_yi": 2.4231,
+    "ceb_fy25_div_wan": 4116.96,
+    "ceb_yield_on_mv_pct": 5.42,
+    "ceb_yield_on_cost_pct": 7.95,
+    "listed_net_diff_vs_26h1_yi": -3.5682
+  },
+  "sotp_investment_scenarios": {
+    "保守": {
+      "roads_yi": 26.02,
+      "guoyuan_yi": 6.17,
+      "ceb_yi": 6.84,
+      "yuepu_yi": 1.33,
+      "unlisted_yi": 1.55,
+      "total_yi": 41.92,
+      "diff_vs_26q3_yi": -12.95,
+      "diff_vs_26q3_pct": -23.61,
+      "per_share_cny": 2.0
+    },
+    "中性": {
+      "roads_yi": 30.61,
+      "guoyuan_yi": 6.86,
+      "ceb_yi": 7.6,
+      "yuepu_yi": 1.78,
+      "unlisted_yi": 2.48,
+      "total_yi": 49.33,
+      "diff_vs_26q3_yi": -5.54,
+      "diff_vs_26q3_pct": -10.1,
+      "per_share_cny": 2.36
+    },
+    "乐观": {
+      "roads_yi": 35.21,
+      "guoyuan_yi": 9.16,
+      "ceb_yi": 8.74,
+      "yuepu_yi": 2.22,
+      "unlisted_yi": 3.1,
+      "total_yi": 58.42,
+      "diff_vs_26q3_yi": 3.55,
+      "diff_vs_26q3_pct": 6.47,
+      "per_share_cny": 2.79
+    }
+  },
+  "sotp_pf_neutral_no_consol_yi": 56.23,
+  "option2a_gzd_reits_matrix": [
+    [
+      {
+        "discount_rate_pct": 6.0,
+        "retain_pct": 20.0,
+        "ev_yi": 69.84,
+        "gross_cash_in_yi": 55.87,
+        "net_after_3128_debt_yi": 24.59
+      },
+      {
+        "discount_rate_pct": 6.0,
+        "retain_pct": 34.0,
+        "ev_yi": 69.84,
+        "gross_cash_in_yi": 46.09,
+        "net_after_3128_debt_yi": 14.81
+      },
+      {
+        "discount_rate_pct": 6.0,
+        "retain_pct": 51.0,
+        "ev_yi": 69.84,
+        "gross_cash_in_yi": 34.22,
+        "net_after_3128_debt_yi": 2.94
+      }
+    ],
+    [
+      {
+        "discount_rate_pct": 7.0,
+        "retain_pct": 20.0,
+        "ev_yi": 63.09,
+        "gross_cash_in_yi": 50.47,
+        "net_after_3128_debt_yi": 19.19
+      },
+      {
+        "discount_rate_pct": 7.0,
+        "retain_pct": 34.0,
+        "ev_yi": 63.09,
+        "gross_cash_in_yi": 41.64,
+        "net_after_3128_debt_yi": 10.36
+      },
+      {
+        "discount_rate_pct": 7.0,
+        "retain_pct": 51.0,
+        "ev_yi": 63.09,
+        "gross_cash_in_yi": 30.91,
+        "net_after_3128_debt_yi": -0.37
+      }
+    ],
+    [
+      {
+        "discount_rate_pct": 8.0,
+        "retain_pct": 20.0,
+        "ev_yi": 57.29,
+        "gross_cash_in_yi": 45.83,
+        "net_after_3128_debt_yi": 14.55
+      },
+      {
+        "discount_rate_pct": 8.0,
+        "retain_pct": 34.0,
+        "ev_yi": 57.29,
+        "gross_cash_in_yi": 37.81,
+        "net_after_3128_debt_yi": 6.53
+      },
+      {
+        "discount_rate_pct": 8.0,
+        "retain_pct": 51.0,
+        "ev_yi": 57.29,
+        "gross_cash_in_yi": 28.07,
+        "net_after_3128_debt_yi": -3.21
+      }
+    ],
+    [
+      {
+        "discount_rate_pct": 9.0,
+        "retain_pct": 20.0,
+        "ev_yi": 52.28,
+        "gross_cash_in_yi": 41.82,
+        "net_after_3128_debt_yi": 10.54
+      },
+      {
+        "discount_rate_pct": 9.0,
+        "retain_pct": 34.0,
+        "ev_yi": 52.28,
+        "gross_cash_in_yi": 34.5,
+        "net_after_3128_debt_yi": 3.22
+      },
+      {
+        "discount_rate_pct": 9.0,
+        "retain_pct": 51.0,
+        "ev_yi": 52.28,
+        "gross_cash_in_yi": 25.62,
+        "net_after_3128_debt_yi": -5.66
+      }
+    ]
+  ],
+  "option2b_yuezhao_consolidation": {
+    "assets_before_yi": 284.28,
+    "assets_after_yi": 325.9,
+    "assets_chg_yi": 41.63,
+    "liab_before_yi": 143.53,
+    "liab_after_yi": 170.03,
+    "liab_chg_yi": 26.5,
+    "lev_before_pct": 50.49,
+    "lev_after_pct": 52.17,
+    "lev_chg_pct": 1.68,
+    "nci_eq_before_yi": 34.95,
+    "nci_eq_after_yi": 49.67,
+    "rev_fy25_before_yi": 44.7,
+    "rev_fy25_after_yi": 49.48,
+    "rev_chg_pct": 10.71,
+    "nci_pnl_share_before_pct": 27.62,
+    "nci_pnl_share_after_pct": 29.51
+  },
+  "option3_b_share_buyback": {
+    "b_ey_ttm_nongaap_pct": 9.06,
+    "b_div_fy25_yield_pct": 7.44,
+    "b_div_ttm70_yield_pct": 6.34,
+    "guanghui_cap_irr_pct": 5.08,
+    "spread_b_ey_vs_gh_irr_pct": 3.98,
+    "matrix": [
+      [
+        {
+          "budget_yi": 5.0,
+          "actual_amt_yi": 5.0,
+          "capped_all_public_b": false,
+          "prem_pct": 0.0,
+          "buy_px_hkd": 9.5,
+          "shares_retired_wan": 6155.24,
+          "share_cut_pct": 2.94,
+          "eps_accretion_pct": 2.62,
+          "bvps_accretion_pct": -1.61,
+          "div_saved_yi": 0.317,
+          "ctrl_pct_after": 51.54
+        },
+        {
+          "budget_yi": 5.0,
+          "actual_amt_yi": 5.0,
+          "capped_all_public_b": false,
+          "prem_pct": 10.0,
+          "buy_px_hkd": 10.45,
+          "shares_retired_wan": 5595.67,
+          "share_cut_pct": 2.68,
+          "eps_accretion_pct": 2.34,
+          "bvps_accretion_pct": -1.88,
+          "div_saved_yi": 0.288,
+          "ctrl_pct_after": 51.4
+        },
+        {
+          "budget_yi": 5.0,
+          "actual_amt_yi": 5.0,
+          "capped_all_public_b": false,
+          "prem_pct": 20.0,
+          "buy_px_hkd": 11.4,
+          "shares_retired_wan": 5129.36,
+          "share_cut_pct": 2.45,
+          "eps_accretion_pct": 2.1,
+          "bvps_accretion_pct": -2.1,
+          "div_saved_yi": 0.264,
+          "ctrl_pct_after": 51.29
+        }
+      ],
+      [
+        {
+          "budget_yi": 10.0,
+          "actual_amt_yi": 10.0,
+          "capped_all_public_b": false,
+          "prem_pct": 0.0,
+          "buy_px_hkd": 9.5,
+          "shares_retired_wan": 12310.47,
+          "share_cut_pct": 5.89,
+          "eps_accretion_pct": 5.4,
+          "bvps_accretion_pct": -3.32,
+          "div_saved_yi": 0.634,
+          "ctrl_pct_after": 53.16
+        },
+        {
+          "budget_yi": 10.0,
+          "actual_amt_yi": 10.0,
+          "capped_all_public_b": false,
+          "prem_pct": 10.0,
+          "buy_px_hkd": 10.45,
+          "shares_retired_wan": 11191.34,
+          "share_cut_pct": 5.35,
+          "eps_accretion_pct": 4.81,
+          "bvps_accretion_pct": -3.87,
+          "div_saved_yi": 0.577,
+          "ctrl_pct_after": 52.86
+        },
+        {
+          "budget_yi": 10.0,
+          "actual_amt_yi": 10.0,
+          "capped_all_public_b": false,
+          "prem_pct": 20.0,
+          "buy_px_hkd": 11.4,
+          "shares_retired_wan": 10258.73,
+          "share_cut_pct": 4.91,
+          "eps_accretion_pct": 4.31,
+          "bvps_accretion_pct": -4.32,
+          "div_saved_yi": 0.529,
+          "ctrl_pct_after": 52.61
+        }
+      ],
+      [
+        {
+          "budget_yi": 20.0,
+          "actual_amt_yi": 20.0,
+          "capped_all_public_b": false,
+          "prem_pct": 0.0,
+          "buy_px_hkd": 9.5,
+          "shares_retired_wan": 24620.95,
+          "share_cut_pct": 11.78,
+          "eps_accretion_pct": 11.52,
+          "bvps_accretion_pct": -7.08,
+          "div_saved_yi": 1.269,
+          "ctrl_pct_after": 56.7
+        },
+        {
+          "budget_yi": 20.0,
+          "actual_amt_yi": 20.0,
+          "capped_all_public_b": false,
+          "prem_pct": 10.0,
+          "buy_px_hkd": 10.45,
+          "shares_retired_wan": 22382.68,
+          "share_cut_pct": 10.71,
+          "eps_accretion_pct": 10.19,
+          "bvps_accretion_pct": -8.2,
+          "div_saved_yi": 1.153,
+          "ctrl_pct_after": 56.02
+        },
+        {
+          "budget_yi": 20.0,
+          "actual_amt_yi": 20.0,
+          "capped_all_public_b": false,
+          "prem_pct": 20.0,
+          "buy_px_hkd": 11.4,
+          "shares_retired_wan": 20517.45,
+          "share_cut_pct": 9.81,
+          "eps_accretion_pct": 9.1,
+          "bvps_accretion_pct": -9.1,
+          "div_saved_yi": 1.057,
+          "ctrl_pct_after": 55.47
+        }
+      ],
+      [
+        {
+          "budget_yi": 27.26,
+          "actual_amt_yi": 27.26,
+          "capped_all_public_b": true,
+          "prem_pct": 0.0,
+          "buy_px_hkd": 9.5,
+          "shares_retired_wan": 33554.89,
+          "share_cut_pct": 16.05,
+          "eps_accretion_pct": 16.51,
+          "bvps_accretion_pct": -10.14,
+          "div_saved_yi": 1.729,
+          "ctrl_pct_after": 59.59
+        },
+        {
+          "budget_yi": 27.26,
+          "actual_amt_yi": 27.26,
+          "capped_all_public_b": false,
+          "prem_pct": 10.0,
+          "buy_px_hkd": 10.45,
+          "shares_retired_wan": 30507.59,
+          "share_cut_pct": 14.59,
+          "eps_accretion_pct": 14.52,
+          "bvps_accretion_pct": -11.68,
+          "div_saved_yi": 1.572,
+          "ctrl_pct_after": 58.57
+        },
+        {
+          "budget_yi": 27.26,
+          "actual_amt_yi": 27.26,
+          "capped_all_public_b": false,
+          "prem_pct": 20.0,
+          "buy_px_hkd": 11.4,
+          "shares_retired_wan": 27965.29,
+          "share_cut_pct": 13.38,
+          "eps_accretion_pct": 12.91,
+          "bvps_accretion_pct": -12.92,
+          "div_saved_yi": 1.441,
+          "ctrl_pct_after": 57.75
+        }
+      ]
+    ]
+  }
+}

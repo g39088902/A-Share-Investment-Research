@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "company": "中国联通",
+    "codes": [
+      "00762.HK",
+      "600050.SH"
+    ],
+    "structure": "非1:1双层架构（1股A = 0.43003股H + 0.1914元母体净现金；10%法定盈余公积漏斗系数0.38703）",
+    "calc_date": "2026-12-29",
+    "report_ref_date": "2026-12-08",
+    "report_fx_hkd_cny": 0.8513,
+    "fx_1228_hkd_cny": 0.85507,
+    "report_close_h_hkd": 5.215,
+    "report_close_a_cny": 4.35,
+    "close_20261228_h_hkd": 5.18,
+    "close_20261228_a_cny": 4.34,
+    "h_shares_billion": 305.98124345,
+    "a_shares_billion": 312.64425327,
+    "disclaimer": "先独立定价00762.HK本体，再严格按穿透公式计算600050.SH底层绝对中性价；不设主观目标价、不分配主观概率。"
+  },
+  "h_share_tracks_cny": {
+    "track_a_sotp": {
+      "name": "EBITDA 926亿×1.00× + 净现金431.65亿 + 铁塔盯市长投437.42亿 − NCI 26.11亿 − 50%ECL补提34.54亿",
+      "value_per_share": 5.67
+    },
+    "track_b_27e_pe": {
+      "name": "基准27E红筹归母181.19亿×9.5×PE",
+      "value_per_share": 5.63
+    },
+    "track_c_div_plus_opt": {
+      "name": "27-28E均值DPS 0.3712元÷7.25%税前息率 + 铁塔2028/化债/回购净期权(+120亿/+0.39元)",
+      "div_base_cny": 5.12,
+      "net_option_b": 120.0,
+      "value_per_share": 5.51
+    }
+  },
+  "h_share_neutral": {
+    "neutral_cny": 5.6,
+    "neutral_hkd_at_1208_fx": 6.58,
+    "neutral_hkd_at_1228_fx": 6.55,
+    "reasonable_range_cny": [
+      5.2,
+      6.0
+    ],
+    "reasonable_range_hkd_1208": [
+      6.1,
+      7.05
+    ],
+    "dev_vs_report_1208_pct": -20.72,
+    "dev_vs_close_1228_pct": -20.91
+  },
+  "a_share_passthrough_neutral": {
+    "formula_standard": "0.43003 × P_H_neutral_CNY + 0.1914",
+    "neutral_cny": 2.6,
+    "reasonable_range_cny": [
+      2.43,
+      2.77
+    ],
+    "statutory_reserve_funnel_lower_cny": 2.36,
+    "spot_parity_1208_cny": 2.1,
+    "spot_shell_premium_1208_pct": 107.09,
+    "spot_parity_1228_cny": 2.1,
+    "spot_shell_premium_1228_pct": 107.05,
+    "dev_vs_report_1208_pct": 67.31,
+    "dev_vs_close_1228_pct": 66.92
+  }
+}

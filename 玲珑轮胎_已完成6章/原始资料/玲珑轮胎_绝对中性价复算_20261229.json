@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "company": "玲珑轮胎",
+    "codes": [
+      "601966.SH"
+    ],
+    "calc_date": "2026-12-29",
+    "report_ref_date": "2026-12-14",
+    "report_close_cny": 10.47,
+    "close_20261228_cny": 9.91,
+    "shares_billion": 14.63502683,
+    "bvps_26q3_cny": 15.23808,
+    "method_note": "三轨纯存量交叉验证 + 客观梦想期权与风险摩擦净校准（严格沿用第4/6章更正口径，废弃第3章旧数）",
+    "disclaimer": "多轨条件估值中枢，不设主观目标价、不分配主观概率，仅供投研参考。"
+  },
+  "tracks_pure_base_cny": {
+    "track_a_ev_ebitda": {
+      "name": "去汇兑核心EBITDA×6.5×−审慎净债含NCI",
+      "core_ebitda_b": 31.615,
+      "multiple": 6.5,
+      "net_debt_incl_nci_b": 110.1947,
+      "value_per_share": 6.51
+    },
+    "track_b_pb_roe": {
+      "name": "中周期PB-ROE(ROE=5.0%, Ke=9.0%, g=2.0%)",
+      "implied_pb": 0.4286,
+      "value_per_share": 6.53
+    },
+    "track_c_base_dcf": {
+      "name": "26Q4-29E严口径FCFE现值+稳态7.50亿终值(Ke=9%, g=2%)",
+      "pv_explicit_b": 18.83,
+      "pv_terminal_b": 82.59,
+      "terminal_fcf_b": 7.5,
+      "value_per_share": 6.93
+    },
+    "pure_base_avg_cny": 6.66,
+    "pure_base_equity_b": 97.43
+  },
+  "options_and_frictions": {
+    "serbia_eu_tariff_moat_gross_b": 25.0,
+    "us_wro_thailand_pillar2_gov_debt_friction_b": -10.0,
+    "net_option_b": 15.0,
+    "net_option_per_share_cny": 1.02
+  },
+  "neutral_anchor": {
+    "neutral_cny": 7.68,
+    "reasonable_range_cny": [
+      7.0,
+      8.4
+    ],
+    "implied_pb_range": [
+      0.459,
+      0.551
+    ],
+    "implied_pb_at_neutral": 0.504,
+    "dev_vs_report_1214_pct": 36.33,
+    "dev_vs_close_1228_pct": 29.04
+  }
+}

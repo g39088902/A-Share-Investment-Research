@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "company": "顺丰控股",
+    "codes": [
+      "002352.SZ",
+      "06936.HK"
+    ],
+    "calc_date": "2026-12-29",
+    "report_ref_date": "2026-12-10",
+    "report_fx_hkd_cny": 0.8529,
+    "fx_1228_hkd_cny": 0.85507,
+    "report_close_a_cny": 33.41,
+    "report_close_h_hkd": 29.58,
+    "close_20261228_a_cny": 34.66,
+    "close_20261228_h_hkd": 30.38,
+    "effective_shares_billion": 50.90758878,
+    "bvps_26q3_cny": 20.0562,
+    "disclaimer": "多轨条件估值中枢（1:1同股同权，已含房托退市备考净债），不设主观目标价、不分配主观概率。"
+  },
+  "tracks_pure_base_cny": {
+    "track_a_pb_roe": {
+      "name": "Gordon PB-ROE(ROE=11.3%,Ke=9.0%,g=3.0%×BVPS 20.0562)",
+      "pb": 1.3833,
+      "value_per_share": 27.74
+    },
+    "track_b_l2_fcfe": {
+      "name": "中周期真实L2 FCFE 95.0亿÷6.5%要求收益率(Ke=9.0%,g=2.5%)",
+      "norm_fcfe_b": 95.0,
+      "req_yield": 0.065,
+      "value_per_share": 28.71
+    },
+    "track_c_ev_ebitda": {
+      "name": "含租赁TTM EBITDA 333.37亿×5.25×−备考净债176.05亿−NCI 114.50亿",
+      "multiple": 5.25,
+      "value_per_share": 28.67
+    },
+    "pure_base_avg_cny": 28.38,
+    "pure_base_avg_hkd_1210": 33.27
+  },
+  "options_and_frictions": {
+    "native_intl_jnt_ezhou_dimsum_bond_gross_b": 120.0,
+    "kln_haven_goodwill_fengchao_capex_disruption_friction_b": -70.0,
+    "net_option_b": 50.0,
+    "net_option_per_share_cny": 0.98
+  },
+  "neutral_anchor": {
+    "neutral_cny": 29.36,
+    "neutral_hkd_at_1210_fx": 34.42,
+    "neutral_hkd_at_1228_fx": 34.33,
+    "reasonable_range_cny": [
+      27.7,
+      31.0
+    ],
+    "reasonable_range_hkd_1210": [
+      32.5,
+      36.35
+    ],
+    "dev_a_vs_report_1210_pct": 13.79,
+    "dev_h_vs_report_1210_pct": -14.07,
+    "dev_a_vs_close_1228_pct": 18.05,
+    "dev_h_vs_close_1228_pct": -11.52
+  }
+}

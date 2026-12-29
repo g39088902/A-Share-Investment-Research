@@ -1,0 +1,774 @@
+{
+  "meta": {
+    "chapter": "第1章｜控股核心路产生命周期、442.56亿改扩建与周大福创建退出破案",
+    "benchmark_date": "2026-12-28",
+    "generated_at": "2026-12-29",
+    "precision": "Decimal(28)",
+    "checks_passed": 59,
+    "checks_failed": 0,
+    "failed_checks": []
+  },
+  "mileage_reconciliation": {
+    "ar_ctrl_km": 306.78,
+    "exp_sum_ctrl_km": 307.607,
+    "rating_2019_ctrl_km": 309.0,
+    "ar_eq_km_pre": 295.88,
+    "eq_km_gain_deal": 27.3185,
+    "eq_km_post_ar_base": 323.2,
+    "eq_km_pre_table": 297.02,
+    "eq_km_post_table": 324.33,
+    "note": "306.78km 含已于2022-03停收但未完成政府移交的广佛高速15.70km；广惠改扩建段153.9km与2019评级155.3km差1.4km"
+  },
+  "roads_concession_table": [
+    {
+      "name": "广佛高速",
+      "group": "控股",
+      "km": 15.7,
+      "eq_pre_pct": 75.0,
+      "eq_post_pct": 75.0,
+      "fy25_rev_wan": 0.0,
+      "fy25_veh_wan": 10374.41,
+      "hard_expiry": "2022-03-02",
+      "hard_rem_y": 0.0,
+      "hard_precision": "精(停收)",
+      "ext_expiry": "2022-03-02",
+      "ext_rem_y": 0.0,
+      "ext_note": "已停收零费率移交中"
+    },
+    {
+      "name": "佛开北段",
+      "group": "控股",
+      "km": 46.6,
+      "eq_pre_pct": 100.0,
+      "eq_post_pct": 100.0,
+      "fy25_rev_wan": 83071.15,
+      "fy25_veh_wan": 5143.91,
+      "hard_expiry": "2036-03-31",
+      "hard_rem_y": 9.26,
+      "hard_precision": "月(估)",
+      "ext_expiry": "2036-03-31",
+      "ext_rem_y": 9.26,
+      "ext_note": "按里程折算展示;原批2036年3月"
+    },
+    {
+      "name": "佛开南段",
+      "group": "控股",
+      "km": 33.26,
+      "eq_pre_pct": 100.0,
+      "eq_post_pct": 100.0,
+      "fy25_rev_wan": 59306.47,
+      "fy25_veh_wan": 3672.14,
+      "hard_expiry": "2044-06-14",
+      "hard_rem_y": 17.46,
+      "hard_precision": "精",
+      "ext_expiry": "2044-06-14",
+      "ext_rem_y": 17.46,
+      "ext_note": "已核定延至2044-06-14"
+    },
+    {
+      "name": "广珠东(含虎门连接线)",
+      "group": "控股",
+      "km": 58.15,
+      "eq_pre_pct": 75.0,
+      "eq_post_pct": 100.0,
+      "fy25_rev_wan": 95553.75,
+      "fy25_veh_wan": 7380.06,
+      "hard_expiry": "2030-07-30",
+      "hard_rem_y": 3.59,
+      "hard_precision": "精(含79天)",
+      "ext_expiry": "2053-12-31",
+      "ext_rem_y": 27.01,
+      "ext_note": "评估报告假设改扩建通车后25年"
+    },
+    {
+      "name": "广惠-石湾至凌坑(含省网)",
+      "group": "控股",
+      "km": 56.3,
+      "eq_pre_pct": 51.0,
+      "eq_post_pct": 51.0,
+      "fy25_rev_wan": 72765.94,
+      "fy25_veh_wan": 3248.13,
+      "hard_expiry": "2027-08-31",
+      "hard_rem_y": 0.67,
+      "hard_precision": "月(注)",
+      "ext_expiry": "2054-08-31",
+      "ext_rem_y": 27.67,
+      "ext_note": "立交估计变更锚定2054-08"
+    },
+    {
+      "name": "广惠-萝岗至小金口/石湾",
+      "group": "控股",
+      "km": 99.0,
+      "eq_pre_pct": 51.0,
+      "eq_post_pct": 51.0,
+      "fy25_rev_wan": 127564.25,
+      "fy25_veh_wan": 5693.36,
+      "hard_expiry": "2029-08-31",
+      "hard_rem_y": 2.67,
+      "hard_precision": "月(2019评级)",
+      "ext_expiry": "2054-08-31",
+      "ext_rem_y": 27.67,
+      "ext_note": "待2029年底完工重核"
+    },
+    {
+      "name": "广肇/粤肇高速",
+      "group": "参股",
+      "km": 51.12,
+      "eq_pre_pct": 25.0,
+      "eq_post_pct": 50.0,
+      "fy25_rev_wan": 47550.8,
+      "fy25_veh_wan": 3885.44,
+      "hard_expiry": "2032-02-09",
+      "hard_rem_y": 5.12,
+      "hard_precision": "精(含79天)",
+      "ext_expiry": "2052-12-31",
+      "ext_rem_y": 26.01,
+      "ext_note": "评估报告假设2027底通车+25年"
+    },
+    {
+      "name": "惠盐高速(深圳段)",
+      "group": "参股",
+      "km": 20.6,
+      "eq_pre_pct": 33.33,
+      "eq_post_pct": 33.33,
+      "fy25_rev_wan": 24895.27,
+      "fy25_veh_wan": 5739.66,
+      "hard_expiry": "2047-02-11",
+      "hard_rem_y": 20.12,
+      "hard_precision": "精(官方批文)",
+      "ext_expiry": "2047-02-11",
+      "ext_rem_y": 20.12,
+      "ext_note": "粤交营函[2022]55号核定25年"
+    },
+    {
+      "name": "江中高速",
+      "group": "参股",
+      "km": 40.07,
+      "eq_pre_pct": 15.0,
+      "eq_post_pct": 15.0,
+      "fy25_rev_wan": 43085.65,
+      "fy25_veh_wan": 6334.92,
+      "hard_expiry": "2027-08-31",
+      "hard_rem_y": 0.67,
+      "hard_precision": "月(原批)",
+      "ext_expiry": "2049-12-31",
+      "ext_rem_y": 23.01,
+      "ext_note": "2024底扩建通车,假设25年(待批文)"
+    },
+    {
+      "name": "广乐高速",
+      "group": "参股",
+      "km": 298.19,
+      "eq_pre_pct": 9.0,
+      "eq_post_pct": 9.0,
+      "fy25_rev_wan": 252890.12,
+      "fy25_veh_wan": 3853.68,
+      "hard_expiry": "2039-10-31",
+      "hard_rem_y": 12.84,
+      "hard_precision": "月(2019评级)",
+      "ext_expiry": "2039-10-31",
+      "ext_rem_y": 12.84,
+      "ext_note": "2014-10通车,25年经营期"
+    },
+    {
+      "name": "康大高速",
+      "group": "参股",
+      "km": 56.65,
+      "eq_pre_pct": 30.0,
+      "eq_post_pct": 30.0,
+      "fy25_rev_wan": 29664.07,
+      "fy25_veh_wan": 142.94,
+      "hard_expiry": "2037-12-31",
+      "hard_rem_y": 11.01,
+      "hard_precision": "月(2019评级)",
+      "ext_expiry": "2037-12-31",
+      "ext_rem_y": 11.01,
+      "ext_note": "2007-12通车,30年经营期"
+    },
+    {
+      "name": "赣康高速",
+      "group": "参股",
+      "km": 43.59,
+      "eq_pre_pct": 30.0,
+      "eq_post_pct": 30.0,
+      "fy25_rev_wan": 19473.98,
+      "fy25_veh_wan": 319.56,
+      "hard_expiry": "2040-07-31",
+      "hard_rem_y": 13.59,
+      "hard_precision": "月(2019评级)",
+      "ext_expiry": "2040-07-31",
+      "ext_rem_y": 13.59,
+      "ext_note": "2010-07通车,30年经营期"
+    }
+  ],
+  "wacl": {
+    "hard_expiry_pre_deal": {
+      "wacl_all_km": 9.05,
+      "wacl_all_eq_km": 7.85,
+      "wacl_all_rev": 8.35,
+      "wacl_all_eq_rev": 7.79,
+      "wacl_ctrl_rev": 5.79,
+      "wacl_ctrl_eq_rev": 7.15,
+      "exp_2030_ctrl_rev_pct": 67.51,
+      "exp_2030_eq_rev_pct": 47.4
+    },
+    "hard_expiry_post_deal": {
+      "wacl_all_km": 9.05,
+      "wacl_all_eq_km": 7.54,
+      "wacl_all_rev": 8.35,
+      "wacl_all_eq_rev": 7.47,
+      "wacl_ctrl_rev": 5.79,
+      "wacl_ctrl_eq_rev": 6.9,
+      "exp_2030_ctrl_rev_pct": 67.51,
+      "exp_2030_eq_rev_pct": 49.07
+    },
+    "extended_approved_post_deal": {
+      "wacl_all_km": 18.16,
+      "wacl_all_eq_km": 20.56,
+      "wacl_all_rev": 19.28,
+      "wacl_all_eq_rev": 20.71,
+      "wacl_ctrl_rev": 22.66,
+      "wacl_ctrl_eq_rev": 21.21,
+      "exp_2030_ctrl_rev_pct": 0.0,
+      "exp_2030_eq_rev_pct": 0.0
+    },
+    "gh_shiwan_lingkeng_gap_months": 28.0
+  },
+  "controlled_roads_operating": {
+    "hist_roads": {
+      "佛开高速": {
+        "FY22": {
+          "veh_wan": "7648.24",
+          "rev_yi": "12.9621",
+          "cost_yi": "5.8293",
+          "gm_pct": "55.03",
+          "dep_yi": "3.7215"
+        },
+        "FY23": {
+          "veh_wan": "8966.25",
+          "rev_yi": "15.2145",
+          "cost_yi": "6.0423",
+          "gm_pct": "60.29",
+          "dep_yi": "3.4596"
+        },
+        "FY24": {
+          "veh_wan": "9018.41",
+          "rev_yi": "14.9527",
+          "cost_yi": "5.5181",
+          "gm_pct": "63.10",
+          "dep_yi": "3.5930"
+        },
+        "FY25": {
+          "veh_wan": "8816.05",
+          "rev_yi": "14.2378",
+          "cost_yi": "5.9156",
+          "gm_pct": "58.45",
+          "dep_yi": "3.6949"
+        },
+        "25H1": {
+          "veh_wan": "4283.50",
+          "rev_yi": "6.8489",
+          "cost_yi": "2.4905",
+          "gm_pct": "63.64",
+          "dep_yi": null
+        },
+        "26H1": {
+          "veh_wan": "4620.75",
+          "rev_yi": "7.0860",
+          "cost_yi": "2.6133",
+          "gm_pct": "63.12",
+          "dep_yi": "1.9024"
+        }
+      },
+      "广珠东": {
+        "FY22": {
+          "veh_wan": "5673.10",
+          "rev_yi": "9.0273",
+          "cost_yi": "3.4252",
+          "gm_pct": "62.06",
+          "dep_yi": "1.5494"
+        },
+        "FY23": {
+          "veh_wan": "7328.58",
+          "rev_yi": "11.5683",
+          "cost_yi": "3.9053",
+          "gm_pct": "66.24",
+          "dep_yi": "1.9794"
+        },
+        "FY24": {
+          "veh_wan": "7788.64",
+          "rev_yi": "10.7976",
+          "cost_yi": "3.6214",
+          "gm_pct": "66.46",
+          "dep_yi": "1.8409"
+        },
+        "FY25": {
+          "veh_wan": "7380.06",
+          "rev_yi": "9.5554",
+          "cost_yi": "3.3144",
+          "gm_pct": "65.31",
+          "dep_yi": "1.6030"
+        },
+        "25H1": {
+          "veh_wan": "3650.03",
+          "rev_yi": "4.6212",
+          "cost_yi": "1.4395",
+          "gm_pct": "68.85",
+          "dep_yi": null
+        },
+        "26H1": {
+          "veh_wan": "3598.98",
+          "rev_yi": "4.4105",
+          "cost_yi": "1.4280",
+          "gm_pct": "67.62",
+          "dep_yi": "0.7400"
+        }
+      },
+      "广惠高速": {
+        "FY22": {
+          "veh_wan": "7550.65",
+          "rev_yi": "18.3122",
+          "cost_yi": "6.0900",
+          "gm_pct": "66.74",
+          "dep_yi": "3.3499"
+        },
+        "FY23": {
+          "veh_wan": "9001.09",
+          "rev_yi": "21.3241",
+          "cost_yi": "7.1322",
+          "gm_pct": "66.55",
+          "dep_yi": "4.3099"
+        },
+        "FY24": {
+          "veh_wan": "8671.69",
+          "rev_yi": "19.2481",
+          "cost_yi": "6.8409",
+          "gm_pct": "64.46",
+          "dep_yi": "3.8923"
+        },
+        "FY25": {
+          "veh_wan": "8941.49",
+          "rev_yi": "20.0330",
+          "cost_yi": "6.3089",
+          "gm_pct": "68.51",
+          "dep_yi": "3.4789"
+        },
+        "25H1": {
+          "veh_wan": "4311.18",
+          "rev_yi": "9.4080",
+          "cost_yi": "2.6452",
+          "gm_pct": "71.88",
+          "dep_yi": null
+        },
+        "26H1": {
+          "veh_wan": "4351.50",
+          "rev_yi": "9.4335",
+          "cost_yi": "2.6085",
+          "gm_pct": "72.35",
+          "dep_yi": "1.6169"
+        }
+      }
+    },
+    "avg_toll_per_veh_cny": {
+      "佛开高速": {
+        "FY22": 16.95,
+        "FY23": 16.97,
+        "FY24": 16.58,
+        "FY25": 16.15,
+        "25H1": 15.99,
+        "26H1": 15.34
+      },
+      "广珠东": {
+        "FY22": 15.91,
+        "FY23": 15.79,
+        "FY24": 13.86,
+        "FY25": 12.95,
+        "25H1": 12.66,
+        "26H1": 12.25
+      },
+      "广惠高速": {
+        "FY22": 24.25,
+        "FY23": 23.69,
+        "FY24": 22.2,
+        "FY25": 22.4,
+        "25H1": 21.82,
+        "26H1": 21.68
+      }
+    },
+    "gz_apv_drop_fy23_fy25_pct": -17.99,
+    "gh_est_change_audit": {
+      "dep_reduction_fy25_yi": 0.5478,
+      "attr_np_boost_fy25_yi": 0.2095,
+      "gm_reported_pct": 68.51,
+      "gm_ex_est_change_pct": 65.77,
+      "cost_yoy_reported_pct": -7.78,
+      "cost_yoy_ex_est_change_pct": 0.23
+    },
+    "gz_2024_est_change_audit": {
+      "cost_cut_yi": 0.0654,
+      "tax_add_yi": 0.0132,
+      "attr_np_add_yi": 0.0392,
+      "nci_np_add_yi": 0.0131,
+      "old_road_extended_to": "2052-12-31"
+    },
+    "nbv_and_chengxin_26h1": {
+      "佛开高速": {
+        "nbv_yi": 42.49,
+        "chengxin_pct": 37.36,
+        "nbv_per_km_yi": 0.532
+      },
+      "广惠高速": {
+        "nbv_yi": 12.11,
+        "chengxin_pct": 17.74,
+        "nbv_per_km_yi": 0.079
+      },
+      "广珠东": {
+        "nbv_yi": 17.56,
+        "chengxin_pct": 30.82,
+        "nbv_per_km_yi": 0.302
+      }
+    }
+  },
+  "guangfo_forensics": {
+    "bad_debt_accrued_fy22_yi": 0.9775,
+    "bad_debt_accrued_fy23_yi": 1.2336,
+    "bad_debt_accrued_fy24_yi": 1.2183,
+    "bad_debt_reversed_fy25_yi": 3.4294,
+    "cash_received_fy25_yi": 1.5,
+    "new_maint_advanced_fy25_yi": 1.2951,
+    "end_gross_25ye_yi": 3.2245,
+    "end_allow_25ye_yi": 0.3352,
+    "end_gross_26h1_yi": 3.2267,
+    "end_allow_26h1_yi": 0.332,
+    "net_carrying_26h1_yi": 2.8947
+  },
+  "expansion_reconciliation": {
+    "gz_budget_mot_yi": 137.3599,
+    "gz_cip_25ye_consol_yi": 39.9477,
+    "gz_pre_transfer_2024_yi": 5.6694,
+    "gz_book_cum_25ye_yi": 45.6171,
+    "gz_book_pct_25ye": 33.21,
+    "gz_cip_26h1_consol_yi": 46.5807,
+    "gz_book_cum_26h1_yi": 52.2501,
+    "gz_book_pct_26h1": 38.04,
+    "gz_ann_cum_25ye_yi": 72.88,
+    "gz_ann_vs_book_gap_25ye_yi": 27.26,
+    "gz_gov_grants_deferred_26h1_yi": 9.88,
+    "gh_cip_26h1_yi": 7.8916,
+    "gh_cip_add_26h1_yi": 1.1649,
+    "gh_cash_paid_26h1_yi": 12.8615,
+    "gh_cash_vs_cip_gap_26h1_yi": 11.6966,
+    "consol_other_nca_jump_26h1_yi": 11.1158,
+    "unit_cost_yi_per_km": {
+      "佛开南段(已完2020)": 1.03,
+      "广肇/粤肇(6→8/4→8)": 1.787,
+      "广惠(6→10/4→8)": 1.983,
+      "惠盐深圳段(地面层4→8)": 2.14,
+      "广珠东(6→10/4→8,含政府)": 2.724
+    },
+    "post_completion_dep_proxy_yi": {
+      "gh_fy25_dep": 3.48,
+      "gh_new_dep_25y": 12.21,
+      "gz_fy25_dep": 1.6,
+      "gz_new_dep_25y_est": 4.8
+    }
+  },
+  "guanghui_irr_model": {
+    "baseline_110x_25y_294bps": {
+      "equity_irr_pct": 5.34,
+      "project_irr_pct": 3.95
+    },
+    "low_rate_110x_25y_220bps": {
+      "equity_irr_pct": 5.64,
+      "project_irr_pct": 3.95
+    },
+    "announcement_benchmark_equity_irr_pct": 5.08,
+    "announcement_payback_years_incl_build": 18.57,
+    "matrix_rev_mult_vs_tenor": [
+      [
+        {
+          "rev_mult": 0.95,
+          "y1_rev_yi": 19.03,
+          "tenor_y": 15,
+          "equity_irr_pct": -5.28,
+          "project_irr_pct": -0.76
+        },
+        {
+          "rev_mult": 0.95,
+          "y1_rev_yi": 19.03,
+          "tenor_y": 20,
+          "equity_irr_pct": 1.37,
+          "project_irr_pct": 1.68
+        },
+        {
+          "rev_mult": 0.95,
+          "y1_rev_yi": 19.03,
+          "tenor_y": 25,
+          "equity_irr_pct": 3.65,
+          "project_irr_pct": 2.96
+        },
+        {
+          "rev_mult": 0.95,
+          "y1_rev_yi": 19.03,
+          "tenor_y": 30,
+          "equity_irr_pct": 4.78,
+          "project_irr_pct": 3.75
+        }
+      ],
+      [
+        {
+          "rev_mult": 1.1,
+          "y1_rev_yi": 22.04,
+          "tenor_y": 15,
+          "equity_irr_pct": -1.59,
+          "project_irr_pct": 0.6
+        },
+        {
+          "rev_mult": 1.1,
+          "y1_rev_yi": 22.04,
+          "tenor_y": 20,
+          "equity_irr_pct": 3.5,
+          "project_irr_pct": 2.76
+        },
+        {
+          "rev_mult": 1.1,
+          "y1_rev_yi": 22.04,
+          "tenor_y": 25,
+          "equity_irr_pct": 5.34,
+          "project_irr_pct": 3.95
+        },
+        {
+          "rev_mult": 1.1,
+          "y1_rev_yi": 22.04,
+          "tenor_y": 30,
+          "equity_irr_pct": 6.23,
+          "project_irr_pct": 4.67
+        }
+      ],
+      [
+        {
+          "rev_mult": 1.3,
+          "y1_rev_yi": 26.04,
+          "tenor_y": 15,
+          "equity_irr_pct": 2.28,
+          "project_irr_pct": 2.09
+        },
+        {
+          "rev_mult": 1.3,
+          "y1_rev_yi": 26.04,
+          "tenor_y": 20,
+          "equity_irr_pct": 5.97,
+          "project_irr_pct": 4.06
+        },
+        {
+          "rev_mult": 1.3,
+          "y1_rev_yi": 26.04,
+          "tenor_y": 25,
+          "equity_irr_pct": 7.35,
+          "project_irr_pct": 5.14
+        },
+        {
+          "rev_mult": 1.3,
+          "y1_rev_yi": 26.04,
+          "tenor_y": 30,
+          "equity_irr_pct": 8.03,
+          "project_irr_pct": 5.79
+        }
+      ],
+      [
+        {
+          "rev_mult": 1.5,
+          "y1_rev_yi": 30.05,
+          "tenor_y": 15,
+          "equity_irr_pct": 5.37,
+          "project_irr_pct": 3.39
+        },
+        {
+          "rev_mult": 1.5,
+          "y1_rev_yi": 30.05,
+          "tenor_y": 20,
+          "equity_irr_pct": 8.11,
+          "project_irr_pct": 5.24
+        },
+        {
+          "rev_mult": 1.5,
+          "y1_rev_yi": 30.05,
+          "tenor_y": 25,
+          "equity_irr_pct": 9.2,
+          "project_irr_pct": 6.23
+        },
+        {
+          "rev_mult": 1.5,
+          "y1_rev_yi": 30.05,
+          "tenor_y": 30,
+          "equity_irr_pct": 9.71,
+          "project_irr_pct": 6.8
+        }
+      ]
+    ],
+    "matrix_overrun_vs_diversion": [
+      [
+        {
+          "overrun_pct": 0.0,
+          "diversion_pct": 0.0,
+          "equity_irr_pct": 5.34,
+          "project_irr_pct": 3.95
+        },
+        {
+          "overrun_pct": 0.0,
+          "diversion_pct": 5.0,
+          "equity_irr_pct": 5.16,
+          "project_irr_pct": 3.86
+        },
+        {
+          "overrun_pct": 0.0,
+          "diversion_pct": 10.0,
+          "equity_irr_pct": 4.98,
+          "project_irr_pct": 3.77
+        },
+        {
+          "overrun_pct": 0.0,
+          "diversion_pct": 15.0,
+          "equity_irr_pct": 4.81,
+          "project_irr_pct": 3.68
+        }
+      ],
+      [
+        {
+          "overrun_pct": 10.0,
+          "diversion_pct": 0.0,
+          "equity_irr_pct": 4.32,
+          "project_irr_pct": 3.35
+        },
+        {
+          "overrun_pct": 10.0,
+          "diversion_pct": 5.0,
+          "equity_irr_pct": 4.17,
+          "project_irr_pct": 3.27
+        },
+        {
+          "overrun_pct": 10.0,
+          "diversion_pct": 10.0,
+          "equity_irr_pct": 4.02,
+          "project_irr_pct": 3.19
+        },
+        {
+          "overrun_pct": 10.0,
+          "diversion_pct": 15.0,
+          "equity_irr_pct": 3.88,
+          "project_irr_pct": 3.11
+        }
+      ],
+      [
+        {
+          "overrun_pct": 20.0,
+          "diversion_pct": 0.0,
+          "equity_irr_pct": 3.42,
+          "project_irr_pct": 2.82
+        },
+        {
+          "overrun_pct": 20.0,
+          "diversion_pct": 5.0,
+          "equity_irr_pct": 3.29,
+          "project_irr_pct": 2.75
+        },
+        {
+          "overrun_pct": 20.0,
+          "diversion_pct": 10.0,
+          "equity_irr_pct": 3.16,
+          "project_irr_pct": 2.68
+        },
+        {
+          "overrun_pct": 20.0,
+          "diversion_pct": 15.0,
+          "equity_irr_pct": 3.04,
+          "project_irr_pct": 2.61
+        }
+      ],
+      [
+        {
+          "overrun_pct": 30.0,
+          "diversion_pct": 0.0,
+          "equity_irr_pct": 2.61,
+          "project_irr_pct": 2.35
+        },
+        {
+          "overrun_pct": 30.0,
+          "diversion_pct": 5.0,
+          "equity_irr_pct": 2.5,
+          "project_irr_pct": 2.29
+        },
+        {
+          "overrun_pct": 30.0,
+          "diversion_pct": 10.0,
+          "equity_irr_pct": 2.39,
+          "project_irr_pct": 2.22
+        },
+        {
+          "overrun_pct": 30.0,
+          "diversion_pct": 15.0,
+          "equity_irr_pct": 2.28,
+          "project_irr_pct": 2.16
+        }
+      ]
+    ]
+  },
+  "ctf_exit_forensics": {
+    "total_deal_wan": 143736.8195,
+    "ctf_3_roads_total_yi": 19.7937,
+    "guangzhu_25pct": {
+      "base_price_wan": 77000.0,
+      "div_deduct_wan": 2263.1805,
+      "net_price_wan": 74736.8195,
+      "val_25pct_pre_div_wan": 77032.62,
+      "val_25pct_ex_div_wan": 74769.44,
+      "disc_vs_val_pre_div_pct": -2.98,
+      "prem_vs_val_ex_div_pct": -0.04,
+      "pb_vs_25ye": 0.966,
+      "pb_vs_26h1": 0.93,
+      "pe_fy25": 6.55,
+      "pe_26h1_ann": 7.2,
+      "earnings_yield_fy25_pct": 15.26,
+      "fy25_declared_payout_pct": 181.04,
+      "fy25_nci_div_yi": 2.0645,
+      "remaining_unpaid_reg_cap_total_yi": 13.485,
+      "extra_reg_cap_for_yuegaosu_yi": 3.3712,
+      "capex_commit_26h1_yi": 49.3
+    },
+    "yuezhao_25pct": {
+      "price_wan": 69000.0,
+      "val_25pct_wan": 69020.67,
+      "disc_vs_val_pct": -0.03,
+      "pb_vs_25ye": 0.965,
+      "pb_vs_26h1": 0.938,
+      "pe_fy25": 16.37,
+      "pe_26h1_ann": 16.37,
+      "earnings_yield_fy25_pct": 6.11,
+      "remaining_unpaid_reg_cap_total_yi": 7.784,
+      "extra_reg_cap_for_yuegaosu_yi": 1.946,
+      "capex_commit_26h1_yi": 16.62
+    },
+    "total_extra_reg_cap_for_yuegaosu_yi": 5.3172,
+    "accretion_for_yuegaosu": {
+      "mtn_4yi_at_165bps_after_tax_yi": 0.0495,
+      "cash_1037yi_at_150bps_after_tax_yi": 0.1167,
+      "total_after_tax_fin_cost_yi": 0.1662,
+      "inc_np_fy25_yi": 1.5617,
+      "inc_np_26h1_ann_yi": 1.4601,
+      "net_accretion_fy25_yi": 1.3955,
+      "net_accretion_fy25_pct_vs_nongaap": 9.16,
+      "net_accretion_26h1_ann_yi": 1.2939,
+      "net_accretion_26h1_pct_vs_ttm": 8.41,
+      "inc_ocf_fy25_yi": 3.5436
+    }
+  },
+  "traffic_forecast_summary": {
+    "guangzhu_main_2026_2053_total_yi": 330.8,
+    "guangzhu_all_incl_conn_total_yi": 337.81,
+    "guangzhu_stepup_2028_2029_pct": 17.33,
+    "guangzhu_cagr_2029_2053_pct": 2.05,
+    "yuezhao_2026_2052_total_yi": 260.3,
+    "yuezhao_stepup_2027_2028_pct": 52.16,
+    "yuezhao_cagr_2028_2052_pct": 2.9
+  }
+}

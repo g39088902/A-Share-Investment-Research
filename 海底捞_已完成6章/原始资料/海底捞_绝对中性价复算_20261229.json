@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "company": "海底捞",
+    "codes": [
+      "06862.HK"
+    ],
+    "calc_date": "2026-12-29",
+    "report_ref_date": "2026-12-18",
+    "report_fx_hkd_cny": 0.85591,
+    "fx_1228_hkd_cny": 0.85507,
+    "report_close_hkd": 10.19,
+    "close_20261228_hkd": 10.37,
+    "effective_shares_billion": 54.1547834,
+    "disclaimer": "多轨条件估值中枢（剔除员工奖励信托股本），不设主观目标价、不分配主观概率。"
+  },
+  "tracks_pure_base_cny": {
+    "track_a_base2_3yr_return": {
+      "name": "基准II(29E EPS 0.7181×12× + 27-29E 70%税前息)折现3年(Ke=9%)",
+      "pv_div_cny": 1.301,
+      "value_per_share": 7.96
+    },
+    "track_b_true_fcf_dcf": {
+      "name": "翻新期严格True FCF(21/19/18亿)+稳态30亿(Ke=9%,g=1%)+修订Tier B 46.56亿",
+      "pv_exp_b": 49.16,
+      "pv_tv_b": 292.46,
+      "tier_b_net_cash_b": 46.55716,
+      "value_per_share": 7.17
+    },
+    "track_c_ev_ebitdar": {
+      "name": "TTM EBITDAR 83.15亿×5.25× − 租赁33.47亿 − NCI 0.49亿 + 修订Tier B 46.56亿",
+      "multiple": 5.25,
+      "value_per_share": 8.29
+    },
+    "pure_base_avg_cny": 7.81,
+    "pure_base_avg_hkd_1218": 9.12
+  },
+  "options_and_frictions": {
+    "takeout_red_pomegranate_buyback_gross_b": 25.0,
+    "family_overhang_related_party_gov_friction_b": -35.0,
+    "net_option_b": -10.0,
+    "net_option_per_share_cny": -0.18
+  },
+  "neutral_anchor": {
+    "neutral_cny": 7.62,
+    "neutral_hkd_at_1218_fx": 8.9,
+    "neutral_hkd_at_1228_fx": 8.91,
+    "reasonable_range_cny": [
+      7.2,
+      8.3
+    ],
+    "reasonable_range_hkd_1218": [
+      8.4,
+      9.7
+    ],
+    "scenario_v_buyback_upper_hkd": 9.7,
+    "dev_vs_report_1218_pct": 14.46,
+    "dev_vs_close_1228_pct": 16.37
+  }
+}
