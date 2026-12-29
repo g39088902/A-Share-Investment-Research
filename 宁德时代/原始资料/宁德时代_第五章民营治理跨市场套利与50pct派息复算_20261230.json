@@ -1,0 +1,1753 @@
+{
+  "meta": {
+    "company": "宁德时代新能源科技股份有限公司",
+    "tickers": [
+      "300750.SZ",
+      "03750.HK"
+    ],
+    "chapter": "第5章：民营巨头治理、跨市场资本套利复盘与50%派息可持续性",
+    "benchmark_date": "2026-12-28",
+    "generated_date": "2026-12-30",
+    "summary": {
+      "total_checks": 122,
+      "passed": 122,
+      "failed": 0
+    }
+  },
+  "module_a_cross_market_arbitrage": {
+    "h_ipo": {
+      "shares": "155915300",
+      "offer_hkd": "263.00",
+      "gross_hkd_m": "41005.724",
+      "net_hkd_m": "40627.103",
+      "net_px_hkd": "260.57",
+      "fx_250520": "0.92220",
+      "net_px_cny_day": "240.30",
+      "net_cny_100m_day": "374.66",
+      "fee_pct": "0.923",
+      "utilized_26h1_hkd_m": "2447.586",
+      "remaining_26h1_hkd_m": "38179.517",
+      "unutilized_pct": "93.98"
+    },
+    "h_placing": {
+      "shares": "62385000",
+      "offer_hkd": "628.20",
+      "prev_close_0427_hkd": "675.50",
+      "discount_pct": "-7.00",
+      "gross_hkd_m": "39190.257",
+      "net_hkd_m": "39123.267",
+      "net_px_hkd": "627.13",
+      "fx_260430": "0.87161",
+      "net_px_cny_day": "546.61",
+      "net_cny_100m_day": "341.00",
+      "net_px_cny_1228": "536.24",
+      "net_cny_100m_1228": "334.53",
+      "fee_pct": "0.171",
+      "vs_a_close_mult": "2.62",
+      "vs_bvps_mult": "6.54",
+      "unutilized_26h1_hkd_m": "39123.267"
+    },
+    "h_combined_unutilized": {
+      "total_net_hkd_m": "79750.370",
+      "total_rem_hkd_m": "77302.784",
+      "unutilized_pct": "96.93",
+      "rem_cny_1228_100m": "660.99"
+    },
+    "a_cancel_buyback_25d": {
+      "days_count": 25,
+      "sep_shares": 10945162,
+      "sep_vwap_implied": "301.79",
+      "oct_shares": 8660757,
+      "oct_vwap_implied": "237.50",
+      "oct_cum_shares": 19605919,
+      "oct_cum_amt_100m": "53.60",
+      "nov_shares": 3255597,
+      "nov_amt_100m": "7.50",
+      "nov_vwap": "230.49",
+      "nov_cum_shares": 22861516,
+      "nov_cum_amt_100m": "61.11",
+      "dec02_shares": 3297779,
+      "dec02_amt_100m": "7.00",
+      "dec02_vwap": "212.26",
+      "dec03_to_23_shares": 0,
+      "total_shares": 26159295,
+      "total_amt_yuan": "6810485854.09",
+      "total_amt_100m": "68.10",
+      "vwap": "260.35",
+      "disc_vs_h_placing_pct": "-52.37",
+      "dec02_disc_vs_h_placing_pct": "-61.17",
+      "pct_of_a_shares": "0.5933",
+      "pct_of_total_shares": "0.5653"
+    },
+    "arb_scenarios": {
+      "floor_200": {
+        "target_100m": "200.00",
+        "rem_amt_100m": "131.90",
+        "cum_cancel_shares": "89303273",
+        "sh_after_cancel": "4537946413",
+        "net_shares_retired_vs_placing": "26918273",
+        "net_sh_chg_vs_pre_placing_pct": "-0.59",
+        "eps_accretion_vs_261228_pct": "1.97",
+        "net_cash_retained_100m": "141.00",
+        "arb_value_at_a_close_100m": "56.23"
+      },
+      "match_placing_341": {
+        "target_100m": "341.00",
+        "rem_amt_100m": "272.90",
+        "cum_cancel_shares": "156806146",
+        "sh_after_cancel": "4470443540",
+        "net_shares_retired_vs_placing": "94421146",
+        "net_sh_chg_vs_pre_placing_pct": "-2.07",
+        "eps_accretion_vs_261228_pct": "3.51",
+        "net_cash_retained_100m": "0.00",
+        "arb_value_at_a_close_100m": "197.23"
+      },
+      "cap_400": {
+        "target_100m": "400.00",
+        "rem_amt_100m": "331.90",
+        "cum_cancel_shares": "185052028",
+        "sh_after_cancel": "4442197658",
+        "net_shares_retired_vs_placing": "122667028",
+        "net_sh_chg_vs_pre_placing_pct": "-2.69",
+        "eps_accretion_vs_261228_pct": "4.17",
+        "net_cash_retained_100m": "-59.00",
+        "arb_value_at_a_close_100m": "256.23"
+      }
+    },
+    "green_bond_arbitrage": {
+      "weighted_coupon_pre_pct": "1.543",
+      "after_tax_15_pct": "1.31",
+      "a_ttm_div_yield_pct": "4.01",
+      "a_earnings_yield_pct": "9.07",
+      "spread_vs_div_bps": "270",
+      "spread_vs_ep_bps": "776"
+    }
+  },
+  "module_b_voting_rift": [
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "2025年度利润分配预案",
+      "a_for": "99.9178",
+      "a_against": "0.0052",
+      "small_for": "99.8007",
+      "small_against": "0.0126",
+      "h_for": "99.9661",
+      "h_against": "0.0000",
+      "tot_for": "99.9187",
+      "tot_against": "0.0051",
+      "h_minus_small_against_pp": "-0.01"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "2026年度担保额度预计",
+      "a_for": "91.1757",
+      "a_against": "8.7467",
+      "small_for": "78.6068",
+      "small_against": "21.2051",
+      "h_for": "52.8568",
+      "h_against": "47.0884",
+      "tot_for": "90.4314",
+      "tot_against": "9.4914",
+      "h_minus_small_against_pp": "25.88"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "2026年度委托理财计划(1800亿上限)",
+      "a_for": "90.9543",
+      "a_against": "8.9660",
+      "small_for": "78.0700",
+      "small_against": "21.7368",
+      "h_for": "55.5120",
+      "h_against": "44.4467",
+      "tot_for": "90.2659",
+      "tot_against": "9.6552",
+      "h_minus_small_against_pp": "22.71"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "增发H股一般性授权(5%上限)",
+      "a_for": "97.6220",
+      "a_against": "2.2719",
+      "small_for": "94.2349",
+      "small_against": "5.5080",
+      "h_for": "53.2591",
+      "h_against": "46.6996",
+      "tot_for": "96.7603",
+      "tot_against": "3.1349",
+      "h_minus_small_against_pp": "41.19"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "拟注册发行债券",
+      "a_for": "99.8696",
+      "a_against": "0.0530",
+      "small_for": "99.6840",
+      "small_against": "0.1285",
+      "h_for": "78.5251",
+      "h_against": "21.4419",
+      "tot_for": "99.4551",
+      "tot_against": "0.4684",
+      "h_minus_small_against_pp": "21.31"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "变更部分A股募集资金用途",
+      "a_for": "90.2896",
+      "a_against": "9.3051",
+      "small_for": "76.4586",
+      "small_against": "22.5589",
+      "h_for": "99.9599",
+      "h_against": "0.0071",
+      "tot_for": "90.4775",
+      "tot_against": "9.1244",
+      "h_minus_small_against_pp": "-22.55"
+    },
+    {
+      "meeting": "2025年度股东会",
+      "date": "2026-04-03",
+      "item": "2026第一期A股员工持股计划草案",
+      "a_for": "94.7469",
+      "a_against": "5.1472",
+      "small_for": "87.2647",
+      "small_against": "12.4787",
+      "h_for": "72.8331",
+      "h_against": "27.1330",
+      "tot_for": "94.3213",
+      "tot_against": "5.5743",
+      "h_minus_small_against_pp": "14.65"
+    },
+    {
+      "meeting": "2026第一次临时股东会",
+      "date": "2026-08-12",
+      "item": "200-400亿A股注销减资回购方案",
+      "a_for": "99.2269",
+      "a_against": "0.6894",
+      "small_for": "98.2158",
+      "small_against": "1.5909",
+      "h_for": "95.8489",
+      "h_against": "3.7819",
+      "tot_for": "99.1247",
+      "tot_against": "0.7829",
+      "h_minus_small_against_pp": "2.19"
+    },
+    {
+      "meeting": "2026第二次临时股东会",
+      "date": "2026-11-02",
+      "item": "2026第二期A股员工持股计划草案",
+      "a_for": "87.6909",
+      "a_against": "11.7647",
+      "small_for": "69.6374",
+      "small_against": "29.0196",
+      "h_for": "39.1439",
+      "h_against": "60.2340",
+      "tot_for": "86.5554",
+      "tot_against": "12.8983",
+      "h_minus_small_against_pp": "31.21"
+    },
+    {
+      "meeting": "2026第二次临时股东会",
+      "date": "2026-11-02",
+      "item": "2026第二期A股员工持股管理办法",
+      "a_for": "87.6033",
+      "a_against": "11.8519",
+      "small_for": "69.4213",
+      "small_against": "29.2348",
+      "h_for": "39.1113",
+      "h_against": "60.2666",
+      "tot_for": "86.4691",
+      "tot_against": "12.9843",
+      "h_minus_small_against_pp": "31.03"
+    },
+    {
+      "meeting": "2026第二次临时股东会",
+      "date": "2026-11-02",
+      "item": "向控股子公司提供财务资助",
+      "a_for": "99.2844",
+      "a_against": "0.6627",
+      "small_for": "98.2349",
+      "small_against": "1.6347",
+      "h_for": "80.5865",
+      "h_against": "18.7638",
+      "tot_for": "98.8471",
+      "tot_against": "1.0860",
+      "h_minus_small_against_pp": "17.13"
+    }
+  ],
+  "module_c_esop_and_exec_pay": {
+    "old_pool": {
+      "sh_2023": "15991524",
+      "amt_2023_100m": "27.11",
+      "avg_2023": "169.51",
+      "sh_2025": "15990782",
+      "amt_2025_100m": "43.86",
+      "avg_2025": "274.25",
+      "init_tot_sh": "31982306",
+      "init_tot_amt_100m": "70.96",
+      "wavg_cost": "221.88",
+      "remaining_sh": "21899572",
+      "remaining_pct_tot": "0.473"
+    },
+    "esop1": {
+      "shares": "3663262",
+      "px_final": "176.68",
+      "px_pre_div": "183.64",
+      "amt_100m": "6.4723",
+      "people": 4974,
+      "avg_sh": "736.48",
+      "avg_amt_w": "13.01"
+    },
+    "esop2": {
+      "shares": "6419472",
+      "px": "158.42",
+      "amt_100m": "10.1697",
+      "people": 5883,
+      "avg_sh": "1091.19",
+      "avg_amt_w": "17.29",
+      "board_ref_close": "291.11",
+      "disc_vs_board_pct": "-45.58",
+      "disc_vs_20d_avg_pct": "-50.00",
+      "sbc_tot_100m": "8.4677",
+      "sbc_2027_peak_100m": "4.7278",
+      "sbc_peak_pct_ttm_np": "0.54",
+      "sbc_peak_pct_payroll": "1.26"
+    },
+    "combined_esop_impact": {
+      "used_shares": "10082734",
+      "used_pct_total_sh": "0.218",
+      "cash_received_100m": "16.64",
+      "repurchase_cost_100m": "22.37",
+      "net_cash_subsidy_100m": "5.73",
+      "esop2_discount_vs_pool_cost": "63.46"
+    },
+    "exec_pay_fy25": {
+      "total_w": "2450.3",
+      "zeng_w": "569.0",
+      "pct_of_fy25_np": "0.0339"
+    }
+  },
+  "module_d_guarantees_rpt_governance": {
+    "guarantees_2026_new_cny_1228_100m": "680.52",
+    "guarantees_26h1": {
+      "approved_a3_100m": "140.55",
+      "approved_b3_100m": "1134.91",
+      "approved_c3_100m": "649.51",
+      "approved_tot_100m": "1924.97",
+      "actual_a4_ext_100m": "46.87",
+      "actual_b4_parent_sub_100m": "471.35",
+      "actual_c4_sub_sub_100m": "133.94",
+      "actual_tot_100m": "652.16",
+      "actual_pct_26h1_na": "17.19",
+      "actual_ext_pct_26q3_eq": "1.21",
+      "d_related_party_100m": "0.00",
+      "e_high_debt_gt70_100m": "411.72",
+      "e_share_of_actual_pct": "63.13",
+      "reverse_guarantee_xr_puqin_usd_100m": "1.30",
+      "reverse_guarantee_xr_puqin_cny_100m": "8.71"
+    },
+    "daily_rpt": {
+      "fy25_actual_buy_100m": "43.72",
+      "fy25_actual_sell_100m": "5.61",
+      "fy25_actual_tot_100m": "49.33",
+      "fy25_buy_pct_cogs": "1.40",
+      "fy25_sell_pct_rev": "0.13",
+      "fy26_est_buy_100m": "85.40",
+      "fy26_est_sell_100m": "50.50",
+      "fy26_est_tot_100m": "135.90"
+    },
+    "eco_funds_and_pledge": {
+      "hainan_green_fund_cny_100m": "24.75",
+      "lochpine_usd_100m": "2.98701",
+      "lochpine_cny_100m": "20.02",
+      "eco_funds_tot_cny_100m": "44.77",
+      "eco_funds_pct_26q3_eq": "1.16",
+      "lp_pledge_self_pct": "12.43",
+      "tot_pledge_co_pct": "0.53",
+      "xr_post_donation_tot_pct": "22.0045",
+      "xr_post_donation_eff_pct": "22.2355"
+    }
+  },
+  "module_e_dividend_sustainability": {
+    "div_history": [
+      {
+        "fy": "FY22",
+        "np_p": "307.29",
+        "cash_div": "61.55",
+        "payout_pct": "20.03",
+        "note": "2023年实际实施对股东分配61.55亿"
+      },
+      {
+        "fy": "FY23",
+        "np_p": "441.21",
+        "cash_div": "220.60",
+        "payout_pct": "50.00",
+        "note": "常规20%(20.11元/10股)+特别30%(30.17元/10股)=50.28元/10股"
+      },
+      {
+        "fy": "FY24",
+        "np_p": "507.45",
+        "cash_div": "253.72",
+        "payout_pct": "50.00",
+        "note": "提前特别12.30元(53.97亿)+末期45.53元(199.76亿)=57.83元/10股；含回购共265.80亿"
+      },
+      {
+        "fy": "FY25",
+        "np_p": "722.01",
+        "cash_div": "361.01",
+        "payout_pct": "50.00",
+        "note": "中期10.07元(45.68亿)+末期69.57元(315.32亿)=79.64元/10股；含回购共404.86亿"
+      },
+      {
+        "fy": "26H1",
+        "np_p": "432.84",
+        "cash_div": "64.93",
+        "payout_pct": "15.00",
+        "note": "中期常规15%(14.11元/10股，A股实派61.80亿+H股3.08亿)"
+      }
+    ],
+    "parent_26h1_capacity": {
+      "cash_100m": "2153.77",
+      "trading_fin_100m": "339.38",
+      "broad_cash_100m": "2493.15",
+      "retained_earnings_100m": "1454.41",
+      "ocf_26h1_100m": "357.39",
+      "inv_cash_in_26h1_100m": "88.20",
+      "ttm_50pct_need_100m": "438.49",
+      "cash_cov_mult": "5.69",
+      "re_cov_mult": "3.32"
+    },
+    "return_cash_stress": {
+      "bb_rem_floor_100m": "131.90",
+      "bb_rem_cap_100m": "331.90",
+      "tot_need_50div_floor_bb_100m": "570.39",
+      "tot_need_50div_cap_bb_100m": "770.39",
+      "gap_true_fcfe_floor_100m": "-40.32",
+      "gap_owner_fcfe_floor_100m": "23.59",
+      "gap_pure_fcfe_floor_100m": "-203.87"
+    },
+    "payout_tiers": [
+      {
+        "payout_pct": "20",
+        "tot_div_100m": "176.00",
+        "dps_cny": "3.843",
+        "a_taxfree_yield_pct": "1.84",
+        "h_pretax_yield_pct": "1.51",
+        "h_qfii_10pct_yield_pct": "1.36",
+        "h_southbound_20pct_yield_pct": "1.21",
+        "a_minus_sc_bps": "63"
+      },
+      {
+        "payout_pct": "30",
+        "tot_div_100m": "264.00",
+        "dps_cny": "5.765",
+        "a_taxfree_yield_pct": "2.76",
+        "h_pretax_yield_pct": "2.26",
+        "h_qfii_10pct_yield_pct": "2.04",
+        "h_southbound_20pct_yield_pct": "1.81",
+        "a_minus_sc_bps": "95"
+      },
+      {
+        "payout_pct": "40",
+        "tot_div_100m": "352.00",
+        "dps_cny": "7.687",
+        "a_taxfree_yield_pct": "3.68",
+        "h_pretax_yield_pct": "3.02",
+        "h_qfii_10pct_yield_pct": "2.72",
+        "h_southbound_20pct_yield_pct": "2.41",
+        "a_minus_sc_bps": "127"
+      },
+      {
+        "payout_pct": "50",
+        "tot_div_100m": "440.00",
+        "dps_cny": "9.609",
+        "a_taxfree_yield_pct": "4.60",
+        "h_pretax_yield_pct": "3.77",
+        "h_qfii_10pct_yield_pct": "3.39",
+        "h_southbound_20pct_yield_pct": "3.02",
+        "a_minus_sc_bps": "158"
+      }
+    ]
+  },
+  "module_f_matrices": {
+    "matrix_5a_cross_market_arb": [
+      [
+        {
+          "target_100m": "100",
+          "rem_px": "180.00",
+          "cum_cancel_w": "4387.88",
+          "net_chg_vs_pre_pct": "0.41",
+          "eps_acc_vs_now_pct": "0.96",
+          "arb_val_at_a_100m": "-38.66"
+        },
+        {
+          "target_100m": "100",
+          "rem_px": "208.88",
+          "cum_cancel_w": "4142.89",
+          "net_chg_vs_pre_pct": "0.46",
+          "eps_acc_vs_now_pct": "0.90",
+          "arb_val_at_a_100m": "-43.77"
+        },
+        {
+          "target_100m": "100",
+          "rem_px": "240.00",
+          "cum_cancel_w": "3944.89",
+          "net_chg_vs_pre_pct": "0.50",
+          "eps_acc_vs_now_pct": "0.86",
+          "arb_val_at_a_100m": "-47.91"
+        },
+        {
+          "target_100m": "100",
+          "rem_px": "280.00",
+          "cum_cancel_w": "3755.04",
+          "net_chg_vs_pre_pct": "0.54",
+          "eps_acc_vs_now_pct": "0.82",
+          "arb_val_at_a_100m": "-51.87"
+        }
+      ],
+      [
+        {
+          "target_100m": "200",
+          "rem_px": "180.00",
+          "cum_cancel_w": "9943.44",
+          "net_chg_vs_pre_pct": "-0.81",
+          "eps_acc_vs_now_pct": "2.20",
+          "arb_val_at_a_100m": "77.39"
+        },
+        {
+          "target_100m": "200",
+          "rem_px": "208.88",
+          "cum_cancel_w": "8930.33",
+          "net_chg_vs_pre_pct": "-0.59",
+          "eps_acc_vs_now_pct": "1.97",
+          "arb_val_at_a_100m": "56.23"
+        },
+        {
+          "target_100m": "200",
+          "rem_px": "240.00",
+          "cum_cancel_w": "8111.56",
+          "net_chg_vs_pre_pct": "-0.41",
+          "eps_acc_vs_now_pct": "1.78",
+          "arb_val_at_a_100m": "39.12"
+        },
+        {
+          "target_100m": "200",
+          "rem_px": "280.00",
+          "cum_cancel_w": "7326.47",
+          "net_chg_vs_pre_pct": "-0.24",
+          "eps_acc_vs_now_pct": "1.61",
+          "arb_val_at_a_100m": "22.73"
+        }
+      ],
+      [
+        {
+          "target_100m": "341",
+          "rem_px": "180.00",
+          "cum_cancel_w": "17776.77",
+          "net_chg_vs_pre_pct": "-2.53",
+          "eps_acc_vs_now_pct": "4.00",
+          "arb_val_at_a_100m": "241.01"
+        },
+        {
+          "target_100m": "341",
+          "rem_px": "208.88",
+          "cum_cancel_w": "15680.61",
+          "net_chg_vs_pre_pct": "-2.07",
+          "eps_acc_vs_now_pct": "3.51",
+          "arb_val_at_a_100m": "197.23"
+        },
+        {
+          "target_100m": "341",
+          "rem_px": "240.00",
+          "cum_cancel_w": "13986.56",
+          "net_chg_vs_pre_pct": "-1.70",
+          "eps_acc_vs_now_pct": "3.12",
+          "arb_val_at_a_100m": "161.84"
+        },
+        {
+          "target_100m": "341",
+          "rem_px": "280.00",
+          "cum_cancel_w": "12362.18",
+          "net_chg_vs_pre_pct": "-1.34",
+          "eps_acc_vs_now_pct": "2.74",
+          "arb_val_at_a_100m": "127.91"
+        }
+      ],
+      [
+        {
+          "target_100m": "400",
+          "rem_px": "180.00",
+          "cum_cancel_w": "21054.55",
+          "net_chg_vs_pre_pct": "-3.25",
+          "eps_acc_vs_now_pct": "4.77",
+          "arb_val_at_a_100m": "309.48"
+        },
+        {
+          "target_100m": "400",
+          "rem_px": "208.88",
+          "cum_cancel_w": "18505.20",
+          "net_chg_vs_pre_pct": "-2.69",
+          "eps_acc_vs_now_pct": "4.17",
+          "arb_val_at_a_100m": "256.23"
+        },
+        {
+          "target_100m": "400",
+          "rem_px": "240.00",
+          "cum_cancel_w": "16444.89",
+          "net_chg_vs_pre_pct": "-2.24",
+          "eps_acc_vs_now_pct": "3.68",
+          "arb_val_at_a_100m": "213.19"
+        },
+        {
+          "target_100m": "400",
+          "rem_px": "280.00",
+          "cum_cancel_w": "14469.33",
+          "net_chg_vs_pre_pct": "-1.80",
+          "eps_acc_vs_now_pct": "3.23",
+          "arb_val_at_a_100m": "171.93"
+        }
+      ]
+    ],
+    "matrix_5b_dividend_buyback_cash": [
+      [
+        {
+          "payout_pct": "20",
+          "fcfe_100m": "200",
+          "net_cash_chg_100m": "-107.90",
+          "all_in_yield_a_pct": "3.19",
+          "a_div_yield_pct": "1.84",
+          "sc_div_yield_pct": "1.21"
+        },
+        {
+          "payout_pct": "20",
+          "fcfe_100m": "350",
+          "net_cash_chg_100m": "42.10",
+          "all_in_yield_a_pct": "3.19",
+          "a_div_yield_pct": "1.84",
+          "sc_div_yield_pct": "1.21"
+        },
+        {
+          "payout_pct": "20",
+          "fcfe_100m": "500",
+          "net_cash_chg_100m": "192.10",
+          "all_in_yield_a_pct": "3.19",
+          "a_div_yield_pct": "1.84",
+          "sc_div_yield_pct": "1.21"
+        },
+        {
+          "payout_pct": "20",
+          "fcfe_100m": "650",
+          "net_cash_chg_100m": "342.10",
+          "all_in_yield_a_pct": "3.19",
+          "a_div_yield_pct": "1.84",
+          "sc_div_yield_pct": "1.21"
+        }
+      ],
+      [
+        {
+          "payout_pct": "30",
+          "fcfe_100m": "200",
+          "net_cash_chg_100m": "-195.90",
+          "all_in_yield_a_pct": "4.10",
+          "a_div_yield_pct": "2.76",
+          "sc_div_yield_pct": "1.81"
+        },
+        {
+          "payout_pct": "30",
+          "fcfe_100m": "350",
+          "net_cash_chg_100m": "-45.90",
+          "all_in_yield_a_pct": "4.10",
+          "a_div_yield_pct": "2.76",
+          "sc_div_yield_pct": "1.81"
+        },
+        {
+          "payout_pct": "30",
+          "fcfe_100m": "500",
+          "net_cash_chg_100m": "104.10",
+          "all_in_yield_a_pct": "4.10",
+          "a_div_yield_pct": "2.76",
+          "sc_div_yield_pct": "1.81"
+        },
+        {
+          "payout_pct": "30",
+          "fcfe_100m": "650",
+          "net_cash_chg_100m": "254.10",
+          "all_in_yield_a_pct": "4.10",
+          "a_div_yield_pct": "2.76",
+          "sc_div_yield_pct": "1.81"
+        }
+      ],
+      [
+        {
+          "payout_pct": "40",
+          "fcfe_100m": "200",
+          "net_cash_chg_100m": "-283.90",
+          "all_in_yield_a_pct": "5.01",
+          "a_div_yield_pct": "3.68",
+          "sc_div_yield_pct": "2.41"
+        },
+        {
+          "payout_pct": "40",
+          "fcfe_100m": "350",
+          "net_cash_chg_100m": "-133.90",
+          "all_in_yield_a_pct": "5.01",
+          "a_div_yield_pct": "3.68",
+          "sc_div_yield_pct": "2.41"
+        },
+        {
+          "payout_pct": "40",
+          "fcfe_100m": "500",
+          "net_cash_chg_100m": "16.10",
+          "all_in_yield_a_pct": "5.01",
+          "a_div_yield_pct": "3.68",
+          "sc_div_yield_pct": "2.41"
+        },
+        {
+          "payout_pct": "40",
+          "fcfe_100m": "650",
+          "net_cash_chg_100m": "166.10",
+          "all_in_yield_a_pct": "5.01",
+          "a_div_yield_pct": "3.68",
+          "sc_div_yield_pct": "2.41"
+        }
+      ],
+      [
+        {
+          "payout_pct": "50",
+          "fcfe_100m": "200",
+          "net_cash_chg_100m": "-371.90",
+          "all_in_yield_a_pct": "5.92",
+          "a_div_yield_pct": "4.60",
+          "sc_div_yield_pct": "3.02"
+        },
+        {
+          "payout_pct": "50",
+          "fcfe_100m": "350",
+          "net_cash_chg_100m": "-221.90",
+          "all_in_yield_a_pct": "5.92",
+          "a_div_yield_pct": "4.60",
+          "sc_div_yield_pct": "3.02"
+        },
+        {
+          "payout_pct": "50",
+          "fcfe_100m": "500",
+          "net_cash_chg_100m": "-71.90",
+          "all_in_yield_a_pct": "5.92",
+          "a_div_yield_pct": "4.60",
+          "sc_div_yield_pct": "3.02"
+        },
+        {
+          "payout_pct": "50",
+          "fcfe_100m": "650",
+          "net_cash_chg_100m": "78.10",
+          "all_in_yield_a_pct": "5.92",
+          "a_div_yield_pct": "4.60",
+          "sc_div_yield_pct": "3.02"
+        }
+      ]
+    ],
+    "matrix_5c_esop_dilution_sbc": [
+      [
+        {
+          "grant_w": "0",
+          "disc_pct": "0",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.000",
+          "pool_3y_usage_pct": "0.00"
+        },
+        {
+          "grant_w": "0",
+          "disc_pct": "30",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.000",
+          "pool_3y_usage_pct": "0.00"
+        },
+        {
+          "grant_w": "0",
+          "disc_pct": "50",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.000",
+          "pool_3y_usage_pct": "0.00"
+        },
+        {
+          "grant_w": "0",
+          "disc_pct": "60",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.000",
+          "pool_3y_usage_pct": "0.00"
+        }
+      ],
+      [
+        {
+          "grant_w": "500",
+          "disc_pct": "0",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.108",
+          "pool_3y_usage_pct": "68.49"
+        },
+        {
+          "grant_w": "500",
+          "disc_pct": "30",
+          "annual_sbc_100m": "3.13",
+          "sbc_pct_ttm_np": "0.36",
+          "dil_pct_total_sh": "0.108",
+          "pool_3y_usage_pct": "68.49"
+        },
+        {
+          "grant_w": "500",
+          "disc_pct": "50",
+          "annual_sbc_100m": "5.22",
+          "sbc_pct_ttm_np": "0.60",
+          "dil_pct_total_sh": "0.108",
+          "pool_3y_usage_pct": "68.49"
+        },
+        {
+          "grant_w": "500",
+          "disc_pct": "60",
+          "annual_sbc_100m": "6.27",
+          "sbc_pct_ttm_np": "0.71",
+          "dil_pct_total_sh": "0.108",
+          "pool_3y_usage_pct": "68.49"
+        }
+      ],
+      [
+        {
+          "grant_w": "1000",
+          "disc_pct": "0",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.216",
+          "pool_3y_usage_pct": "136.99"
+        },
+        {
+          "grant_w": "1000",
+          "disc_pct": "30",
+          "annual_sbc_100m": "6.27",
+          "sbc_pct_ttm_np": "0.71",
+          "dil_pct_total_sh": "0.216",
+          "pool_3y_usage_pct": "136.99"
+        },
+        {
+          "grant_w": "1000",
+          "disc_pct": "50",
+          "annual_sbc_100m": "10.44",
+          "sbc_pct_ttm_np": "1.19",
+          "dil_pct_total_sh": "0.216",
+          "pool_3y_usage_pct": "136.99"
+        },
+        {
+          "grant_w": "1000",
+          "disc_pct": "60",
+          "annual_sbc_100m": "12.53",
+          "sbc_pct_ttm_np": "1.43",
+          "dil_pct_total_sh": "0.216",
+          "pool_3y_usage_pct": "136.99"
+        }
+      ],
+      [
+        {
+          "grant_w": "1500",
+          "disc_pct": "0",
+          "annual_sbc_100m": "0.00",
+          "sbc_pct_ttm_np": "0.00",
+          "dil_pct_total_sh": "0.324",
+          "pool_3y_usage_pct": "205.48"
+        },
+        {
+          "grant_w": "1500",
+          "disc_pct": "30",
+          "annual_sbc_100m": "9.40",
+          "sbc_pct_ttm_np": "1.07",
+          "dil_pct_total_sh": "0.324",
+          "pool_3y_usage_pct": "205.48"
+        },
+        {
+          "grant_w": "1500",
+          "disc_pct": "50",
+          "annual_sbc_100m": "15.67",
+          "sbc_pct_ttm_np": "1.79",
+          "dil_pct_total_sh": "0.324",
+          "pool_3y_usage_pct": "205.48"
+        },
+        {
+          "grant_w": "1500",
+          "disc_pct": "60",
+          "annual_sbc_100m": "18.80",
+          "sbc_pct_ttm_np": "2.14",
+          "dil_pct_total_sh": "0.324",
+          "pool_3y_usage_pct": "205.48"
+        }
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "name": "继承A/H股本闭合",
+      "ok": true,
+      "actual": "4627249686",
+      "expected": "4627249686",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "继承库存股双池闭合",
+      "ok": true,
+      "actual": "48058867",
+      "expected": "48058867",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "继承有效股本闭合",
+      "ok": true,
+      "actual": "4579190819",
+      "expected": "4579190819",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "继承全A市值(亿元)",
+      "ok": true,
+      "actual": "9665.40",
+      "expected": "9665.40",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "继承26Q3_BVPS(元)",
+      "ok": true,
+      "actual": "83.61",
+      "expected": "83.61",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "IPO发行总股本匹配H股基数",
+      "ok": true,
+      "actual": "155915300",
+      "expected": "155915300",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "IPO港元名义毛募资额(百万HKD)",
+      "ok": true,
+      "actual": "41005.724",
+      "expected": "41005.724",
+      "diff": "0.000",
+      "tol": "0.005"
+    },
+    {
+      "name": "IPO每股净募资(HKD)",
+      "ok": true,
+      "actual": "260.57",
+      "expected": "260.57",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "IPO未动用余额闭合(百万HKD)",
+      "ok": true,
+      "actual": "38179.517",
+      "expected": "38179.517",
+      "diff": "0.000",
+      "tol": "0.001"
+    },
+    {
+      "name": "IPO综合发行费率(%)",
+      "ok": true,
+      "actual": "0.923",
+      "expected": "0.923",
+      "diff": "0.000",
+      "tol": "0.001"
+    },
+    {
+      "name": "IPO资金未动用比例(%)",
+      "ok": true,
+      "actual": "93.98",
+      "expected": "93.98",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "两轮H股总股数等于期末H股",
+      "ok": true,
+      "actual": "218300300",
+      "expected": "218300300",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "峰顶配售折让率(%)",
+      "ok": true,
+      "actual": "-7.00",
+      "expected": "-7.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "峰顶配售毛募资(百万HKD)",
+      "ok": true,
+      "actual": "39190.257",
+      "expected": "39190.257",
+      "diff": "0.000",
+      "tol": "0.005"
+    },
+    {
+      "name": "峰顶配售每股净募资(HKD)",
+      "ok": true,
+      "actual": "627.13",
+      "expected": "627.13",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "峰顶配售综合费率(%)",
+      "ok": true,
+      "actual": "0.171",
+      "expected": "0.171",
+      "diff": "0.000",
+      "tol": "0.001"
+    },
+    {
+      "name": "峰顶配售完成日折人民币净价(元/股)",
+      "ok": true,
+      "actual": "546.61",
+      "expected": "546.61",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "峰顶配售完成日折人民币净募(亿元)",
+      "ok": true,
+      "actual": "341.00",
+      "expected": "341.00",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "两轮H股合计未动用比例(%)",
+      "ok": true,
+      "actual": "96.93",
+      "expected": "96.93",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "两轮H股未动用余额折1228人民币(亿元)",
+      "ok": true,
+      "actual": "660.99",
+      "expected": "660.99",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "9月末累计回购股数核对",
+      "ok": true,
+      "actual": "10945162",
+      "expected": "10945162",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "10月末累计回购股数核对",
+      "ok": true,
+      "actual": "19605919",
+      "expected": "19605919",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "11月末累计回购股数核对",
+      "ok": true,
+      "actual": "22861516",
+      "expected": "22861516",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "12月2日累计回购股数核对",
+      "ok": true,
+      "actual": "26159295",
+      "expected": "26159295",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "25日累计股数等于1223注销池(12-03~23零回购)",
+      "ok": true,
+      "actual": "26159295",
+      "expected": "26159295",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "11月末累计+1202单日金额=总金额",
+      "ok": true,
+      "actual": "6810485854.09",
+      "expected": "6810485854.09",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "1202单日均价校验",
+      "ok": true,
+      "actual": "212.26",
+      "expected": "212.26",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25日累计回购加权均价(元/股)",
+      "ok": true,
+      "actual": "260.35",
+      "expected": "260.35",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "注销回购均价较H股配售净价折让(%)",
+      "ok": true,
+      "actual": "-52.37",
+      "expected": "-52.37",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "200亿下限已完成进度(%)",
+      "ok": true,
+      "actual": "34.05",
+      "expected": "34.05",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "400亿上限已完成进度(%)",
+      "ok": true,
+      "actual": "17.03",
+      "expected": "17.03",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "341亿对冲配售净缩股超9400万股",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "200亿下限即可全额抵消H股配售增发股数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "继承Ch3母公司26H1广义现金(亿元)",
+      "ok": true,
+      "actual": "2493.15",
+      "expected": "2493.15",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "绿科债税后利率(15%税盾,%)",
+      "ok": true,
+      "actual": "1.31",
+      "expected": "1.31",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "A股TTM股息率(%)",
+      "ok": true,
+      "actual": "4.01",
+      "expected": "4.01",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "绿债替代现金分红正利差(bps)",
+      "ok": true,
+      "actual": "270.00",
+      "expected": "270",
+      "diff": "0.00",
+      "tol": "2"
+    },
+    {
+      "name": "绿债替代A股盈利收益率正利差(bps)",
+      "ok": true,
+      "actual": "776.00",
+      "expected": "776",
+      "diff": "0.00",
+      "tol": "2"
+    },
+    {
+      "name": "25AGM_H股一般授权反对率减A中小(pp)",
+      "ok": true,
+      "actual": "41.19",
+      "expected": "41.19",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "25AGM_变更A股募投H股减A中小(pp)",
+      "ok": true,
+      "actual": "-22.55",
+      "expected": "-22.55",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26EGM2_ESOP2管理办法H股反对率(%)",
+      "ok": true,
+      "actual": "60.2666",
+      "expected": "60.2666",
+      "diff": "0.0000",
+      "tol": "0.0001"
+    },
+    {
+      "name": "投票表字段完整_2025年度利润分配预案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_2026年度担保额度预计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_2026年度委托理财计划",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_增发H股一般性授权(5%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_拟注册发行债券",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_变更部分A股募集资金用途",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_2026第一期A股员工持",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_200-400亿A股注销",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_2026第二期A股员工持",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_2026第二期A股员工持",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "投票表字段完整_向控股子公司提供财务资助",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第1日有效_2026-09-11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第2日有效_2026-09-16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第3日有效_2026-09-18",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第4日有效_2026-09-21",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第5日有效_2026-09-23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第6日有效_2026-09-24",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第7日有效_2026-09-29",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第8日有效_2026-10-08",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第9日有效_2026-10-15",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第10日有效_2026-10-16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第11日有效_2026-10-19",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第12日有效_2026-10-21",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第13日有效_2026-10-22",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第14日有效_2026-10-28",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第15日有效_2026-10-29",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第16日有效_2026-11-02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第17日有效_2026-11-11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第18日有效_2026-11-12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第19日有效_2026-11-17",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第20日有效_2026-11-19",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第21日有效_2026-11-20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第22日有效_2026-11-23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第23日有效_2026-11-25",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第24日有效_2026-11-26",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回购明细第25日有效_2026-12-02",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧ESOP池总股数勾稽",
+      "ok": true,
+      "actual": "21899572",
+      "expected": "21899572",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "旧ESOP池加权回购成本(元/股)",
+      "ok": true,
+      "actual": "221.88",
+      "expected": "221.88",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "ESOP1除息调价逻辑(183.64-6.957)",
+      "ok": true,
+      "actual": "176.68",
+      "expected": "176.68",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "ESOP1实收金额验证",
+      "ok": true,
+      "actual": "647225130.16",
+      "expected": "647225130.16",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "ESOP2实收金额验证",
+      "ok": true,
+      "actual": "1016972754.24",
+      "expected": "1016972754.24",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "ESOP2较董事会参考收盘折价(%)",
+      "ok": true,
+      "actual": "-45.58",
+      "expected": "-45.58",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "两期ESOP合计占总股本(%)",
+      "ok": true,
+      "actual": "0.218",
+      "expected": "0.218",
+      "diff": "0.000",
+      "tol": "0.001"
+    },
+    {
+      "name": "两期ESOP现金回笼较回购成本补贴额(亿元)",
+      "ok": true,
+      "actual": "5.73",
+      "expected": "5.73",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "ESOP2峰值SBC(4.73亿)占TTM净利(%)",
+      "ok": true,
+      "actual": "0.54",
+      "expected": "0.54",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "ESOP2峰值SBC占FY25总薪酬(%)",
+      "ok": true,
+      "actual": "1.26",
+      "expected": "1.26",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "FY25全体董监高现金薪酬占归母净利(%)",
+      "ok": true,
+      "actual": "0.0339",
+      "expected": "0.0339",
+      "diff": "0.0000",
+      "tol": "0.0005"
+    },
+    {
+      "name": "26H1对外实际担保8家未履行明细精确闭合(亿元)",
+      "ok": true,
+      "actual": "46.86901",
+      "expected": "46.86901",
+      "diff": "0.00000",
+      "tol": "0.001"
+    },
+    {
+      "name": "26H1已审批担保额度A3+B3+C3闭合(亿元)",
+      "ok": true,
+      "actual": "1924.96746",
+      "expected": "1924.96746",
+      "diff": "0.00000",
+      "tol": "0.001"
+    },
+    {
+      "name": "26H1实际担保余额A4+B4+C4闭合(亿元)",
+      "ok": true,
+      "actual": "652.16172",
+      "expected": "652.16171",
+      "diff": "0.00001",
+      "tol": "0.001"
+    },
+    {
+      "name": "26H1实际担保占归母净资产(%)",
+      "ok": true,
+      "actual": "17.19",
+      "expected": "17.19",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "26H1对外参股担保占26Q3归母净资产(%)",
+      "ok": true,
+      "actual": "1.21",
+      "expected": "1.21",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "高负债对象(>70%)占总实际担保比例(%)",
+      "ok": true,
+      "actual": "63.13",
+      "expected": "63.13",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "控股股东反向为普勤提供担保(亿元)",
+      "ok": true,
+      "actual": "8.71",
+      "expected": "8.71",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "2025日常关联交易总额闭合(亿元)",
+      "ok": true,
+      "actual": "49.32701",
+      "expected": "49.32701",
+      "diff": "0.00000",
+      "tol": "0.001"
+    },
+    {
+      "name": "2025日常关联采购占COGS(%)",
+      "ok": true,
+      "actual": "1.40",
+      "expected": "1.40",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "2025日常关联销售占营收(%)",
+      "ok": true,
+      "actual": "0.13",
+      "expected": "0.13",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "海南+Lochpine双基金认缴折算(亿元)",
+      "ok": true,
+      "actual": "44.77",
+      "expected": "44.77",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "双生态基金占26Q3归母净资产(%)",
+      "ok": true,
+      "actual": "1.16",
+      "expected": "1.16",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "李平个人持股质押比例(%)",
+      "ok": true,
+      "actual": "12.43",
+      "expected": "12.43",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "前十大合计质押占公司总股本(%)",
+      "ok": true,
+      "actual": "0.53",
+      "expected": "0.53",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "厦门瑞庭捐赠后占总股本(%)",
+      "ok": true,
+      "actual": "22.0045",
+      "expected": "22.0045",
+      "diff": "0.0000",
+      "tol": "0.0001"
+    },
+    {
+      "name": "厦门瑞庭捐赠后占剔库存股本(%)",
+      "ok": true,
+      "actual": "22.2355",
+      "expected": "22.2355",
+      "diff": "0.0000",
+      "tol": "0.0001"
+    },
+    {
+      "name": "FY24分红两笔合计校验(亿元)",
+      "ok": true,
+      "actual": "253.7244",
+      "expected": "253.72",
+      "diff": "0.0044",
+      "tol": "0.01"
+    },
+    {
+      "name": "FY25分红两笔合计校验(亿元)",
+      "ok": true,
+      "actual": "361.0064",
+      "expected": "361.01",
+      "diff": "0.0036",
+      "tol": "0.01"
+    },
+    {
+      "name": "母公司26H1广义现金(亿元)",
+      "ok": true,
+      "actual": "2493.15",
+      "expected": "2493.15",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "母公司现金对TTM_50%分红覆盖倍数(x)",
+      "ok": true,
+      "actual": "5.69",
+      "expected": "5.69",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "母公司未分配利润对TTM_50%分红覆盖倍数(x)",
+      "ok": true,
+      "actual": "3.32",
+      "expected": "3.32",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "200亿回购下限剩余需求(亿元)",
+      "ok": true,
+      "actual": "131.90",
+      "expected": "131.90",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "50%分红+200亿剩余回购年度现金需求(亿元)",
+      "ok": true,
+      "actual": "570.39",
+      "expected": "570.39",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "50%分红+400亿剩余回购年度现金需求(亿元)",
+      "ok": true,
+      "actual": "770.39",
+      "expected": "770.39",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "广义真FCFE对[50%分红+200亿剩余回购]缺口(亿元)",
+      "ok": true,
+      "actual": "-40.32",
+      "expected": "-40.32",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "维持性OwnerFCFE对[50%分红+200亿剩余回购]盈余(亿元)",
+      "ok": true,
+      "actual": "23.59",
+      "expected": "23.59",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "50%派息(880亿基数)A股免税股息率(%)",
+      "ok": true,
+      "actual": "4.60",
+      "expected": "4.60",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "20%退守底线A股免税股息率(%)",
+      "ok": true,
+      "actual": "1.84",
+      "expected": "1.84",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5A_[341亿,208.88元]EPS增厚(%)",
+      "ok": true,
+      "actual": "3.51",
+      "expected": "3.51",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5B_[50%,500亿]净现金变动(亿元)",
+      "ok": true,
+      "actual": "-71.90",
+      "expected": "-71.90",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5B_[30%,500亿]净现金变动(亿元)",
+      "ok": true,
+      "actual": "104.10",
+      "expected": "104.10",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5C_[1000万股,50%]年新增SBC(亿元)",
+      "ok": true,
+      "actual": "10.44",
+      "expected": "10.44",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "矩阵5C_[1000万股,50%]3年耗尽旧池(%)",
+      "ok": true,
+      "actual": "136.99",
+      "expected": "136.99",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "第5章核验断言总数>=75",
+      "ok": true,
+      "detail": "count=121"
+    }
+  ]
+}

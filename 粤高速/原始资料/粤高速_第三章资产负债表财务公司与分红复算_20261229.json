@@ -1,0 +1,884 @@
+{
+  "meta": {
+    "benchmark_date": "2026-12-28",
+    "chapter": "Chapter 3 - Balance Sheet, Finance Co., Depreciation & Dividend Sustainability",
+    "total_checks": 86,
+    "passed_checks": 86,
+    "failed_checks_count": 0
+  },
+  "module1_bs_shell_yi": {
+    "24YE": {
+      "consol_cash_yi": 42.9,
+      "parent_cash_yi": 18.27,
+      "sub_cash_yi": 24.63,
+      "parent_cash_share_pct": 42.59,
+      "consol_debt_reg_yi": 77.48,
+      "parent_debt_reg_yi": 61.06,
+      "sub_debt_reg_yi": 16.42,
+      "parent_debt_share_pct": 78.81,
+      "consol_net_debt_reg_yi": 34.58,
+      "parent_net_debt_reg_yi": 42.79,
+      "sub_net_debt_reg_yi": -8.21,
+      "parent_nd_share_pct": 123.74,
+      "parent_undist_yi": 54.84,
+      "commit_capex_yi": 62.54
+    },
+    "25YE": {
+      "consol_cash_yi": 65.45,
+      "parent_cash_yi": 28.49,
+      "sub_cash_yi": 36.97,
+      "parent_cash_share_pct": 43.52,
+      "consol_debt_reg_yi": 105.89,
+      "parent_debt_reg_yi": 71.45,
+      "sub_debt_reg_yi": 34.44,
+      "parent_debt_share_pct": 67.48,
+      "consol_net_debt_reg_yi": 40.44,
+      "parent_net_debt_reg_yi": 42.97,
+      "sub_net_debt_reg_yi": -2.53,
+      "parent_nd_share_pct": 106.25,
+      "parent_undist_yi": 60.7,
+      "commit_capex_yi": 100.09
+    },
+    "26H1": {
+      "consol_cash_yi": 68.27,
+      "parent_cash_yi": 29.2,
+      "sub_cash_yi": 39.07,
+      "parent_cash_share_pct": 42.77,
+      "consol_debt_reg_yi": 109.99,
+      "parent_debt_reg_yi": 69.67,
+      "sub_debt_reg_yi": 40.32,
+      "parent_debt_share_pct": 63.34,
+      "consol_net_debt_reg_yi": 41.72,
+      "parent_net_debt_reg_yi": 40.47,
+      "sub_net_debt_reg_yi": 1.25,
+      "parent_nd_share_pct": 97.01,
+      "parent_undist_yi": 53.65,
+      "commit_capex_yi": 200.41
+    }
+  },
+  "module1_subs_26h1_yi": {
+    "广惠高速": {
+      "assets_yi": 70.81,
+      "ca_yi": 34.69,
+      "cl_yi": 1.8,
+      "ncl_yi": 9.62,
+      "net_ca_yi": 32.89,
+      "net_assets_yi": 59.39,
+      "nci_div_decl_fy25_yi": 4.93,
+      "nci_div_decl_26h1_yi": 0.98
+    },
+    "广珠段": {
+      "assets_yi": 78.2,
+      "ca_yi": 7.58,
+      "cl_yi": 4.22,
+      "ncl_yi": 41.88,
+      "net_ca_yi": 3.37,
+      "net_assets_yi": 32.1,
+      "nci_div_decl_fy25_yi": 2.06,
+      "nci_div_decl_26h1_yi": 0.23
+    }
+  },
+  "module2_debt_and_interest_cliff": {
+    "short_share_26h1_pct": 6.06,
+    "short_share_26q3_pct": 4.86,
+    "bond_ammo_remain_yi": 44.0,
+    "int_series": {
+      "FY23": {
+        "exp_yi": 2.1434,
+        "cap_yi": 0.4937,
+        "total_int_yi": 2.637,
+        "cap_ratio_pct": 18.72,
+        "eff_cost_pct": 3.81
+      },
+      "FY24": {
+        "exp_yi": 1.7654,
+        "cap_yi": 0.6232,
+        "total_int_yi": 2.3886,
+        "cap_ratio_pct": 26.09,
+        "eff_cost_pct": 3.09
+      },
+      "FY25": {
+        "exp_yi": 1.2616,
+        "cap_yi": 0.8087,
+        "total_int_yi": 2.0703,
+        "cap_ratio_pct": 39.06,
+        "eff_cost_pct": 2.26
+      },
+      "25H1": {
+        "exp_yi": 0.5984,
+        "cap_yi": 0.3877,
+        "total_int_yi": 0.9862,
+        "cap_ratio_pct": 39.32,
+        "eff_cost_pct": null
+      },
+      "26H1": {
+        "exp_yi": 0.7973,
+        "cap_yi": 0.5132,
+        "total_int_yi": 1.3106,
+        "cap_ratio_pct": 39.16,
+        "eff_cost_pct": 2.43
+      }
+    },
+    "cliff_scenarios": [
+      {
+        "scenario": "扣政府补助后净项目债(广惠198.4+广珠东82.9=281.2亿)",
+        "rates": [
+          {
+            "rate_pct": 1.8,
+            "gross_annual_int_yi": 5.06,
+            "attr_after_tax_int_yi": 2.48
+          },
+          {
+            "rate_pct": 2.2,
+            "gross_annual_int_yi": 6.19,
+            "attr_after_tax_int_yi": 3.04
+          },
+          {
+            "rate_pct": 2.5,
+            "gross_annual_int_yi": 7.03,
+            "attr_after_tax_int_yi": 3.45
+          },
+          {
+            "rate_pct": 2.94,
+            "gross_annual_int_yi": 8.27,
+            "attr_after_tax_int_yi": 4.06
+          }
+        ]
+      },
+      {
+        "scenario": "概算全额65%项目债(广惠198.4+广珠东89.3=287.7亿)",
+        "rates": [
+          {
+            "rate_pct": 1.8,
+            "gross_annual_int_yi": 5.18,
+            "attr_after_tax_int_yi": 2.57
+          },
+          {
+            "rate_pct": 2.2,
+            "gross_annual_int_yi": 6.33,
+            "attr_after_tax_int_yi": 3.14
+          },
+          {
+            "rate_pct": 2.5,
+            "gross_annual_int_yi": 7.19,
+            "attr_after_tax_int_yi": 3.57
+          },
+          {
+            "rate_pct": 2.94,
+            "gross_annual_int_yi": 8.46,
+            "attr_after_tax_int_yi": 4.2
+          }
+        ]
+      }
+    ]
+  },
+  "module3_finance_co_audit": {
+    "tx_summary": {
+      "FY24": {
+        "dep_end_prin_yi": 27.62,
+        "dep_end_incl_int_yi": 27.91,
+        "avg_dep_yi": 27.34,
+        "dep_int_accrual_wan": 2891.44,
+        "dep_int_cash_wan": 1609.95,
+        "dep_yield_accrual_pct": 1.06,
+        "dep_yield_cash_pct": 0.59,
+        "loan_end_yi": 8.53,
+        "avg_loan_yi": 6.29,
+        "loan_int_tot_accrual_wan": 1701.3,
+        "loan_cost_accrual_pct": 2.7,
+        "cap_ratio_prin_pct": 78.91,
+        "cap_ratio_incl_int_pct": 79.74
+      },
+      "FY25": {
+        "dep_end_prin_yi": 29.92,
+        "dep_end_incl_int_yi": 30.44,
+        "avg_dep_yi": 29.17,
+        "dep_int_accrual_wan": 4474.28,
+        "dep_int_cash_wan": 2214.35,
+        "dep_yield_accrual_pct": 1.53,
+        "dep_yield_cash_pct": 0.76,
+        "loan_end_yi": 8.94,
+        "avg_loan_yi": 8.73,
+        "loan_int_tot_accrual_wan": 1924.91,
+        "loan_cost_accrual_pct": 2.2,
+        "cap_ratio_prin_pct": 85.49,
+        "cap_ratio_incl_int_pct": 86.96
+      },
+      "26H1": {
+        "dep_end_prin_yi": 34.58,
+        "dep_end_incl_int_yi": 35.16,
+        "avg_dep_yi": 32.8,
+        "dep_int_accrual_wan": 7210.13,
+        "dep_int_cash_wan": null,
+        "dep_yield_accrual_pct": 4.4,
+        "dep_yield_cash_pct": null,
+        "loan_end_yi": 13.91,
+        "avg_loan_yi": 11.42,
+        "loan_int_tot_accrual_wan": 1445.74,
+        "loan_cost_accrual_pct": 2.53,
+        "cap_ratio_prin_pct": 98.8,
+        "cap_ratio_incl_int_pct": 100.45
+      }
+    },
+    "q_int_income_26_wan": {
+      "26Q1": 6630.64,
+      "26Q2": 961.14,
+      "26Q3": 1030.32
+    },
+    "neg_carry_friction_yi": {
+      "at_30yi_idle": 0.34,
+      "at_50yi_idle": 0.57
+    },
+    "fin_co_reg_metrics": {
+      "2024YE": {
+        "assets_yi": 283.37,
+        "reg_cap_yi": 20.0,
+        "car_pct": 16.39,
+        "inv_ratio_pct": 59.47,
+        "ygs_dep_share_pct": 10.95,
+        "ygs_loan_share_pct": 5.47
+      },
+      "2026H1": {
+        "assets_yi": 327.49,
+        "reg_cap_yi": 30.0,
+        "car_pct": 20.27,
+        "inv_ratio_pct": 49.04,
+        "ygs_dep_share_pct": 12.19
+      }
+    }
+  },
+  "module4_depreciation_audit": {
+    "gh_est_ann_dep_cut_wan": 5478.0,
+    "gh_est_ann_attr_wan": 2095.0,
+    "gh_ar_11m_dep_cut_wan": 5720.46,
+    "gh_ar_11m_attr_wan": 2187.93,
+    "gh_ar_12m_dep_cut_wan": 6240.5,
+    "gh_ar_12m_attr_wan": 2386.83,
+    "gzd_ar_4m_dep_cut_wan": 654.14,
+    "gzd_ar_4m_attr_wan": 391.52,
+    "gzd_ar_12m_dep_cut_wan": 1962.42,
+    "gzd_ar_12m_attr_100_wan": 1566.09,
+    "combined_12m_dep_cut_wan": 8202.93,
+    "combined_12m_attr_new_wan": 3952.91,
+    "clawback_scenarios": [
+      {
+        "scenario": "情景1｜批复缩水5年（广惠2049 / 广珠东2047）",
+        "gh_extra_dep_wan": 248.0,
+        "gzd_extra_dep_wan": 1541.0,
+        "total_extra_dep_yi": 0.18,
+        "attr_np_hit_yi": -0.13,
+        "pct_of_ttm_nongaap": -0.8
+      },
+      {
+        "scenario": "情景2｜批复缩水10年（广惠2044 / 广珠东2042）",
+        "gh_extra_dep_wan": 632.0,
+        "gzd_extra_dep_wan": 4016.0,
+        "total_extra_dep_yi": 0.46,
+        "attr_np_hit_yi": -0.33,
+        "pct_of_ttm_nongaap": -2.1
+      },
+      {
+        "scenario": "情景3｜极端未延寿回拨原期（广惠2029 / 广珠东2030）",
+        "gh_extra_dep_wan": 9062.0,
+        "gzd_extra_dep_wan": 36413.0,
+        "total_extra_dep_yi": 4.55,
+        "attr_np_hit_yi": -3.08,
+        "pct_of_ttm_nongaap": -20.0
+      }
+    ]
+  },
+  "module5_parent_pool_and_dividend_matrix": {
+    "parent_cf_yi": {
+      "FY24": {
+        "ocf_yi": 10.33,
+        "inv_in_yi": 10.22,
+        "inflow_pool_yi": 20.55,
+        "capex_yi": 2.6,
+        "inv_pay_yi": 1.86,
+        "div_int_paid_yi": 13.57,
+        "organic_surplus_yi": 2.39,
+        "net_debt_raised_yi": -8.71,
+        "end_cce_yi": 18.26
+      },
+      "FY25": {
+        "ocf_yi": 11.15,
+        "inv_in_yi": 13.09,
+        "inflow_pool_yi": 24.23,
+        "capex_yi": 1.36,
+        "inv_pay_yi": 11.19,
+        "div_int_paid_yi": 12.53,
+        "organic_surplus_yi": -0.97,
+        "net_debt_raised_yi": 11.11,
+        "end_cce_yi": 28.41
+      },
+      "26H1": {
+        "ocf_yi": 6.78,
+        "inv_in_yi": 2.86,
+        "inflow_pool_yi": 9.65,
+        "capex_yi": 0.5,
+        "inv_pay_yi": 5.57,
+        "div_int_paid_yi": 0.88,
+        "organic_surplus_yi": 2.64,
+        "net_debt_raised_yi": -1.94,
+        "end_cce_yi": 29.11
+      }
+    },
+    "bridge_26h2_yi": {
+      "beg_parent_cce_26h1": 29.11,
+      "h2_parent_ocf_est": 5.0,
+      "h2_parent_div_in_est": 6.5,
+      "h2_fy25_div_paid": -12.63,
+      "h2_acq_gross_out": -14.37,
+      "h2_gh_inject_est": -5.5,
+      "h2_int_capex_est": -1.4,
+      "mtn_26_001_in": 4.0,
+      "pre_fin_end_26ye_yi": 6.71,
+      "post_mtn_end_26ye_yi": 10.71
+    },
+    "matrix_parent_pool_4x4": [
+      [
+        {
+          "parent_in_yi": 18.0,
+          "parent_out_ex_div_yi": 14.0,
+          "surplus_pre_div_yi": 4.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 7.2,
+              "cum_3y_debt_need_yi": 21.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 4.8,
+              "cum_3y_debt_need_yi": 14.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 4.0,
+              "cum_3y_debt_need_yi": 12.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 2.4,
+              "cum_3y_debt_need_yi": 7.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 18.0,
+          "parent_out_ex_div_yi": 18.0,
+          "surplus_pre_div_yi": 0.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 11.2,
+              "cum_3y_debt_need_yi": 33.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 8.8,
+              "cum_3y_debt_need_yi": 26.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 8.0,
+              "cum_3y_debt_need_yi": 24.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 6.4,
+              "cum_3y_debt_need_yi": 19.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 18.0,
+          "parent_out_ex_div_yi": 22.0,
+          "surplus_pre_div_yi": -4.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 15.2,
+              "cum_3y_debt_need_yi": 45.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 12.8,
+              "cum_3y_debt_need_yi": 38.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 12.0,
+              "cum_3y_debt_need_yi": 36.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 10.4,
+              "cum_3y_debt_need_yi": 31.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 18.0,
+          "parent_out_ex_div_yi": 26.0,
+          "surplus_pre_div_yi": -8.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 19.2,
+              "cum_3y_debt_need_yi": 57.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 16.8,
+              "cum_3y_debt_need_yi": 50.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 16.0,
+              "cum_3y_debt_need_yi": 48.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 14.4,
+              "cum_3y_debt_need_yi": 43.2
+            }
+          }
+        }
+      ],
+      [
+        {
+          "parent_in_yi": 21.0,
+          "parent_out_ex_div_yi": 14.0,
+          "surplus_pre_div_yi": 7.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 4.2,
+              "cum_3y_debt_need_yi": 12.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 1.8,
+              "cum_3y_debt_need_yi": 5.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 1.0,
+              "cum_3y_debt_need_yi": 3.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": -0.6,
+              "cum_3y_debt_need_yi": -1.8
+            }
+          }
+        },
+        {
+          "parent_in_yi": 21.0,
+          "parent_out_ex_div_yi": 18.0,
+          "surplus_pre_div_yi": 3.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 8.2,
+              "cum_3y_debt_need_yi": 24.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 5.8,
+              "cum_3y_debt_need_yi": 17.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 5.0,
+              "cum_3y_debt_need_yi": 15.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 3.4,
+              "cum_3y_debt_need_yi": 10.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 21.0,
+          "parent_out_ex_div_yi": 22.0,
+          "surplus_pre_div_yi": -1.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 12.2,
+              "cum_3y_debt_need_yi": 36.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 9.8,
+              "cum_3y_debt_need_yi": 29.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 9.0,
+              "cum_3y_debt_need_yi": 27.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 7.4,
+              "cum_3y_debt_need_yi": 22.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 21.0,
+          "parent_out_ex_div_yi": 26.0,
+          "surplus_pre_div_yi": -5.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 16.2,
+              "cum_3y_debt_need_yi": 48.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 13.8,
+              "cum_3y_debt_need_yi": 41.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 13.0,
+              "cum_3y_debt_need_yi": 39.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 11.4,
+              "cum_3y_debt_need_yi": 34.2
+            }
+          }
+        }
+      ],
+      [
+        {
+          "parent_in_yi": 24.0,
+          "parent_out_ex_div_yi": 14.0,
+          "surplus_pre_div_yi": 10.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 1.2,
+              "cum_3y_debt_need_yi": 3.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": -1.2,
+              "cum_3y_debt_need_yi": -3.6
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": -2.0,
+              "cum_3y_debt_need_yi": -6.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": -3.6,
+              "cum_3y_debt_need_yi": -10.8
+            }
+          }
+        },
+        {
+          "parent_in_yi": 24.0,
+          "parent_out_ex_div_yi": 18.0,
+          "surplus_pre_div_yi": 6.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 5.2,
+              "cum_3y_debt_need_yi": 15.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 2.8,
+              "cum_3y_debt_need_yi": 8.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 2.0,
+              "cum_3y_debt_need_yi": 6.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 0.4,
+              "cum_3y_debt_need_yi": 1.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 24.0,
+          "parent_out_ex_div_yi": 22.0,
+          "surplus_pre_div_yi": 2.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 9.2,
+              "cum_3y_debt_need_yi": 27.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 6.8,
+              "cum_3y_debt_need_yi": 20.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 6.0,
+              "cum_3y_debt_need_yi": 18.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 4.4,
+              "cum_3y_debt_need_yi": 13.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 24.0,
+          "parent_out_ex_div_yi": 26.0,
+          "surplus_pre_div_yi": -2.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 13.2,
+              "cum_3y_debt_need_yi": 39.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 10.8,
+              "cum_3y_debt_need_yi": 32.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 10.0,
+              "cum_3y_debt_need_yi": 30.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 8.4,
+              "cum_3y_debt_need_yi": 25.2
+            }
+          }
+        }
+      ],
+      [
+        {
+          "parent_in_yi": 27.0,
+          "parent_out_ex_div_yi": 14.0,
+          "surplus_pre_div_yi": 13.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": -1.8,
+              "cum_3y_debt_need_yi": -5.4
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": -4.2,
+              "cum_3y_debt_need_yi": -12.6
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": -5.0,
+              "cum_3y_debt_need_yi": -15.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": -6.6,
+              "cum_3y_debt_need_yi": -19.8
+            }
+          }
+        },
+        {
+          "parent_in_yi": 27.0,
+          "parent_out_ex_div_yi": 18.0,
+          "surplus_pre_div_yi": 9.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 2.2,
+              "cum_3y_debt_need_yi": 6.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": -0.2,
+              "cum_3y_debt_need_yi": -0.6
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": -1.0,
+              "cum_3y_debt_need_yi": -3.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": -2.6,
+              "cum_3y_debt_need_yi": -7.8
+            }
+          }
+        },
+        {
+          "parent_in_yi": 27.0,
+          "parent_out_ex_div_yi": 22.0,
+          "surplus_pre_div_yi": 5.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 6.2,
+              "cum_3y_debt_need_yi": 18.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 3.8,
+              "cum_3y_debt_need_yi": 11.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 3.0,
+              "cum_3y_debt_need_yi": 9.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 1.4,
+              "cum_3y_debt_need_yi": 4.2
+            }
+          }
+        },
+        {
+          "parent_in_yi": 27.0,
+          "parent_out_ex_div_yi": 26.0,
+          "surplus_pre_div_yi": 1.0,
+          "tiers": {
+            "70%": {
+              "div_annual_yi": 11.2,
+              "annual_debt_need_yi": 10.2,
+              "cum_3y_debt_need_yi": 30.6
+            },
+            "55%": {
+              "div_annual_yi": 8.8,
+              "annual_debt_need_yi": 7.8,
+              "cum_3y_debt_need_yi": 23.4
+            },
+            "50%": {
+              "div_annual_yi": 8.0,
+              "annual_debt_need_yi": 7.0,
+              "cum_3y_debt_need_yi": 21.0
+            },
+            "40%": {
+              "div_annual_yi": 6.4,
+              "annual_debt_need_yi": 5.4,
+              "cum_3y_debt_need_yi": 16.2
+            }
+          }
+        }
+      ]
+    ],
+    "nd_ebitda_anchors": {
+      "pf_2612_x": 1.84,
+      "peak_257_static_x": 6.98,
+      "peak_257_post_x": 5.36
+    }
+  },
+  "module6_dividend_reset_and_yields": {
+    "div_3y_true_yi": 35.0,
+    "attr_3y_sum_yi": 49.97,
+    "scenarios": [
+      {
+        "scenario": "FY25 实际基数（含广佛冲回）",
+        "np_yi": 18.01,
+        "payout_pct": 70.11,
+        "total_div_yi": 12.63,
+        "dps_cny": 0.604,
+        "dps_chg_vs_fy25_pct": 0.01,
+        "yield_a_tax0_pct": 4.19,
+        "yield_a_tax10_pct": 3.77,
+        "yield_b_spot_tax0_pct": 7.44,
+        "yield_b_fx8695_tax0_pct": 7.31,
+        "yield_b_spot_tax10_pct": 6.69
+      },
+      {
+        "scenario": "FY26E 保守（TTM扣非 15.39亿 × 70%）",
+        "np_yi": 15.39,
+        "payout_pct": 70.0,
+        "total_div_yi": 10.77,
+        "dps_cny": 0.5153,
+        "dps_chg_vs_fy25_pct": -14.69,
+        "yield_a_tax0_pct": 3.58,
+        "yield_a_tax10_pct": 3.22,
+        "yield_b_spot_tax0_pct": 6.34,
+        "yield_b_fx8695_tax0_pct": 6.24,
+        "yield_b_spot_tax10_pct": 5.71
+      },
+      {
+        "scenario": "FY26E 中性（15.60亿 × 70%）",
+        "np_yi": 15.6,
+        "payout_pct": 70.0,
+        "total_div_yi": 10.92,
+        "dps_cny": 0.5223,
+        "dps_chg_vs_fy25_pct": -13.53,
+        "yield_a_tax0_pct": 3.62,
+        "yield_a_tax10_pct": 3.26,
+        "yield_b_spot_tax0_pct": 6.43,
+        "yield_b_fx8695_tax0_pct": 6.32,
+        "yield_b_spot_tax10_pct": 5.79
+      },
+      {
+        "scenario": "FY26E 若硬保0.604元不降（反推派息率）",
+        "np_yi": 15.39,
+        "payout_pct": 82.05,
+        "total_div_yi": 12.63,
+        "dps_cny": 0.604,
+        "dps_chg_vs_fy25_pct": 0.0,
+        "yield_a_tax0_pct": 4.19,
+        "yield_a_tax10_pct": 3.77,
+        "yield_b_spot_tax0_pct": 7.44,
+        "yield_b_fx8695_tax0_pct": 7.31,
+        "yield_b_spot_tax10_pct": 6.69
+      },
+      {
+        "scenario": "FY27E-29E 若启动重大支出降息至 55%（16.0亿锚）",
+        "np_yi": 16.0,
+        "payout_pct": 55.0,
+        "total_div_yi": 8.8,
+        "dps_cny": 0.4209,
+        "dps_chg_vs_fy25_pct": -30.32,
+        "yield_a_tax0_pct": 2.92,
+        "yield_a_tax10_pct": 2.63,
+        "yield_b_spot_tax0_pct": 5.18,
+        "yield_b_fx8695_tax0_pct": 5.1,
+        "yield_b_spot_tax10_pct": 4.66
+      },
+      {
+        "scenario": "FY27E-29E 若降息至 50%（16.0亿锚）",
+        "np_yi": 16.0,
+        "payout_pct": 50.0,
+        "total_div_yi": 8.0,
+        "dps_cny": 0.3826,
+        "dps_chg_vs_fy25_pct": -36.65,
+        "yield_a_tax0_pct": 2.66,
+        "yield_a_tax10_pct": 2.39,
+        "yield_b_spot_tax0_pct": 4.71,
+        "yield_b_fx8695_tax0_pct": 4.63,
+        "yield_b_spot_tax10_pct": 4.24
+      },
+      {
+        "scenario": "FY27E-29E 若触及章程成熟+大支出底线 40%（16.0亿锚）",
+        "np_yi": 16.0,
+        "payout_pct": 40.0,
+        "total_div_yi": 6.4,
+        "dps_cny": 0.3061,
+        "dps_chg_vs_fy25_pct": -49.32,
+        "yield_a_tax0_pct": 2.12,
+        "yield_a_tax10_pct": 1.91,
+        "yield_b_spot_tax0_pct": 3.77,
+        "yield_b_fx8695_tax0_pct": 3.71,
+        "yield_b_spot_tax10_pct": 3.39
+      }
+    ]
+  },
+  "failed_checks": []
+}
