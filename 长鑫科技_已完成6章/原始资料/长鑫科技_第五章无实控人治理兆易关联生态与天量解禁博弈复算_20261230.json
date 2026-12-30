@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "chapter": "第5章｜无实控人治理、兆易关联生态与天量解禁博弈审计",
+    "benchmark_date": "2026-12-29",
+    "script": "verify_ch5_20261230.py"
+  },
+  "anchors": {
+    "close_20261229": "36.67",
+    "sh_total": "67884099077",
+    "mcap_yi": "24893.10",
+    "mcap_usd_yi": "3715.28",
+    "free_float_wan": "450303.8971",
+    "free_float_pct": "6.63",
+    "free_float_mcap_yi": "1651.26",
+    "xinqiao_true_econ_pct": "15.36",
+    "jidian_true_econ_pct": "31.72"
+  },
+  "governance_and_egm": {
+    "top5_pct": "51.77",
+    "top12_pct": "63.81",
+    "ss_15_pre_ipo_pct": "36.29",
+    "ss_15_post_gs_pct": "32.19",
+    "hf_sasac_econ_pct": "20.12",
+    "anhui_sasac_pct": "7.01",
+    "anhui_hefei_core_pct": "27.14",
+    "anhui_broad_pct": "29.56",
+    "board_seats": {
+      "total": 11,
+      "independent": 4,
+      "non_independent": 7,
+      "max_single_holder_seats": 2
+    },
+    "egm2_20261019": {
+      "attend_sh": "40019607023",
+      "attend_pct": "58.9528",
+      "i4_gd_rpt_recused_sh": "13043754927",
+      "recused_exact_match_qinghui": true,
+      "i3_lt5_tot_sh": "4874084816",
+      "i3_lt5_vs_float_mult": "1.08"
+    },
+    "egm3_20261209": {
+      "attend_sh": "40785810403",
+      "attend_pct": "60.0815",
+      "i105_lt5_tot_sh": "5640288196",
+      "i105_lt5_vs_float_mult": "1.25"
+    },
+    "charter_art174_thresholds_yi": {
+      "10pct_eq": "256.88",
+      "5pct_ta": "336.27",
+      "signed_capex_26h1": "524.44",
+      "overfund_selffund_gap": "169.00"
+    }
+  },
+  "concerted_action_and_rollup": {
+    "comp_r": {
+      "n_cash_wan": "9000.00",
+      "n_pct": "45.10",
+      "implied_post_wan": "19955.65",
+      "s_zhu_cash_wan": "7000.00",
+      "s_est_pct": "35.08",
+      "t_exec_cash_wan": "1000.00",
+      "t_pct": "5.01",
+      "concert_est_pct": "85.19"
+    },
+    "rollup_base_anchors": {
+      "mi_book_two_fabs_est_yi": "1600.00",
+      "jidian_2506_pb": "1.18",
+      "mid_tot_ni_yi": "560.00",
+      "mid_parent_pre_yi": "303.09",
+      "mid_minority_ni_yi": "256.91",
+      "ttm_parent_ni_yi": "1391.95",
+      "ttm_mi_ni_yi": "704.62",
+      "ttm_tot_ni_yi": "2096.57"
+    },
+    "rollup_matrix_4x3": [
+      [
+        {
+          "consideration_label": "1.5x_PB_国资微溢价",
+          "consideration_yi": "2400.00",
+          "issue_price_label": "现价_36.67元",
+          "issue_price": "36.67",
+          "new_shares_yi": "65.45",
+          "post_shares_yi": "744.29",
+          "dilution_pct": "8.79",
+          "mid_eps_chg_pct": "68.51",
+          "ttm_eps_chg_pct": "37.38"
+        },
+        {
+          "consideration_label": "1.5x_PB_国资微溢价",
+          "consideration_yi": "2400.00",
+          "issue_price_label": "八折定增_29.34元",
+          "issue_price": "29.34",
+          "new_shares_yi": "81.80",
+          "post_shares_yi": "760.64",
+          "dilution_pct": "10.75",
+          "mid_eps_chg_pct": "64.89",
+          "ttm_eps_chg_pct": "34.42"
+        },
+        {
+          "consideration_label": "1.5x_PB_国资微溢价",
+          "consideration_yi": "2400.00",
+          "issue_price_label": "周期回落_18.00元",
+          "issue_price": "18.00",
+          "new_shares_yi": "133.33",
+          "post_shares_yi": "812.17",
+          "dilution_pct": "16.42",
+          "mid_eps_chg_pct": "54.43",
+          "ttm_eps_chg_pct": "25.89"
+        }
+      ],
+      [
+        {
+          "consideration_label": "3.0x_PB_海外存储锚",
+          "consideration_yi": "4800.00",
+          "issue_price_label": "现价_36.67元",
+          "issue_price": "36.67",
+          "new_shares_yi": "130.90",
+          "post_shares_yi": "809.74",
+          "dilution_pct": "16.17",
+          "mid_eps_chg_pct": "54.89",
+          "ttm_eps_chg_pct": "26.27"
+        },
+        {
+          "consideration_label": "3.0x_PB_海外存储锚",
+          "consideration_yi": "4800.00",
+          "issue_price_label": "八折定增_29.34元",
+          "issue_price": "29.34",
+          "new_shares_yi": "163.60",
+          "post_shares_yi": "842.44",
+          "dilution_pct": "19.42",
+          "mid_eps_chg_pct": "48.88",
+          "ttm_eps_chg_pct": "21.37"
+        },
+        {
+          "consideration_label": "3.0x_PB_海外存储锚",
+          "consideration_yi": "4800.00",
+          "issue_price_label": "周期回落_18.00元",
+          "issue_price": "18.00",
+          "new_shares_yi": "266.67",
+          "post_shares_yi": "945.51",
+          "dilution_pct": "28.20",
+          "mid_eps_chg_pct": "32.65",
+          "ttm_eps_chg_pct": "8.14"
+        }
+      ],
+      [
+        {
+          "consideration_label": "5.0x_PB_折中博弈",
+          "consideration_yi": "8000.00",
+          "issue_price_label": "现价_36.67元",
+          "issue_price": "36.67",
+          "new_shares_yi": "218.16",
+          "post_shares_yi": "897.00",
+          "dilution_pct": "24.32",
+          "mid_eps_chg_pct": "39.82",
+          "ttm_eps_chg_pct": "13.99"
+        },
+        {
+          "consideration_label": "5.0x_PB_折中博弈",
+          "consideration_yi": "8000.00",
+          "issue_price_label": "八折定增_29.34元",
+          "issue_price": "29.34",
+          "new_shares_yi": "272.67",
+          "post_shares_yi": "951.51",
+          "dilution_pct": "28.66",
+          "mid_eps_chg_pct": "31.82",
+          "ttm_eps_chg_pct": "7.46"
+        },
+        {
+          "consideration_label": "5.0x_PB_折中博弈",
+          "consideration_yi": "8000.00",
+          "issue_price_label": "周期回落_18.00元",
+          "issue_price": "18.00",
+          "new_shares_yi": "444.44",
+          "post_shares_yi": "1123.29",
+          "dilution_pct": "39.57",
+          "mid_eps_chg_pct": "11.66",
+          "ttm_eps_chg_pct": "-8.97"
+        }
+      ],
+      [
+        {
+          "consideration_label": "EV_fair等PE公允MI",
+          "consideration_yi": "12158.52",
+          "issue_price_label": "现价_36.67元",
+          "issue_price": "36.67",
+          "new_shares_yi": "331.57",
+          "post_shares_yi": "1010.41",
+          "dilution_pct": "32.82",
+          "mid_eps_chg_pct": "24.13",
+          "ttm_eps_chg_pct": "1.19"
+        },
+        {
+          "consideration_label": "EV_fair等PE公允MI",
+          "consideration_yi": "12158.52",
+          "issue_price_label": "八折定增_29.34元",
+          "issue_price": "29.34",
+          "new_shares_yi": "414.40",
+          "post_shares_yi": "1093.24",
+          "dilution_pct": "37.91",
+          "mid_eps_chg_pct": "14.73",
+          "ttm_eps_chg_pct": "-6.47"
+        },
+        {
+          "consideration_label": "EV_fair等PE公允MI",
+          "consideration_yi": "12158.52",
+          "issue_price_label": "周期回落_18.00元",
+          "issue_price": "18.00",
+          "new_shares_yi": "675.47",
+          "post_shares_yi": "1354.31",
+          "dilution_pct": "49.88",
+          "mid_eps_chg_pct": "-7.39",
+          "ttm_eps_chg_pct": "-24.50"
+        }
+      ]
+    ]
+  },
+  "gigadevice_and_dfh_ecosystem": {
+    "zhu_alignment": {
+      "cxmt_tot_sh": "1590303801",
+      "cxmt_post_pct": "2.3427",
+      "cxmt_gross_val_yi": "583.16",
+      "donate_sh": "767920918",
+      "donate_val_yi": "281.60",
+      "retain_tot_sh": "822382883",
+      "retain_net_val_yi": "301.57",
+      "gd_pct": "4.94",
+      "gd_total_val_yi": "68.99",
+      "gd_overlap_cxmt_yi": "19.66",
+      "gd_core_val_yi": "49.34",
+      "ratio_cxmt_net_vs_gd_total": "4.37",
+      "ratio_cxmt_direct_vs_gd_core": "5.71"
+    },
+    "gd_rpt_yi": {
+      "fy23": "7.64",
+      "fy24": "10.18",
+      "fy25": "11.82",
+      "25h1": "4.33",
+      "26h1": "19.86",
+      "26h1_yoy_pct": "358.20",
+      "26_1_8": "35.96",
+      "26_jul_aug": "16.10",
+      "26_h1_monthly": "3.31",
+      "26_jul_aug_monthly": "8.05",
+      "26_jul_aug_vs_h1_mult": "2.43",
+      "26_orig_cap": "57.11",
+      "26_new_cap": "78.54",
+      "26_sep_dec_headroom": "42.58",
+      "27_1_4_cap": "44.11",
+      "27_annualized": "132.33",
+      "gd_26h1_share_of_direct_sales_pct": "11.81"
+    },
+    "ar_and_dso_26h1": {
+      "tot_ar_yi": "66.52",
+      "rpt_ar_yi": "15.37",
+      "rpt_ar_share_pct": "23.11",
+      "gd_ar_yi": "7.77",
+      "gd_ar_share_pct": "11.68",
+      "d_ar_yi": "6.43",
+      "d_ar_jump_pct": "2478.64",
+      "dso_company_days": "7.97",
+      "dso_gd_days": "70.44",
+      "dso_d_days": "190.68"
+    },
+    "dfh_summary_yi": {
+      "D": {
+        "book_26h1_yi": "6.16",
+        "fy25_tot_yi": "1.97",
+        "26h1_tot_yi": "6.76",
+        "26_1_8_tot_yi": "7.20",
+        "27_1_4_cap_yi": "8.13",
+        "27_annual_yi": "24.39",
+        "27_purch_share_pct": "87.70"
+      },
+      "F": {
+        "book_26h1_yi": "5.21",
+        "fy25_tot_yi": "3.62",
+        "26h1_tot_yi": "2.36",
+        "26_1_8_tot_yi": "3.13",
+        "27_1_4_cap_yi": "4.74",
+        "27_annual_yi": "14.22"
+      },
+      "H": {
+        "book_26h1_yi": "4.16",
+        "fy25_tot_yi": "0.23",
+        "26h1_tot_yi": "0.74",
+        "26_1_8_tot_yi": "2.08",
+        "27_1_4_cap_yi": "3.60",
+        "27_annual_yi": "10.80"
+      },
+      "total_27_annualized_yi": "49.41"
+    }
+  },
+  "sbc_and_esop": {
+    "sbc_fy23_yi": "20.83",
+    "sbc_fy24_yi": "23.23",
+    "sbc_fy25_yi": "59.94",
+    "sbc_fy25_oneoff_tot_yi": "47.37",
+    "sbc_fy25_oneoff_zhu_yi": "38.74",
+    "sbc_fy25_oneoff_cancel_yi": "8.63",
+    "sbc_fy25_oneoff_share_pct": "79.02",
+    "sbc_26h1_yi": "4.62",
+    "sbc_cum_cap_res_26h1_yi": "103.48",
+    "esop1_mult_vs_3667": "34.92",
+    "esop2_mult_vs_3667": "339.54",
+    "hefei_jixin_val_yi": "1847.20",
+    "esop1_pool_sh": "476045602",
+    "esop2_pool_sh": "4561318240",
+    "exec_other_esop2_sh": "422442818",
+    "other_emp_esop2_sh": "2603033587",
+    "y1_jixin_max_release_sh": "1288084654",
+    "y1_jixin_max_release_pct": "25.57"
+  },
+  "lockup_and_buyback": {
+    "m12_20270727_breakdown_wan": {
+      "industrial_4": "233907.1026",
+      "insurance_state_fin_27": "900767.7212",
+      "pe_vc_local_20": "1006424.6412",
+      "ssf_pension_36": "86605.0790",
+      "total_87": "2227704.5440",
+      "xingqi_2025_part_wan": "3801.97"
+    },
+    "entry_tiers": [
+      {
+        "tier": "ESOP二期(2023-26)",
+        "cost_yuan": "0.1080",
+        "mult_vs_3667": "339.54"
+      },
+      {
+        "tier": "ESOP一期(2021-26)",
+        "cost_yuan": "1.0500",
+        "mult_vs_3667": "34.92"
+      },
+      {
+        "tier": "早期发起/兆易一期(~1.57)",
+        "cost_yuan": "1.5700",
+        "mult_vs_3667": "23.36"
+      },
+      {
+        "tier": "兆易综合成本(~2.12)",
+        "cost_yuan": "2.1185",
+        "mult_vs_3667": "17.31"
+      },
+      {
+        "tier": "2023.03/24.12老股转让(2.22)",
+        "cost_yuan": "2.2200",
+        "mult_vs_3667": "16.52"
+      },
+      {
+        "tier": "2024.06第八次增资(2.61)",
+        "cost_yuan": "2.6100",
+        "mult_vs_3667": "14.05"
+      },
+      {
+        "tier": "2025.06第九次增资_阿里云(2.63)",
+        "cost_yuan": "2.6302",
+        "mult_vs_3667": "13.94"
+      },
+      {
+        "tier": "2026.07IPO发行价(8.66)",
+        "cost_yuan": "8.6600",
+        "mult_vs_3667": "4.23"
+      }
+    ],
+    "liquidity": {
+      "all_106d": {
+        "days": 106,
+        "avg_vol_yi_sh": "3.48",
+        "avg_turnover_yi": "165.75",
+        "cum_vol_yi_sh": "368.56",
+        "cum_turnover_yi": "17569.87"
+      },
+      "last_60d": {
+        "days": 60,
+        "avg_vol_yi_sh": "2.92",
+        "avg_turnover_yi": "118.83",
+        "cum_vol_yi_sh": "174.97",
+        "cum_turnover_yi": "7129.71"
+      },
+      "last_20d": {
+        "days": 20,
+        "avg_vol_yi_sh": "2.29",
+        "avg_turnover_yi": "90.77",
+        "cum_vol_yi_sh": "45.90",
+        "cum_turnover_yi": "1815.31"
+      },
+      "last_10d": {
+        "days": 10,
+        "avg_vol_yi_sh": "1.60",
+        "avg_turnover_yi": "62.24",
+        "cum_vol_yi_sh": "16.03",
+        "cum_turnover_yi": "622.38"
+      },
+      "last_20d_float_turnover_pct": "5.10"
+    },
+    "unlock_val_yi": {
+      "6M_20270127": "557.82",
+      "12M_20270727": "8168.99",
+      "18M_20280127": "130.67",
+      "ali_guangzhou": "911.93",
+      "24M_20280727": "84.69",
+      "30M_20290127": "4.23",
+      "36M_20290727": "13383.49"
+    },
+    "absorb_6m_matrix": [
+      [
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "55.78",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "4.5"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "55.78",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "3.1"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "55.78",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "1.9"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "55.78",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "1.3"
+        }
+      ],
+      [
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "111.56",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "9.0"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "111.56",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "6.1"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "111.56",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "3.8"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "111.56",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "2.7"
+        }
+      ],
+      [
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "167.35",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "13.4"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "167.35",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "9.2"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "167.35",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "5.6"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "167.35",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "4.0"
+        }
+      ],
+      [
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "278.91",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "22.4"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "278.91",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "15.4"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "278.91",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "9.4"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "278.91",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "6.7"
+        }
+      ]
+    ],
+    "absorb_12m_matrix": [
+      [
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "816.90",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "65.6"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "816.90",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "45.0"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "816.90",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "27.5"
+        },
+        {
+          "sell_pct": "10",
+          "sell_val_yi": "816.90",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "19.7"
+        }
+      ],
+      [
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "1633.80",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "131.3"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "1633.80",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "90.0"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "1633.80",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "55.0"
+        },
+        {
+          "sell_pct": "20",
+          "sell_val_yi": "1633.80",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "39.4"
+        }
+      ],
+      [
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "2450.70",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "196.9"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "2450.70",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "135.0"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "2450.70",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "82.5"
+        },
+        {
+          "sell_pct": "30",
+          "sell_val_yi": "2450.70",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "59.1"
+        }
+      ],
+      [
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "4084.50",
+          "cap_label": "极弱交投_近10日20%吸纳(12.45亿/日)",
+          "cap_yi_day": "12.45",
+          "trading_days": "328.1"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "4084.50",
+          "cap_label": "当前交投_近20日20%吸纳(18.15亿/日)",
+          "cap_yi_day": "18.15",
+          "trading_days": "225.0"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "4084.50",
+          "cap_label": "温和放量_近60日25%吸纳(29.71亿/日)",
+          "cap_yi_day": "29.71",
+          "trading_days": "137.5"
+        },
+        {
+          "sell_pct": "50",
+          "sell_val_yi": "4084.50",
+          "cap_label": "高换手_上市均额25%吸纳(41.44亿/日)",
+          "cap_yi_day": "41.44",
+          "trading_days": "98.6"
+        }
+      ]
+    ],
+    "buyback_check": {
+      "plan_range_yi": "25.00-50.00",
+      "first_exec_yi": "5.00",
+      "true_cancel_share_pct": "80.00",
+      "max_vs_mcap_pct": "0.2009",
+      "max_vs_float_pct": "3.03",
+      "max_vs_6m_unlock_pct": "8.96",
+      "maint_rem_vs_6m_pct": "4.48",
+      "max_vs_12m_unlock_pct": "0.61",
+      "hynix_fy26_vs_cxmt_max_mult": "99.99"
+    },
+    "float_top10_rotation": {
+      "top10_share_q3_pct": "10.63",
+      "top10_share_n25_pct": "5.91",
+      "top10_share_d05_pct": "9.34",
+      "gs_eu_cut_pct": "-63.18",
+      "kc50_etf_jump_pct": "153.05"
+    },
+    "m12_20270727_shares_pct": {
+      "industrial_4_pct": "10.50",
+      "insurance_state_fin_27_pct": "40.43",
+      "pe_vc_local_20_pct": "45.18",
+      "ssf_pension_36_pct": "3.89"
+    }
+  },
+  "checks": {
+    "passed": 213,
+    "failed": 0,
+    "failures": []
+  }
+}

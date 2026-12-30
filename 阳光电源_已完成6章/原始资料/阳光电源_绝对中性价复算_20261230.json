@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "company": "阳光电源（300274.SZ）",
+    "calc_date": "2026-12-30",
+    "benchmark_close_date": "2026-12-29",
+    "precision": "Decimal(28)",
+    "total_checks": 51,
+    "passed": 51,
+    "failed": 0,
+    "disclaimer": "多轨条件绝对中性估值中枢，严防重复计算与一刀切零期权，不设单一目标价、不分配主观概率，不构成投资建议。"
+  },
+  "market_anchors": {
+    "close_cny": "62.37",
+    "high_52w_cny": "191.71",
+    "drawdown_from_high_pct": "-67.47",
+    "total_shares_100m": "20.73211424",
+    "eff_shares_q3_100m": "20.57827410",
+    "eff_shares_1130_100m": "20.55159581",
+    "mv_total_100m": "1293.06",
+    "mv_eff_1130_100m": "1281.80",
+    "ttm_dps_cny": "1.33",
+    "ttm_dy_tax0_pct": "2.13",
+    "ttm_dy_tax10_pct": "1.92",
+    "fx_usd_cny": "6.7002",
+    "fx_eur_cny": "7.1413",
+    "fx_hkd_cny": "0.85475"
+  },
+  "neutral_price_buildup": {
+    "layer1_core_mfg_12x_100m": "934.33",
+    "layer2_sne_07x_pb_100m": "63.74",
+    "layer3_tier2_pure_net_cash_100m": "209.11",
+    "layer4_fin_inv_pool_100m": "46.83",
+    "pure_base_zero_opt_100m": "1254.01",
+    "pure_base_per_sh_tot_cny": "60.49",
+    "pure_base_per_sh_eff_cny": "61.02",
+    "dream_options_breakdown_100m": {
+      "aidc_sst": "26.00",
+      "grid_forming_ltsa": "12.00",
+      "hydrogen_hy24": "0.00",
+      "overseas_localization": "7.00",
+      "gross_dream_total": "45.00",
+      "gov_fx_inv_transition_friction": "-25.00",
+      "net_calibrated_options": "20.00",
+      "net_calibrated_per_sh_cny": "0.96"
+    },
+    "abs_neutral_total_100m": "1274.01",
+    "abs_neutral_per_sh_tot_cny": "61.45",
+    "abs_neutral_per_sh_eff_cny": "61.99",
+    "reasonable_range_cny": [
+      "58.0",
+      "65.0"
+    ],
+    "dev_spot_vs_neutral_pct": "1.50",
+    "dev_spot_vs_pure_base_pct": "3.11",
+    "implied_option_in_spot_100m": "39.05"
+  },
+  "convergence_tracks_cny": {
+    "track1_sotp_zero_option": "60.49",
+    "track2_core_ev_ebitda_9_5x": "58.63",
+    "track2_core_ev_ebitda_10_0x": "60.98",
+    "track2_core_ev_ebitda_10_5x": "63.33",
+    "track3_s2a_pe15_pv9_5": "58.09",
+    "track3_s2a_ev8_t2p_pv9_5": "61.19",
+    "track3_s2a_sotp_pv9_5": "64.69",
+    "track3_s2b_pe15_pv9_5": "61.17",
+    "track3_s2b_ev8_t2p_pv9_5": "61.89",
+    "track3_s2b_sotp_pv9_5": "65.55",
+    "track4_dcf10_a_w9_g4": "59.46",
+    "track4_dcf10_a_w9_g5": "64.06",
+    "track4_dcf10_c_w9_g2": "58.28",
+    "track4_dcf10_c_w9_g3": "62.77",
+    "track4_dcf10_pure_real_w9_g3": "60.84",
+    "track4_dcf10_pure_real_w9_g4": "64.59",
+    "track5_direct_pb_roe_low": "51.67",
+    "track5_direct_pb_roe_high": "53.29",
+    "track5_cash_stripped_pb_roe_low": "58.36",
+    "track5_cash_stripped_pb_roe_high": "64.11"
+  },
+  "reference_scales": {
+    "kill_floor_opt_neg36": {
+      "eq_100m": "1218.01",
+      "cny": "58.75"
+    },
+    "accounting_defense_floor": {
+      "eq_100m": "750.50",
+      "cny": "36.20"
+    },
+    "ch2_base_opt_115_52": {
+      "eq_100m": "1369.53",
+      "cny": "66.06"
+    },
+    "bull_restored_zero_opt": {
+      "eq_100m": "1541.23",
+      "cny": "74.34"
+    }
+  },
+  "left_side_entry_irr_grid": [
+    {
+      "entry_cny": "62.37",
+      "discount_vs_spot_pct": "0.00",
+      "discount_vs_neutral_pct": "1.50",
+      "ttm_dy_tax0_pct": "2.13",
+      "ttm_dy_tax10_pct": "1.92",
+      "irr_tax0_pct": {
+        "s2a": {
+          "pe12": "-0.53",
+          "ev8_t2p": "8.80",
+          "sotp": "10.86"
+        },
+        "s2b": {
+          "pe12": "1.31",
+          "ev8_t2p": "9.21",
+          "sotp": "11.36"
+        },
+        "s3": {
+          "pe12": "-16.27",
+          "ev8_t2p": "-4.36",
+          "sotp": "-12.00"
+        }
+      },
+      "irr_tax10_pct": {
+        "s2a": {
+          "pe12": "-0.69",
+          "ev8_t2p": "8.66",
+          "sotp": "10.72"
+        },
+        "s2b": {
+          "pe12": "1.08",
+          "ev8_t2p": "9.00",
+          "sotp": "11.15"
+        },
+        "s3": {
+          "pe12": "-16.34",
+          "ev8_t2p": "-4.42",
+          "sotp": "-12.07"
+        }
+      }
+    },
+    {
+      "entry_cny": "56.00",
+      "discount_vs_spot_pct": "-10.21",
+      "discount_vs_neutral_pct": "-8.87",
+      "ttm_dy_tax0_pct": "2.38",
+      "ttm_dy_tax10_pct": "2.14",
+      "irr_tax0_pct": {
+        "s2a": {
+          "pe12": "3.15",
+          "ev8_t2p": "12.82",
+          "sotp": "14.96"
+        },
+        "s2b": {
+          "pe12": "5.10",
+          "ev8_t2p": "13.29",
+          "sotp": "15.51"
+        },
+        "s3": {
+          "pe12": "-13.19",
+          "ev8_t2p": "-0.84",
+          "sotp": "-8.76"
+        }
+      },
+      "irr_tax10_pct": {
+        "s2a": {
+          "pe12": "2.99",
+          "ev8_t2p": "12.67",
+          "sotp": "14.81"
+        },
+        "s2b": {
+          "pe12": "4.85",
+          "ev8_t2p": "13.06",
+          "sotp": "15.29"
+        },
+        "s3": {
+          "pe12": "-13.27",
+          "ev8_t2p": "-0.91",
+          "sotp": "-8.84"
+        }
+      }
+    },
+    {
+      "entry_cny": "52.00",
+      "discount_vs_spot_pct": "-16.63",
+      "discount_vs_neutral_pct": "-15.38",
+      "ttm_dy_tax0_pct": "2.56",
+      "ttm_dy_tax10_pct": "2.30",
+      "irr_tax0_pct": {
+        "s2a": {
+          "pe12": "5.77",
+          "ev8_t2p": "15.68",
+          "sotp": "17.87"
+        },
+        "s2b": {
+          "pe12": "7.79",
+          "ev8_t2p": "16.18",
+          "sotp": "18.46"
+        },
+        "s3": {
+          "pe12": "-11.00",
+          "ev8_t2p": "1.65",
+          "sotp": "-6.46"
+        }
+      },
+      "irr_tax10_pct": {
+        "s2a": {
+          "pe12": "5.60",
+          "ev8_t2p": "15.52",
+          "sotp": "17.72"
+        },
+        "s2b": {
+          "pe12": "7.53",
+          "ev8_t2p": "15.94",
+          "sotp": "18.22"
+        },
+        "s3": {
+          "pe12": "-11.09",
+          "ev8_t2p": "1.58",
+          "sotp": "-6.54"
+        }
+      }
+    },
+    {
+      "entry_cny": "48.00",
+      "discount_vs_spot_pct": "-23.04",
+      "discount_vs_neutral_pct": "-21.89",
+      "ttm_dy_tax0_pct": "2.77",
+      "ttm_dy_tax10_pct": "2.49",
+      "irr_tax0_pct": {
+        "s2a": {
+          "pe12": "8.67",
+          "ev8_t2p": "18.85",
+          "sotp": "21.10"
+        },
+        "s2b": {
+          "pe12": "10.78",
+          "ev8_t2p": "19.39",
+          "sotp": "21.73"
+        },
+        "s3": {
+          "pe12": "-8.58",
+          "ev8_t2p": "4.41",
+          "sotp": "-3.92"
+        }
+      },
+      "irr_tax10_pct": {
+        "s2a": {
+          "pe12": "8.49",
+          "ev8_t2p": "18.68",
+          "sotp": "20.94"
+        },
+        "s2b": {
+          "pe12": "10.50",
+          "ev8_t2p": "19.13",
+          "sotp": "21.48"
+        },
+        "s3": {
+          "pe12": "-8.67",
+          "ev8_t2p": "4.34",
+          "sotp": "-4.00"
+        }
+      }
+    },
+    {
+      "entry_cny": "45.00",
+      "discount_vs_spot_pct": "-27.85",
+      "discount_vs_neutral_pct": "-26.77",
+      "ttm_dy_tax0_pct": "2.96",
+      "ttm_dy_tax10_pct": "2.66",
+      "irr_tax0_pct": {
+        "s2a": {
+          "pe12": "11.07",
+          "ev8_t2p": "21.47",
+          "sotp": "23.77"
+        },
+        "s2b": {
+          "pe12": "13.25",
+          "ev8_t2p": "22.04",
+          "sotp": "24.44"
+        },
+        "s3": {
+          "pe12": "-6.58",
+          "ev8_t2p": "6.70",
+          "sotp": "-1.82"
+        }
+      },
+      "irr_tax10_pct": {
+        "s2a": {
+          "pe12": "10.88",
+          "ev8_t2p": "21.30",
+          "sotp": "23.60"
+        },
+        "s2b": {
+          "pe12": "12.96",
+          "ev8_t2p": "21.78",
+          "sotp": "24.18"
+        },
+        "s3": {
+          "pe12": "-6.67",
+          "ev8_t2p": "6.62",
+          "sotp": "-1.90"
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "anchor_close_ch4_ch6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_mv_tot",
+      "passed": true,
+      "detail": "1293.06"
+    },
+    {
+      "name": "anchor_mv_eff_1130",
+      "passed": true,
+      "detail": "1281.80"
+    },
+    {
+      "name": "anchor_pure_base_sotp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_pure_base_ps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_tier2_pure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_tier3_pure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_fx_usd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_fx_eur",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "anchor_fx_hkd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pure_base_ps_tot_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pure_base_ps_eff_match",
+      "passed": true,
+      "detail": "61.02"
+    },
+    {
+      "name": "gross_dream_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "net_calibrated_options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "net_options_within_ch6_band",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "abs_neutral_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "abs_neutral_ps_tot",
+      "passed": true,
+      "detail": "61.45"
+    },
+    {
+      "name": "abs_neutral_ps_eff",
+      "passed": true,
+      "detail": "61.99"
+    },
+    {
+      "name": "dev_spot_vs_neutral",
+      "passed": true,
+      "detail": "1.50"
+    },
+    {
+      "name": "dev_spot_vs_pure_base",
+      "passed": true,
+      "detail": "3.11"
+    },
+    {
+      "name": "track2_ev_ebitda_values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track3_s2a_ev8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track3_s2a_sotp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track3_s2b_ev8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track3_s2b_sotp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track4_dcf_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "track5_direct_values",
+      "passed": true,
+      "detail": "51.67, 53.29"
+    },
+    {
+      "name": "track5_op_roe_actual",
+      "passed": true,
+      "detail": "30.15"
+    },
+    {
+      "name": "track5_stripped_converges",
+      "passed": true,
+      "detail": "58.36, 64.11"
+    },
+    {
+      "name": "ref_kill_floor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ref_defense_floor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ref_ch2_base",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ref_bull_zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "spot_irr0_match_s2a_pe12",
+      "passed": true,
+      "detail": "-0.53 vs -0.53"
+    },
+    {
+      "name": "spot_irr10_match_s2a_pe12",
+      "passed": true,
+      "detail": "-0.69 vs -0.69"
+    },
+    {
+      "name": "spot_irr0_match_s2a_ev8_t2p",
+      "passed": true,
+      "detail": "8.80 vs 8.80"
+    },
+    {
+      "name": "spot_irr10_match_s2a_ev8_t2p",
+      "passed": true,
+      "detail": "8.66 vs 8.66"
+    },
+    {
+      "name": "spot_irr0_match_s2a_sotp",
+      "passed": true,
+      "detail": "10.86 vs 10.86"
+    },
+    {
+      "name": "spot_irr10_match_s2a_sotp",
+      "passed": true,
+      "detail": "10.72 vs 10.72"
+    },
+    {
+      "name": "spot_irr0_match_s2b_pe12",
+      "passed": true,
+      "detail": "1.31 vs 1.32"
+    },
+    {
+      "name": "spot_irr10_match_s2b_pe12",
+      "passed": true,
+      "detail": "1.08 vs 1.08"
+    },
+    {
+      "name": "spot_irr0_match_s2b_ev8_t2p",
+      "passed": true,
+      "detail": "9.21 vs 9.22"
+    },
+    {
+      "name": "spot_irr10_match_s2b_ev8_t2p",
+      "passed": true,
+      "detail": "9.00 vs 9.00"
+    },
+    {
+      "name": "spot_irr0_match_s2b_sotp",
+      "passed": true,
+      "detail": "11.36 vs 11.36"
+    },
+    {
+      "name": "spot_irr10_match_s2b_sotp",
+      "passed": true,
+      "detail": "11.15 vs 11.15"
+    },
+    {
+      "name": "spot_irr0_match_s3_pe12",
+      "passed": true,
+      "detail": "-16.27 vs -16.27"
+    },
+    {
+      "name": "spot_irr10_match_s3_pe12",
+      "passed": true,
+      "detail": "-16.34 vs -16.35"
+    },
+    {
+      "name": "spot_irr0_match_s3_ev8_t2p",
+      "passed": true,
+      "detail": "-4.36 vs -4.36"
+    },
+    {
+      "name": "spot_irr10_match_s3_ev8_t2p",
+      "passed": true,
+      "detail": "-4.42 vs -4.42"
+    },
+    {
+      "name": "spot_irr0_match_s3_sotp",
+      "passed": true,
+      "detail": "-12.00 vs -12.00"
+    },
+    {
+      "name": "spot_irr10_match_s3_sotp",
+      "passed": true,
+      "detail": "-12.07 vs -12.07"
+    }
+  ]
+}

@@ -1,0 +1,2262 @@
+{
+  "company": "阳光电源股份有限公司",
+  "ticker": "300274.SZ",
+  "chapter": "第4章：估值体系、现价反推、防双计SOTP与全球光储龙头统一口径横比",
+  "benchmark_date": "2026-12-29",
+  "summary": {
+    "total_checks": 168,
+    "passed": 168,
+    "failed": 0
+  },
+  "history_quantiles": {
+    "All_15Y_2011_2026": {
+      "PE_TTM": {
+        "n": 182,
+        "min": "9.54",
+        "p10": "14.21",
+        "p25": "18.86",
+        "median": "26.72",
+        "p75": "48.48",
+        "max": "136.82",
+        "current": "15.81",
+        "pct_rank": "14.84"
+      },
+      "PB": {
+        "n": 182,
+        "min": "1.13",
+        "p10": "1.79",
+        "p25": "2.50",
+        "median": "4.20",
+        "p75": "6.58",
+        "max": "22.01",
+        "current": "2.62",
+        "pct_rank": "27.47"
+      },
+      "PS": {
+        "n": 182,
+        "min": "1.07",
+        "p10": "1.49",
+        "p25": "2.12",
+        "median": "3.06",
+        "p75": "4.49",
+        "max": "11.89",
+        "current": "1.80",
+        "pct_rank": "18.68"
+      }
+    },
+    "Last_10Y_2017_2026": {
+      "PE_TTM": {
+        "n": 120,
+        "min": "9.54",
+        "p10": "12.82",
+        "p25": "16.55",
+        "median": "23.06",
+        "p75": "34.95",
+        "max": "136.82",
+        "current": "15.81",
+        "pct_rank": "22.50"
+      },
+      "PB": {
+        "n": 120,
+        "min": "1.13",
+        "p10": "1.82",
+        "p25": "2.49",
+        "median": "4.27",
+        "p75": "7.61",
+        "max": "22.01",
+        "current": "2.62",
+        "pct_rank": "26.67"
+      },
+      "PS": {
+        "n": 120,
+        "min": "1.07",
+        "p10": "1.28",
+        "p25": "1.65",
+        "median": "2.43",
+        "p75": "3.98",
+        "max": "11.89",
+        "current": "1.80",
+        "pct_rank": "28.33"
+      }
+    },
+    "Last_6Y_2021_2026": {
+      "PE_TTM": {
+        "n": 72,
+        "min": "9.81",
+        "p10": "13.32",
+        "p25": "15.31",
+        "median": "23.89",
+        "p75": "73.90",
+        "max": "136.82",
+        "current": "15.81",
+        "pct_rank": "26.39"
+      },
+      "PB": {
+        "n": 72,
+        "min": "2.62",
+        "p10": "3.51",
+        "p25": "4.67",
+        "median": "6.58",
+        "p75": "9.90",
+        "max": "22.01",
+        "current": "2.62",
+        "pct_rank": "1.39"
+      },
+      "PS": {
+        "n": 72,
+        "min": "1.49",
+        "p10": "1.79",
+        "p25": "2.03",
+        "median": "3.36",
+        "p75": "5.36",
+        "max": "11.89",
+        "current": "1.80",
+        "pct_rank": "12.50"
+      }
+    }
+  },
+  "history_milestones": {
+    "2012_double_antidump_bottom": {
+      "date": "2012-11-30",
+      "close_unadj": "6.860",
+      "shares": "322560000",
+      "mv_100m": "22.13",
+      "q_ref": "2012-09-30",
+      "ttm_rev_100m": "9.05",
+      "ttm_np_100m": "1.24",
+      "eq_p_100m": "18.41",
+      "pe_ttm": "17.92",
+      "pb": "1.20",
+      "ps": "2.45"
+    },
+    "2018_531_pb_bottom": {
+      "date": "2018-10-31",
+      "close_unadj": "5.850",
+      "shares": "1451648600",
+      "mv_100m": "84.92",
+      "q_ref": "2018-09-30",
+      "ttm_rev_100m": "78.89",
+      "ttm_np_100m": "8.80",
+      "eq_p_100m": "75.34",
+      "pe_ttm": "9.65",
+      "pb": "1.13",
+      "ps": "1.08"
+    },
+    "2021_storage_pb_peak": {
+      "date": "2021-07-30",
+      "close_unadj": "167.800",
+      "shares": "1456939350",
+      "mv_100m": "2444.74",
+      "q_ref": "2021-06-30",
+      "ttm_rev_100m": "205.54",
+      "ttm_np_100m": "22.65",
+      "eq_p_100m": "111.06",
+      "pe_ttm": "107.93",
+      "pb": "22.01",
+      "ps": "11.89"
+    },
+    "2021_storage_pe_peak": {
+      "date": "2021-12-31",
+      "close_unadj": "145.800",
+      "shares": "1485215984",
+      "mv_100m": "2165.44",
+      "q_ref": "2021-12-31",
+      "ttm_rev_100m": "241.37",
+      "ttm_np_100m": "15.83",
+      "eq_p_100m": "156.55",
+      "pe_ttm": "136.82",
+      "pb": "13.83",
+      "ps": "8.97"
+    },
+    "2024_cycle_pe_trough": {
+      "date": "2024-08-30",
+      "close_unadj": "77.000",
+      "shares": "2073211424",
+      "mv_100m": "1596.37",
+      "q_ref": "2024-06-30",
+      "ttm_rev_100m": "746.48",
+      "ttm_np_100m": "100.45",
+      "eq_p_100m": "314.17",
+      "pe_ttm": "15.89",
+      "pb": "5.08",
+      "ps": "2.14"
+    },
+    "2025_peak_mv": {
+      "date": "2025-10-31",
+      "close_unadj": "189.800",
+      "shares": "2073211424",
+      "mv_100m": "3934.96",
+      "q_ref": "2025-09-30",
+      "ttm_rev_100m": "943.13",
+      "ttm_np_100m": "153.18",
+      "eq_p_100m": "449.65",
+      "pe_ttm": "25.69",
+      "pb": "8.75",
+      "ps": "4.17"
+    },
+    "2026_05_close_high": {
+      "date": "2026-05-29",
+      "close_unadj": "177.990",
+      "shares": "2073211424",
+      "mv_100m": "3690.11",
+      "q_ref": "2026-03-31",
+      "ttm_rev_100m": "857.09",
+      "ttm_np_100m": "119.26",
+      "eq_p_100m": "486.61",
+      "pe_ttm": "30.94",
+      "pb": "7.58",
+      "ps": "4.31"
+    },
+    "2026_12_29_current": {
+      "date": "2026-12-29",
+      "close_unadj": "62.37",
+      "shares": "2073211424",
+      "mv_100m": "1293.06",
+      "q_ref": "2026-09-30",
+      "ttm_rev_100m": "716.45",
+      "ttm_np_100m": "81.79",
+      "eq_p_100m": "494.45",
+      "pe_ttm": "15.81",
+      "pb": "2.62",
+      "ps": "1.80"
+    }
+  },
+  "sotp_profit_bridge": {
+    "etr_ttm_pct": "15.71",
+    "np_p_ttm": "81.79",
+    "strip_assoc_post": "0.30",
+    "strip_inv_fv_post": "5.97",
+    "strip_net_int_post": "3.62",
+    "op_fx_fee_loss_unstripped": "10.91",
+    "core_np_a_with_sne": "71.91",
+    "sne_ttm_loss_parent_est": "-5.96",
+    "core_np_b_pure_storage_solar": "77.86",
+    "core_np_c_strict_floor": "62.21",
+    "core_np_d_fx_normalized": "82.36",
+    "ebitda_ttm_full": "111.69",
+    "ebitda_ttm_core": "97.47",
+    "ebitda_ttm_strict": "90.26"
+  },
+  "sotp_asset_layers_and_core_ev": {
+    "sne_bv_parent_26h1": "91.06",
+    "sne_val_bear_05x": "45.53",
+    "sne_val_base_07x": "63.74",
+    "sne_val_bull_10x": "91.06",
+    "tier2_pure_net_cash": "209.11",
+    "tier3_pure_net_cash": "143.39",
+    "fin_inv_pool_100pct": "46.83",
+    "fin_inv_pool_070pct": "32.78",
+    "non_core_pad_neutral": "319.68",
+    "non_core_pad_ex_sne": "255.94",
+    "parent_core_ev_neutral": "973.38",
+    "parent_core_ev_ex_sne": "1037.12",
+    "consol_core_ev_neutral": "1003.50",
+    "consol_core_ev_ex_sne": "1067.24",
+    "implied_core_pe_neutral": "12.50",
+    "implied_core_pe_ex_sne": "14.42",
+    "implied_core_ev_ebitda_ex_sne": "10.95",
+    "implied_core_ev_ebitda_nosne": "10.30",
+    "implied_option_in_price": "39.05"
+  },
+  "sotp_three_tiers": {
+    "bear_defense": {
+      "pe_mult": "8.5",
+      "core_np": "62.21",
+      "layer1_core_mfg": "528.80",
+      "layer2_sne": "45.53",
+      "layer3_net_cash": "143.39",
+      "layer4_fin_inv": "32.78",
+      "total_eq_val_ex_opt": "750.50",
+      "per_share_tot": "36.20",
+      "per_share_eff": "36.47",
+      "vs_close_pct": "-41.96"
+    },
+    "neutral_base": {
+      "pe_mult": "12.0",
+      "core_np": "77.86",
+      "layer1_core_mfg": "934.33",
+      "layer2_sne": "63.74",
+      "layer3_net_cash": "209.11",
+      "layer4_fin_inv": "46.83",
+      "total_eq_val_ex_opt": "1254.01",
+      "per_share_tot": "60.49",
+      "per_share_eff": "60.94",
+      "vs_close_pct": "-3.02"
+    },
+    "bull_restored": {
+      "pe_mult": "14.5",
+      "core_np": "82.36",
+      "layer1_core_mfg": "1194.23",
+      "layer2_sne": "91.06",
+      "layer3_net_cash": "209.11",
+      "layer4_fin_inv": "46.83",
+      "total_eq_val_ex_opt": "1541.23",
+      "per_share_tot": "74.34",
+      "per_share_eff": "74.90",
+      "vs_close_pct": "19.19"
+    }
+  },
+  "sotp_option_band": [
+    {
+      "scenario": "零期权定价",
+      "opt_val_100m": "0.00",
+      "total_val_100m": "1254.01",
+      "per_share": "60.49",
+      "vs_close_pct": "-3.02"
+    },
+    {
+      "scenario": "现价隐含水平",
+      "opt_val_100m": "39.05",
+      "total_val_100m": "1293.06",
+      "per_share": "62.37",
+      "vs_close_pct": "-0.00"
+    },
+    {
+      "scenario": "保守期权(第2章-24.15亿)",
+      "opt_val_100m": "-24.15",
+      "total_val_100m": "1229.86",
+      "per_share": "59.32",
+      "vs_close_pct": "-4.89"
+    },
+    {
+      "scenario": "半基准期权(+57.76亿)",
+      "opt_val_100m": "57.76",
+      "total_val_100m": "1311.77",
+      "per_share": "63.27",
+      "vs_close_pct": "1.45"
+    },
+    {
+      "scenario": "基准期权(第2章+115.52亿)",
+      "opt_val_100m": "115.52",
+      "total_val_100m": "1369.53",
+      "per_share": "66.06",
+      "vs_close_pct": "5.91"
+    },
+    {
+      "scenario": "乐观期权(第2章+409.37亿)",
+      "opt_val_100m": "409.37",
+      "total_val_100m": "1663.38",
+      "per_share": "80.23",
+      "vs_close_pct": "28.64"
+    }
+  ],
+  "reverse_dcf": [
+    {
+      "label": "全市值反推（TTM 轨A法定真FCFE）",
+      "target_mv": "1293.06",
+      "fcfe0": "72.92",
+      "cagr_by_wacc": {
+        "8%": "2.55",
+        "9%": "4.64",
+        "10%": "6.58",
+        "11%": "8.39"
+      },
+      "zero_growth_pv_10pct": "806.51"
+    },
+    {
+      "label": "全市值反推（TTM 轨B扣股权基金后FCFE）",
+      "target_mv": "1293.06",
+      "fcfe0": "63.07",
+      "cagr_by_wacc": {
+        "8%": "4.43",
+        "9%": "6.58",
+        "10%": "8.57",
+        "11%": "10.44"
+      },
+      "zero_growth_pv_10pct": "697.57"
+    },
+    {
+      "label": "全市值反推（TTM 轨C剔一次性激励兑付）",
+      "target_mv": "1293.06",
+      "fcfe0": "82.92",
+      "cagr_by_wacc": {
+        "8%": "0.87",
+        "9%": "2.91",
+        "10%": "4.80",
+        "11%": "6.57"
+      },
+      "zero_growth_pv_10pct": "917.12"
+    },
+    {
+      "label": "扣净现金+投资垫后反推（纯实业FCFE）",
+      "target_mv": "1037.12",
+      "fcfe0": "64.07",
+      "cagr_by_wacc": {
+        "8%": "1.36",
+        "9%": "3.42",
+        "10%": "5.32",
+        "11%": "7.10"
+      },
+      "zero_growth_pv_10pct": "708.66"
+    }
+  ],
+  "matrix_4a": [
+    {
+      "layer": "极严苛底线：核心62.21 + 0.5x新能源45.53 + T3_Pure143.39 + 0.7x投资32.78",
+      "cells": [
+        {
+          "pe": "8",
+          "val_100m": "719.40",
+          "per_share": "34.70",
+          "vs_close_pct": "-44.36"
+        },
+        {
+          "pe": "10",
+          "val_100m": "843.82",
+          "per_share": "40.70",
+          "vs_close_pct": "-34.74"
+        },
+        {
+          "pe": "12",
+          "val_100m": "968.24",
+          "per_share": "46.70",
+          "vs_close_pct": "-25.12"
+        },
+        {
+          "pe": "15",
+          "val_100m": "1154.88",
+          "per_share": "55.70",
+          "vs_close_pct": "-10.69"
+        }
+      ]
+    },
+    {
+      "layer": "保守不拆：合并核心71.91 + TierII_Pure209.11 + 投资46.83",
+      "cells": [
+        {
+          "pe": "8",
+          "val_100m": "831.19",
+          "per_share": "40.09",
+          "vs_close_pct": "-35.72"
+        },
+        {
+          "pe": "10",
+          "val_100m": "975.00",
+          "per_share": "47.03",
+          "vs_close_pct": "-24.60"
+        },
+        {
+          "pe": "12",
+          "val_100m": "1118.81",
+          "per_share": "53.97",
+          "vs_close_pct": "-13.48"
+        },
+        {
+          "pe": "15",
+          "val_100m": "1334.53",
+          "per_share": "64.37",
+          "vs_close_pct": "3.21"
+        }
+      ]
+    },
+    {
+      "layer": "中性基准：纯光储77.86 + 0.7x新能源63.74 + T2_Pure209.11 + 投资46.83",
+      "cells": [
+        {
+          "pe": "8",
+          "val_100m": "942.57",
+          "per_share": "45.46",
+          "vs_close_pct": "-27.11"
+        },
+        {
+          "pe": "10",
+          "val_100m": "1098.29",
+          "per_share": "52.98",
+          "vs_close_pct": "-15.06"
+        },
+        {
+          "pe": "12",
+          "val_100m": "1254.01",
+          "per_share": "60.49",
+          "vs_close_pct": "-3.02"
+        },
+        {
+          "pe": "15",
+          "val_100m": "1487.60",
+          "per_share": "71.75",
+          "vs_close_pct": "15.04"
+        }
+      ]
+    },
+    {
+      "layer": "景气修复：正常化82.36 + 1.0x新能源91.06 + T2_Pure209.11 + 投资46.83",
+      "cells": [
+        {
+          "pe": "8",
+          "val_100m": "1005.89",
+          "per_share": "48.52",
+          "vs_close_pct": "-22.21"
+        },
+        {
+          "pe": "10",
+          "val_100m": "1170.61",
+          "per_share": "56.46",
+          "vs_close_pct": "-9.47"
+        },
+        {
+          "pe": "12",
+          "val_100m": "1335.33",
+          "per_share": "64.41",
+          "vs_close_pct": "3.27"
+        },
+        {
+          "pe": "15",
+          "val_100m": "1582.41",
+          "per_share": "76.33",
+          "vs_close_pct": "22.38"
+        }
+      ]
+    }
+  ],
+  "matrix_4b": [
+    {
+      "wacc_pct": "8",
+      "cells": [
+        {
+          "cagr_pct": "-3",
+          "pv_100m": "846.81",
+          "per_share": "40.85",
+          "vs_close_pct": "-34.51"
+        },
+        {
+          "cagr_pct": "0",
+          "pv_100m": "1063.49",
+          "per_share": "51.30",
+          "vs_close_pct": "-17.75"
+        },
+        {
+          "cagr_pct": "3",
+          "pv_100m": "1338.74",
+          "per_share": "64.57",
+          "vs_close_pct": "3.53"
+        },
+        {
+          "cagr_pct": "6",
+          "pv_100m": "1687.20",
+          "per_share": "81.38",
+          "vs_close_pct": "30.48"
+        }
+      ]
+    },
+    {
+      "wacc_pct": "9",
+      "cells": [
+        {
+          "cagr_pct": "-3",
+          "pv_100m": "736.81",
+          "per_share": "35.54",
+          "vs_close_pct": "-43.02"
+        },
+        {
+          "cagr_pct": "0",
+          "pv_100m": "916.81",
+          "per_share": "44.22",
+          "vs_close_pct": "-29.10"
+        },
+        {
+          "cagr_pct": "3",
+          "pv_100m": "1144.36",
+          "per_share": "55.20",
+          "vs_close_pct": "-11.50"
+        },
+        {
+          "cagr_pct": "6",
+          "pv_100m": "1431.24",
+          "per_share": "69.03",
+          "vs_close_pct": "10.69"
+        }
+      ]
+    },
+    {
+      "wacc_pct": "10",
+      "cells": [
+        {
+          "cagr_pct": "-3",
+          "pv_100m": "653.73",
+          "per_share": "31.53",
+          "vs_close_pct": "-49.44"
+        },
+        {
+          "cagr_pct": "0",
+          "pv_100m": "806.51",
+          "per_share": "38.90",
+          "vs_close_pct": "-37.63"
+        },
+        {
+          "cagr_pct": "3",
+          "pv_100m": "998.75",
+          "per_share": "48.17",
+          "vs_close_pct": "-22.76"
+        },
+        {
+          "cagr_pct": "6",
+          "pv_100m": "1240.10",
+          "per_share": "59.82",
+          "vs_close_pct": "-4.10"
+        }
+      ]
+    },
+    {
+      "wacc_pct": "11",
+      "cells": [
+        {
+          "cagr_pct": "-3",
+          "pv_100m": "588.65",
+          "per_share": "28.39",
+          "vs_close_pct": "-54.48"
+        },
+        {
+          "cagr_pct": "0",
+          "pv_100m": "720.50",
+          "per_share": "34.75",
+          "vs_close_pct": "-44.28"
+        },
+        {
+          "cagr_pct": "3",
+          "pv_100m": "885.64",
+          "per_share": "42.72",
+          "vs_close_pct": "-31.51"
+        },
+        {
+          "cagr_pct": "6",
+          "pv_100m": "1092.12",
+          "per_share": "52.68",
+          "vs_close_pct": "-15.54"
+        }
+      ]
+    }
+  ],
+  "matrix_4c": [
+    {
+      "rev_100m": "550",
+      "cells": [
+        {
+          "npm_pct": "8",
+          "core_np_100m": "44.00",
+          "implied_core_pe": "22.12",
+          "ref_ps_12x": "40.89"
+        },
+        {
+          "npm_pct": "11",
+          "core_np_100m": "60.50",
+          "implied_core_pe": "16.09",
+          "ref_ps_12x": "50.44"
+        },
+        {
+          "npm_pct": "14",
+          "core_np_100m": "77.00",
+          "implied_core_pe": "12.64",
+          "ref_ps_12x": "59.99"
+        },
+        {
+          "npm_pct": "17",
+          "core_np_100m": "93.50",
+          "implied_core_pe": "10.41",
+          "ref_ps_12x": "69.54"
+        }
+      ]
+    },
+    {
+      "rev_100m": "700",
+      "cells": [
+        {
+          "npm_pct": "8",
+          "core_np_100m": "56.00",
+          "implied_core_pe": "17.38",
+          "ref_ps_12x": "47.83"
+        },
+        {
+          "npm_pct": "11",
+          "core_np_100m": "77.00",
+          "implied_core_pe": "12.64",
+          "ref_ps_12x": "59.99"
+        },
+        {
+          "npm_pct": "14",
+          "core_np_100m": "98.00",
+          "implied_core_pe": "9.93",
+          "ref_ps_12x": "72.14"
+        },
+        {
+          "npm_pct": "17",
+          "core_np_100m": "119.00",
+          "implied_core_pe": "8.18",
+          "ref_ps_12x": "84.30"
+        }
+      ]
+    },
+    {
+      "rev_100m": "850",
+      "cells": [
+        {
+          "npm_pct": "8",
+          "core_np_100m": "68.00",
+          "implied_core_pe": "14.31",
+          "ref_ps_12x": "54.78"
+        },
+        {
+          "npm_pct": "11",
+          "core_np_100m": "93.50",
+          "implied_core_pe": "10.41",
+          "ref_ps_12x": "69.54"
+        },
+        {
+          "npm_pct": "14",
+          "core_np_100m": "119.00",
+          "implied_core_pe": "8.18",
+          "ref_ps_12x": "84.30"
+        },
+        {
+          "npm_pct": "17",
+          "core_np_100m": "144.50",
+          "implied_core_pe": "6.74",
+          "ref_ps_12x": "99.06"
+        }
+      ]
+    },
+    {
+      "rev_100m": "1000",
+      "cells": [
+        {
+          "npm_pct": "8",
+          "core_np_100m": "80.00",
+          "implied_core_pe": "12.17",
+          "ref_ps_12x": "61.72"
+        },
+        {
+          "npm_pct": "11",
+          "core_np_100m": "110.00",
+          "implied_core_pe": "8.85",
+          "ref_ps_12x": "79.09"
+        },
+        {
+          "npm_pct": "14",
+          "core_np_100m": "140.00",
+          "implied_core_pe": "6.95",
+          "ref_ps_12x": "96.45"
+        },
+        {
+          "npm_pct": "17",
+          "core_np_100m": "170.00",
+          "implied_core_pe": "5.73",
+          "ref_ps_12x": "113.82"
+        }
+      ]
+    }
+  ],
+  "global_peers_13": [
+    {
+      "id": "SUNGROW",
+      "name": "阳光电源",
+      "ticker": "300274.SZ",
+      "market": "A",
+      "mv_cny": "1293.06",
+      "ev_cny": "1100.05",
+      "broad_cash_cny": "312.04",
+      "debt_cny": "88.90",
+      "net_debt_cny": "-223.14",
+      "eq_p_cny": "494.45",
+      "rev_ttm_cny": "716.45",
+      "gp_ttm_cny": "216.20",
+      "gm_pct": "30.18",
+      "np_p_ttm_cny": "81.79",
+      "op_profit_cny": "95.56",
+      "ebit_cny": "97.80",
+      "da_cny": "13.89",
+      "ebitda_cny": "111.69",
+      "da_to_rev_pct": "1.94",
+      "pe_ttm": "15.81",
+      "ex_cash_pe": "13.08",
+      "pb": "2.62",
+      "roe_pct": "16.54",
+      "ic_cny": "301.43",
+      "roic_pct": "27.35",
+      "ev_ebitda": "9.85",
+      "ocf_cny": "106.52",
+      "capex_cny": "29.86",
+      "fcf_cny": "76.65",
+      "fcf_yield_pct": "5.93",
+      "nd_ebitda": "-2.00",
+      "rd_pct": "6.00",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "DEYE",
+      "name": "德业股份",
+      "ticker": "605117.SH",
+      "market": "A",
+      "mv_cny": "777.34",
+      "ev_cny": "681.10",
+      "broad_cash_cny": "110.73",
+      "debt_cny": "14.34",
+      "net_debt_cny": "-96.39",
+      "eq_p_cny": "110.15",
+      "rev_ttm_cny": "205.57",
+      "gp_ttm_cny": "75.13",
+      "gm_pct": "36.55",
+      "np_p_ttm_cny": "50.96",
+      "op_profit_cny": "58.59",
+      "ebit_cny": "58.77",
+      "da_cny": "3.06",
+      "ebitda_cny": "61.83",
+      "da_to_rev_pct": "1.49",
+      "pe_ttm": "15.25",
+      "ex_cash_pe": "13.36",
+      "pb": "7.06",
+      "roe_pct": "46.27",
+      "ic_cny": "13.91",
+      "roic_pct": "368.29",
+      "ev_ebitda": "11.02",
+      "ocf_cny": "84.41",
+      "capex_cny": "15.07",
+      "fcf_cny": "69.34",
+      "fcf_yield_pct": "8.92",
+      "nd_ebitda": "-1.56",
+      "rd_pct": "3.92",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "GINLONG",
+      "name": "锦浪科技",
+      "ticker": "300763.SZ",
+      "market": "A",
+      "mv_cny": "148.76",
+      "ev_cny": "182.91",
+      "broad_cash_cny": "30.09",
+      "debt_cny": "64.24",
+      "net_debt_cny": "34.15",
+      "eq_p_cny": "96.08",
+      "rev_ttm_cny": "73.08",
+      "gp_ttm_cny": "23.86",
+      "gm_pct": "32.65",
+      "np_p_ttm_cny": "4.37",
+      "op_profit_cny": "5.15",
+      "ebit_cny": "7.03",
+      "da_cny": "8.61",
+      "ebitda_cny": "15.63",
+      "da_to_rev_pct": "11.78",
+      "pe_ttm": "34.07",
+      "ex_cash_pe": "34.07",
+      "pb": "1.55",
+      "roe_pct": "4.54",
+      "ic_cny": "130.23",
+      "roic_pct": "4.75",
+      "ev_ebitda": "11.70",
+      "ocf_cny": "20.93",
+      "capex_cny": "1.84",
+      "fcf_cny": "19.08",
+      "fcf_yield_pct": "12.83",
+      "nd_ebitda": "2.18",
+      "rd_pct": "8.35",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "GOODWE",
+      "name": "固德威",
+      "ticker": "688390.SH",
+      "market": "A",
+      "mv_cny": "91.39",
+      "ev_cny": "83.79",
+      "broad_cash_cny": "24.43",
+      "debt_cny": "15.81",
+      "net_debt_cny": "-8.63",
+      "eq_p_cny": "32.33",
+      "rev_ttm_cny": "121.93",
+      "gp_ttm_cny": "28.22",
+      "gm_pct": "23.15",
+      "np_p_ttm_cny": "4.85",
+      "op_profit_cny": "3.49",
+      "ebit_cny": "3.81",
+      "da_cny": "2.12",
+      "ebitda_cny": "5.92",
+      "da_to_rev_pct": "1.74",
+      "pe_ttm": "18.85",
+      "ex_cash_pe": "17.07",
+      "pb": "2.83",
+      "roe_pct": "15.00",
+      "ic_cny": "24.72",
+      "roic_pct": "15.39",
+      "ev_ebitda": "14.15",
+      "ocf_cny": "14.51",
+      "capex_cny": "2.70",
+      "fcf_cny": "11.81",
+      "fcf_yield_pct": "12.92",
+      "nd_ebitda": "-1.46",
+      "rd_pct": "5.56",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "SINENG",
+      "name": "上能电气",
+      "ticker": "300827.SZ",
+      "market": "A",
+      "mv_cny": "119.86",
+      "ev_cny": "107.59",
+      "broad_cash_cny": "37.53",
+      "debt_cny": "25.25",
+      "net_debt_cny": "-12.29",
+      "eq_p_cny": "44.94",
+      "rev_ttm_cny": "68.08",
+      "gp_ttm_cny": "16.54",
+      "gm_pct": "24.29",
+      "np_p_ttm_cny": "5.52",
+      "op_profit_cny": "6.15",
+      "ebit_cny": "6.61",
+      "da_cny": "1.10",
+      "ebitda_cny": "7.71",
+      "da_to_rev_pct": "1.62",
+      "pe_ttm": "21.72",
+      "ex_cash_pe": "19.49",
+      "pb": "2.67",
+      "roe_pct": "12.28",
+      "ic_cny": "32.67",
+      "roic_pct": "18.19",
+      "ev_ebitda": "13.95",
+      "ocf_cny": "3.55",
+      "capex_cny": "6.76",
+      "fcf_cny": "-3.20",
+      "fcf_yield_pct": "-2.67",
+      "nd_ebitda": "-1.59",
+      "rd_pct": "5.43",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "HYPERSTRONG",
+      "name": "海博思创",
+      "ticker": "688411.SH",
+      "market": "A",
+      "mv_cny": "229.04",
+      "ev_cny": "219.19",
+      "broad_cash_cny": "30.77",
+      "debt_cny": "20.78",
+      "net_debt_cny": "-9.99",
+      "eq_p_cny": "57.02",
+      "rev_ttm_cny": "151.34",
+      "gp_ttm_cny": "32.17",
+      "gm_pct": "21.25",
+      "np_p_ttm_cny": "14.84",
+      "op_profit_cny": "17.80",
+      "ebit_cny": "17.98",
+      "da_cny": "1.28",
+      "ebitda_cny": "19.26",
+      "da_to_rev_pct": "0.84",
+      "pe_ttm": "15.43",
+      "ex_cash_pe": "14.76",
+      "pb": "4.02",
+      "roe_pct": "26.04",
+      "ic_cny": "47.17",
+      "roic_pct": "31.97",
+      "ev_ebitda": "11.38",
+      "ocf_cny": "4.00",
+      "capex_cny": "9.49",
+      "fcf_cny": "-5.49",
+      "fcf_yield_pct": "-2.40",
+      "nd_ebitda": "-0.52",
+      "rd_pct": "2.53",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "CSI_SOLAR",
+      "name": "阿特斯",
+      "ticker": "688472.SH",
+      "market": "A",
+      "mv_cny": "229.52",
+      "ev_cny": "312.05",
+      "broad_cash_cny": "90.72",
+      "debt_cny": "172.72",
+      "net_debt_cny": "82.01",
+      "eq_p_cny": "219.10",
+      "rev_ttm_cny": "276.32",
+      "gp_ttm_cny": "31.23",
+      "gm_pct": "11.30",
+      "np_p_ttm_cny": "-0.68",
+      "op_profit_cny": "2.32",
+      "ebit_cny": "9.93",
+      "da_cny": "30.82",
+      "ebitda_cny": "40.75",
+      "da_to_rev_pct": "11.16",
+      "pe_ttm": "N/M",
+      "ex_cash_pe": "N/M",
+      "pb": "1.05",
+      "roe_pct": "-0.31",
+      "ic_cny": "301.63",
+      "roic_pct": "2.30",
+      "ev_ebitda": "7.66",
+      "ocf_cny": "14.86",
+      "capex_cny": "39.72",
+      "fcf_cny": "-24.86",
+      "fcf_yield_pct": "-10.83",
+      "nd_ebitda": "2.01",
+      "rd_pct": "2.06",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "CATL",
+      "name": "宁德时代",
+      "ticker": "300750.SZ",
+      "market": "A",
+      "mv_cny": "9564.99",
+      "ev_cny": "7517.99",
+      "broad_cash_cny": "4325.94",
+      "debt_cny": "1915.58",
+      "net_debt_cny": "-2410.35",
+      "eq_p_cny": "3868.81",
+      "rev_ttm_cny": "5827.67",
+      "gp_ttm_cny": "1401.16",
+      "gm_pct": "24.04",
+      "np_p_ttm_cny": "876.97",
+      "op_profit_cny": "1098.99",
+      "ebit_cny": "1129.21",
+      "da_cny": "316.79",
+      "ebitda_cny": "1446.00",
+      "da_to_rev_pct": "5.44",
+      "pe_ttm": "10.91",
+      "ex_cash_pe": "8.16",
+      "pb": "2.47",
+      "roe_pct": "22.67",
+      "ic_cny": "1821.81",
+      "roic_pct": "53.04",
+      "ev_ebitda": "5.20",
+      "ocf_cny": "1141.85",
+      "capex_cny": "544.24",
+      "fcf_cny": "597.61",
+      "fcf_yield_pct": "6.25",
+      "nd_ebitda": "-1.67",
+      "rd_pct": "4.39",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "EVE",
+      "name": "亿纬锂能",
+      "ticker": "300014.SZ",
+      "market": "A",
+      "mv_cny": "875.37",
+      "ev_cny": "1063.62",
+      "broad_cash_cny": "163.45",
+      "debt_cny": "349.33",
+      "net_debt_cny": "185.89",
+      "eq_p_cny": "513.31",
+      "rev_ttm_cny": "898.58",
+      "gp_ttm_cny": "133.69",
+      "gm_pct": "14.88",
+      "np_p_ttm_cny": "65.59",
+      "op_profit_cny": "70.34",
+      "ebit_cny": "76.74",
+      "da_cny": "33.88",
+      "ebitda_cny": "110.61",
+      "da_to_rev_pct": "3.77",
+      "pe_ttm": "13.35",
+      "ex_cash_pe": "13.35",
+      "pb": "1.71",
+      "roe_pct": "12.78",
+      "ic_cny": "701.57",
+      "roic_pct": "10.33",
+      "ev_ebitda": "9.62",
+      "ocf_cny": "42.86",
+      "capex_cny": "112.07",
+      "fcf_cny": "-69.20",
+      "fcf_yield_pct": "-7.91",
+      "nd_ebitda": "1.68",
+      "rd_pct": "4.38",
+      "rd_cap_rate_pct": "6.76",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "ENPH",
+      "name": "Enphase Energy",
+      "ticker": "ENPH",
+      "market": "US",
+      "mv_cny": "196.10",
+      "ev_cny": "174.84",
+      "broad_cash_cny": "62.44",
+      "debt_cny": "41.18",
+      "net_debt_cny": "-21.26",
+      "eq_p_cny": "83.22",
+      "rev_ttm_cny": "81.17",
+      "gp_ttm_cny": "37.16",
+      "gm_pct": "45.78",
+      "np_p_ttm_cny": "6.08",
+      "op_profit_cny": "3.40",
+      "ebit_cny": "5.71",
+      "da_cny": "5.46",
+      "ebitda_cny": "11.18",
+      "da_to_rev_pct": "6.73",
+      "pe_ttm": "32.24",
+      "ex_cash_pe": "28.75",
+      "pb": "2.36",
+      "roe_pct": "7.31",
+      "ic_cny": "61.96",
+      "roic_pct": "9.22",
+      "ev_ebitda": "15.64",
+      "ocf_cny": "12.79",
+      "capex_cny": "3.72",
+      "fcf_cny": "9.07",
+      "fcf_yield_pct": "4.63",
+      "nd_ebitda": "-1.90",
+      "rd_pct": "15.02",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "14.45",
+      "ex_45x": {
+        "credit_usd_m": "215.63",
+        "credit_pct_of_op": "424.63",
+        "op_ex_45x_cny": "-11.05",
+        "gm_ex_45x_pct": "27.98",
+        "ev_ebitda_ex_45x": "N/M"
+      }
+    },
+    {
+      "id": "SEDG",
+      "name": "SolarEdge",
+      "ticker": "SEDG",
+      "market": "US",
+      "mv_cny": "86.62",
+      "ev_cny": "78.55",
+      "broad_cash_cny": "34.33",
+      "debt_cny": "26.26",
+      "net_debt_cny": "-8.07",
+      "eq_p_cny": "28.36",
+      "rev_ttm_cny": "88.32",
+      "gp_ttm_cny": "23.19",
+      "gm_pct": "26.26",
+      "np_p_ttm_cny": "-15.32",
+      "op_profit_cny": "-8.13",
+      "ebit_cny": "-8.13",
+      "da_cny": "1.62",
+      "ebitda_cny": "-6.51",
+      "da_to_rev_pct": "1.83",
+      "pe_ttm": "N/M",
+      "ex_cash_pe": "N/M",
+      "pb": "3.05",
+      "roe_pct": "-54.02",
+      "ic_cny": "20.28",
+      "roic_pct": "N/M",
+      "ev_ebitda": "N/M",
+      "ocf_cny": "7.29",
+      "capex_cny": "2.27",
+      "fcf_cny": "5.03",
+      "fcf_yield_pct": "5.80",
+      "nd_ebitda": "N/M",
+      "rd_pct": "15.71",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "FLNC",
+      "name": "Fluence Energy",
+      "ticker": "FLNC",
+      "market": "US",
+      "mv_cny": "76.86",
+      "ev_cny": "83.09",
+      "broad_cash_cny": "21.92",
+      "debt_cny": "26.31",
+      "net_debt_cny": "4.39",
+      "eq_p_cny": "18.00",
+      "rev_ttm_cny": "156.39",
+      "gp_ttm_cny": "4.39",
+      "gm_pct": "2.81",
+      "np_p_ttm_cny": "-13.78",
+      "op_profit_cny": "-19.63",
+      "ebit_cny": "-18.26",
+      "da_cny": "2.80",
+      "ebitda_cny": "-15.46",
+      "da_to_rev_pct": "1.79",
+      "pe_ttm": "N/M",
+      "ex_cash_pe": "N/M",
+      "pb": "4.27",
+      "roe_pct": "-76.56",
+      "ic_cny": "24.22",
+      "roic_pct": "N/M",
+      "ev_ebitda": "N/M",
+      "ocf_cny": "-24.85",
+      "capex_cny": "2.53",
+      "fcf_cny": "-27.38",
+      "fcf_yield_pct": "-35.62",
+      "nd_ebitda": "N/M",
+      "rd_pct": "4.14",
+      "rd_cap_rate_pct": "N/M (软硬件capex含$17.6M)",
+      "amptc_45x_cny": "0.00"
+    },
+    {
+      "id": "NXT",
+      "name": "Nextracker (Nextpower)",
+      "ticker": "NXT",
+      "market": "US",
+      "mv_cny": "781.99",
+      "ev_cny": "715.96",
+      "broad_cash_cny": "69.00",
+      "debt_cny": "2.98",
+      "net_debt_cny": "-66.02",
+      "eq_p_cny": "177.27",
+      "rev_ttm_cny": "256.91",
+      "gp_ttm_cny": "84.87",
+      "gm_pct": "33.04",
+      "np_p_ttm_cny": "41.05",
+      "op_profit_cny": "48.79",
+      "ebit_cny": "50.61",
+      "da_cny": "2.76",
+      "ebitda_cny": "53.37",
+      "da_to_rev_pct": "1.07",
+      "pe_ttm": "19.05",
+      "ex_cash_pe": "17.44",
+      "pb": "4.41",
+      "roe_pct": "23.16",
+      "ic_cny": "111.25",
+      "roic_pct": "36.96",
+      "ev_ebitda": "13.41",
+      "ocf_cny": "38.45",
+      "capex_cny": "4.13",
+      "fcf_cny": "34.32",
+      "fcf_yield_pct": "4.39",
+      "nd_ebitda": "-1.24",
+      "rd_pct": "4.24",
+      "rd_cap_rate_pct": "0.00",
+      "amptc_45x_cny": "27.12",
+      "ex_45x": {
+        "credit_usd_m": "404.74",
+        "credit_pct_of_op": "55.59",
+        "op_ex_45x_cny": "21.67",
+        "gm_ex_45x_pct": "22.48",
+        "ev_ebitda_ex_45x": "27.27"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "锚校验：前序4脚本零失败",
+      "ok": true,
+      "actual": "0",
+      "expected": "0",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "锚校验：收盘价",
+      "ok": true,
+      "actual": "62.37",
+      "expected": "62.37",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "锚校验：总市值",
+      "ok": true,
+      "actual": "1293.06",
+      "expected": "1293.06",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "锚校验：TTM归母净利",
+      "ok": true,
+      "actual": "81.79",
+      "expected": "81.79",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "锚校验：Tier II-Pure + 14.03 == Tier II",
+      "ok": true,
+      "actual": "223.14",
+      "expected": "223.14",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "锚校验：阳光新能源归母净资产",
+      "ok": true,
+      "actual": "91.06",
+      "expected": "91.06",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "锚校验：True FCFE三轨",
+      "ok": true,
+      "actual": "155.84",
+      "expected": "155.84",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "历史月度观测点数",
+      "ok": true,
+      "actual": "182",
+      "expected": "182",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "历史起点日期",
+      "ok": true,
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "历史终点日期",
+      "ok": true,
+      "actual": "1",
+      "expected": "1",
+      "diff": "0",
+      "tol": "0"
+    },
+    {
+      "name": "历史终点PE-TTM一致",
+      "ok": true,
+      "actual": "15.81",
+      "expected": "15.81",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "历史终点PB一致",
+      "ok": true,
+      "actual": "2.62",
+      "expected": "2.62",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "历史终点PS一致",
+      "ok": true,
+      "actual": "1.80",
+      "expected": "1.80",
+      "diff": "0.00",
+      "tol": "0"
+    },
+    {
+      "name": "15年PE中位数",
+      "ok": true,
+      "actual": "26.72",
+      "expected": "26.72",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "15年PE现价分位(%)",
+      "ok": true,
+      "actual": "14.84",
+      "expected": "14.84",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "10年PE中位数",
+      "ok": true,
+      "actual": "23.06",
+      "expected": "23.06",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "6年PB现价分位(%)处72月最低",
+      "ok": true,
+      "actual": "1.39",
+      "expected": "1.39",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "6年PE现价分位(%)",
+      "ok": true,
+      "actual": "26.39",
+      "expected": "26.39",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "2018-10-31历史最低PB",
+      "ok": true,
+      "actual": "1.13",
+      "expected": "1.13",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "2021-07-30历史最高PB",
+      "ok": true,
+      "actual": "22.01",
+      "expected": "22.01",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "2021-12-31历史最高PE",
+      "ok": true,
+      "actual": "136.82",
+      "expected": "136.82",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "2025-10-31历史月末峰值市值",
+      "ok": true,
+      "actual": "3934.96",
+      "expected": "3934.96",
+      "diff": "0.00",
+      "tol": "0.50"
+    },
+    {
+      "name": "TTM有效税率(%)",
+      "ok": true,
+      "actual": "15.71",
+      "expected": "15.71",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "剥离：联营收益(亿)",
+      "ok": true,
+      "actual": "0.30",
+      "expected": "0.30",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "剥离：其他投资+公允税后(亿)",
+      "ok": true,
+      "actual": "5.97",
+      "expected": "5.97",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "剥离：自由现金净息税后(亿)",
+      "ok": true,
+      "actual": "3.62",
+      "expected": "3.62",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "财务费用中非现金利息净损失(汇兑/手续费,亿)",
+      "ok": true,
+      "actual": "10.91",
+      "expected": "10.91",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "口径A：合并经营核心净利(含新能源亏,亿)",
+      "ok": true,
+      "actual": "71.91",
+      "expected": "71.91",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "阳光新能源TTM归母亏损(条件测算,亿)",
+      "ok": true,
+      "actual": "-5.96",
+      "expected": "-5.96",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "口径B：纯光储核心归母净利(中性底座,亿)",
+      "ok": true,
+      "actual": "77.86",
+      "expected": "77.86",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "口径C：极严苛底线核心净利(亿)",
+      "ok": true,
+      "actual": "62.21",
+      "expected": "62.21",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "口径D：汇兑正常化景气核心净利(亿)",
+      "ok": true,
+      "actual": "82.36",
+      "expected": "82.36",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "合并TTM全口径EBITDA(26H1年化D&A,亿)",
+      "ok": true,
+      "actual": "111.69",
+      "expected": "111.69",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "合并TTM核心经营EBITDA(亿)",
+      "ok": true,
+      "actual": "97.47",
+      "expected": "97.47",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "合并TTM极严苛EBITDA(剔补助,亿)",
+      "ok": true,
+      "actual": "90.26",
+      "expected": "90.26",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "防双计校验：0.5x新能源归母扣8.94==第2章单体36.59",
+      "ok": true,
+      "actual": "36.59",
+      "expected": "36.59",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "Layer3 Tier II-Pure(亿)",
+      "ok": true,
+      "actual": "209.11",
+      "expected": "209.11",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Layer3 Tier III-Pure(亿)",
+      "ok": true,
+      "actual": "143.39",
+      "expected": "143.39",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "Layer4 非经营金融股权投资池(亿)",
+      "ok": true,
+      "actual": "46.83",
+      "expected": "46.83",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "防双计总池校验：TierII_Pure + 金融投资 == TierII + 8.57 + 24.23",
+      "ok": true,
+      "actual": "255.94",
+      "expected": "255.94",
+      "diff": "0.00",
+      "tol": "0.01"
+    },
+    {
+      "name": "现价扣新能源+净现金+投资垫后母公司Core EV(亿)",
+      "ok": true,
+      "actual": "973.38",
+      "expected": "973.38",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "现价隐含纯光储Core PE(×)",
+      "ok": true,
+      "actual": "12.50",
+      "expected": "12.50",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "现价含新能源Core PE(×)",
+      "ok": true,
+      "actual": "14.42",
+      "expected": "14.42",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "合并核心EV/核心EBITDA(含新能源,×)",
+      "ok": true,
+      "actual": "10.95",
+      "expected": "10.95",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "合并核心EV/核心EBITDA(剥新能源,×)",
+      "ok": true,
+      "actual": "10.30",
+      "expected": "10.30",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "底线防守SOTP总股权价值(亿)",
+      "ok": true,
+      "actual": "750.50",
+      "expected": "750.52",
+      "diff": "0.02",
+      "tol": "0.20"
+    },
+    {
+      "name": "中性基准SOTP总股权价值(亿)",
+      "ok": true,
+      "actual": "1254.01",
+      "expected": "1254.02",
+      "diff": "0.01",
+      "tol": "0.20"
+    },
+    {
+      "name": "景气修复SOTP总股权价值(亿)",
+      "ok": true,
+      "actual": "1541.23",
+      "expected": "1541.23",
+      "diff": "0.00",
+      "tol": "0.20"
+    },
+    {
+      "name": "现价隐含四大梦想期权定价(相对中性基准SOTP,亿)",
+      "ok": true,
+      "actual": "39.05",
+      "expected": "39.04",
+      "diff": "0.01",
+      "tol": "0.20"
+    },
+    {
+      "name": "纯实业真FCFE(剥离净息与金融投资分红,亿)",
+      "ok": true,
+      "actual": "64.07",
+      "expected": "64.07",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "WACC=9%下轨A逆向DCF隐含10年CAGR在4%-6%之间",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WACC=9%下轨C剔一次性激励隐含CAGR<6.5%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "横比：阳光电源MV(亿)",
+      "ok": true,
+      "actual": "1293.06",
+      "expected": "1293.06",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：阳光电源PE-TTM",
+      "ok": true,
+      "actual": "15.81",
+      "expected": "15.81",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：德业股份MV(亿)",
+      "ok": true,
+      "actual": "777.34",
+      "expected": "777.34",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：德业股份TTM归母净利(亿)",
+      "ok": true,
+      "actual": "50.96",
+      "expected": "50.96",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：海博思创TTM毛利率(%)",
+      "ok": true,
+      "actual": "21.25",
+      "expected": "21.25",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：海博思创TTM FCF(亿)",
+      "ok": true,
+      "actual": "-5.49",
+      "expected": "-5.49",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：宁德时代12-29 MV(亿)",
+      "ok": true,
+      "actual": "9564.99",
+      "expected": "9564.99",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "横比：宁德时代TTM FCF(亿)",
+      "ok": true,
+      "actual": "597.61",
+      "expected": "597.61",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "横比：亿纬锂能12-29 MV(亿)",
+      "ok": true,
+      "actual": "875.37",
+      "expected": "875.37",
+      "diff": "0.00",
+      "tol": "0.05"
+    },
+    {
+      "name": "横比：FLNC全经济股本MV(亿CNY)",
+      "ok": true,
+      "actual": "76.86",
+      "expected": "76.86",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：FLNC毛利率(%)",
+      "ok": true,
+      "actual": "2.81",
+      "expected": "2.81",
+      "diff": "0.00",
+      "tol": "0.02"
+    },
+    {
+      "name": "横比：NXT 45X占营业利润(%)",
+      "ok": true,
+      "actual": "55.59",
+      "expected": "55.59",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "横比：ENPH剔45X后营业利润转负(亿CNY)",
+      "ok": true,
+      "actual": "-11.05",
+      "expected": "-11.05",
+      "diff": "0.00",
+      "tol": "0.10"
+    },
+    {
+      "name": "横比：阳光D&A占营收<2%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "横比：阳光TTM FCF正且显著优于阿特斯/亿纬/海博/上能/FLNC",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SUNGROW] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SUNGROW] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SUNGROW] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SUNGROW] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SUNGROW] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[DEYE] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[DEYE] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[DEYE] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[DEYE] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[DEYE] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GINLONG] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GINLONG] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GINLONG] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GINLONG] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GINLONG] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GOODWE] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GOODWE] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GOODWE] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GOODWE] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[GOODWE] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SINENG] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SINENG] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SINENG] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SINENG] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SINENG] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[HYPERSTRONG] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[HYPERSTRONG] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[HYPERSTRONG] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[HYPERSTRONG] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[HYPERSTRONG] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CSI_SOLAR] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CSI_SOLAR] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CSI_SOLAR] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CSI_SOLAR] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CSI_SOLAR] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CATL] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CATL] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CATL] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CATL] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[CATL] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[EVE] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[EVE] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[EVE] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[EVE] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[EVE] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[ENPH] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[ENPH] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[ENPH] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[ENPH] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[ENPH] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SEDG] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SEDG] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SEDG] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SEDG] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[SEDG] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[FLNC] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[FLNC] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[FLNC] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[FLNC] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[FLNC] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[NXT] MV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[NXT] EV==MV+MI+NetDebt近似闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[NXT] FCF==OCF-Capex闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[NXT] GP==Rev*(GM/100)闭合",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13强[NXT] FCF Yield一致性",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4A第1行随PE单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4A第2行随PE单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4A第3行随PE单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4A第4行随PE单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4B第1行随CAGR单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4B第2行随CAGR单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4B第3行随CAGR单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4B第4行随CAGR单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第1行隐含PE单调递减",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第1行参考每股单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第2行隐含PE单调递减",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第2行参考每股单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第3行隐含PE单调递减",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第3行参考每股单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第4行隐含PE单调递减",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "矩阵4C第4行参考每股单调递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨A]随WACC递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨A]零增长PV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨B]随WACC递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨B]零增长PV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨C]随WACC递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[全市值反推（TTM 轨C]零增长PV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[扣净现金+投资垫后反推（]随WACC递增",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ReverseDCF[扣净现金+投资垫后反推（]零增长PV>0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "期权情景带每股价值单调递增(保守<零<现价隐含<半基准<基准<乐观)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[All_15Y_2011_2026][PE_TTM]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[All_15Y_2011_2026][PB]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[All_15Y_2011_2026][PS]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_10Y_2017_2026][PE_TTM]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_10Y_2017_2026][PB]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_10Y_2017_2026][PS]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_6Y_2021_2026][PE_TTM]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_6Y_2021_2026][PB]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "历史河道[Last_6Y_2021_2026][PS]分位单调",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "看空证伪：纯光储净利<55亿将令Core PE升穿17.7x",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "看多修复：纯光储净利达85亿×14x+中性垫319.68>72.8元",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "company": "长鑫科技集团股份有限公司",
+    "code": "688825.SH",
+    "doc": "投研总结与价值判断（零背景通俗版）",
+    "benchmark_date": "2026-12-29",
+    "decimal_precision": 28,
+    "assertions_passed": 49,
+    "assertions_failed": 0,
+    "failures": [],
+    "prior_7_scripts_assertions": {
+      "ch0_setup": 126,
+      "ch1": 226,
+      "ch2": 242,
+      "ch3": 249,
+      "ch4": 225,
+      "ch5": 213,
+      "ch6": 248
+    },
+    "prior_7_scripts_total": 1529,
+    "all_8_scripts_total_assertions": 1577
+  },
+  "anchors": {
+    "close_20261229": "36.67",
+    "total_shares_yi": "678.8410",
+    "mcap_yi": "24893.10",
+    "mcap_usd_yi": "3715.28",
+    "ipo_price": "8.66",
+    "ipo_mcap_yi": "5878.76",
+    "post_ipo_high": "61.80",
+    "drawdown_from_high_pct": "-40.66",
+    "bvps_26q3": "3.7840",
+    "bvps_26ye_s2": "4.5171"
+  },
+  "neutral_value_verdict": {
+    "static_kill_base_yi": "5066.13",
+    "static_kill_base_ps": "7.46",
+    "static_ch4_base_yi": "5366.07",
+    "static_ch4_base_ps": "7.90",
+    "transition_excess_pv": {
+      "wacc_pct": "9.50",
+      "steady_fcfe_annual_yi": "329.84",
+      "q4_26_s2_par_yi": "420.20",
+      "pv_26q4_excess_yi": "337.74",
+      "pv_27_excess_yi": "393.76",
+      "pv_28_excess_yi": "64.58",
+      "pv_29_excess_yi": "82.17",
+      "pv_excess_total_yi": "878.25",
+      "pv_excess_total_ps": "1.29"
+    },
+    "main_neutral_yi": "5944.38",
+    "main_neutral_ps": "8.76",
+    "ch4_plus_excess_yi": "6244.32",
+    "ch4_plus_excess_ps": "9.20",
+    "dynamic_neutral_range_ps": "8.00-10.50",
+    "vs_close_premium_pct": "318.77",
+    "close_over_neutral_mult": "4.19",
+    "downside_to_neutral_pct": "-76.12",
+    "neutral_vs_ipo_pct": "1.12"
+  },
+  "five_rulers_cross_check": {
+    "ruler1_dynamic_sotp_ps": "8.76-9.20",
+    "ruler2_s2_exit_pv_15x_ps": "8.56",
+    "ruler2_s2_exit_pv_18x_ps": "10.21",
+    "ruler2_s2_exit_pv_20x_ps": "11.31",
+    "ruler3_dcf_2stage_low_yi": "6431.32",
+    "ruler3_dcf_2stage_low_ps": "9.47",
+    "ruler3_dcf_2stage_high_yi": "7278.10",
+    "ruler3_dcf_2stage_high_ps": "10.72",
+    "ruler4_nanya_wpm_ps": "8.38",
+    "ruler4_hynix_5y0_ps": "7.34",
+    "ruler4_hynix_rep_ps": "9.53",
+    "ruler4_mu_5y0_ps": "11.39",
+    "ruler5_pb_roe_20x_ps": "9.03",
+    "ruler5_pb_roe_23x_ps": "10.39"
+  },
+  "four_extreme_benchmarks": {
+    "cautious_winter_floor_yi": "2309.46",
+    "cautious_winter_floor_ps": "3.40",
+    "static_base_floor_ps": "7.46-7.90",
+    "optimistic_ceiling_sotp_yi": "11584.49",
+    "optimistic_ceiling_sotp_ps": "17.07",
+    "optimistic_s1_pv_18x_20x_ps": "16.93-18.72",
+    "current_price_implied_perm_fcfe_yi": "1705.77",
+    "current_price_scarcity_premium_yi": "18051.11",
+    "current_price_scarcity_premium_ps": "26.59",
+    "current_price_scarcity_premium_pct": "72.51"
+  },
+  "irr_buy_price_ladder": [
+    {
+      "buy_px": "36.67",
+      "vs_now_pct": "0.00",
+      "vs_neutral_pct": "318.77",
+      "s2_15x_irr_pct": "-32.59",
+      "s2_20x_irr_pct": "-26.02",
+      "s1_15x_irr_pct": "-20.11",
+      "s1_20x_irr_pct": "-12.49"
+    },
+    {
+      "buy_px": "25.00",
+      "vs_now_pct": "-31.82",
+      "vs_neutral_pct": "185.50",
+      "s2_15x_irr_pct": "-23.41",
+      "s2_20x_irr_pct": "-15.94",
+      "s1_15x_irr_pct": "-9.23",
+      "s1_20x_irr_pct": "-0.57"
+    },
+    {
+      "buy_px": "20.00",
+      "vs_now_pct": "-45.46",
+      "vs_neutral_pct": "128.40",
+      "s2_15x_irr_pct": "-17.49",
+      "s2_20x_irr_pct": "-9.45",
+      "s1_15x_irr_pct": "-2.22",
+      "s1_20x_irr_pct": "7.11"
+    },
+    {
+      "buy_px": "15.00",
+      "vs_now_pct": "-59.09",
+      "vs_neutral_pct": "71.30",
+      "s2_15x_irr_pct": "-9.19",
+      "s2_20x_irr_pct": "-0.34",
+      "s1_15x_irr_pct": "7.63",
+      "s1_20x_irr_pct": "17.89"
+    },
+    {
+      "buy_px": "12.00",
+      "vs_now_pct": "-67.28",
+      "vs_neutral_pct": "37.04",
+      "s2_15x_irr_pct": "-2.18",
+      "s2_20x_irr_pct": "7.36",
+      "s1_15x_irr_pct": "15.94",
+      "s1_20x_irr_pct": "26.99"
+    },
+    {
+      "buy_px": "10.00",
+      "vs_now_pct": "-72.73",
+      "vs_neutral_pct": "14.20",
+      "s2_15x_irr_pct": "3.95",
+      "s2_20x_irr_pct": "14.09",
+      "s1_15x_irr_pct": "23.20",
+      "s1_20x_irr_pct": "34.95"
+    },
+    {
+      "buy_px": "8.76",
+      "vs_now_pct": "-76.11",
+      "vs_neutral_pct": "0.04",
+      "s2_15x_irr_pct": "8.64",
+      "s2_20x_irr_pct": "19.23",
+      "s1_15x_irr_pct": "28.76",
+      "s1_20x_irr_pct": "41.04"
+    },
+    {
+      "buy_px": "8.66",
+      "vs_now_pct": "-76.38",
+      "vs_neutral_pct": "-1.10",
+      "s2_15x_irr_pct": "9.06",
+      "s2_20x_irr_pct": "19.69",
+      "s1_15x_irr_pct": "29.25",
+      "s1_20x_irr_pct": "41.58"
+    }
+  ]
+}
