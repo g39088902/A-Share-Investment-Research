@@ -1,0 +1,948 @@
+{
+  "meta": {
+    "chapter": "Chapter 4: 广州东站 166.6 亿改造全推演、土地期权与 True FCFE 周期",
+    "anchor_date": "2026-12-29",
+    "cfets_hkd_cny": 0.85475,
+    "px_a": 3.24,
+    "px_h_hkd": 2.15,
+    "px_h_cny": 1.8377,
+    "shares_post": 7050883300,
+    "mcap_all_a_yi": 228.45,
+    "mcap_mixed_yi": 208.38,
+    "mcap_all_h_yi": 129.57,
+    "proforma_equity_yi": 290.7,
+    "ch3_net_cash_tier3b_ded_lease_yi": 31.24,
+    "ch3_net_cash_tier3b_ex_lease_yi": 45.21,
+    "ch3_ttm_true_fcfe_nodbl_yi": 20.21,
+    "ch3_ttm_true_fcfe_econ_yi": 22.57,
+    "div_009_total_yi": 6.35,
+    "div_009_grgc_noncash_yi": 2.37,
+    "div_009_cash_outflow_yi": 3.98
+  },
+  "module1_east_station_protocol": {
+    "total_inv_yi": 166.6,
+    "relocation_inv_yi": 22.28,
+    "proj_co_inv_yi": 144.32,
+    "gz_all_in_yi": 120.39,
+    "gz_all_in_share_pct": 72.26,
+    "eq_basis_total_yi": 134.82,
+    "eq_pct_exact": {
+      "gz_pct": 38.64,
+      "grgc_pct": 22.73,
+      "gsrc_pct": 38.64
+    },
+    "gz_equity_concession_yi": 46.02,
+    "gsrc_equity_leverage_x": 3.35,
+    "gsrc_gross_comp_inflow_yi": 16.53,
+    "gsrc_pretax_net_cash_yi": 0.96,
+    "tax_friction_scenarios": {
+      "low_friction_60pct_bv_no_lat": {
+        "taxable_gain_yi": 6.99,
+        "tax_outflow_yi": 1.75,
+        "after_tax_net_cash_yi": -0.79
+      },
+      "mid_friction_45pct_bv_5pct_lat": {
+        "taxable_gain_yi": 9.38,
+        "tax_outflow_yi": 2.78,
+        "after_tax_net_cash_yi": -1.82
+      },
+      "high_friction_30pct_bv_10pct_lat": {
+        "taxable_gain_yi": 11.76,
+        "tax_outflow_yi": 4.05,
+        "after_tax_net_cash_yi": -3.09
+      }
+    },
+    "overrun_exposure": {
+      "+15pct": {
+        "proj_co_overrun_yi": 21.65,
+        "gsrc_3865_share_yi": 8.37
+      },
+      "+20pct": {
+        "proj_co_overrun_yi": 28.86,
+        "gsrc_3865_share_yi": 11.16
+      },
+      "+35pct": {
+        "proj_co_overrun_yi": 50.51,
+        "gsrc_3865_share_yi": 19.52
+      },
+      "+50pct": {
+        "proj_co_overrun_yi": 72.16,
+        "gsrc_3865_share_yi": 27.89
+      }
+    },
+    "preemptive_buyout_orig_basis_yi": 82.73,
+    "preemptive_buyout_pct_of_h_mcap": 63.85
+  },
+  "module2_capex_11y_and_cip": {
+    "annual_series": {
+      "FY15": {
+        "rev_yi": 157.25,
+        "ocf_yi": 22.6,
+        "capex_yi": 12.92,
+        "da_yi": 14.54,
+        "capex_to_da_pct": 88.86,
+        "capex_to_rev_pct": 8.22,
+        "simple_fcf_yi": 9.67,
+        "disp_cash_yi": 0.08,
+        "div_paid_yi": 3.55,
+        "cip_end_yi": 5.7,
+        "commit_signed_yi": 3.04,
+        "commit_total_yi": 22.72
+      },
+      "FY16": {
+        "rev_yi": 172.81,
+        "ocf_yi": 16.41,
+        "capex_yi": 19.74,
+        "da_yi": 15.65,
+        "capex_to_da_pct": 126.16,
+        "capex_to_rev_pct": 11.42,
+        "simple_fcf_yi": -3.33,
+        "disp_cash_yi": 0.18,
+        "div_paid_yi": 5.67,
+        "cip_end_yi": 7.9,
+        "commit_signed_yi": 7.69,
+        "commit_total_yi": 19.34
+      },
+      "FY17": {
+        "rev_yi": 183.31,
+        "ocf_yi": 26.35,
+        "capex_yi": 22.73,
+        "da_yi": 17.11,
+        "capex_to_da_pct": 132.85,
+        "capex_to_rev_pct": 12.4,
+        "simple_fcf_yi": 3.61,
+        "disp_cash_yi": 0.01,
+        "div_paid_yi": 5.69,
+        "cip_end_yi": 14.31,
+        "commit_signed_yi": 13.41,
+        "commit_total_yi": 18.6
+      },
+      "FY18": {
+        "rev_yi": 198.28,
+        "ocf_yi": 32.61,
+        "capex_yi": 26.83,
+        "da_yi": 16.78,
+        "capex_to_da_pct": 159.85,
+        "capex_to_rev_pct": 13.53,
+        "simple_fcf_yi": 5.78,
+        "disp_cash_yi": 5.88,
+        "div_paid_yi": 5.67,
+        "cip_end_yi": 18.28,
+        "commit_signed_yi": 8.99,
+        "commit_total_yi": 26.65
+      },
+      "FY19": {
+        "rev_yi": 211.78,
+        "ocf_yi": 23.95,
+        "capex_yi": 24.41,
+        "da_yi": 17.19,
+        "capex_to_da_pct": 142.0,
+        "capex_to_rev_pct": 11.53,
+        "simple_fcf_yi": -0.46,
+        "disp_cash_yi": 2.67,
+        "div_paid_yi": 4.25,
+        "cip_end_yi": 23.79,
+        "commit_signed_yi": 8.04,
+        "commit_total_yi": 19.82
+      },
+      "FY20": {
+        "rev_yi": 163.49,
+        "ocf_yi": 13.36,
+        "capex_yi": 8.53,
+        "da_yi": 17.47,
+        "capex_to_da_pct": 48.85,
+        "capex_to_rev_pct": 5.22,
+        "simple_fcf_yi": 4.83,
+        "disp_cash_yi": 1.65,
+        "div_paid_yi": 4.25,
+        "cip_end_yi": 27.79,
+        "commit_signed_yi": 4.44,
+        "commit_total_yi": 9.5
+      },
+      "FY21": {
+        "rev_yi": 202.06,
+        "ocf_yi": 10.02,
+        "capex_yi": 10.6,
+        "da_yi": 18.82,
+        "capex_to_da_pct": 56.34,
+        "capex_to_rev_pct": 5.25,
+        "simple_fcf_yi": -0.58,
+        "disp_cash_yi": 1.23,
+        "div_paid_yi": 0.0,
+        "cip_end_yi": 15.89,
+        "commit_signed_yi": 0.47,
+        "commit_total_yi": null
+      },
+      "FY22": {
+        "rev_yi": 199.43,
+        "ocf_yi": -1.93,
+        "capex_yi": 16.52,
+        "da_yi": 19.28,
+        "capex_to_da_pct": 85.69,
+        "capex_to_rev_pct": 8.29,
+        "simple_fcf_yi": -18.46,
+        "disp_cash_yi": 2.26,
+        "div_paid_yi": 0.12,
+        "cip_end_yi": 11.13,
+        "commit_signed_yi": 0.47,
+        "commit_total_yi": 3.2
+      },
+      "FY23": {
+        "rev_yi": 261.95,
+        "ocf_yi": 11.16,
+        "capex_yi": 10.22,
+        "da_yi": 19.55,
+        "capex_to_da_pct": 52.28,
+        "capex_to_rev_pct": 3.9,
+        "simple_fcf_yi": 0.94,
+        "disp_cash_yi": 0.71,
+        "div_paid_yi": 0.41,
+        "cip_end_yi": 5.61,
+        "commit_signed_yi": 0.61,
+        "commit_total_yi": 4.3
+      },
+      "FY24": {
+        "rev_yi": 270.9,
+        "ocf_yi": 27.1,
+        "capex_yi": 12.95,
+        "da_yi": 20.04,
+        "capex_to_da_pct": 64.61,
+        "capex_to_rev_pct": 4.78,
+        "simple_fcf_yi": 14.15,
+        "disp_cash_yi": 0.1,
+        "div_paid_yi": 3.5,
+        "cip_end_yi": 4.15,
+        "commit_signed_yi": 0.35,
+        "commit_total_yi": 3.72
+      },
+      "FY25": {
+        "rev_yi": 286.86,
+        "ocf_yi": 34.62,
+        "capex_yi": 6.86,
+        "da_yi": 19.76,
+        "capex_to_da_pct": 34.72,
+        "capex_to_rev_pct": 2.39,
+        "simple_fcf_yi": 27.75,
+        "disp_cash_yi": 4.09,
+        "div_paid_yi": 3.2,
+        "cip_end_yi": 7.14,
+        "commit_signed_yi": 1.32,
+        "commit_total_yi": 10.35
+      }
+    },
+    "cum_11y_ocf_yi": 216.26,
+    "cum_11y_capex_yi": 172.33,
+    "cum_11y_da_yi": 196.21,
+    "cum_11y_disp_yi": 18.85,
+    "avg_11y_capex_yi": 15.67,
+    "avg_5y_capex_yi": 11.43,
+    "avg_11y_da_yi": 17.84,
+    "avg_5y_da_yi": 19.49,
+    "interim_26h1_9m26": {
+      "capex_25h1_yi": 3.14,
+      "capex_26h1_yi": 5.72,
+      "capex_26h1_yoy_pct": 82.24,
+      "capex_9m25_yi": 4.25,
+      "capex_9m26_yi": 8.19,
+      "capex_9m26_yoy_pct": 92.6,
+      "q3_25_capex_yi": 1.11,
+      "q3_26_capex_yi": 2.46,
+      "cip_26h1_yi": 5.17,
+      "cip_26q3_yi": 13.42,
+      "cip_26q3_jump_yi": 8.25,
+      "commit_26h1_signed_yi": 2.4,
+      "commit_26h1_total_yi": 9.36,
+      "overhaul_25_in_yi": 20.7,
+      "overhaul_26h1_in_yi": 4.33
+    },
+    "land_benchmarks_2025": {
+      "dalang_comp_yi": 3.72,
+      "dalang_book_net_yi": 0.59,
+      "dalang_premium_pct": 534.67,
+      "baiyun_25ar_comp_yi": 4.03,
+      "ease_pay_gross_yi": 1.41,
+      "ease_pay_unit_gross_yuan_sqm": 1123.79,
+      "ease_rec_gross_yi": 2.09,
+      "ease_rec_ex_tax_yi": 1.92,
+      "ease_rec_unit_gross_yuan_sqm": 939.69,
+      "ease_rec_unit_net_yuan_sqm": 862.1,
+      "ease_rec_premium_pct": 796.44
+    }
+  },
+  "module3_closure_diversion": {
+    "gsic_fy25_yi": 25.74,
+    "gsic_26h1_ann_yi": 30.76,
+    "tt_fy25_yi": 25.15,
+    "tt_26h1_ann_yi": 27.02,
+    "core_east_rev_base_yi": 54.5,
+    "blended_contrib_margin_pct": 52.0,
+    "etr_steady_pct": 27.5,
+    "closure_sensitivity": {
+      "-5pct": {
+        "annual_rev_drop_yi": 2.73,
+        "annual_ebt_drop_yi": 1.42,
+        "annual_np_drop_yi": 1.03,
+        "four_yr_cum_np_drop_yi": 4.11,
+        "vs_halt_comp_063_x": 6.52
+      },
+      "-10pct": {
+        "annual_rev_drop_yi": 5.45,
+        "annual_ebt_drop_yi": 2.83,
+        "annual_np_drop_yi": 2.05,
+        "four_yr_cum_np_drop_yi": 8.22,
+        "vs_halt_comp_063_x": 13.05
+      },
+      "-15pct": {
+        "annual_rev_drop_yi": 8.18,
+        "annual_ebt_drop_yi": 4.25,
+        "annual_np_drop_yi": 3.08,
+        "four_yr_cum_np_drop_yi": 12.33,
+        "vs_halt_comp_063_x": 19.57
+      },
+      "-20pct": {
+        "annual_rev_drop_yi": 10.9,
+        "annual_ebt_drop_yi": 5.67,
+        "annual_np_drop_yi": 4.11,
+        "four_yr_cum_np_drop_yi": 16.44,
+        "vs_halt_comp_063_x": 26.09
+      }
+    }
+  },
+  "module4_land_options": {
+    "shipai_gfa_wan_sqm": 25.3511,
+    "shipai_tiers": {
+      "bear": {
+        "gdv_yi": 106.47,
+        "dev_cost_yi": 63.38,
+        "gross_surplus_yi": 43.1,
+        "gsrc_pretax_yi": 6.46,
+        "gsrc_aftertax_fv_yi": 4.2,
+        "gsrc_npv_yi": 2.51
+      },
+      "base": {
+        "gdv_yi": 121.69,
+        "dev_cost_yi": 60.84,
+        "gross_surplus_yi": 60.84,
+        "gsrc_pretax_yi": 15.21,
+        "gsrc_aftertax_fv_yi": 10.34,
+        "gsrc_npv_yi": 6.17
+      },
+      "bull": {
+        "gdv_yi": 139.43,
+        "dev_cost_yi": 58.31,
+        "gross_surplus_yi": 81.12,
+        "gsrc_pretax_yi": 28.39,
+        "gsrc_aftertax_fv_yi": 19.88,
+        "gsrc_npv_yi": 11.85
+      }
+    },
+    "lianquan_gfa_wan_sqm": 21.8,
+    "lianquan_tiers": {
+      "bear": {
+        "total_val_yi": 30.52,
+        "total_cost_yi": 37.0,
+        "surplus_yi": -6.48,
+        "gsrc_fv_yi": -3.24,
+        "gsrc_npv_yi": -2.11
+      },
+      "base": {
+        "total_val_yi": 41.42,
+        "total_cost_yi": 35.5,
+        "surplus_yi": 5.92,
+        "gsrc_fv_yi": 1.62,
+        "gsrc_npv_yi": 1.05
+      },
+      "bull": {
+        "total_val_yi": 50.14,
+        "total_cost_yi": 34.5,
+        "surplus_yi": 15.64,
+        "gsrc_fv_yi": 4.73,
+        "gsrc_npv_yi": 3.07
+      }
+    },
+    "tiecheng_nominal_yi": 10.45,
+    "tiecheng_book_deducted_yi": 1.7,
+    "tiecheng_gross_uplift_yi": 8.75,
+    "tiecheng_tiers": {
+      "bear": {
+        "liq_discount_pct": 60.0,
+        "gsrc_fv_yi": 3.5,
+        "gsrc_npv_yi": 2.28
+      },
+      "base": {
+        "liq_discount_pct": 45.0,
+        "gsrc_fv_yi": 4.81,
+        "gsrc_npv_yi": 3.13
+      },
+      "bull": {
+        "liq_discount_pct": 25.0,
+        "gsrc_fv_yi": 6.56,
+        "gsrc_npv_yi": 4.27
+      }
+    },
+    "summary_by_tier": {
+      "bear": {
+        "shipai_npv_yi": 2.51,
+        "lianquan_npv_yi": -2.11,
+        "tiecheng_npv_yi": 2.28,
+        "total_land_option_npv_yi": 2.68,
+        "per_share_yuan": 0.038,
+        "pct_of_h_mcap": 2.07
+      },
+      "base": {
+        "shipai_npv_yi": 6.17,
+        "lianquan_npv_yi": 1.05,
+        "tiecheng_npv_yi": 3.13,
+        "total_land_option_npv_yi": 10.35,
+        "per_share_yuan": 0.1468,
+        "pct_of_h_mcap": 7.99
+      },
+      "bull": {
+        "shipai_npv_yi": 11.85,
+        "lianquan_npv_yi": 3.07,
+        "tiecheng_npv_yi": 4.27,
+        "total_land_option_npv_yi": 19.19,
+        "per_share_yuan": 0.2722,
+        "pct_of_h_mcap": 14.81
+      }
+    }
+  },
+  "module5_dynamic_5y_fcfe": {
+    "base": {
+      "label": "基准情景（协议闭环+温和分流+常规更新）",
+      "rows": [
+        {
+          "year": "2026E",
+          "econ_ocf_yi": 31.02,
+          "reported_ocf_proxy_yi": 28.65,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 0.0,
+          "total_capex_yi": 12.0,
+          "econ_true_fcfe_yi": 19.0,
+          "div_target_yi": 6.38,
+          "cov_full_div_x": 2.98,
+          "cov_cash_div_x": 4.15,
+          "end_usable_cash_yi": 52.61,
+          "end_net_cash_tier2_yi": 38.63
+        },
+        {
+          "year": "2027E",
+          "econ_ocf_yi": 29.0,
+          "reported_ocf_proxy_yi": 26.63,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 2.5,
+          "total_capex_yi": 14.5,
+          "econ_true_fcfe_yi": 14.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 2.28,
+          "cov_cash_div_x": 3.04,
+          "end_usable_cash_yi": 60.74,
+          "end_net_cash_tier2_yi": 46.76
+        },
+        {
+          "year": "2028E",
+          "econ_ocf_yi": 27.0,
+          "reported_ocf_proxy_yi": 24.63,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 3.5,
+          "total_capex_yi": 15.5,
+          "econ_true_fcfe_yi": 11.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.81,
+          "cov_cash_div_x": 2.29,
+          "end_usable_cash_yi": 65.87,
+          "end_net_cash_tier2_yi": 51.89
+        },
+        {
+          "year": "2029E",
+          "econ_ocf_yi": 27.5,
+          "reported_ocf_proxy_yi": 25.13,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 3.0,
+          "total_capex_yi": 15.0,
+          "econ_true_fcfe_yi": 12.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.97,
+          "cov_cash_div_x": 2.54,
+          "end_usable_cash_yi": 72.0,
+          "end_net_cash_tier2_yi": 58.02
+        },
+        {
+          "year": "2030E",
+          "econ_ocf_yi": 29.5,
+          "reported_ocf_proxy_yi": 27.13,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 1.5,
+          "total_capex_yi": 13.5,
+          "econ_true_fcfe_yi": 15.98,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 2.52,
+          "cov_cash_div_x": 3.42,
+          "end_usable_cash_yi": 81.63,
+          "end_net_cash_tier2_yi": 67.65
+        }
+      ],
+      "cum_5y_econ_fcfe_yi": 73.42,
+      "cum_5y_extra_capex_yi": 10.5,
+      "cum_5y_div_yi": 31.78,
+      "end_2030_usable_cash_yi": 81.63,
+      "end_2030_net_cash_tier2_yi": 67.65,
+      "min_usable_cash_yi": 40.99
+    },
+    "bear": {
+      "label": "承压情景（关站流失15%+东站超概20%补11.2亿+濂泉垫4.5亿）",
+      "rows": [
+        {
+          "year": "2026E",
+          "econ_ocf_yi": 30.0,
+          "reported_ocf_proxy_yi": 27.63,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 0.0,
+          "total_capex_yi": 12.0,
+          "econ_true_fcfe_yi": 17.98,
+          "div_target_yi": 6.38,
+          "cov_full_div_x": 2.82,
+          "cov_cash_div_x": 3.89,
+          "end_usable_cash_yi": 51.59,
+          "end_net_cash_tier2_yi": 37.61
+        },
+        {
+          "year": "2027E",
+          "econ_ocf_yi": 26.5,
+          "reported_ocf_proxy_yi": 24.13,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 4.0,
+          "total_capex_yi": 16.0,
+          "econ_true_fcfe_yi": 10.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.65,
+          "cov_cash_div_x": 2.04,
+          "end_usable_cash_yi": 55.72,
+          "end_net_cash_tier2_yi": 41.74
+        },
+        {
+          "year": "2028E",
+          "econ_ocf_yi": 23.5,
+          "reported_ocf_proxy_yi": 21.13,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 5.0,
+          "total_capex_yi": 17.0,
+          "econ_true_fcfe_yi": 6.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.02,
+          "cov_cash_div_x": 1.03,
+          "end_usable_cash_yi": 55.85,
+          "end_net_cash_tier2_yi": 41.87
+        },
+        {
+          "year": "2029E",
+          "econ_ocf_yi": 23.5,
+          "reported_ocf_proxy_yi": 21.13,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 4.5,
+          "total_capex_yi": 16.5,
+          "econ_true_fcfe_yi": 6.98,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.1,
+          "cov_cash_div_x": 1.16,
+          "end_usable_cash_yi": 56.48,
+          "end_net_cash_tier2_yi": 42.5
+        },
+        {
+          "year": "2030E",
+          "econ_ocf_yi": 25.0,
+          "reported_ocf_proxy_yi": 22.63,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 2.2,
+          "total_capex_yi": 14.2,
+          "econ_true_fcfe_yi": 10.78,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 1.7,
+          "cov_cash_div_x": 2.11,
+          "end_usable_cash_yi": 60.91,
+          "end_net_cash_tier2_yi": 46.93
+        }
+      ],
+      "cum_5y_econ_fcfe_yi": 52.7,
+      "cum_5y_extra_capex_yi": 15.7,
+      "cum_5y_div_yi": 31.78,
+      "end_2030_usable_cash_yi": 60.91,
+      "end_2030_net_cash_tier2_yi": 46.93,
+      "min_usable_cash_yi": 40.99
+    },
+    "extreme": {
+      "label": "极致压力情景（流失20%+东站超概35%补19.5亿+濂泉6亿+回款迟滞）",
+      "rows": [
+        {
+          "year": "2026E",
+          "econ_ocf_yi": 29.0,
+          "reported_ocf_proxy_yi": 26.63,
+          "maint_capex_yi": 12.0,
+          "extra_capex_yi": 0.0,
+          "total_capex_yi": 12.0,
+          "econ_true_fcfe_yi": 16.98,
+          "div_target_yi": 6.38,
+          "cov_full_div_x": 2.66,
+          "cov_cash_div_x": 3.64,
+          "end_usable_cash_yi": 50.59,
+          "end_net_cash_tier2_yi": 36.61
+        },
+        {
+          "year": "2027E",
+          "econ_ocf_yi": 23.0,
+          "reported_ocf_proxy_yi": 20.63,
+          "maint_capex_yi": 12.5,
+          "extra_capex_yi": 6.0,
+          "total_capex_yi": 18.5,
+          "econ_true_fcfe_yi": 4.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 0.71,
+          "cov_cash_div_x": 0.53,
+          "end_usable_cash_yi": 48.72,
+          "end_net_cash_tier2_yi": 34.74
+        },
+        {
+          "year": "2028E",
+          "econ_ocf_yi": 19.5,
+          "reported_ocf_proxy_yi": 17.13,
+          "maint_capex_yi": 12.5,
+          "extra_capex_yi": 7.5,
+          "total_capex_yi": 20.0,
+          "econ_true_fcfe_yi": -0.52,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": -0.08,
+          "cov_cash_div_x": -0.73,
+          "end_usable_cash_yi": 41.85,
+          "end_net_cash_tier2_yi": 27.87
+        },
+        {
+          "year": "2029E",
+          "econ_ocf_yi": 19.5,
+          "reported_ocf_proxy_yi": 17.13,
+          "maint_capex_yi": 12.5,
+          "extra_capex_yi": 7.0,
+          "total_capex_yi": 19.5,
+          "econ_true_fcfe_yi": -0.02,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": -0.0,
+          "cov_cash_div_x": -0.6,
+          "end_usable_cash_yi": 35.48,
+          "end_net_cash_tier2_yi": 21.5
+        },
+        {
+          "year": "2030E",
+          "econ_ocf_yi": 21.0,
+          "reported_ocf_proxy_yi": 18.63,
+          "maint_capex_yi": 12.5,
+          "extra_capex_yi": 5.0,
+          "total_capex_yi": 17.5,
+          "econ_true_fcfe_yi": 3.48,
+          "div_target_yi": 6.35,
+          "cov_full_div_x": 0.55,
+          "cov_cash_div_x": 0.28,
+          "end_usable_cash_yi": 32.61,
+          "end_net_cash_tier2_yi": 18.63
+        }
+      ],
+      "cum_5y_econ_fcfe_yi": 24.4,
+      "cum_5y_extra_capex_yi": 25.5,
+      "cum_5y_div_yi": 31.78,
+      "end_2030_usable_cash_yi": 32.61,
+      "end_2030_net_cash_tier2_yi": 18.63,
+      "min_usable_cash_yi": 32.61
+    }
+  },
+  "module6_matrices": {
+    "matrix_4a_4y_ocf_vs_extra_capex": {
+      "start_26ye_usable_cash_yi": 52.61,
+      "four_yr_maint_capex_yi": 48.0,
+      "four_yr_full_div_yi": 25.38,
+      "four_yr_cash_div_yi": 15.92,
+      "grid": [
+        [
+          {
+            "ocf_yr_yi": 18.0,
+            "extra_capex_4y_yi": 0.0,
+            "cum_fcfe_4y_yi": 23.92,
+            "end_cash_2030_yi": 51.15,
+            "cov_full_div_x": 0.94,
+            "cov_cash_div_x": 0.91
+          },
+          {
+            "ocf_yr_yi": 18.0,
+            "extra_capex_4y_yi": 10.0,
+            "cum_fcfe_4y_yi": 13.92,
+            "end_cash_2030_yi": 41.15,
+            "cov_full_div_x": 0.55,
+            "cov_cash_div_x": 0.28
+          },
+          {
+            "ocf_yr_yi": 18.0,
+            "extra_capex_4y_yi": 20.0,
+            "cum_fcfe_4y_yi": 3.92,
+            "end_cash_2030_yi": 31.15,
+            "cov_full_div_x": 0.15,
+            "cov_cash_div_x": -0.35
+          },
+          {
+            "ocf_yr_yi": 18.0,
+            "extra_capex_4y_yi": 35.0,
+            "cum_fcfe_4y_yi": -11.08,
+            "end_cash_2030_yi": 16.15,
+            "cov_full_div_x": -0.44,
+            "cov_cash_div_x": -1.29
+          }
+        ],
+        [
+          {
+            "ocf_yr_yi": 23.0,
+            "extra_capex_4y_yi": 0.0,
+            "cum_fcfe_4y_yi": 43.92,
+            "end_cash_2030_yi": 71.15,
+            "cov_full_div_x": 1.73,
+            "cov_cash_div_x": 2.16
+          },
+          {
+            "ocf_yr_yi": 23.0,
+            "extra_capex_4y_yi": 10.0,
+            "cum_fcfe_4y_yi": 33.92,
+            "end_cash_2030_yi": 61.15,
+            "cov_full_div_x": 1.34,
+            "cov_cash_div_x": 1.54
+          },
+          {
+            "ocf_yr_yi": 23.0,
+            "extra_capex_4y_yi": 20.0,
+            "cum_fcfe_4y_yi": 23.92,
+            "end_cash_2030_yi": 51.15,
+            "cov_full_div_x": 0.94,
+            "cov_cash_div_x": 0.91
+          },
+          {
+            "ocf_yr_yi": 23.0,
+            "extra_capex_4y_yi": 35.0,
+            "cum_fcfe_4y_yi": 8.92,
+            "end_cash_2030_yi": 36.15,
+            "cov_full_div_x": 0.35,
+            "cov_cash_div_x": -0.03
+          }
+        ],
+        [
+          {
+            "ocf_yr_yi": 28.0,
+            "extra_capex_4y_yi": 0.0,
+            "cum_fcfe_4y_yi": 63.92,
+            "end_cash_2030_yi": 91.15,
+            "cov_full_div_x": 2.52,
+            "cov_cash_div_x": 3.42
+          },
+          {
+            "ocf_yr_yi": 28.0,
+            "extra_capex_4y_yi": 10.0,
+            "cum_fcfe_4y_yi": 53.92,
+            "end_cash_2030_yi": 81.15,
+            "cov_full_div_x": 2.12,
+            "cov_cash_div_x": 2.79
+          },
+          {
+            "ocf_yr_yi": 28.0,
+            "extra_capex_4y_yi": 20.0,
+            "cum_fcfe_4y_yi": 43.92,
+            "end_cash_2030_yi": 71.15,
+            "cov_full_div_x": 1.73,
+            "cov_cash_div_x": 2.16
+          },
+          {
+            "ocf_yr_yi": 28.0,
+            "extra_capex_4y_yi": 35.0,
+            "cum_fcfe_4y_yi": 28.92,
+            "end_cash_2030_yi": 56.15,
+            "cov_full_div_x": 1.14,
+            "cov_cash_div_x": 1.22
+          }
+        ],
+        [
+          {
+            "ocf_yr_yi": 33.0,
+            "extra_capex_4y_yi": 0.0,
+            "cum_fcfe_4y_yi": 83.92,
+            "end_cash_2030_yi": 111.15,
+            "cov_full_div_x": 3.31,
+            "cov_cash_div_x": 4.68
+          },
+          {
+            "ocf_yr_yi": 33.0,
+            "extra_capex_4y_yi": 10.0,
+            "cum_fcfe_4y_yi": 73.92,
+            "end_cash_2030_yi": 101.15,
+            "cov_full_div_x": 2.91,
+            "cov_cash_div_x": 4.05
+          },
+          {
+            "ocf_yr_yi": 33.0,
+            "extra_capex_4y_yi": 20.0,
+            "cum_fcfe_4y_yi": 63.92,
+            "end_cash_2030_yi": 91.15,
+            "cov_full_div_x": 2.52,
+            "cov_cash_div_x": 3.42
+          },
+          {
+            "ocf_yr_yi": 33.0,
+            "extra_capex_4y_yi": 35.0,
+            "cum_fcfe_4y_yi": 48.92,
+            "end_cash_2030_yi": 76.15,
+            "cov_full_div_x": 1.93,
+            "cov_cash_div_x": 2.48
+          }
+        ]
+      ]
+    },
+    "matrix_4b_options_pv_vs_core_pe": {
+      "net_cash_deducted_tier3b_yi": 31.24,
+      "ttm_rec_np_yi": 13.24,
+      "grid": [
+        [
+          {
+            "land_npv_yi": 0.0,
+            "east_hsr_pv_yi": 0.0,
+            "total_option_pv_yi": 0.0,
+            "h_core_implied_yi": 98.34,
+            "h_core_pe_x": 7.43,
+            "a_core_pe_x": 14.9
+          },
+          {
+            "land_npv_yi": 0.0,
+            "east_hsr_pv_yi": 10.0,
+            "total_option_pv_yi": 10.0,
+            "h_core_implied_yi": 88.34,
+            "h_core_pe_x": 6.67,
+            "a_core_pe_x": 14.14
+          },
+          {
+            "land_npv_yi": 0.0,
+            "east_hsr_pv_yi": 20.0,
+            "total_option_pv_yi": 20.0,
+            "h_core_implied_yi": 78.34,
+            "h_core_pe_x": 5.92,
+            "a_core_pe_x": 13.38
+          },
+          {
+            "land_npv_yi": 0.0,
+            "east_hsr_pv_yi": 35.0,
+            "total_option_pv_yi": 35.0,
+            "h_core_implied_yi": 63.34,
+            "h_core_pe_x": 4.78,
+            "a_core_pe_x": 12.25
+          }
+        ],
+        [
+          {
+            "land_npv_yi": 7.0,
+            "east_hsr_pv_yi": 0.0,
+            "total_option_pv_yi": 7.0,
+            "h_core_implied_yi": 91.34,
+            "h_core_pe_x": 6.9,
+            "a_core_pe_x": 14.37
+          },
+          {
+            "land_npv_yi": 7.0,
+            "east_hsr_pv_yi": 10.0,
+            "total_option_pv_yi": 17.0,
+            "h_core_implied_yi": 81.34,
+            "h_core_pe_x": 6.14,
+            "a_core_pe_x": 13.61
+          },
+          {
+            "land_npv_yi": 7.0,
+            "east_hsr_pv_yi": 20.0,
+            "total_option_pv_yi": 27.0,
+            "h_core_implied_yi": 71.34,
+            "h_core_pe_x": 5.39,
+            "a_core_pe_x": 12.86
+          },
+          {
+            "land_npv_yi": 7.0,
+            "east_hsr_pv_yi": 35.0,
+            "total_option_pv_yi": 42.0,
+            "h_core_implied_yi": 56.34,
+            "h_core_pe_x": 4.26,
+            "a_core_pe_x": 11.72
+          }
+        ],
+        [
+          {
+            "land_npv_yi": 15.0,
+            "east_hsr_pv_yi": 0.0,
+            "total_option_pv_yi": 15.0,
+            "h_core_implied_yi": 83.34,
+            "h_core_pe_x": 6.29,
+            "a_core_pe_x": 13.76
+          },
+          {
+            "land_npv_yi": 15.0,
+            "east_hsr_pv_yi": 10.0,
+            "total_option_pv_yi": 25.0,
+            "h_core_implied_yi": 73.34,
+            "h_core_pe_x": 5.54,
+            "a_core_pe_x": 13.01
+          },
+          {
+            "land_npv_yi": 15.0,
+            "east_hsr_pv_yi": 20.0,
+            "total_option_pv_yi": 35.0,
+            "h_core_implied_yi": 63.34,
+            "h_core_pe_x": 4.78,
+            "a_core_pe_x": 12.25
+          },
+          {
+            "land_npv_yi": 15.0,
+            "east_hsr_pv_yi": 35.0,
+            "total_option_pv_yi": 50.0,
+            "h_core_implied_yi": 48.34,
+            "h_core_pe_x": 3.65,
+            "a_core_pe_x": 11.12
+          }
+        ],
+        [
+          {
+            "land_npv_yi": 28.0,
+            "east_hsr_pv_yi": 0.0,
+            "total_option_pv_yi": 28.0,
+            "h_core_implied_yi": 70.34,
+            "h_core_pe_x": 5.31,
+            "a_core_pe_x": 12.78
+          },
+          {
+            "land_npv_yi": 28.0,
+            "east_hsr_pv_yi": 10.0,
+            "total_option_pv_yi": 38.0,
+            "h_core_implied_yi": 60.34,
+            "h_core_pe_x": 4.56,
+            "a_core_pe_x": 12.03
+          },
+          {
+            "land_npv_yi": 28.0,
+            "east_hsr_pv_yi": 20.0,
+            "total_option_pv_yi": 48.0,
+            "h_core_implied_yi": 50.34,
+            "h_core_pe_x": 3.8,
+            "a_core_pe_x": 11.27
+          },
+          {
+            "land_npv_yi": 28.0,
+            "east_hsr_pv_yi": 35.0,
+            "total_option_pv_yi": 63.0,
+            "h_core_implied_yi": 35.34,
+            "h_core_pe_x": 2.67,
+            "a_core_pe_x": 10.14
+          }
+        ]
+      ]
+    }
+  },
+  "checks": {
+    "passed": 212,
+    "failed": 0,
+    "failures": []
+  }
+}
