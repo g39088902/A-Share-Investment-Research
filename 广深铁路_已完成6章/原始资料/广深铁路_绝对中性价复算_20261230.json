@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "company": "广深铁路股份有限公司",
+    "codes": {
+      "A": "601333.SH",
+      "H": "00525.HK"
+    },
+    "benchmark_date": "2026-12-29",
+    "generated_at": "2026-12-30",
+    "precision": "Decimal(28)",
+    "px_a_cny": 3.24,
+    "px_h_hkd": 2.15,
+    "px_h_cny": 1.8377,
+    "fx_hkd_cny": 0.85475,
+    "shares_post": 7050883300,
+    "bvps_pf_cny": 4.1229,
+    "prior_hist_passed": 905,
+    "prior_ch6_passed": 333,
+    "prior_total_assertions_passed": 1238,
+    "neutral_assertions_passed": 44,
+    "total_series_assertions_passed": 1282,
+    "assertions_failed": 0
+  },
+  "neutral_valuation": {
+    "main_anchor_sotp_mid": {
+      "core_midcycle_np_yi": 11.5,
+      "core_pe_x": 9.0,
+      "core_val_yi": 103.5,
+      "shell_tier3b_cash_yi": 31.2357,
+      "shell_fin_ex_tc_yi": 4.8563,
+      "shell_land_opt_mid_yi": 10.35,
+      "shell_total_mid_yi": 46.442,
+      "total_yi": 149.942,
+      "ps_cny_exact": 2.1266,
+      "ps_cny": 2.13,
+      "ps_hkd": 2.49,
+      "range_cny": [
+        1.96,
+        2.51
+      ],
+      "range_hkd": [
+        2.3,
+        2.93
+      ]
+    },
+    "five_track_cross_check": {
+      "t1_sotp_mid_cny": 2.1266,
+      "t2_pb_roe_9pct_cny": 1.8295,
+      "t3_base_5y_fcfe_9pct_cny": 2.3133,
+      "t4_div009_4_5pct_cny": 2.0,
+      "t5_ev_ebitda_3_5x_cny": 2.3523,
+      "five_track_avg_cny": 2.1244,
+      "five_track_avg_round2": 2.12,
+      "five_track_avg_hkd": 2.49,
+      "four_track_ex_ev_avg_cny": 2.0674,
+      "four_track_ex_ev_avg_round2": 2.07,
+      "four_track_ex_ev_avg_hkd": 2.42
+    },
+    "spot_deviations": {
+      "a_vs_neutral_pct": 52.36,
+      "a_vs_sotp_high_pct": 29.26,
+      "h_vs_neutral_pct": -13.58,
+      "h_upside_to_neutral_pct": 15.72,
+      "sell_a_buy_h_share_boost_pct": 76.31,
+      "dy_009_a_0tax_pct": 2.78,
+      "dy_009_h_pretax_pct": 4.9,
+      "dy_009_h_10tax_pct": 4.41,
+      "dy_009_h_20tax_pct": 3.92,
+      "dy_spread_h20_vs_a_bps": 114.01
+    },
+    "watch_zones": {
+      "h_comfort_zone": {
+        "HKD_1.75": {
+          "cny": 1.5,
+          "pb": 0.3628,
+          "vs_spot_pct": -18.6,
+          "vs_neutral_pct": -29.66,
+          "dy_009_hkconnect_20tax_pct": 4.81,
+          "dy_009_inst_10tax_pct": 5.42,
+          "dy_0055_hkconnect_20tax_pct": 2.94
+        },
+        "HKD_1.85": {
+          "cny": 1.58,
+          "pb": 0.3835,
+          "vs_spot_pct": -13.95,
+          "vs_neutral_pct": -25.64,
+          "dy_009_hkconnect_20tax_pct": 4.55,
+          "dy_009_inst_10tax_pct": 5.12,
+          "dy_0055_hkconnect_20tax_pct": 2.78
+        },
+        "HKD_1.95": {
+          "cny": 1.67,
+          "pb": 0.4043,
+          "vs_spot_pct": -9.3,
+          "vs_neutral_pct": -21.62,
+          "dy_009_hkconnect_20tax_pct": 4.32,
+          "dy_009_inst_10tax_pct": 4.86,
+          "dy_0055_hkconnect_20tax_pct": 2.64
+        }
+      },
+      "a_watch_zone": {
+        "CNY_1.90": {
+          "pb": 0.4608,
+          "vs_spot_pct": -41.36,
+          "vs_neutral_pct": -10.65,
+          "dy_009_0tax_pct": 4.74,
+          "dy_0055_0tax_pct": 2.89
+        },
+        "CNY_2.05": {
+          "pb": 0.4972,
+          "vs_spot_pct": -36.73,
+          "vs_neutral_pct": -3.6,
+          "dy_009_0tax_pct": 4.39,
+          "dy_0055_0tax_pct": 2.68
+        },
+        "CNY_2.20": {
+          "pb": 0.5336,
+          "vs_spot_pct": -32.1,
+          "vs_neutral_pct": 3.45,
+          "dy_009_0tax_pct": 4.09,
+          "dy_0055_0tax_pct": 2.5
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "历史回归905项全部通过且零失败",
+      "ok": true,
+      "detail": "hist_passed=905, hist_failed=0"
+    },
+    {
+      "name": "第六章333项全部通过且零失败",
+      "ok": true,
+      "detail": "ch6_passed=333, ch6_failed=0"
+    },
+    {
+      "name": "前序总断言数=1238",
+      "ok": true,
+      "detail": "prior_total=1238"
+    },
+    {
+      "name": "CFETS汇率HKD/CNY=0.85475",
+      "actual": "0.8548",
+      "expected": "0.8548",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "H股折人民币=1.8377元",
+      "actual": "1.8377",
+      "expected": "1.8377",
+      "diff": "0.000012",
+      "ok": true
+    },
+    {
+      "name": "备考BVPS=4.1228元",
+      "actual": "4.1229",
+      "expected": "4.1228",
+      "diff": "0.000088",
+      "ok": true
+    },
+    {
+      "name": "A/H溢价率=+76.31%",
+      "actual": "76.3061",
+      "expected": "76.3100",
+      "diff": "0.003859",
+      "ok": true
+    },
+    {
+      "name": "H股折价率=-43.28%",
+      "actual": "-43.2805",
+      "expected": "-43.2800",
+      "diff": "0.000478",
+      "ok": true
+    },
+    {
+      "name": "全A市值=228.45亿",
+      "actual": "228.4486",
+      "expected": "228.4500",
+      "diff": "0.001381",
+      "ok": true
+    },
+    {
+      "name": "全H市值=129.57亿",
+      "actual": "129.5750",
+      "expected": "129.5700",
+      "diff": "0.004964",
+      "ok": true
+    },
+    {
+      "name": "中性壳+期权合计=46.4420亿",
+      "actual": "46.4420",
+      "expected": "46.4420",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "中性壳+期权每股=0.6587元",
+      "actual": "0.6587",
+      "expected": "0.6587",
+      "diff": "0.000031",
+      "ok": true
+    },
+    {
+      "name": "主锚SOTP中值总额=149.9420亿",
+      "actual": "149.9420",
+      "expected": "149.9420",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "主锚SOTP中值每股=2.1266元(≈2.13元)",
+      "actual": "2.1266",
+      "expected": "2.1266",
+      "diff": "0.000030",
+      "ok": true
+    },
+    {
+      "name": "主锚SOTP中值折港币=2.4880(≈2.49港元)",
+      "actual": "2.4879",
+      "expected": "2.4880",
+      "diff": "0.000056",
+      "ok": true
+    },
+    {
+      "name": "SOTP低档=1.96元",
+      "actual": "1.9600",
+      "expected": "1.9600",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "SOTP高档=2.51元",
+      "actual": "2.5100",
+      "expected": "2.5100",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "PB-ROE中点PB=0.44375x",
+      "actual": "0.4438",
+      "expected": "0.4438",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "轨2_PB-ROE中点=1.8295元(≈1.83元)",
+      "actual": "1.8295",
+      "expected": "1.8295",
+      "diff": "0.000031",
+      "ok": true
+    },
+    {
+      "name": "轨3_基准5Y_TrueFCFE@9%=2.3133元(≈2.31元)",
+      "actual": "2.3133",
+      "expected": "2.3133",
+      "diff": "0.000043",
+      "ok": true
+    },
+    {
+      "name": "轨4_稳息0.09@4.5%=2.0000元",
+      "actual": "2.0000",
+      "expected": "2.0000",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "轨5_3.5x_EV/EBITDA权益值=165.86亿",
+      "actual": "165.8600",
+      "expected": "165.8600",
+      "diff": "0.000000",
+      "ok": true
+    },
+    {
+      "name": "轨5_3.5x_EV/EBITDA每股=2.3523元(≈2.35元)",
+      "actual": "2.3523",
+      "expected": "2.3523",
+      "diff": "0.000029",
+      "ok": true
+    },
+    {
+      "name": "五法等权均值=2.1243元(≈2.13元)",
+      "actual": "2.1244",
+      "expected": "2.1243",
+      "diff": "0.000055",
+      "ok": true
+    },
+    {
+      "name": "四法剔EV均值=2.0674元(≈2.07元)",
+      "actual": "2.0674",
+      "expected": "2.0674",
+      "diff": "0.000039",
+      "ok": true
+    },
+    {
+      "name": "主锚SOTP中值与五法等权均值高度咬合(<0.01元)",
+      "ok": true,
+      "detail": "diff=0.002216"
+    },
+    {
+      "name": "A股3.24元相对中性价2.1266偏贵=+52.36%",
+      "actual": "52.3580",
+      "expected": "52.3600",
+      "diff": "0.002009",
+      "ok": true
+    },
+    {
+      "name": "H股1.8377元相对中性价2.1266折价=-13.58%",
+      "actual": "-13.5833",
+      "expected": "-13.5800",
+      "diff": "0.003276",
+      "ok": true
+    },
+    {
+      "name": "H股向上回归中性价空间=+15.72%",
+      "actual": "15.7183",
+      "expected": "15.7200",
+      "diff": "0.001658",
+      "ok": true
+    },
+    {
+      "name": "A股相对上沿2.51元仍偏贵=+29.26%",
+      "actual": "29.2569",
+      "expected": "29.2600",
+      "diff": "0.003115",
+      "ok": true
+    },
+    {
+      "name": "卖A换H等额股数立增=+76.31%",
+      "actual": "76.3061",
+      "expected": "76.3100",
+      "diff": "0.003859",
+      "ok": true
+    },
+    {
+      "name": "A股0税息率=2.78%",
+      "actual": "2.7778",
+      "expected": "2.7800",
+      "diff": "0.002222",
+      "ok": true
+    },
+    {
+      "name": "H股港股通20%税后息率=3.92%",
+      "actual": "3.9179",
+      "expected": "3.9200",
+      "diff": "0.002086",
+      "ok": true
+    },
+    {
+      "name": "H(20%税)较A(0%税)息率利差=+114bps",
+      "actual": "114.0136",
+      "expected": "114.0000",
+      "diff": "0.013648",
+      "ok": true
+    },
+    {
+      "name": "H股1.75港元折人民币约1.50元",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "H股1.95港元折人民币约1.67元",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "H股1.75-1.95港元港股通息率在4.3%-4.8%区间",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "H股削息0.055下1.75-1.95港元港股通息率在2.6%-3.0%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A股1.90-2.20元回撤在-32%至-42%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A股1.90-2.20元免税息率在4.05%-4.75%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "全H扣中性壳纯主业PE=6.38x",
+      "actual": "6.3801",
+      "expected": "6.3800",
+      "diff": "0.000120",
+      "ok": true
+    },
+    {
+      "name": "全A扣中性壳纯主业PE=13.97x",
+      "actual": "13.9683",
+      "expected": "13.9700",
+      "diff": "0.001725",
+      "ok": true
+    },
+    {
+      "name": "全A扣中性壳关站中周期PE=15.83x",
+      "actual": "15.8267",
+      "expected": "15.8300",
+      "diff": "0.003337",
+      "ok": true
+    },
+    {
+      "name": "中性壳占全H市值=35.84%",
+      "actual": "35.8418",
+      "expected": "35.8400",
+      "diff": "0.001800",
+      "ok": true
+    }
+  ]
+}

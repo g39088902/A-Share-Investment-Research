@@ -1,0 +1,1289 @@
+{
+  "meta": {
+    "company": "广深铁路股份有限公司",
+    "codes": {
+      "A": "601333.SH",
+      "H": "00525.HK"
+    },
+    "chapter": 5,
+    "benchmark_date": "2026-12-29",
+    "cfets_hkd_cny": "0.85475",
+    "assertions": {
+      "passed": 105,
+      "failed": 0,
+      "failures": []
+    }
+  },
+  "frozen_anchors": {
+    "px_a": 3.24,
+    "px_h_hkd": 2.15,
+    "px_h_cny": 1.8377,
+    "ah_prem_pct": 76.31,
+    "ha_disc_pct": -43.28,
+    "shares_pre": 7083537000,
+    "shares_post": 7050883300,
+    "shares_a_post": 5619583300,
+    "shares_h_post": 1431300000,
+    "grgc_shares": 2629451300,
+    "grgc_pct_post": 37.29,
+    "mcap_all_a_yi": 228.45,
+    "mcap_blend_yi": 208.38,
+    "mcap_all_h_cny_yi": 129.57,
+    "mcap_all_h_hkd_yi": 151.59,
+    "pf_eq_yi": 290.7,
+    "bvps": 4.1229,
+    "pb_a": 0.7859,
+    "pb_h": 0.4457,
+    "pb_blend": 0.7168,
+    "ttm_np_yi": 13.29,
+    "ttm_rec_np_yi": 13.24,
+    "ttm_roe_rec_pct": 4.55,
+    "ebitda_gs_ttm_yi": 38.32,
+    "net_cash_t2_yi": 31.74,
+    "net_cash_t3b_in_lease_yi": 31.24,
+    "net_cash_t3b_ex_lease_yi": 45.21,
+    "land_opt_base_npv_yi": 10.35,
+    "ttm_fcfe_app_yi": 20.21,
+    "ttm_fcfe_econ_yi": 22.57,
+    "div_total_post_yi": 6.3458,
+    "div_grgc_noncash_yi": 2.3665,
+    "div_ext_cash_yi": 3.9793,
+    "h_fcfe_yield_app_pct": 15.6,
+    "h_fcfe_yield_econ_pct": 17.42,
+    "a_fcfe_yield_app_pct": 8.85,
+    "a_fcfe_yield_econ_pct": 9.88
+  },
+  "module_a_ah_premium_and_history": {
+    "liquidity": {
+      "a_day_turnover_wan": 14687.0,
+      "h_day_turnover_hkd_wan": 534.8,
+      "h_day_turnover_cny_wan": 457.12,
+      "ah_day_ratio": 32.13,
+      "a_52w_est_turnover_yi": 2.102,
+      "h_52w_est_turnover_yi": 0.097,
+      "ah_52w_ratio": 21.68,
+      "a_52w_turnover_rate_pct": 1.15,
+      "h_52w_turnover_rate_pct": 0.37,
+      "days_50m_a_15pct_part": 1.6,
+      "days_50m_h_15pct_part": 34.4,
+      "days_100m_h_15pct_part": 68.7
+    },
+    "quantiles_10y_120m": {
+      "ah_prem_pct": {
+        "n": 120,
+        "min": 13.4042,
+        "p10": 23.9176,
+        "p25": 37.4878,
+        "p50": 65.1435,
+        "mean": 61.644,
+        "p75": 82.711,
+        "p90": 95.4179,
+        "max": 107.4698,
+        "current": 76.3061,
+        "cur_percentile": 67.5
+      },
+      "pb_a": {
+        "n": 120,
+        "min": 0.4874,
+        "p10": 0.5377,
+        "p25": 0.5867,
+        "p50": 0.7807,
+        "mean": 0.8029,
+        "p75": 0.8945,
+        "p90": 1.1617,
+        "max": 1.4264,
+        "current": 0.7859,
+        "cur_percentile": 52.5
+      },
+      "pb_h": {
+        "n": 120,
+        "min": 0.2467,
+        "p10": 0.284,
+        "p25": 0.3265,
+        "p50": 0.4973,
+        "mean": 0.5274,
+        "p75": 0.5928,
+        "p90": 0.9212,
+        "max": 1.1486,
+        "current": 0.4457,
+        "cur_percentile": 40.0
+      },
+      "dy_a_pct": {
+        "n": 120,
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 1.9201,
+        "mean": 1.5398,
+        "p75": 2.3084,
+        "p90": 2.7089,
+        "max": 3.2727,
+        "current": 2.7778,
+        "cur_percentile": 92.5
+      },
+      "dy_h_pre_pct": {
+        "n": 120,
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 2.6577,
+        "mean": 2.3605,
+        "p75": 3.6039,
+        "p90": 4.5671,
+        "max": 5.3979,
+        "current": 4.8974,
+        "cur_percentile": 95.0
+      }
+    },
+    "stages": {
+      "2017_2019_pre_covid": {
+        "months": 36,
+        "prem_med_pct": 27.29,
+        "prem_min_pct": 13.4,
+        "prem_max_pct": 45.25,
+        "pb_a_med": 1.0582,
+        "pb_h_med": 0.8565,
+        "dy_a_med_pct": 1.85,
+        "dy_h_med_pct": 2.34
+      },
+      "2020_2022_loss_no_div": {
+        "months": 36,
+        "prem_med_pct": 83.68,
+        "prem_min_pct": 43.96,
+        "prem_max_pct": 107.47,
+        "pb_a_med": 0.5475,
+        "pb_h_med": 0.2957,
+        "dy_a_med_pct": 0.0,
+        "dy_h_med_pct": 0.0
+      },
+      "2023_2026_resume_div": {
+        "months": 48,
+        "prem_med_pct": 69.14,
+        "prem_min_pct": 45.02,
+        "prem_max_pct": 99.29,
+        "pb_a_med": 0.8029,
+        "pb_h_med": 0.4973,
+        "dy_a_med_pct": 2.13,
+        "dy_h_med_pct": 3.54
+      }
+    },
+    "year_end_spreads": [
+      {
+        "ym": "2017-12",
+        "px_a": 5.57,
+        "px_h_hkd": 5.25,
+        "fx": 0.83274,
+        "prem_pct": 27.4,
+        "pb_a": 1.4064,
+        "pb_h": 1.1039,
+        "dy_a_pct": 1.44,
+        "dy_h_pre_pct": 1.83,
+        "dy_h_10_pct": 1.65,
+        "dy_h_20_pct": 1.46,
+        "cgb_10y": 3.88,
+        "ust_10y": 2.4,
+        "spread_a_vs_cgb_bps": -244.0,
+        "spread_h20_vs_cgb_bps": -242.0,
+        "spread_h_pre_vs_ust_bps": -57.0,
+        "spread_h10_vs_ust_bps": -75.0
+      },
+      {
+        "ym": "2018-12",
+        "px_a": 3.16,
+        "px_h_hkd": 2.95,
+        "fx": 0.87808,
+        "prem_pct": 21.99,
+        "pb_a": 0.7803,
+        "pb_h": 0.6397,
+        "dy_a_pct": 2.53,
+        "dy_h_pre_pct": 3.09,
+        "dy_h_10_pct": 2.78,
+        "dy_h_20_pct": 2.47,
+        "cgb_10y": 3.23,
+        "ust_10y": 2.69,
+        "spread_a_vs_cgb_bps": -70.0,
+        "spread_h20_vs_cgb_bps": -76.0,
+        "spread_h_pre_vs_ust_bps": 40.0,
+        "spread_h10_vs_ust_bps": 9.0
+      },
+      {
+        "ym": "2019-12",
+        "px_a": 3.06,
+        "px_h_hkd": 2.5,
+        "fx": 0.89405,
+        "prem_pct": 36.91,
+        "pb_a": 0.7513,
+        "pb_h": 0.5487,
+        "dy_a_pct": 1.96,
+        "dy_h_pre_pct": 2.68,
+        "dy_h_10_pct": 2.42,
+        "dy_h_20_pct": 2.15,
+        "cgb_10y": 3.14,
+        "ust_10y": 1.92,
+        "spread_a_vs_cgb_bps": -118.0,
+        "spread_h20_vs_cgb_bps": -99.0,
+        "spread_h_pre_vs_ust_bps": 76.0,
+        "spread_h10_vs_ust_bps": 50.0
+      },
+      {
+        "ym": "2020-12",
+        "px_a": 2.22,
+        "px_h_hkd": 1.4,
+        "fx": 0.84321,
+        "prem_pct": 88.06,
+        "pb_a": 0.539,
+        "pb_h": 0.2866,
+        "dy_a_pct": 2.7,
+        "dy_h_pre_pct": 5.08,
+        "dy_h_10_pct": 4.57,
+        "dy_h_20_pct": 4.07,
+        "cgb_10y": 3.15,
+        "ust_10y": 0.93,
+        "spread_a_vs_cgb_bps": -45.0,
+        "spread_h20_vs_cgb_bps": 92.0,
+        "spread_h_pre_vs_ust_bps": 415.0,
+        "spread_h10_vs_ust_bps": 364.0
+      },
+      {
+        "ym": "2021-12",
+        "px_a": 2.24,
+        "px_h_hkd": 1.33,
+        "fx": 0.8145,
+        "prem_pct": 106.78,
+        "pb_a": 0.5628,
+        "pb_h": 0.2722,
+        "dy_a_pct": 0.0,
+        "dy_h_pre_pct": 0.0,
+        "dy_h_10_pct": 0.0,
+        "dy_h_20_pct": 0.0,
+        "cgb_10y": 2.78,
+        "ust_10y": 1.52,
+        "spread_a_vs_cgb_bps": -278.0,
+        "spread_h20_vs_cgb_bps": -278.0,
+        "spread_h_pre_vs_ust_bps": -152.0,
+        "spread_h10_vs_ust_bps": -152.0
+      },
+      {
+        "ym": "2022-12",
+        "px_a": 2.27,
+        "px_h_hkd": 1.44,
+        "fx": 0.88479,
+        "prem_pct": 78.17,
+        "pb_a": 0.5903,
+        "pb_h": 0.3313,
+        "dy_a_pct": 0.0,
+        "dy_h_pre_pct": 0.0,
+        "dy_h_10_pct": 0.0,
+        "dy_h_20_pct": 0.0,
+        "cgb_10y": 2.84,
+        "ust_10y": 3.88,
+        "spread_a_vs_cgb_bps": -284.0,
+        "spread_h20_vs_cgb_bps": -284.0,
+        "spread_h_pre_vs_ust_bps": -388.0,
+        "spread_h10_vs_ust_bps": -388.0
+      },
+      {
+        "ym": "2023-12",
+        "px_a": 2.59,
+        "px_h_hkd": 1.52,
+        "fx": 0.90957,
+        "prem_pct": 87.34,
+        "pb_a": 0.7254,
+        "pb_h": 0.3872,
+        "dy_a_pct": 0.0,
+        "dy_h_pre_pct": 0.0,
+        "dy_h_10_pct": 0.0,
+        "dy_h_20_pct": 0.0,
+        "cgb_10y": 2.56,
+        "ust_10y": 3.88,
+        "spread_a_vs_cgb_bps": -256.0,
+        "spread_h20_vs_cgb_bps": -256.0,
+        "spread_h_pre_vs_ust_bps": -388.0,
+        "spread_h10_vs_ust_bps": -388.0
+      },
+      {
+        "ym": "2024-12",
+        "px_a": 3.43,
+        "px_h_hkd": 2.16,
+        "fx": 0.93985,
+        "prem_pct": 68.96,
+        "pb_a": 0.9207,
+        "pb_h": 0.5449,
+        "dy_a_pct": 2.04,
+        "dy_h_pre_pct": 3.45,
+        "dy_h_10_pct": 3.1,
+        "dy_h_20_pct": 2.76,
+        "cgb_10y": 1.77,
+        "ust_10y": 4.58,
+        "spread_a_vs_cgb_bps": 27.0,
+        "spread_h20_vs_cgb_bps": 99.0,
+        "spread_h_pre_vs_ust_bps": -113.0,
+        "spread_h10_vs_ust_bps": -148.0
+      },
+      {
+        "ym": "2025-12",
+        "px_a": 3.04,
+        "px_h_hkd": 2.17,
+        "fx": 0.89939,
+        "prem_pct": 55.76,
+        "pb_a": 0.7943,
+        "pb_h": 0.51,
+        "dy_a_pct": 2.3,
+        "dy_h_pre_pct": 3.59,
+        "dy_h_10_pct": 3.23,
+        "dy_h_20_pct": 2.87,
+        "cgb_10y": 1.83,
+        "ust_10y": 4.18,
+        "spread_a_vs_cgb_bps": 47.0,
+        "spread_h20_vs_cgb_bps": 104.0,
+        "spread_h_pre_vs_ust_bps": -59.0,
+        "spread_h10_vs_ust_bps": -95.0
+      },
+      {
+        "ym": "2026-12",
+        "px_a": 3.24,
+        "px_h_hkd": 2.15,
+        "fx": 0.85475,
+        "prem_pct": 76.31,
+        "pb_a": 0.7859,
+        "pb_h": 0.4457,
+        "dy_a_pct": 2.78,
+        "dy_h_pre_pct": 4.9,
+        "dy_h_10_pct": 4.41,
+        "dy_h_20_pct": 3.92,
+        "cgb_10y": 1.52,
+        "ust_10y": 5.02,
+        "spread_a_vs_cgb_bps": 126.0,
+        "spread_h20_vs_cgb_bps": 240.0,
+        "spread_h_pre_vs_ust_bps": -12.0,
+        "spread_h10_vs_ust_bps": -61.0
+      }
+    ],
+    "dividend_history_12y": {
+      "rows": [
+        {
+          "fy": "FY14",
+          "dps": 0.05,
+          "div_yi": 3.54,
+          "np_yi": 6.62,
+          "payout_pct": 53.5
+        },
+        {
+          "fy": "FY15",
+          "dps": 0.08,
+          "div_yi": 5.67,
+          "np_yi": 10.71,
+          "payout_pct": 52.92
+        },
+        {
+          "fy": "FY16",
+          "dps": 0.08,
+          "div_yi": 5.67,
+          "np_yi": 11.58,
+          "payout_pct": 48.93
+        },
+        {
+          "fy": "FY17",
+          "dps": 0.08,
+          "div_yi": 5.67,
+          "np_yi": 10.15,
+          "payout_pct": 55.81
+        },
+        {
+          "fy": "FY18",
+          "dps": 0.06,
+          "div_yi": 4.25,
+          "np_yi": 7.84,
+          "payout_pct": 54.21
+        },
+        {
+          "fy": "FY19",
+          "dps": 0.06,
+          "div_yi": 4.25,
+          "np_yi": 7.48,
+          "payout_pct": 56.79
+        },
+        {
+          "fy": "FY20",
+          "dps": 0.0,
+          "div_yi": 0.0,
+          "np_yi": -5.58,
+          "payout_pct": null
+        },
+        {
+          "fy": "FY21",
+          "dps": 0.0,
+          "div_yi": 0.0,
+          "np_yi": -9.73,
+          "payout_pct": null
+        },
+        {
+          "fy": "FY22",
+          "dps": 0.0,
+          "div_yi": 0.0,
+          "np_yi": -19.95,
+          "payout_pct": null
+        },
+        {
+          "fy": "FY23",
+          "dps": 0.07,
+          "div_yi": 4.96,
+          "np_yi": 10.58,
+          "payout_pct": 46.85
+        },
+        {
+          "fy": "FY24",
+          "dps": 0.07,
+          "div_yi": 4.96,
+          "np_yi": 10.6,
+          "payout_pct": 46.77
+        },
+        {
+          "fy": "FY25",
+          "dps": 0.09,
+          "div_yi": 6.38,
+          "np_yi": 14.26,
+          "payout_pct": 44.71
+        }
+      ],
+      "tot_div_12y_yi": 45.33,
+      "tot_np_12y_yi": 54.58,
+      "tot_np_pos_12y_yi": 89.83,
+      "payout_12y_net_pct": 83.07,
+      "payout_12y_pos_pct": 50.47
+    },
+    "efund_dual_holding": {
+      "a_sh_26q3": 90000001,
+      "a_val_yi": 2.92,
+      "h_sh_26h1": 72440000,
+      "h_val_26h1_yi": 1.33,
+      "h_sh_2612_news": 100683436,
+      "h_val_2612_yi": 1.85
+    },
+    "holder_counts": {
+      "2016YE": 253828,
+      "2018YE": 227901,
+      "2020YE": 206932,
+      "2022YE": 181259,
+      "2023YE": 170804,
+      "2024YE": 156402,
+      "2025Q3": 148306,
+      "2025YE": 151751,
+      "2026H1": 144359,
+      "2026Q3": 139333
+    },
+    "holder_drop_10y_pct": -45.11
+  },
+  "module_b_governance_and_pbroe": {
+    "egm25_rpt": {
+      "a_yes_pct": 94.21,
+      "h_yes_pct": 100.0,
+      "total_yes_pct": 97.79
+    },
+    "egm25_cancel_sup": {
+      "a_yes_pct": 98.56,
+      "h_no_pct": 81.13,
+      "h_no_sh": 329344187,
+      "total_yes_pct": 88.71
+    },
+    "agm25_fin_co_item6": {
+      "a_yes": 69538659,
+      "a_no": 36351592,
+      "a_abs": 3087300,
+      "a_yes_pct": 63.81,
+      "a_no_pct": 33.357,
+      "h_yes": 80080081,
+      "h_no": 346756693,
+      "h_abs": 0,
+      "h_yes_pct": 18.761,
+      "h_no_pct": 81.239,
+      "tot_indep": 535814325,
+      "tot_no_pct": 71.5,
+      "h_share_of_indep_pct": 79.66,
+      "h_share_of_no_pct": 90.51,
+      "need_h_yes_to_pass_m": 198.37,
+      "fc_metrics": {
+        "asset_24_yi": 1244.08,
+        "asset_25_yi": 972.41,
+        "asset_yoy_pct": -21.84,
+        "eq_25_yi": 152.25,
+        "np_24_yi": 6.17,
+        "np_25_yi": 4.75,
+        "np_yoy_pct": -23.08,
+        "car_pct": 36.78,
+        "ldr_pct": 38.98,
+        "cap_10yi_pct_of_gs_cash": 21.87
+      }
+    },
+    "agm25_buyback_item7": {
+      "a_class_yes_pct": 99.423,
+      "h_class_yes_pct": 99.737
+    },
+    "board_lt5_votes": {
+      "蒋辉(执董/董事长兼广铁董事长)": 74.522,
+      "陈少宏(执董/书记/总经理)": 75.013,
+      "周尚德(执董/副书记)": 87.411,
+      "钟宁(非执董/广铁副总兼总会计师)": 87.362,
+      "李丹江(非执董/广铁运输部主任)": 78.376,
+      "王琴(独董/香港永久居民)": 85.42,
+      "王斌(独董/原PwC合伙人/审委会主席)": 89.376,
+      "林丽宜(独董/券商背景/提名主席)": 89.402
+    },
+    "dual_hat_directors": 3,
+    "pbroe_decomposition": {
+      "Ke_7.5": {
+        "fair_pb_fy25_rec_385_g1": 0.4385,
+        "fair_pb_ttm_rec_455_g1": 0.5468,
+        "fair_pb_norm_550_g1": 0.6923,
+        "fair_pb_ttm_rec_455_g0": 0.6073,
+        "implied_roe_h_g1_pct": 3.9,
+        "implied_roe_a_g1_pct": 6.11,
+        "implied_roe_h_g0_pct": 3.34,
+        "implied_roe_a_g0_pct": 5.89
+      },
+      "Ke_8.5": {
+        "fair_pb_fy25_rec_385_g1": 0.38,
+        "fair_pb_ttm_rec_455_g1": 0.4739,
+        "fair_pb_norm_550_g1": 0.6,
+        "fair_pb_ttm_rec_455_g0": 0.5358,
+        "implied_roe_h_g1_pct": 4.34,
+        "implied_roe_a_g1_pct": 6.89,
+        "implied_roe_h_g0_pct": 3.79,
+        "implied_roe_a_g0_pct": 6.68
+      },
+      "Ke_9.5": {
+        "fair_pb_fy25_rec_385_g1": 0.3353,
+        "fair_pb_ttm_rec_455_g1": 0.4182,
+        "fair_pb_norm_550_g1": 0.5294,
+        "fair_pb_ttm_rec_455_g0": 0.4794,
+        "implied_roe_h_g1_pct": 4.79,
+        "implied_roe_a_g1_pct": 7.68,
+        "implied_roe_h_g0_pct": 4.23,
+        "implied_roe_a_g0_pct": 7.47
+      },
+      "Ke_10.5": {
+        "fair_pb_fy25_rec_385_g1": 0.3,
+        "fair_pb_ttm_rec_455_g1": 0.3742,
+        "fair_pb_norm_550_g1": 0.4737,
+        "fair_pb_ttm_rec_455_g0": 0.4338,
+        "implied_roe_h_g1_pct": 5.23,
+        "implied_roe_a_g1_pct": 8.47,
+        "implied_roe_h_g0_pct": 4.68,
+        "implied_roe_a_g0_pct": 8.25
+      }
+    }
+  },
+  "module_c_capital_allocation": {
+    "actual_2026_buyback": {
+      "batches": [
+        [
+          "2026-07-17",
+          9918200,
+          "3.02"
+        ],
+        [
+          "2026-08-27",
+          10094100,
+          "2.97"
+        ],
+        [
+          "2026-10-19",
+          9587800,
+          "3.13"
+        ],
+        [
+          "2026-11-09",
+          3053600,
+          "3.28"
+        ]
+      ],
+      "total_sh": 32653700,
+      "cost_rmb": 99999171,
+      "avg_px": 3.0624,
+      "sh_red_pct": 0.461,
+      "eps_gain_pct": 0.463,
+      "bvps_gain_rmb": 0.0049,
+      "bvps_gain_pct": 0.119
+    },
+    "hypothetical_100m_h_spot": {
+      "sh_bought": 54415476,
+      "sh_red_pct": 0.768,
+      "eps_gain_pct": 0.774,
+      "bvps_gain_rmb": 0.0177,
+      "bvps_gain_pct": 0.429,
+      "more_sh_vs_actual_pct": 66.64,
+      "more_sh_vs_spot_a_pct": 76.31,
+      "bvps_eff_multiple_vs_actual": 3.61
+    },
+    "hkex_10pct_mandate": {
+      "max_sh_1y": 143130000,
+      "cost_1y_cny_yi": 2.63,
+      "cost_1y_hkd_yi": 3.08,
+      "h_pct_after_1y": 18.65,
+      "grgc_pct_after_1y": 38.07,
+      "cost_3y_cny_yi": 7.13,
+      "sh_red_3y_pct": 5.5,
+      "eps_gain_3y_pct": 5.82,
+      "bvps_gain_3y_pct": 3.23,
+      "h_pct_after_3y": 15.66
+    },
+    "hkd_fx_check": {
+      "hkd_cash_25ye_rmb": 103886,
+      "hkd_cash_26h1_rmb": 620729,
+      "annual_h_div_hkd_yi": 1.4805
+    },
+    "three_paths_300m_yr_x3": {
+      "path1_buy_a_spot": {
+        "bought_m_sh": 277.78,
+        "sh_red_pct": 3.94,
+        "eps_gain_pct": 4.1,
+        "bvps_after": 4.1591,
+        "bvps_gain_pct": 0.88
+      },
+      "path2_buy_h_spot": {
+        "bought_m_sh": 489.74,
+        "sh_red_pct": 6.95,
+        "eps_gain_pct": 7.46,
+        "bvps_after": 4.2935,
+        "bvps_gain_pct": 4.14
+      },
+      "path2b_buy_h_p15": {
+        "bought_m_sh": 425.86,
+        "sh_red_pct": 6.04,
+        "eps_gain_pct": 6.43,
+        "bvps_after": 4.2521,
+        "bvps_gain_pct": 3.13
+      },
+      "path3_extra_div": {
+        "extra_dps_yr": 0.0425,
+        "new_total_dps": 0.1325,
+        "cum_3y_yield_a_0tax_pct": 3.94,
+        "cum_3y_yield_h_0tax_pct": 6.95,
+        "cum_3y_yield_h_10tax_pct": 6.25,
+        "cum_3y_yield_h_20tax_pct": 5.56
+      }
+    }
+  },
+  "module_d_peers_20261229": {
+    "peers_8_core": [
+      {
+        "name": "广深铁路",
+        "group": "铁路",
+        "code_a": "601333.SH",
+        "code_h": "00525.HK",
+        "h_type": "H",
+        "px_a": 3.24,
+        "px_h_hkd": 2.15,
+        "px_h_cny": 1.8377,
+        "ah_prem_pct": 76.31,
+        "mcap_blend_yi": 208.38,
+        "pb_a": 0.79,
+        "pb_h": 0.45,
+        "pe_ttm_a": 17.25,
+        "pe_ttm_h": 9.79,
+        "roe_ttm_pct": 4.55,
+        "ev_ebitda_blend": 4.61,
+        "ev_ebitda_h_all": 2.56,
+        "nd_perp_ebitda_x": -0.83,
+        "dps_fy25": 0.09,
+        "dps_ttm": 0.09,
+        "dy_a_25_pct": 2.78,
+        "dy_a_ttm_pct": 2.78,
+        "dy_h_25_pre_pct": 4.9,
+        "dy_h_25_net_pct": 3.92,
+        "dy_h_ttm_net_pct": 3.92,
+        "h_tax_pct": 20.0,
+        "ocf_capex_note": "TTM 2.87× (东站闭环)",
+        "ocf_capex_25": 5.05,
+        "fcf_yield_ref": "H 15.6%–17.4% / A 8.8%–9.9%",
+        "payout_commit": "章程≥30%(含181(7)重大投资豁免)，FY20-22零分红",
+        "liq_a_yi": 1.47,
+        "liq_h_cny_wan": 457.1
+      },
+      {
+        "name": "京沪高铁",
+        "group": "铁路",
+        "code_a": "601816.SH",
+        "code_h": null,
+        "h_type": null,
+        "px_a": 5.6,
+        "px_h_hkd": null,
+        "px_h_cny": null,
+        "ah_prem_pct": null,
+        "mcap_blend_yi": 2739.84,
+        "pb_a": 1.28,
+        "pb_h": null,
+        "pe_ttm_a": 20.17,
+        "pe_ttm_h": null,
+        "roe_ttm_pct": 6.36,
+        "ev_ebitda_blend": 13.17,
+        "ev_ebitda_h_all": null,
+        "nd_perp_ebitda_x": 1.27,
+        "dps_fy25": 0.1339,
+        "dps_ttm": 0.1339,
+        "dy_a_25_pct": 2.39,
+        "dy_a_ttm_pct": 2.39,
+        "dy_h_25_pre_pct": null,
+        "dy_h_25_net_pct": null,
+        "dy_h_ttm_net_pct": null,
+        "h_tax_pct": 0.0,
+        "ocf_capex_note": "FY25 29.97×",
+        "ocf_capex_25": 29.97,
+        "fcf_yield_ref": "A 7.48% (OCF-Capex)",
+        "payout_commit": "≥50% 现金分红倾向",
+        "liq_a_yi": 6.67,
+        "liq_h_cny_wan": null
+      },
+      {
+        "name": "大秦铁路",
+        "group": "铁路",
+        "code_a": "601006.SH",
+        "code_h": null,
+        "h_type": null,
+        "px_a": 4.82,
+        "px_h_hkd": null,
+        "px_h_cny": null,
+        "ah_prem_pct": null,
+        "mcap_blend_yi": 952.42,
+        "pb_a": 0.58,
+        "pb_h": null,
+        "pe_ttm_a": 17.44,
+        "pe_ttm_h": null,
+        "roe_ttm_pct": 3.32,
+        "ev_ebitda_blend": 6.54,
+        "ev_ebitda_h_all": null,
+        "nd_perp_ebitda_x": -0.93,
+        "dps_fy25": 0.2217,
+        "dps_ttm": 0.2218,
+        "dy_a_25_pct": 4.6,
+        "dy_a_ttm_pct": 4.6,
+        "dy_h_25_pre_pct": null,
+        "dy_h_25_net_pct": null,
+        "dy_h_ttm_net_pct": null,
+        "h_tax_pct": 0.0,
+        "ocf_capex_note": "9M26 4.25× (FY25异常含并购无形资产)",
+        "ocf_capex_25": 0.18,
+        "fcf_yield_ref": "9M26年化约10.3% (低谷波动)",
+        "payout_commit": "≥55% 归母稳健派息(中+末两次)",
+        "liq_a_yi": 5.89,
+        "liq_h_cny_wan": null
+      },
+      {
+        "name": "港铁公司",
+        "group": "铁路",
+        "code_a": null,
+        "code_h": "00066.HK",
+        "h_type": "H",
+        "px_a": null,
+        "px_h_hkd": 31.54,
+        "px_h_cny": 26.9588,
+        "ah_prem_pct": null,
+        "mcap_blend_yi": 1678.14,
+        "pb_a": null,
+        "pb_h": 0.96,
+        "pe_ttm_a": null,
+        "pe_ttm_h": 34.47,
+        "roe_ttm_pct": 2.79,
+        "ev_ebitda_blend": 18.85,
+        "ev_ebitda_h_all": 18.85,
+        "nd_perp_ebitda_x": 5.1,
+        "dps_fy25": 1.1197,
+        "dps_ttm": 1.1197,
+        "dy_a_25_pct": null,
+        "dy_a_ttm_pct": null,
+        "dy_h_25_pre_pct": 4.15,
+        "dy_h_25_net_pct": 3.32,
+        "dy_h_ttm_net_pct": 3.32,
+        "h_tax_pct": 20.0,
+        "ocf_capex_note": "TTM 0.62× (北都高峰垫资)",
+        "ocf_capex_25": 0.62,
+        "fcf_yield_ref": "H -4.18% (北都垫资负FCF)",
+        "payout_commit": "渐进派息(连平4年零增)",
+        "liq_a_yi": null,
+        "liq_h_cny_wan": 9306.9
+      },
+      {
+        "name": "宁沪高速",
+        "group": "公路",
+        "code_a": "600377.SH",
+        "code_h": "00177.HK",
+        "h_type": "H",
+        "px_a": 14.39,
+        "px_h_hkd": 11.7,
+        "px_h_cny": 10.0006,
+        "ah_prem_pct": 43.89,
+        "mcap_blend_yi": 671.29,
+        "pb_a": 1.64,
+        "pb_h": 1.14,
+        "pe_ttm_a": 15.72,
+        "pe_ttm_h": 10.93,
+        "roe_ttm_pct": 10.42,
+        "ev_ebitda_blend": 11.91,
+        "ev_ebitda_h_all": 10.16,
+        "nd_perp_ebitda_x": 3.42,
+        "dps_fy25": 0.49,
+        "dps_ttm": 0.74,
+        "dy_a_25_pct": 3.41,
+        "dy_a_ttm_pct": 5.14,
+        "dy_h_25_pre_pct": 4.9,
+        "dy_h_25_net_pct": 3.92,
+        "dy_h_ttm_net_pct": 5.92,
+        "h_tax_pct": 20.0,
+        "ocf_capex_note": "FY25 0.89× / 9M26 0.96×",
+        "ocf_capex_25": 0.89,
+        "fcf_yield_ref": "扩建压制FCF约持平",
+        "payout_commit": "刚性高派息承诺(26H1首增中报)",
+        "liq_a_yi": 1.85,
+        "liq_h_cny_wan": 8639.5
+      },
+      {
+        "name": "深高速",
+        "group": "公路",
+        "code_a": "600548.SH",
+        "code_h": "00548.HK",
+        "h_type": "H",
+        "px_a": 8.73,
+        "px_h_hkd": 6.885,
+        "px_h_cny": 5.885,
+        "ah_prem_pct": 48.34,
+        "mcap_blend_yi": 200.29,
+        "pb_a": 0.94,
+        "pb_h": 0.63,
+        "pe_ttm_a": 19.33,
+        "pe_ttm_h": 13.03,
+        "roe_ttm_pct": 4.86,
+        "ev_ebitda_blend": 10.41,
+        "ev_ebitda_h_all": 9.39,
+        "nd_perp_ebitda_x": 5.45,
+        "dps_fy25": 0.244,
+        "dps_ttm": 0.244,
+        "dy_a_25_pct": 2.79,
+        "dy_a_ttm_pct": 2.79,
+        "dy_h_25_pre_pct": 4.15,
+        "dy_h_25_net_pct": 3.32,
+        "dy_h_ttm_net_pct": 3.32,
+        "h_tax_pct": 20.0,
+        "ocf_capex_note": "FY25 1.41× / 9M26 2.09×",
+        "ocf_capex_25": 1.41,
+        "fcf_yield_ref": "机荷/外环重投周期",
+        "payout_commit": "章程承诺≥55%(24–26)",
+        "liq_a_yi": 0.37,
+        "liq_h_cny_wan": 93.7
+      },
+      {
+        "name": "粤高速(备考去水)",
+        "group": "公路",
+        "code_a": "000429.SZ",
+        "code_h": "200429.SZ",
+        "h_type": "B",
+        "px_a": 14.5,
+        "px_h_hkd": 9.51,
+        "px_h_cny": 8.1287,
+        "ah_prem_pct": 78.38,
+        "mcap_blend_yi": 280.95,
+        "pb_a": 2.72,
+        "pb_h": 1.52,
+        "pe_ttm_a": 18.17,
+        "pe_ttm_h": 10.19,
+        "roe_ttm_pct": 14.96,
+        "ev_ebitda_blend": 9.62,
+        "ev_ebitda_h_all": 6.8,
+        "nd_perp_ebitda_x": 1.73,
+        "dps_fy25": 0.5153,
+        "dps_ttm": 0.5586,
+        "dy_a_25_pct": 3.55,
+        "dy_a_ttm_pct": 3.85,
+        "dy_h_25_pre_pct": 6.34,
+        "dy_h_25_net_pct": 6.34,
+        "dy_h_ttm_net_pct": 6.87,
+        "h_tax_pct": 0.0,
+        "ocf_capex_note": "FY25 1.46× / 9M26 1.02×",
+        "ocf_capex_25": 1.46,
+        "fcf_yield_ref": "B -8.0% / A -4.5% (改扩建)",
+        "payout_commit": "24–26承诺≥70%(27-03续签待观)",
+        "liq_a_yi": 0.87,
+        "liq_h_cny_wan": 0.0
+      },
+      {
+        "name": "招商公路",
+        "group": "公路",
+        "code_a": "001965.SZ",
+        "code_h": null,
+        "h_type": null,
+        "px_a": 10.88,
+        "px_h_hkd": null,
+        "px_h_cny": null,
+        "ah_prem_pct": null,
+        "mcap_blend_yi": 739.31,
+        "pb_a": 1.06,
+        "pb_h": null,
+        "pe_ttm_a": 16.51,
+        "pe_ttm_h": null,
+        "roe_ttm_pct": 6.4,
+        "ev_ebitda_blend": 12.74,
+        "ev_ebitda_h_all": null,
+        "nd_perp_ebitda_x": 4.62,
+        "dps_fy25": 0.373,
+        "dps_ttm": 0.373,
+        "dy_a_25_pct": 3.43,
+        "dy_a_ttm_pct": 3.43,
+        "dy_h_25_pre_pct": null,
+        "dy_h_25_net_pct": null,
+        "dy_h_ttm_net_pct": null,
+        "h_tax_pct": 0.0,
+        "ocf_capex_note": "FY25 5.60× / 9M26 2.64×",
+        "ocf_capex_25": 5.6,
+        "fcf_yield_ref": "A ~7.5%",
+        "payout_commit": "承诺≥55%(22–24延展)",
+        "liq_a_yi": 1.27,
+        "liq_h_cny_wan": null
+      }
+    ],
+    "obs_peers_2": [
+      {
+        "name": "铁龙物流",
+        "code": "600125.SH",
+        "px": "5.38",
+        "pe_snap": "13.02",
+        "pb_snap": "0.88",
+        "mcap_yi": "70.24"
+      },
+      {
+        "name": "深圳机场",
+        "code": "000089.SZ",
+        "px": "6.41",
+        "pe_snap": "13.77",
+        "pb_snap": "1.08",
+        "mcap_yi": "131.45"
+      }
+    ],
+    "diy_comparison": {
+      "GS_H_00525_SC20": {
+        "pb": 0.45,
+        "pe_ttm": 9.79,
+        "dy_fy25_net": 3.92,
+        "dy_ttm_net": 3.92
+      },
+      "GS_A_601333_0tax": {
+        "pb": 0.79,
+        "pe_ttm": 17.25,
+        "dy_fy25_net": 2.78,
+        "dy_ttm_net": 2.78
+      },
+      "H2_Toll_NH_SZ_SC20": {
+        "pb": 0.89,
+        "pe_ttm": 11.89,
+        "dy_fy25_net": 3.62,
+        "dy_ttm_net": 4.62
+      },
+      "Daqin_601006_0tax": {
+        "pb": 0.58,
+        "pe_ttm": 17.44,
+        "dy_fy25_net": 4.6,
+        "dy_ttm_net": 4.6
+      },
+      "Yuegaosu_B_0tax": {
+        "pb": 1.52,
+        "pe_ttm": 10.19,
+        "dy_fy25_net": 6.34,
+        "dy_ttm_net": 6.87
+      },
+      "Yuegaosu_B_10tax": {
+        "pb": 1.52,
+        "pe_ttm": 10.19,
+        "dy_fy25_net": 5.71,
+        "dy_ttm_net": 6.18
+      }
+    },
+    "daqin_raw_summary": {
+      "shares_yi": 197.5971,
+      "mcap_yi": 952.42,
+      "eq_26q3_yi": 1645.58,
+      "nci_26q3_yi": 159.34,
+      "np_ttm_yi": 55.01,
+      "rec_ttm_yi": 54.61,
+      "net_cash_26q3_yi": 138.18,
+      "ebitda_fy25_yi": 148.77,
+      "ocf_ttm_yi": 110.29,
+      "ocf_9m26_yi": 96.31,
+      "capex_9m26_yi": 22.64,
+      "fy25_capex_anomaly_note": "FY25购建长期资产271.81亿系无形资产由105.32亿跃升至345.12亿(+239.8亿)，9M26已回落至22.64亿"
+    }
+  },
+  "module_e_matrices": {
+    "matrix_5a_capital_allocation": {
+      "amt_1.0yi": {
+        "H股现价_1.8377": {
+          "bought_m_sh": 163.25,
+          "sh_red_pct": 2.32,
+          "eps_gain_pct": 2.37,
+          "bvps_after": 4.177,
+          "bvps_gain_pct": 1.31,
+          "more_sh_vs_a_pct": 76.3
+        },
+        "H股+15%_2.1134": {
+          "bought_m_sh": 141.95,
+          "sh_red_pct": 2.01,
+          "eps_gain_pct": 2.05,
+          "bvps_after": 4.1642,
+          "bvps_gain_pct": 1.0,
+          "more_sh_vs_a_pct": 53.3
+        },
+        "H股+30%_2.3890": {
+          "bought_m_sh": 125.57,
+          "sh_red_pct": 1.78,
+          "eps_gain_pct": 1.81,
+          "bvps_after": 4.1543,
+          "bvps_gain_pct": 0.76,
+          "more_sh_vs_a_pct": 35.6
+        },
+        "A股现价_3.2400": {
+          "bought_m_sh": 92.59,
+          "sh_red_pct": 1.31,
+          "eps_gain_pct": 1.33,
+          "bvps_after": 4.1346,
+          "bvps_gain_pct": 0.28,
+          "more_sh_vs_a_pct": 0.0
+        }
+      },
+      "amt_2.63yi": {
+        "H股现价_1.8377": {
+          "bought_m_sh": 429.39,
+          "sh_red_pct": 6.09,
+          "eps_gain_pct": 6.48,
+          "bvps_after": 4.2711,
+          "bvps_gain_pct": 3.59,
+          "more_sh_vs_a_pct": 76.3
+        },
+        "H股+15%_2.1134": {
+          "bought_m_sh": 373.38,
+          "sh_red_pct": 5.3,
+          "eps_gain_pct": 5.59,
+          "bvps_after": 4.2353,
+          "bvps_gain_pct": 2.73,
+          "more_sh_vs_a_pct": 53.3
+        },
+        "H股+30%_2.3890": {
+          "bought_m_sh": 330.3,
+          "sh_red_pct": 4.68,
+          "eps_gain_pct": 4.91,
+          "bvps_after": 4.2081,
+          "bvps_gain_pct": 2.07,
+          "more_sh_vs_a_pct": 35.6
+        },
+        "A股现价_3.2400": {
+          "bought_m_sh": 243.55,
+          "sh_red_pct": 3.45,
+          "eps_gain_pct": 3.58,
+          "bvps_after": 4.1545,
+          "bvps_gain_pct": 0.77,
+          "more_sh_vs_a_pct": 0.0
+        }
+      },
+      "amt_4.0yi": {
+        "H股现价_1.8377": {
+          "bought_m_sh": 652.99,
+          "sh_red_pct": 9.26,
+          "eps_gain_pct": 10.21,
+          "bvps_after": 4.3561,
+          "bvps_gain_pct": 5.66,
+          "more_sh_vs_a_pct": 76.3
+        },
+        "H股+15%_2.1134": {
+          "bought_m_sh": 567.81,
+          "sh_red_pct": 8.05,
+          "eps_gain_pct": 8.76,
+          "bvps_after": 4.2989,
+          "bvps_gain_pct": 4.27,
+          "more_sh_vs_a_pct": 53.3
+        },
+        "H股+30%_2.3890": {
+          "bought_m_sh": 502.3,
+          "sh_red_pct": 7.12,
+          "eps_gain_pct": 7.67,
+          "bvps_after": 4.2559,
+          "bvps_gain_pct": 3.23,
+          "more_sh_vs_a_pct": 35.6
+        },
+        "A股现价_3.2400": {
+          "bought_m_sh": 370.37,
+          "sh_red_pct": 5.25,
+          "eps_gain_pct": 5.54,
+          "bvps_after": 4.1718,
+          "bvps_gain_pct": 1.19,
+          "more_sh_vs_a_pct": 0.0
+        }
+      },
+      "amt_6.0yi": {
+        "H股现价_1.8377": {
+          "bought_m_sh": 979.48,
+          "sh_red_pct": 13.89,
+          "eps_gain_pct": 16.13,
+          "bvps_after": 4.4915,
+          "bvps_gain_pct": 8.94,
+          "more_sh_vs_a_pct": 76.3
+        },
+        "H股+15%_2.1134": {
+          "bought_m_sh": 851.72,
+          "sh_red_pct": 12.08,
+          "eps_gain_pct": 13.74,
+          "bvps_after": 4.399,
+          "bvps_gain_pct": 6.7,
+          "more_sh_vs_a_pct": 53.3
+        },
+        "H股+30%_2.3890": {
+          "bought_m_sh": 753.45,
+          "sh_red_pct": 10.69,
+          "eps_gain_pct": 11.96,
+          "bvps_after": 4.3303,
+          "bvps_gain_pct": 5.03,
+          "more_sh_vs_a_pct": 35.6
+        },
+        "A股现价_3.2400": {
+          "bought_m_sh": 555.56,
+          "sh_red_pct": 7.88,
+          "eps_gain_pct": 8.55,
+          "bvps_after": 4.1984,
+          "bvps_gain_pct": 1.83,
+          "more_sh_vs_a_pct": 0.0
+        }
+      }
+    },
+    "matrix_5b_h_irr_3y": {
+      "章程底线_0.055元": {
+        "bvps_3y": 4.4685,
+        "cells": {
+          "PB_0.35": {
+            "exit_cny": 1.564,
+            "exit_hkd": 1.83,
+            "irr_sc20_pct": -2.71,
+            "irr_inst10_pct": -2.39
+          },
+          "PB_0.45": {
+            "exit_cny": 2.0108,
+            "exit_hkd": 2.353,
+            "irr_sc20_pct": 5.37,
+            "irr_inst10_pct": 5.66
+          },
+          "PB_0.55": {
+            "exit_cny": 2.4577,
+            "exit_hkd": 2.875,
+            "irr_sc20_pct": 12.36,
+            "irr_inst10_pct": 12.63
+          },
+          "PB_0.65": {
+            "exit_cny": 2.9045,
+            "exit_hkd": 3.398,
+            "irr_sc20_pct": 18.56,
+            "irr_inst10_pct": 18.82
+          }
+        }
+      },
+      "维持_0.090元": {
+        "bvps_3y": 4.3635,
+        "cells": {
+          "PB_0.35": {
+            "exit_cny": 1.5272,
+            "exit_hkd": 1.787,
+            "irr_sc20_pct": -1.82,
+            "irr_inst10_pct": -1.3
+          },
+          "PB_0.45": {
+            "exit_cny": 1.9636,
+            "exit_hkd": 2.297,
+            "irr_sc20_pct": 6.07,
+            "irr_inst10_pct": 6.55
+          },
+          "PB_0.55": {
+            "exit_cny": 2.3999,
+            "exit_hkd": 2.808,
+            "irr_sc20_pct": 12.91,
+            "irr_inst10_pct": 13.36
+          },
+          "PB_0.65": {
+            "exit_cny": 2.8363,
+            "exit_hkd": 3.318,
+            "irr_sc20_pct": 18.99,
+            "irr_inst10_pct": 19.42
+          }
+        }
+      },
+      "提派_0.110元": {
+        "bvps_3y": 4.3035,
+        "cells": {
+          "PB_0.35": {
+            "exit_cny": 1.5062,
+            "exit_hkd": 1.762,
+            "irr_sc20_pct": -1.3,
+            "irr_inst10_pct": -0.67
+          },
+          "PB_0.45": {
+            "exit_cny": 1.9366,
+            "exit_hkd": 2.266,
+            "irr_sc20_pct": 6.47,
+            "irr_inst10_pct": 7.06
+          },
+          "PB_0.55": {
+            "exit_cny": 2.3669,
+            "exit_hkd": 2.769,
+            "irr_sc20_pct": 13.22,
+            "irr_inst10_pct": 13.78
+          },
+          "PB_0.65": {
+            "exit_cny": 2.7973,
+            "exit_hkd": 3.273,
+            "irr_sc20_pct": 19.24,
+            "irr_inst10_pct": 19.76
+          }
+        }
+      },
+      "0.090元+2.63亿H股回购": {
+        "bvps_3y": 4.506,
+        "cells": {
+          "PB_0.35": {
+            "exit_cny": 1.5771,
+            "exit_hkd": 1.845,
+            "irr_sc20_pct": -0.85,
+            "irr_inst10_pct": -0.34
+          },
+          "PB_0.45": {
+            "exit_cny": 2.0277,
+            "exit_hkd": 2.372,
+            "irr_sc20_pct": 7.13,
+            "irr_inst10_pct": 7.6
+          },
+          "PB_0.55": {
+            "exit_cny": 2.4783,
+            "exit_hkd": 2.899,
+            "irr_sc20_pct": 14.05,
+            "irr_inst10_pct": 14.49
+          },
+          "PB_0.65": {
+            "exit_cny": 2.9289,
+            "exit_hkd": 3.427,
+            "irr_sc20_pct": 20.2,
+            "irr_inst10_pct": 20.63
+          }
+        }
+      }
+    },
+    "a_share_irr_3y_comp": {
+      "PB_0.60": {
+        "exit_cny": 2.62,
+        "irr_0tax_pct": -3.88
+      },
+      "PB_0.70": {
+        "exit_cny": 3.05,
+        "irr_0tax_pct": 0.89
+      },
+      "PB_0.79": {
+        "exit_cny": 3.45,
+        "irr_0tax_pct": 4.81
+      },
+      "PB_0.90": {
+        "exit_cny": 3.93,
+        "irr_0tax_pct": 9.23
+      }
+    }
+  }
+}

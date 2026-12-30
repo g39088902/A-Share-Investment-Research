@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "company": "长鑫科技集团股份有限公司",
+    "code": "688825.SH",
+    "chapter": "第二章｜DRAM 超级周期动力学、折旧成本曲线与梦想期权审计",
+    "benchmark_date": "2026-12-29",
+    "decimal_precision": 28,
+    "assertions_passed": 242,
+    "assertions_failed": 0,
+    "failures": []
+  },
+  "anchors": {
+    "close_20261229": "36.67",
+    "mcap_yi": "24893.10",
+    "usd_cny": "6.7002",
+    "cny_krw": "200.03",
+    "xinqiao_true_eq_pct": "15.36",
+    "jidian_eq_pct": "31.72"
+  },
+  "cxmt_exact_margins": {
+    "FY23": {
+      "rev_yi": "90.87",
+      "op_yi": "-193.41",
+      "ebt_yi": "-192.23",
+      "int_exp_yi": "23.41",
+      "ebit_yi": "-168.82",
+      "gm_pct": "-1.93",
+      "opm_pct": "-212.84",
+      "ebit_margin_pct": "-185.78",
+      "ni_margin_pct": "-211.56"
+    },
+    "FY24": {
+      "rev_yi": "241.78",
+      "op_yi": "-89.69",
+      "ebt_yi": "-90.49",
+      "int_exp_yi": "26.69",
+      "ebit_yi": "-63.79",
+      "gm_pct": "5.58",
+      "opm_pct": "-37.09",
+      "ebit_margin_pct": "-26.39",
+      "ni_margin_pct": "-37.43"
+    },
+    "FY25": {
+      "rev_yi": "617.99",
+      "op_yi": "77.21",
+      "ebt_yi": "77.01",
+      "int_exp_yi": "29.89",
+      "ebit_yi": "106.90",
+      "gm_pct": "40.99",
+      "opm_pct": "12.49",
+      "ebit_margin_pct": "17.30",
+      "ni_margin_pct": "11.56"
+    },
+    "26H1": {
+      "rev_yi": "1503.10",
+      "op_yi": "1171.44",
+      "ebt_yi": "1171.45",
+      "int_exp_yi": "14.17",
+      "ebit_yi": "1185.63",
+      "gm_pct": "84.74",
+      "opm_pct": "77.94",
+      "ebit_margin_pct": "78.88",
+      "ni_margin_pct": "71.55"
+    },
+    "9M26": {
+      "rev_yi": "2690.24",
+      "op_yi": "2161.84",
+      "ebt_yi": "2161.87",
+      "int_exp_yi": "20.96",
+      "ebit_yi": "2182.83",
+      "gm_pct": "86.85",
+      "opm_pct": "80.36",
+      "ebit_margin_pct": "81.14",
+      "ni_margin_pct": "73.05"
+    },
+    "26Q3": {
+      "rev_yi": "1187.14",
+      "op_yi": "990.39",
+      "ebt_yi": "990.42",
+      "int_exp_yi": "6.78",
+      "ebit_yi": "997.20",
+      "gm_pct": "89.53",
+      "opm_pct": "83.43",
+      "ebit_margin_pct": "84.00",
+      "ni_margin_pct": "74.96"
+    }
+  },
+  "dram_cycle_and_peers": {
+    "omdia_rev_2025_usd_yi": "1505",
+    "omdia_rev_2030_usd_yi": "5710",
+    "omdia_rev_cagr_pct": "30.56",
+    "omdia_mgb_by_app": {
+      "server": {
+        "2025": "19953",
+        "2030": "69340",
+        "stated_cagr": "28.29",
+        "calc_cagr_pct": "28.29",
+        "share_2025_pct": "49.69",
+        "share_2030_pct": "71.18"
+      },
+      "mobile": {
+        "2025": "11111",
+        "2030": "13776",
+        "stated_cagr": "4.39",
+        "calc_cagr_pct": "4.39",
+        "share_2025_pct": "27.67",
+        "share_2030_pct": "14.14"
+      },
+      "pc": {
+        "2025": "5137",
+        "2030": "7930",
+        "stated_cagr": "9.07",
+        "calc_cagr_pct": "9.07",
+        "share_2025_pct": "12.79",
+        "share_2030_pct": "8.14"
+      },
+      "auto": {
+        "2025": "968",
+        "2030": "1916",
+        "stated_cagr": "14.63",
+        "calc_cagr_pct": "14.63",
+        "share_2025_pct": "2.41",
+        "share_2030_pct": "1.97"
+      },
+      "other": {
+        "2025": "2988",
+        "2030": "4456",
+        "stated_cagr": "8.32",
+        "calc_cagr_pct": "8.32",
+        "share_2025_pct": "7.44",
+        "share_2030_pct": "4.57"
+      }
+    },
+    "omdia_mgb_total": {
+      "2025": "40157",
+      "2030": "97418",
+      "cagr_pct": "19.39"
+    },
+    "omdia_share_2025_pct": {
+      "samsung": "33.96",
+      "sk_hynix": "34.48",
+      "micron": "23.41"
+    },
+    "trendforce_26q3": {
+      "total_usd_m": "192613",
+      "annualized_usd_yi": "7704.52",
+      "overshoot_vs_omdia2030_pct": "34.93",
+      "mult_vs_2025": "5.12",
+      "cxmt_statutory_usd_m_at_fx": "17718.0",
+      "cxmt_tf_fx_diff_pct": "0.61",
+      "suppliers": {
+        "samsung": {
+          "rev_usd_m": "72800",
+          "share_pct": "37.8"
+        },
+        "sk_hynix": {
+          "rev_usd_m": "55339",
+          "share_pct": "28.7"
+        },
+        "micron": {
+          "rev_usd_m": "39750",
+          "share_pct": "20.6"
+        },
+        "cxmt": {
+          "rev_usd_m": "17611",
+          "share_pct": "9.1"
+        },
+        "nanya": {
+          "rev_usd_m": "4177",
+          "share_pct": "2.2"
+        },
+        "winbond": {
+          "rev_usd_m": "1486",
+          "share_pct": "0.8"
+        }
+      },
+      "others_usd_m": "1450",
+      "top3_share_pct": "87.16"
+    },
+    "historical_price_usd_per_gb": {
+      "peak_2015_2025": "7.89",
+      "trough_23h1": "1.78",
+      "drop_pct": "-77.44",
+      "peak_over_trough_mult": "4.43"
+    },
+    "peers_profitability_and_capex": {
+      "sk_hynix": {
+        "quarters": {
+          "26Q1": {
+            "rev_krw_t": "52.58",
+            "op_krw_t": "37.61",
+            "opm_pct": "71.53"
+          },
+          "26Q2": {
+            "rev_krw_t": "79.32",
+            "op_krw_t": "60.54",
+            "opm_pct": "76.32"
+          },
+          "26Q3": {
+            "rev_krw_t": "104.62",
+            "op_krw_t": "83.33",
+            "opm_pct": "79.65"
+          }
+        },
+        "capex_fy25_rmb_yi": "1508.27",
+        "capex_9m26_rmb_yi": "1560.77",
+        "capex_fy26e_rmb_yi": "2249.66"
+      },
+      "samsung_ds": {
+        "quarters": {
+          "26Q1": {
+            "rev_krw_t": "81.7",
+            "op_krw_t": "53.7",
+            "opm_pct": "65.73"
+          },
+          "26Q2": {
+            "rev_krw_t": "127.5",
+            "op_krw_t": "89.2",
+            "mem_rev_krw_t": "120.8",
+            "opm_pct": "69.96"
+          },
+          "26Q3": {
+            "rev_krw_t": "147.1",
+            "op_krw_t": "106.5",
+            "mem_rev_krw_t": "140.7",
+            "opm_pct": "72.40"
+          }
+        },
+        "capex_ds_fy26_rmb_yi": "3839.42",
+        "capex_tot_fy26_rmb_yi": "4219.37"
+      },
+      "micron": {
+        "fy26_rev_usd_b": "133.19",
+        "fy26_gm_pct": "80.71",
+        "fy26_opm_pct": "74.59",
+        "fy26_da_usd_b": "9.503",
+        "fy26_da_pct_rev": "7.13",
+        "fy26_capex_rmb_yi": "1833.84",
+        "fy26q4_gm_pct": "86.76",
+        "fy26q4_opm_pct": "80.67",
+        "fy27q1_gm_pct": "86.73",
+        "fy27q1_opm_pct": "82.94",
+        "fy27q1_capex_ann_rmb_yi": "3143.73"
+      },
+      "nanya_2408tw": {
+        "rev_25q3_ntd_m": "18779",
+        "rev_26q3_ntd_m": "133649",
+        "rev_yoy_pct": "611.69",
+        "gm_26q3_pct": "85.66",
+        "opm_26q3_pct": "79.98"
+      },
+      "big3_fy26_capex_rmb_yi": "7922.93",
+      "cxmt_9m26_capex_ann_yi": "493.31",
+      "cxmt_vs_big3_capex_pct": "6.23"
+    }
+  },
+  "depreciation_audit": {
+    "machinery_26h1": {
+      "gross_beg_yi": "2257.09",
+      "gross_end_yi": "2379.96",
+      "avg_gross_yi": "2318.52",
+      "depr_h1_yi": "138.14",
+      "depr_ann_yi": "276.28",
+      "depr_rate_ann_pct": "11.92",
+      "implied_life_5pct_yrs": "7.97",
+      "implied_life_0pct_yrs": "8.39",
+      "new_rate_beg_pct": "75.00",
+      "new_rate_end_pct": "70.57",
+      "share_of_total_fa_depr_pct": "95.20"
+    },
+    "buildings_26h1": {
+      "avg_gross_yi": "155.21",
+      "depr_ann_yi": "9.12",
+      "depr_rate_ann_pct": "5.88",
+      "implied_life_5pct_yrs": "16.17"
+    },
+    "total_fa_26h1_depr_yi": "145.10",
+    "total_fa_depr_ann_yi": "290.20",
+    "fa_depr_vs_cf_diff_yi": "2.36",
+    "machinery_history": {
+      "FY23": {
+        "gross_beg": "None",
+        "gross_end": "9576618.30",
+        "cf_fa_depr": "1053081.08"
+      },
+      "FY24": {
+        "gross_beg": "9576618.30",
+        "gross_end": "17439613.84",
+        "cf_fa_depr": "1445642.36",
+        "avg_gross_yi": "1350.81",
+        "est_rate_pct": "10.19",
+        "est_life_5pct_yrs": "9.32"
+      },
+      "FY25": {
+        "gross_beg": "17439613.84",
+        "gross_end": "22570892.03",
+        "cf_fa_depr": "2468025.21",
+        "avg_gross_yi": "2000.53",
+        "est_rate_pct": "11.74",
+        "est_life_5pct_yrs": "8.09"
+      }
+    },
+    "cross_country_restatement": {
+      "cxmt_actual_7.97y_5pct": {
+        "life": "7.97",
+        "salvage": "0.05",
+        "delta_vs_cxmt_yi": "0.00",
+        "ann_depr_yi": "276.28"
+      },
+      "micron_7y_0pct": {
+        "life": "7.0",
+        "salvage": "0.00",
+        "delta_vs_cxmt_yi": "54.94",
+        "ann_depr_yi": "331.22"
+      },
+      "nanya_20nm_6y_0pct": {
+        "life": "6.0",
+        "salvage": "0.00",
+        "delta_vs_cxmt_yi": "110.14",
+        "ann_depr_yi": "386.42"
+      },
+      "local_5y_5pct": {
+        "life": "5.0",
+        "salvage": "0.05",
+        "delta_vs_cxmt_yi": "164.24",
+        "ann_depr_yi": "440.52"
+      },
+      "samsung_tsmc_5y_0pct": {
+        "life": "5.0",
+        "salvage": "0.00",
+        "delta_vs_cxmt_yi": "187.43",
+        "ann_depr_yi": "463.70"
+      }
+    },
+    "margin_hit_matrix_4x4": [
+      [
+        {
+          "depr_policy": "长鑫现状 7.97Y/5%",
+          "rev_yi": "618",
+          "rev_label": "FY25 规模",
+          "delta_depr_yi": "0.00",
+          "margin_hit_pct": "0.00",
+          "margin_hit_bps": "0"
+        },
+        {
+          "depr_policy": "长鑫现状 7.97Y/5%",
+          "rev_yi": "1500",
+          "rev_label": "弱常态",
+          "delta_depr_yi": "0.00",
+          "margin_hit_pct": "0.00",
+          "margin_hit_bps": "0"
+        },
+        {
+          "depr_policy": "长鑫现状 7.97Y/5%",
+          "rev_yi": "2000",
+          "rev_label": "强常态",
+          "delta_depr_yi": "0.00",
+          "margin_hit_pct": "0.00",
+          "margin_hit_bps": "0"
+        },
+        {
+          "depr_policy": "长鑫现状 7.97Y/5%",
+          "rev_yi": "3006",
+          "rev_label": "26H1 年化",
+          "delta_depr_yi": "0.00",
+          "margin_hit_pct": "0.00",
+          "margin_hit_bps": "0"
+        }
+      ],
+      [
+        {
+          "depr_policy": "美光 7Y/0%",
+          "rev_yi": "618",
+          "rev_label": "FY25 规模",
+          "delta_depr_yi": "54.94",
+          "margin_hit_pct": "-8.89",
+          "margin_hit_bps": "-889"
+        },
+        {
+          "depr_policy": "美光 7Y/0%",
+          "rev_yi": "1500",
+          "rev_label": "弱常态",
+          "delta_depr_yi": "54.94",
+          "margin_hit_pct": "-3.66",
+          "margin_hit_bps": "-366"
+        },
+        {
+          "depr_policy": "美光 7Y/0%",
+          "rev_yi": "2000",
+          "rev_label": "强常态",
+          "delta_depr_yi": "54.94",
+          "margin_hit_pct": "-2.75",
+          "margin_hit_bps": "-275"
+        },
+        {
+          "depr_policy": "美光 7Y/0%",
+          "rev_yi": "3006",
+          "rev_label": "26H1 年化",
+          "delta_depr_yi": "54.94",
+          "margin_hit_pct": "-1.83",
+          "margin_hit_bps": "-183"
+        }
+      ],
+      [
+        {
+          "depr_policy": "南亚 6Y/0%",
+          "rev_yi": "618",
+          "rev_label": "FY25 规模",
+          "delta_depr_yi": "110.14",
+          "margin_hit_pct": "-17.82",
+          "margin_hit_bps": "-1782"
+        },
+        {
+          "depr_policy": "南亚 6Y/0%",
+          "rev_yi": "1500",
+          "rev_label": "弱常态",
+          "delta_depr_yi": "110.14",
+          "margin_hit_pct": "-7.34",
+          "margin_hit_bps": "-734"
+        },
+        {
+          "depr_policy": "南亚 6Y/0%",
+          "rev_yi": "2000",
+          "rev_label": "强常态",
+          "delta_depr_yi": "110.14",
+          "margin_hit_pct": "-5.51",
+          "margin_hit_bps": "-551"
+        },
+        {
+          "depr_policy": "南亚 6Y/0%",
+          "rev_yi": "3006",
+          "rev_label": "26H1 年化",
+          "delta_depr_yi": "110.14",
+          "margin_hit_pct": "-3.66",
+          "margin_hit_bps": "-366"
+        }
+      ],
+      [
+        {
+          "depr_policy": "三星/台积 5Y/0%",
+          "rev_yi": "618",
+          "rev_label": "FY25 规模",
+          "delta_depr_yi": "187.43",
+          "margin_hit_pct": "-30.33",
+          "margin_hit_bps": "-3033"
+        },
+        {
+          "depr_policy": "三星/台积 5Y/0%",
+          "rev_yi": "1500",
+          "rev_label": "弱常态",
+          "delta_depr_yi": "187.43",
+          "margin_hit_pct": "-12.50",
+          "margin_hit_bps": "-1250"
+        },
+        {
+          "depr_policy": "三星/台积 5Y/0%",
+          "rev_yi": "2000",
+          "rev_label": "强常态",
+          "delta_depr_yi": "187.43",
+          "margin_hit_pct": "-9.37",
+          "margin_hit_bps": "-937"
+        },
+        {
+          "depr_policy": "三星/台积 5Y/0%",
+          "rev_yi": "3006",
+          "rev_label": "26H1 年化",
+          "delta_depr_yi": "187.43",
+          "margin_hit_pct": "-6.24",
+          "margin_hit_bps": "-624"
+        }
+      ]
+    ],
+    "cip_and_future_da": {
+      "cip_budget_tot_yi": "2828.10",
+      "cip_25ye_yi": "317.90",
+      "cip_26h1_yi": "367.78",
+      "cip_26q3_yi": "442.35",
+      "cip_growth_25_to_26q3_pct": "39.15",
+      "cip_lines_26h1": {
+        "hf1": {
+          "budget_yi": "879.90",
+          "bal_25ye_yi": "39.86",
+          "bal_26h1_yi": "34.65",
+          "prog_pct": "97.95"
+        },
+        "hf2": {
+          "budget_yi": "939.71",
+          "bal_25ye_yi": "55.60",
+          "bal_26h1_yi": "51.06",
+          "prog_pct": "97.20"
+        },
+        "bj": {
+          "budget_yi": "1008.49",
+          "bal_25ye_yi": "119.96",
+          "bal_26h1_yi": "141.97",
+          "prog_pct": "96.09"
+        }
+      },
+      "future_da_bridge": {
+        "500_yi": {
+          "add_capex_yi": "500.00",
+          "inc_da_8y_5pct_yi": "59.38",
+          "tot_da_8y_5pct_yi": "364.22",
+          "inc_da_5y_5pct_yi": "95.00",
+          "tot_da_5y_5pct_yi": "399.84"
+        },
+        "650_yi": {
+          "add_capex_yi": "650.00",
+          "inc_da_8y_5pct_yi": "77.19",
+          "tot_da_8y_5pct_yi": "382.03",
+          "inc_da_5y_5pct_yi": "123.50",
+          "tot_da_5y_5pct_yi": "428.34"
+        },
+        "800_yi": {
+          "add_capex_yi": "800.00",
+          "inc_da_8y_5pct_yi": "95.00",
+          "tot_da_8y_5pct_yi": "399.84",
+          "inc_da_5y_5pct_yi": "152.00",
+          "tot_da_5y_5pct_yi": "456.84"
+        }
+      }
+    }
+  },
+  "ipo_and_overfund_projects": {
+    "total_investment_yi": "694.00",
+    "total_proceeds_used_yi": "475.00",
+    "self_funding_gap_yi": "219.00",
+    "remaining_unalloc_overfund_yi": "188.10",
+    "total_equip_and_fa_yi": "549.04",
+    "equip_share_pct": "79.11",
+    "overfund_rd_equip_share_pct": "92.94",
+    "overfund_rd_depr_8y_yi": "26.85",
+    "overfund_rd_depr_5y_yi": "42.81",
+    "projects": [
+      {
+        "name": "存储器晶圆制造量产线技术升级改造项目",
+        "type": "原募投",
+        "total_yi": "75.00",
+        "proceeds_yi": "75.00",
+        "preinvest_yi": "9.189733",
+        "equip_yi": "65.66",
+        "equip_orig_yi": "46.66",
+        "build_yi": "3.34",
+        "intang_yi": "6.00",
+        "intang_orig_yi": "25.00",
+        "interest_yi": "0.00"
+      },
+      {
+        "name": "DRAM存储器技术升级项目",
+        "type": "原募投",
+        "total_yi": "180.00",
+        "proceeds_yi": "130.00",
+        "preinvest_yi": "48.470423",
+        "equip_yi": "174.00",
+        "build_yi": "0.00",
+        "intang_yi": "0.00",
+        "interest_yi": "0.00"
+      },
+      {
+        "name": "动态随机存取存储器前瞻技术研究与开发项目",
+        "type": "原募投",
+        "total_yi": "90.00",
+        "proceeds_yi": "90.00",
+        "preinvest_yi": "6.665997",
+        "equip_yi": "3.60",
+        "build_yi": "0.00",
+        "intang_yi": "0.00",
+        "interest_yi": "0.00"
+      },
+      {
+        "name": "技术研发项目（新建）",
+        "type": "超募新投",
+        "total_yi": "241.00",
+        "proceeds_yi": "130.00",
+        "preinvest_yi": "0.00",
+        "equip_yi": "223.98",
+        "build_yi": "6.62",
+        "intang_yi": "0.00",
+        "interest_yi": "4.50",
+        "months": "30"
+      },
+      {
+        "name": "长鑫产品合肥存储器晶圆后道测试基地二期项目",
+        "type": "超募新投",
+        "total_yi": "108.00",
+        "proceeds_yi": "50.00",
+        "preinvest_yi": "0.00",
+        "equip_yi": "81.80",
+        "build_yi": "16.90",
+        "intang_yi": "0.65",
+        "interest_yi": "6.50",
+        "months": "37"
+      }
+    ]
+  },
+  "dream_options": {
+    "bit_density_benchmark": {
+      "g4_gb_mm2": "0.239",
+      "g5_est_gb_mm2": "0.358",
+      "micron_1b_gb_mm2": "0.435",
+      "micron_1g_est_gb_mm2": "0.566",
+      "g4_vs_mu1b_pct": "54.90",
+      "g5_vs_mu1b_pct": "82.36",
+      "g5_vs_mu1g_pct": "63.35"
+    },
+    "option1_g5_g6_4f2": {
+      "cautious": {
+        "cost_save_pct": "8.0",
+        "adoption_pct": "50.0",
+        "pre_tax_save_yi": "20.00",
+        "ni_parent_inc_yi": "9.86",
+        "multiple": "12",
+        "deduct_capex_yi": "120.00",
+        "gross_val_yi": "118.32",
+        "net_val_yi": "-1.68"
+      },
+      "base": {
+        "cost_save_pct": "15.0",
+        "adoption_pct": "60.0",
+        "pre_tax_save_yi": "45.00",
+        "ni_parent_inc_yi": "22.19",
+        "multiple": "15",
+        "deduct_capex_yi": "100.00",
+        "gross_val_yi": "332.78",
+        "net_val_yi": "232.78"
+      },
+      "optimistic": {
+        "cost_save_pct": "22.0",
+        "adoption_pct": "70.0",
+        "pre_tax_save_yi": "77.00",
+        "ni_parent_inc_yi": "37.96",
+        "multiple": "18",
+        "deduct_capex_yi": "80.00",
+        "gross_val_yi": "683.30",
+        "net_val_yi": "603.30"
+      }
+    },
+    "option2_hbm": {
+      "cautious": {
+        "hbm_rev_yi": "0.00",
+        "excess_nm_pct": "0.0",
+        "attr_pct": "58.0",
+        "ni_parent_exc_yi": "0.00",
+        "multiple": "12",
+        "deduct_capex_yi": "50.00",
+        "gross_val_yi": "0.00",
+        "net_val_yi": "-50.00"
+      },
+      "base": {
+        "hbm_rev_yi": "200.00",
+        "excess_nm_pct": "18.0",
+        "attr_pct": "60.0",
+        "ni_parent_exc_yi": "21.60",
+        "multiple": "15",
+        "deduct_capex_yi": "100.00",
+        "gross_val_yi": "324.00",
+        "net_val_yi": "224.00"
+      },
+      "optimistic": {
+        "hbm_rev_yi": "500.00",
+        "excess_nm_pct": "25.0",
+        "attr_pct": "65.0",
+        "ni_parent_exc_yi": "81.25",
+        "multiple": "18",
+        "deduct_capex_yi": "150.00",
+        "gross_val_yi": "1462.50",
+        "net_val_yi": "1312.50"
+      }
+    },
+    "option3_test_base2": {
+      "depr_8y_yi": "10.36",
+      "depr_5y_yi": "16.18",
+      "annuity_8y_9pct": "5.5348",
+      "roi_matrix_3x3": [
+        [
+          {
+            "outsourced_rev_yi": "40.00",
+            "save_rate_pct": "25",
+            "ebitda_save_yi": "10.00",
+            "ebit_inc_yi": "-0.36",
+            "ni_parent_inc_yi": "-0.36",
+            "fcf_yr_yi": "10.00",
+            "payback_yrs": "10.80",
+            "npv_8y_9pct_yi": "-52.65"
+          },
+          {
+            "outsourced_rev_yi": "40.00",
+            "save_rate_pct": "35",
+            "ebitda_save_yi": "14.00",
+            "ebit_inc_yi": "3.64",
+            "ni_parent_inc_yi": "3.10",
+            "fcf_yr_yi": "13.45",
+            "payback_yrs": "8.03",
+            "npv_8y_9pct_yi": "-33.54"
+          },
+          {
+            "outsourced_rev_yi": "40.00",
+            "save_rate_pct": "45",
+            "ebitda_save_yi": "18.00",
+            "ebit_inc_yi": "7.64",
+            "ni_parent_inc_yi": "6.50",
+            "fcf_yr_yi": "16.85",
+            "payback_yrs": "6.41",
+            "npv_8y_9pct_yi": "-14.72"
+          }
+        ],
+        [
+          {
+            "outsourced_rev_yi": "60.00",
+            "save_rate_pct": "25",
+            "ebitda_save_yi": "15.00",
+            "ebit_inc_yi": "4.64",
+            "ni_parent_inc_yi": "3.95",
+            "fcf_yr_yi": "14.30",
+            "payback_yrs": "7.55",
+            "npv_8y_9pct_yi": "-28.83"
+          },
+          {
+            "outsourced_rev_yi": "60.00",
+            "save_rate_pct": "35",
+            "ebitda_save_yi": "21.00",
+            "ebit_inc_yi": "10.64",
+            "ni_parent_inc_yi": "9.05",
+            "fcf_yr_yi": "19.40",
+            "payback_yrs": "5.57",
+            "npv_8y_9pct_yi": "-0.61"
+          },
+          {
+            "outsourced_rev_yi": "60.00",
+            "save_rate_pct": "45",
+            "ebitda_save_yi": "27.00",
+            "ebit_inc_yi": "16.64",
+            "ni_parent_inc_yi": "14.15",
+            "fcf_yr_yi": "24.50",
+            "payback_yrs": "4.41",
+            "npv_8y_9pct_yi": "27.62"
+          }
+        ],
+        [
+          {
+            "outsourced_rev_yi": "80.00",
+            "save_rate_pct": "25",
+            "ebitda_save_yi": "20.00",
+            "ebit_inc_yi": "9.64",
+            "ni_parent_inc_yi": "8.20",
+            "fcf_yr_yi": "18.55",
+            "payback_yrs": "5.82",
+            "npv_8y_9pct_yi": "-5.31"
+          },
+          {
+            "outsourced_rev_yi": "80.00",
+            "save_rate_pct": "35",
+            "ebitda_save_yi": "28.00",
+            "ebit_inc_yi": "17.64",
+            "ni_parent_inc_yi": "15.00",
+            "fcf_yr_yi": "25.35",
+            "payback_yrs": "4.26",
+            "npv_8y_9pct_yi": "32.33"
+          },
+          {
+            "outsourced_rev_yi": "80.00",
+            "save_rate_pct": "45",
+            "ebitda_save_yi": "36.00",
+            "ebit_inc_yi": "25.64",
+            "ni_parent_inc_yi": "21.80",
+            "fcf_yr_yi": "32.15",
+            "payback_yrs": "3.36",
+            "npv_8y_9pct_yi": "69.96"
+          }
+        ]
+      ],
+      "scenarios": {
+        "cautious": {
+          "net_val_yi": "-52.65",
+          "basis": "40亿×25%"
+        },
+        "base": {
+          "net_val_yi": "-0.61",
+          "basis": "60亿×35%"
+        },
+        "optimistic": {
+          "net_val_yi": "69.96",
+          "basis": "80亿×45%"
+        }
+      }
+    },
+    "summary_no_double_count": {
+      "cautious": {
+        "opt1_g5_g6_4f2_yi": "-1.68",
+        "opt2_hbm_yi": "-50.00",
+        "opt3_test_base2_yi": "-52.65",
+        "total_net_option_yi": "-104.33",
+        "pct_of_mcap_24893_pct": "-0.42",
+        "per_share_yuan": "-0.15"
+      },
+      "base": {
+        "opt1_g5_g6_4f2_yi": "232.78",
+        "opt2_hbm_yi": "224.00",
+        "opt3_test_base2_yi": "-0.61",
+        "total_net_option_yi": "456.17",
+        "pct_of_mcap_24893_pct": "1.83",
+        "per_share_yuan": "0.67"
+      },
+      "optimistic": {
+        "opt1_g5_g6_4f2_yi": "603.30",
+        "opt2_hbm_yi": "1312.50",
+        "opt3_test_base2_yi": "69.96",
+        "total_net_option_yi": "1985.76",
+        "pct_of_mcap_24893_pct": "7.98",
+        "per_share_yuan": "2.93"
+      }
+    }
+  },
+  "rd_and_patents": {
+    "rd_23_25_tot_yi": "206.05",
+    "rd_23_25_pct_rev": "21.67",
+    "rd_26h1_exp_yi": "55.37",
+    "rd_26h1_cap_yi": "13.22",
+    "rd_26h1_tot_yi": "68.59",
+    "rd_26h1_cap_pct": "19.27",
+    "rd_26h1_da_exact_yi": "7.06",
+    "rd_9m26_tot_yi": "110.71",
+    "rd_9m26_exp_yi": "87.31",
+    "rd_9m26_cap_yi": "23.40",
+    "rd_9m26_cap_pct": "21.14",
+    "patents_25ye": 6972,
+    "patents_26h1": 7884,
+    "avg_pay_26h1_wan": "41.62",
+    "avg_pay_26h1_ann_wan": "83.24",
+    "avg_pay_yoy_pct": "33.96"
+  }
+}

@@ -1,0 +1,707 @@
+{
+  "meta": {
+    "company": "长鑫科技集团股份有限公司",
+    "code": "688825.SH",
+    "chapter": "第1章：三座晶圆厂产权穿透、产品代际与经销渠道真相",
+    "benchmark_date": "2026-12-29",
+    "decimal_precision": 28,
+    "assertions_passed": 226,
+    "assertions_failed": 0,
+    "failures": []
+  },
+  "anchors": {
+    "close_20261229": "36.67",
+    "mcap_yi": "24893.10",
+    "usd_cny": "6.7002",
+    "rev_9m26_yi": "2690.24",
+    "mi_pct_26q1": "24.99",
+    "mi_pct_26q2": "29.11",
+    "mi_pct_26q3": "38.83",
+    "mi_pct_9m26": "32.82"
+  },
+  "three_fabs": {
+    "fy25_summary": {
+      "changxin_cunshu_hf1": {
+        "name": "长鑫存储（合肥一期）",
+        "assets_25_yi": "780.46",
+        "equity_25_yi": "344.45",
+        "debt_ratio_25_pct": "55.87",
+        "rev_24_yi": "197.76",
+        "rev_25_yi": "290.25",
+        "rev_yoy_pct": "46.77",
+        "ni_24_yi": "-6.39",
+        "ni_25_yi": "75.56",
+        "npm_25_pct": "26.03",
+        "voting_pct": "100.00",
+        "surface_hold_pct": "100.00",
+        "true_econ_pct": "100.00"
+      },
+      "changxin_xinqiao_hf2": {
+        "name": "长鑫新桥（合肥二期）",
+        "assets_25_yi": "1072.60",
+        "equity_25_yi": "571.92",
+        "debt_ratio_25_pct": "46.68",
+        "rev_24_yi": "32.25",
+        "rev_25_yi": "179.31",
+        "rev_yoy_pct": "456.06",
+        "ni_24_yi": "-13.36",
+        "ni_25_yi": "33.28",
+        "npm_25_pct": "18.56",
+        "voting_pct": "73.01",
+        "surface_hold_pct": "30.68",
+        "true_econ_pct": "15.36"
+      },
+      "changxin_jidian_bj": {
+        "name": "长鑫集电（北京厂）",
+        "assets_25_yi": "1117.77",
+        "equity_25_yi": "599.78",
+        "debt_ratio_25_pct": "46.34",
+        "rev_24_yi": "81.30",
+        "rev_25_yi": "177.02",
+        "rev_yoy_pct": "117.74",
+        "ni_24_yi": "-12.79",
+        "ni_25_yi": "42.67",
+        "npm_25_pct": "24.11",
+        "voting_pct": "75.32",
+        "surface_hold_pct": "31.72",
+        "true_econ_pct": "31.72"
+      }
+    },
+    "fy25_totals": {
+      "cons_assets_yi": "3367.85",
+      "fab_assets_yi": "2970.83",
+      "fab_assets_pct_cons": "88.21",
+      "hf1_asset_share_3fab_pct": "26.27",
+      "hf2_asset_share_3fab_pct": "36.10",
+      "bj_asset_share_3fab_pct": "37.62",
+      "non_wholly_asset_share_3fab_pct": "73.73",
+      "fab_rev_yi": "646.58",
+      "fab_ni_24_yi": "-32.55",
+      "fab_ni_25_yi": "151.51",
+      "non_wholly_ni_25_yi": "75.95",
+      "non_wholly_ni_share_3fab_pct": "50.13"
+    },
+    "h1_26_disclosure": {
+      "major_3_assets_yi": "4028.45",
+      "major_3_equity_yi": "2478.84",
+      "major_3_rev_yi": "1210.33",
+      "major_3_op_yi": "631.12",
+      "major_3_ni_yi": "810.01",
+      "non_wholly_assets_yi": "2787.61",
+      "non_wholly_assets_share_3fab_pct": "69.20",
+      "non_wholly_liab_yi": "1059.38",
+      "non_wholly_rev_yi": "635.79",
+      "non_wholly_rev_yoy_pct": "416.37",
+      "non_wholly_ni_yi": "404.09",
+      "non_wholly_npm_pct": "63.56",
+      "non_wholly_ocf_yi": "168.71",
+      "non_wholly_mi_ni_yi": "299.66",
+      "non_wholly_mi_leak_ratio_pct": "74.16",
+      "non_wholly_mi_eq_yi": "1267.96",
+      "implied_hf1_assets_yi": "1240.84",
+      "implied_hf1_rev_yi": "574.54",
+      "implied_hf1_ni_yi": "405.92"
+    }
+  },
+  "xinqiao_penetration": {
+    "layer1_anhui_new_gen_cxmt_pct": "40.00",
+    "layer2_qihang_chuangxin_cxmt_pct": "36.36",
+    "layer3_xinan_direct_pct": "30.78",
+    "layer3_xinan_indirect_pct": "13.17",
+    "layer3_xinan_total_pct": "43.95",
+    "layer3_xinan_ext_hf_invest_pct": "33.01",
+    "layer3_xinan_ext_fund_lp_pct": "23.04",
+    "layer4_xinqiao_direct_pct": "3.35",
+    "layer4_xinqiao_indirect_pct": "12.01",
+    "layer4_xinqiao_surface_pct": "30.68",
+    "layer4_xinqiao_true_econ_pct": "15.36",
+    "layer4_xinqiao_true_ext_pct": "84.64",
+    "layer4_xinqiao_gap_pct": "15.32",
+    "xinqiao_voting_pct": "73.01",
+    "jidian_voting_pct": "75.32",
+    "jidian_2506_implied_post_yi": "707.07",
+    "fy25_ext_surface_yi": "52.21",
+    "fy25_ext_true_yi": "57.30",
+    "fy25_hf2_via_fund_lp_yi": "2.10",
+    "fy25_nw_surface_blend_leak_pct": "68.74",
+    "fy25_nw_true_blend_leak_pct": "75.45"
+  },
+  "leak_projection_matrix": [
+    [
+      {
+        "nw_profit_share_pct": "45",
+        "hf2_in_nw_pct": "40",
+        "hf1_weight_pct": "55.0",
+        "true_ext_leak_pct": "33.67",
+        "surface_mi_leak_pct": "30.91",
+        "parent_keep_pct": "66.33"
+      },
+      {
+        "nw_profit_share_pct": "45",
+        "hf2_in_nw_pct": "50",
+        "hf1_weight_pct": "55.0",
+        "true_ext_leak_pct": "34.41",
+        "surface_mi_leak_pct": "30.96",
+        "parent_keep_pct": "65.59"
+      },
+      {
+        "nw_profit_share_pct": "45",
+        "hf2_in_nw_pct": "60",
+        "hf1_weight_pct": "55.0",
+        "true_ext_leak_pct": "35.14",
+        "surface_mi_leak_pct": "31.01",
+        "parent_keep_pct": "64.86"
+      }
+    ],
+    [
+      {
+        "nw_profit_share_pct": "50",
+        "hf2_in_nw_pct": "40",
+        "hf1_weight_pct": "50.0",
+        "true_ext_leak_pct": "37.41",
+        "surface_mi_leak_pct": "34.35",
+        "parent_keep_pct": "62.59"
+      },
+      {
+        "nw_profit_share_pct": "50",
+        "hf2_in_nw_pct": "50",
+        "hf1_weight_pct": "50.0",
+        "true_ext_leak_pct": "38.23",
+        "surface_mi_leak_pct": "34.40",
+        "parent_keep_pct": "61.77"
+      },
+      {
+        "nw_profit_share_pct": "50",
+        "hf2_in_nw_pct": "60",
+        "hf1_weight_pct": "50.0",
+        "true_ext_leak_pct": "39.05",
+        "surface_mi_leak_pct": "34.45",
+        "parent_keep_pct": "60.95"
+      }
+    ],
+    [
+      {
+        "nw_profit_share_pct": "55",
+        "hf2_in_nw_pct": "40",
+        "hf1_weight_pct": "45.0",
+        "true_ext_leak_pct": "41.15",
+        "surface_mi_leak_pct": "37.78",
+        "parent_keep_pct": "58.85"
+      },
+      {
+        "nw_profit_share_pct": "55",
+        "hf2_in_nw_pct": "50",
+        "hf1_weight_pct": "45.0",
+        "true_ext_leak_pct": "42.05",
+        "surface_mi_leak_pct": "37.84",
+        "parent_keep_pct": "57.95"
+      },
+      {
+        "nw_profit_share_pct": "55",
+        "hf2_in_nw_pct": "60",
+        "hf1_weight_pct": "45.0",
+        "true_ext_leak_pct": "42.95",
+        "surface_mi_leak_pct": "37.90",
+        "parent_keep_pct": "57.05"
+      }
+    ],
+    [
+      {
+        "nw_profit_share_pct": "60",
+        "hf2_in_nw_pct": "40",
+        "hf1_weight_pct": "40.0",
+        "true_ext_leak_pct": "44.89",
+        "surface_mi_leak_pct": "41.22",
+        "parent_keep_pct": "55.11"
+      },
+      {
+        "nw_profit_share_pct": "60",
+        "hf2_in_nw_pct": "50",
+        "hf1_weight_pct": "40.0",
+        "true_ext_leak_pct": "45.88",
+        "surface_mi_leak_pct": "41.28",
+        "parent_keep_pct": "54.12"
+      },
+      {
+        "nw_profit_share_pct": "60",
+        "hf2_in_nw_pct": "60",
+        "hf1_weight_pct": "40.0",
+        "true_ext_leak_pct": "46.86",
+        "surface_mi_leak_pct": "41.34",
+        "parent_keep_pct": "53.14"
+      }
+    ],
+    [
+      {
+        "nw_profit_share_pct": "65",
+        "hf2_in_nw_pct": "40",
+        "hf1_weight_pct": "35.0",
+        "true_ext_leak_pct": "48.64",
+        "surface_mi_leak_pct": "44.65",
+        "parent_keep_pct": "51.36"
+      },
+      {
+        "nw_profit_share_pct": "65",
+        "hf2_in_nw_pct": "50",
+        "hf1_weight_pct": "35.0",
+        "true_ext_leak_pct": "49.70",
+        "surface_mi_leak_pct": "44.72",
+        "parent_keep_pct": "50.30"
+      },
+      {
+        "nw_profit_share_pct": "65",
+        "hf2_in_nw_pct": "60",
+        "hf1_weight_pct": "35.0",
+        "true_ext_leak_pct": "50.76",
+        "surface_mi_leak_pct": "44.79",
+        "parent_keep_pct": "49.24"
+      }
+    ]
+  ],
+  "product_mix_and_gm": {
+    "ddr_share_pct": {
+      "FY23": "20.16",
+      "FY24": "13.26",
+      "FY25": "31.87",
+      "26H1_tot": "46.22"
+    },
+    "lpddr_share_pct": {
+      "FY24": "82.74",
+      "FY25": "66.43",
+      "26H1_tot": "52.02"
+    },
+    "26h1_yi": {
+      "ddr_rev": "694.72",
+      "ddr_cost": "80.91",
+      "ddr_gp": "613.80",
+      "ddr_gm_pct": "88.35",
+      "lpddr_rev": "781.91",
+      "lpddr_cost": "136.02",
+      "lpddr_gp": "645.89",
+      "lpddr_gm_pct": "82.60",
+      "other_rev": "26.47",
+      "other_gm_pct": "53.13",
+      "tot_gm_pct": "84.74",
+      "ddr_vs_lpddr_spread_bps": "575",
+      "ddr_gp_share_pct": "48.19",
+      "lpddr_gp_share_pct": "50.71"
+    },
+    "fy25_pre_wo_spread_bps": "464",
+    "apps_fy25_yi": {
+      "mobile": "363.81",
+      "server": "159.70",
+      "pc": "23.30",
+      "auto": "2.89",
+      "other": "52.65"
+    },
+    "server_yoy_25_pct": "728.85",
+    "server_cagr_23_25_pct": "536.24",
+    "server_share_pct": {
+      "FY23": "4.60",
+      "FY24": "8.39",
+      "FY25": "26.51"
+    }
+  },
+  "cost_and_supply_chain": {
+    "fy25_pre_wo_share_pct": {
+      "mat": "2.22",
+      "lab": "3.10",
+      "moh": "94.68"
+    },
+    "da_yi": {
+      "FY23": "121.20",
+      "FY24": "162.24",
+      "FY25": "270.86",
+      "26H1_cf": "152.42",
+      "26H1_ppe_gross": "145.10",
+      "26H1_mach_dep": "138.14",
+      "26H1_implied_prod_da": "141.07"
+    },
+    "da_vs_moh_pct": {
+      "FY23": "66.99",
+      "FY24": "69.36",
+      "FY25": "75.07"
+    },
+    "energy_fy25_yi": {
+      "elec": "28.10",
+      "water": "1.48",
+      "total": "29.58",
+      "elec_cagr_23_25_pct": "51.89"
+    },
+    "raw_mat_fy25_yi": {
+      "chemicals": "42.78",
+      "photoresist": "13.95",
+      "wafer": "9.81",
+      "gas": "5.86",
+      "target": "2.53",
+      "parts_other": "39.80"
+    },
+    "raw_mat_tot_yi": {
+      "FY23": "84.27",
+      "FY24": "113.77",
+      "FY25": "114.73"
+    },
+    "top5_supp_implied_denom_25_yi": "126.52",
+    "raw_denom_gap_25_yi": "11.79",
+    "price_drop_23_to_25_pct": {
+      "parts": "-46.67",
+      "wafer": "-30.01",
+      "chemicals": "-26.28",
+      "target": "-21.87",
+      "gas": "-17.54",
+      "photoresist": "-14.35"
+    }
+  },
+  "operating_leverage_4x4": {
+    "base_ann_rev_yi": "3006.20",
+    "base_ann_cost_yi": "458.69",
+    "fix_cost_75_yi": "344.02",
+    "var_cost_25_yi": "114.67",
+    "gm_breakeven_px_drop_base_pct": "84.74",
+    "gm_breakeven_px_drop_plus100_pct": "81.42",
+    "ebit_breakeven_px_drop_base_pct": "77.53",
+    "matrix_base": [
+      [
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "-15",
+          "rev_yi": "1022.1",
+          "cost_yi": "441.5",
+          "gp_yi": "580.6",
+          "gm_pct": "56.81"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "0",
+          "rev_yi": "1202.5",
+          "cost_yi": "458.7",
+          "gp_yi": "743.8",
+          "gm_pct": "61.85"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "15",
+          "rev_yi": "1382.9",
+          "cost_yi": "475.9",
+          "gp_yi": "907.0",
+          "gm_pct": "65.59"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "30",
+          "rev_yi": "1563.2",
+          "cost_yi": "493.1",
+          "gp_yi": "1070.1",
+          "gm_pct": "68.46"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "-15",
+          "rev_yi": "1533.2",
+          "cost_yi": "441.5",
+          "gp_yi": "1091.7",
+          "gm_pct": "71.20"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "0",
+          "rev_yi": "1803.7",
+          "cost_yi": "458.7",
+          "gp_yi": "1345.0",
+          "gm_pct": "74.57"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "15",
+          "rev_yi": "2074.3",
+          "cost_yi": "475.9",
+          "gp_yi": "1598.4",
+          "gm_pct": "77.06"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "30",
+          "rev_yi": "2344.8",
+          "cost_yi": "493.1",
+          "gp_yi": "1851.7",
+          "gm_pct": "78.97"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "-15",
+          "rev_yi": "2044.2",
+          "cost_yi": "441.5",
+          "gp_yi": "1602.7",
+          "gm_pct": "78.40"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "0",
+          "rev_yi": "2405.0",
+          "cost_yi": "458.7",
+          "gp_yi": "1946.3",
+          "gm_pct": "80.93"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "15",
+          "rev_yi": "2765.7",
+          "cost_yi": "475.9",
+          "gp_yi": "2289.8",
+          "gm_pct": "82.79"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "30",
+          "rev_yi": "3126.4",
+          "cost_yi": "493.1",
+          "gp_yi": "2633.4",
+          "gm_pct": "84.23"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "-15",
+          "rev_yi": "2555.3",
+          "cost_yi": "441.5",
+          "gp_yi": "2113.8",
+          "gm_pct": "82.72"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "0",
+          "rev_yi": "3006.2",
+          "cost_yi": "458.7",
+          "gp_yi": "2547.5",
+          "gm_pct": "84.74"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "15",
+          "rev_yi": "3457.1",
+          "cost_yi": "475.9",
+          "gp_yi": "2981.2",
+          "gm_pct": "86.23"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "30",
+          "rev_yi": "3908.1",
+          "cost_yi": "493.1",
+          "gp_yi": "3415.0",
+          "gm_pct": "87.38"
+        }
+      ]
+    ],
+    "matrix_plus_100yi_fix": [
+      [
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "-15",
+          "rev_yi": "1022.1",
+          "cost_yi": "541.5",
+          "gp_yi": "480.6",
+          "gm_pct": "47.02"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "0",
+          "rev_yi": "1202.5",
+          "cost_yi": "558.7",
+          "gp_yi": "643.8",
+          "gm_pct": "53.54"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "15",
+          "rev_yi": "1382.9",
+          "cost_yi": "575.9",
+          "gp_yi": "807.0",
+          "gm_pct": "58.35"
+        },
+        {
+          "px_shock_pct": "-60",
+          "vol_shock_pct": "30",
+          "rev_yi": "1563.2",
+          "cost_yi": "593.1",
+          "gp_yi": "970.1",
+          "gm_pct": "62.06"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "-15",
+          "rev_yi": "1533.2",
+          "cost_yi": "541.5",
+          "gp_yi": "991.7",
+          "gm_pct": "64.68"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "0",
+          "rev_yi": "1803.7",
+          "cost_yi": "558.7",
+          "gp_yi": "1245.0",
+          "gm_pct": "69.03"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "15",
+          "rev_yi": "2074.3",
+          "cost_yi": "575.9",
+          "gp_yi": "1498.4",
+          "gm_pct": "72.24"
+        },
+        {
+          "px_shock_pct": "-40",
+          "vol_shock_pct": "30",
+          "rev_yi": "2344.8",
+          "cost_yi": "593.1",
+          "gp_yi": "1751.7",
+          "gm_pct": "74.71"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "-15",
+          "rev_yi": "2044.2",
+          "cost_yi": "541.5",
+          "gp_yi": "1502.7",
+          "gm_pct": "73.51"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "0",
+          "rev_yi": "2405.0",
+          "cost_yi": "558.7",
+          "gp_yi": "1846.3",
+          "gm_pct": "76.77"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "15",
+          "rev_yi": "2765.7",
+          "cost_yi": "575.9",
+          "gp_yi": "2189.8",
+          "gm_pct": "79.18"
+        },
+        {
+          "px_shock_pct": "-20",
+          "vol_shock_pct": "30",
+          "rev_yi": "3126.4",
+          "cost_yi": "593.1",
+          "gp_yi": "2533.4",
+          "gm_pct": "81.03"
+        }
+      ],
+      [
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "-15",
+          "rev_yi": "2555.3",
+          "cost_yi": "541.5",
+          "gp_yi": "2013.8",
+          "gm_pct": "78.81"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "0",
+          "rev_yi": "3006.2",
+          "cost_yi": "558.7",
+          "gp_yi": "2447.5",
+          "gm_pct": "81.42"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "15",
+          "rev_yi": "3457.1",
+          "cost_yi": "575.9",
+          "gp_yi": "2881.2",
+          "gm_pct": "83.34"
+        },
+        {
+          "px_shock_pct": "0",
+          "vol_shock_pct": "30",
+          "rev_yi": "3908.1",
+          "cost_yi": "593.1",
+          "gp_yi": "3315.0",
+          "gm_pct": "84.82"
+        }
+      ]
+    ]
+  },
+  "channel_and_geo": {
+    "dist_pct": {
+      "FY23": "84.69",
+      "FY24": "85.91",
+      "FY25": "85.38",
+      "26H1": "88.81"
+    },
+    "26h1_channel_gm": {
+      "dist_pct": "85.27",
+      "direct_pct": "80.57",
+      "spread_bps": "470"
+    },
+    "ar_to_rev_pct": {
+      "FY23": "4.41",
+      "FY24": "7.67",
+      "FY25": "2.48",
+      "26H1": "4.45",
+      "9M26_net": "3.46"
+    },
+    "ar_6m_pct_26h1": "99.81",
+    "ar_top5_pct_26h1": "98.22",
+    "contract_liab_yi": {
+      "25YE": "4.47",
+      "26H1": "12.56",
+      "26Q3": "70.36",
+      "mult_26q3_vs_25ye": "15.74"
+    },
+    "inv_yi": {
+      "25YE": "285.68",
+      "26H1": "351.30",
+      "26Q3": "392.27",
+      "days_25": "285.9",
+      "days_26h1_ann": "253.4"
+    },
+    "top5_cust_pct": {
+      "FY23": "74.12",
+      "FY24": "67.30",
+      "FY25": "68.08"
+    },
+    "geo_hk_pct": {
+      "FY23": "75.05",
+      "FY24": "68.15",
+      "FY25": "54.42"
+    },
+    "geo_cn_pct_25": "42.79",
+    "utilization_vs_psr_pct": {
+      "util": [
+        "87.06",
+        "92.46",
+        "95.73"
+      ],
+      "psr": [
+        "99.45",
+        "97.94",
+        "90.67"
+      ]
+    },
+    "gigadevice_rp_yi": {
+      "orig_26": "57.11",
+      "new_26": "78.54",
+      "act_8m26": "35.96",
+      "est_4m27": "44.11",
+      "ann_27": "132.33",
+      "ann_27_vs_fy25_rev_pct": "21.41"
+    },
+    "dfh_4m27_yi": "16.47"
+  }
+}
